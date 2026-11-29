@@ -471,6 +471,7 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 463 | Times of Lore *(unreleased)* | [notes](463-times-of-lore.md), [transcript](../transcripts/463-times-of-lore.md) |
 | 464 | Battletoads *(unreleased)* | [notes](464-battletoads.md), [transcript](../transcripts/464-battletoads.md) |
 | 465 | Castelian *(unreleased)* | [notes](465-castelian.md), [transcript](../transcripts/465-castelian.md) |
+| 466 | Cyber Stadium Series: Base Wars *(unreleased)* | [notes](466-cyber-stadium-series-base-wars.md) |
 
 ## Specials
 
