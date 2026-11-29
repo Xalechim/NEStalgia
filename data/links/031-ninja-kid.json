@@ -1,0 +1,521 @@
+{
+  "episode": 31,
+  "title": "031 - Ninja Kid",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "653136ad7615",
+  "items": [
+    {
+      "name": "Ninja Kid",
+      "kind": "game",
+      "description": "The episode's game: a Bandai/Tose NES action game with an overworld map and four mission types.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Kid",
+          "label": "Wikipedia: Ninja Kid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-9191/",
+          "label": "Ninja Kid - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Ninja_Kid",
+          "label": "Ninja Kid - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://gamesdatabase.org/game/nintendo-nes/ninja-kid",
+          "label": "Ninja Kid - Games Database",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "Publisher that held the licenses for Ninja Kid and the other Tose-made games the hosts disliked.",
+      "timestamp": "00:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Tose",
+      "kind": "company",
+      "description": "Japanese studio that actually developed Ninja Kid and many other Bandai-published games.",
+      "timestamp": "00:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Muscle",
+      "kind": "game",
+      "description": "Earlier Bandai game the hosts considered one of the recent low points.",
+      "timestamp": "00:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Match%3A_M.U.S.C.L.E.",
+          "label": "Wikipedia: Tag Team Match: M.U.S.C.L.E.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "Earlier NES game the hosts named as the low point so far.",
+      "timestamp": "00:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "Earlier Bandai game that felt like a real game, apart from its repetitive music.",
+      "timestamp": "01:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The benchmark Ninja Kid is compared to for controls, momentum, and power-ups.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Mentioned as the Mario game that added an overworld map.",
+      "timestamp": "03:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "The Binding of Isaac",
+      "kind": "game",
+      "description": "Compared to Ninja Kid's randomized levels and maps as an early roguelite.",
+      "timestamp": "09:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac_(video_game)",
+          "label": "Wikipedia: The Binding of Isaac (video game)",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Roguelike",
+      "kind": "event_or_term",
+      "description": "The hosts call Ninja Kid's changing levels and overworld map roguelite.",
+      "timestamp": "09:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roguelike",
+          "label": "Wikipedia: Roguelike",
+          "source": "wikipedia",
+          "note": "Subgenre of role-playing video games"
+        }
+      ]
+    },
+    {
+      "name": "Procedural generation",
+      "kind": "event_or_term",
+      "description": "Term for levels built semi-randomly each playthrough, as in Ninja Kid.",
+      "timestamp": "10:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Procedural_generation",
+          "label": "Wikipedia: Procedural generation",
+          "source": "wikipedia",
+          "note": "Method in which data is created algorithmically as opposed to manually"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Kid manual",
+      "kind": "website_or_article",
+      "description": "Joe checked the manual for the two doors, which lead to Demon Island Map or Demon Hell.",
+      "timestamp": "15:29",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Ninja%20Kid%20%28USA%29_text.pdf",
+          "label": "Ninja Kid (USA) manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Gegege no Kitarō: Yōkai Daimakyō",
+      "kind": "game",
+      "description": "The Japanese Famicom game, based on a manga, that Ninja Kid was reskinned from.",
+      "timestamp": "16:48",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Gegege_no_Kitarou:_Youkai_Daimakyou",
+          "label": "Gegege no Kitarou: Youkai Daimakyou - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "GeGeGe no Kitarō",
+      "kind": "film_tv_music",
+      "description": "The manga franchise the Japanese version of the game was based on.",
+      "timestamp": "16:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GeGeGe_no_Kitar%C5%8D",
+          "label": "Wikipedia: GeGeGe no Kitarō",
+          "source": "wikipedia",
+          "note": "Japanese manga series by Shigeru Mizuki and its adaptations"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese version of the NES, where the original game appeared first.",
+      "timestamp": "16:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Frankenstein's monster",
+      "kind": "film_tv_music",
+      "description": "One of the few recognizable horror monsters among Ninja Kid's enemies.",
+      "timestamp": "17:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frankenstein's_monster",
+          "label": "Wikipedia: Frankenstein's monster",
+          "source": "wikipedia",
+          "note": "1818 fictional character by Mary Shelley"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Compared as the NES horror series that Ninja Kid predates.",
+      "timestamp": "18:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Ninja",
+      "kind": "event_or_term",
+      "description": "The hosts debate how little Ninja Kid acts like a ninja: no stealth, just agility.",
+      "timestamp": "18:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja",
+          "label": "Wikipedia: Ninja",
+          "source": "wikipedia",
+          "note": "Mercenary and spy in feudal Japan"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Bullet-dodging shooter mentioned as the next episode's game.",
+      "timestamp": "21:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Bullet hell",
+      "kind": "event_or_term",
+      "description": "Shooter style the dogfight stages start to resemble when enemies pile up.",
+      "timestamp": "21:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Magic carpet",
+      "kind": "event_or_term",
+      "description": "What the player rides in the dogfight stage.",
+      "timestamp": "16:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_carpet",
+          "label": "Wikipedia: Magic carpet",
+          "source": "wikipedia",
+          "note": "Legendary carpet used for transportation"
+        }
+      ]
+    },
+    {
+      "name": "Ocarina",
+      "kind": "event_or_term",
+      "description": "The hosts call the collectible whistle an ocarina, used to summon helpers in boss fights.",
+      "timestamp": "23:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ocarina",
+          "label": "Wikipedia: Ocarina",
+          "source": "wikipedia",
+          "note": "Wind instrument"
+        }
+      ]
+    },
+    {
+      "name": "Pegasus",
+      "kind": "event_or_term",
+      "description": "One of the three familiars summoned with the whistle, along with an eagle and a witch.",
+      "timestamp": "24:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pegasus",
+          "label": "Wikipedia: Pegasus",
+          "source": "wikipedia",
+          "note": "Winged horse in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "Earlier episode where the hosts argued that music is 30% of a game.",
+      "timestamp": "27:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Call of Duty",
+      "kind": "game",
+      "description": "Guessed as the origin of regenerating health and the kill cam.",
+      "timestamp": "29:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call_of_Duty_(video_game)",
+          "label": "Wikipedia: Call of Duty (video game)",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Counter-Strike",
+      "kind": "game",
+      "description": "Another guess for where the kill cam started.",
+      "timestamp": "29:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Counter-Strike",
+          "label": "Wikipedia: Counter-Strike",
+          "source": "wikipedia",
+          "note": "Video game series by Valve"
+        }
+      ]
+    },
+    {
+      "name": "Battle royale game",
+      "kind": "event_or_term",
+      "description": "Recent genre every game suddenly needed, as an example of fast-spreading trends.",
+      "timestamp": "29:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_royale_game",
+          "label": "Wikipedia: Battle royale game",
+          "source": "wikipedia",
+          "note": "Video game genre with last-man-standing gameplay"
+        }
+      ]
+    },
+    {
+      "name": "Blockbuster",
+      "kind": "company",
+      "description": "Video rental chain that hurt game sales; the hosts say Nintendo later sued it.",
+      "timestamp": "30:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+          "label": "Wikipedia: Blockbuster (retailer)",
+          "source": "wikipedia",
+          "note": "American video rental corporation (1985–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo v. Blockbuster",
+      "kind": "event_or_term",
+      "description": "Nintendo's 1989 lawsuit over Blockbuster photocopying game manuals; the hosts forgot the outcome.",
+      "timestamp": "31:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_of_America%2C_Inc._v._Blockbuster_Entertainment_Corp.",
+          "label": "Wikipedia: Nintendo of America, Inc. v. Blockbuster Entertainment Corp.",
+          "source": "wikipedia",
+          "note": "Court case"
+        }
+      ]
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "Robotic Operating Buddy launch-era accessory game the hosts joked would be a better essential.",
+      "timestamp": "34:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "NES launch game the host rates below Ninja Kid.",
+      "timestamp": "34:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://dfarq.homeip.net/when-nintendo-sued-blockbuster/",
+          "label": "When Nintendo sued Blockbuster",
+          "source": "other"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the whole show covers.",
+      "timestamp": "33:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo designer, subject of a lesson on the NEStalgia website.",
+      "timestamp": "37:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games, where Ninja Kid was voted out.",
+      "timestamp": "33:01",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

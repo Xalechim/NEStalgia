@@ -1,0 +1,674 @@
+{
+  "episode": 42,
+  "title": "042 - Track & Field",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "7e09f07a1e24",
+  "items": [
+    {
+      "name": "Track & Field (NES)",
+      "kind": "game",
+      "description": "This episode's game: Konami's 1987 NES port of the button-mashing Olympic arcade hit.",
+      "timestamp": "02:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+          "label": "Wikipedia: Track & Field (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Track_%26_Field_(NES)",
+          "label": "Track & Field (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Track_%26_Field_(NES)",
+          "label": "Track & Field (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/19505/track-field/covers/",
+          "label": "Track & Field - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer and publisher of Track & Field, Gradius and Russian Attack, and the hosts' lament for what the company became.",
+      "timestamp": "02:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Russian Attack",
+      "kind": "game",
+      "description": "Last week's episode, which listener Dante wrote in about; the hosts rated it a play-it.",
+      "timestamp": "00:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rush'n_Attack",
+          "label": "Wikipedia: Rush'n Attack",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Trojan",
+      "kind": "game",
+      "description": "Capcom NES game the hosts rank above Russian Attack.",
+      "timestamp": "02:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trojan_(video_game)",
+          "label": "Wikipedia: Trojan (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "037-trojan",
+      "episode_title": "TROJAN"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Brutally hard Capcom game the hosts cite as their model for fair, player-fault difficulty.",
+      "timestamp": "01:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shooter the hosts love; its NES port developer is quoted in an interview.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Konami's next NES game on the schedule, coming up next month in the show's order.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Hyper Olympic",
+      "kind": "game",
+      "description": "The Japanese Famicom version of Track & Field, which had far fewer events than the arcade game.",
+      "timestamp": "05:08",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/19505/track-field/covers/",
+          "label": "Hyper Olympic 1 (alt title) - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "One of the games on the $300 GameStop arcade cabinets Mike mentions.",
+      "timestamp": "04:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Another game on the cheap full-size arcade cabinets sold at GameStop.",
+      "timestamp": "04:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Frogger",
+      "kind": "game",
+      "description": "A third game on the cheap full-size arcade cabinets sold at GameStop.",
+      "timestamp": "04:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frogger",
+          "label": "Wikipedia: Frogger",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "GameStop",
+      "kind": "company",
+      "description": "Retailer selling $300 full-size arcade cabinets, mentioned as a non-plug.",
+      "timestamp": "04:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameStop",
+          "label": "Wikipedia: GameStop",
+          "source": "wikipedia",
+          "note": "American video game retailer"
+        }
+      ]
+    },
+    {
+      "name": "Hammer throw",
+      "kind": "event_or_term",
+      "description": "Arcade event cut from the US NES version; Mike put a video of it in the show notes.",
+      "timestamp": "05:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hammer_throw",
+          "label": "Wikipedia: Hammer throw",
+          "source": "wikipedia",
+          "note": "Throwing event in track and field competitions"
+        }
+      ]
+    },
+    {
+      "name": "Chariots of Fire",
+      "kind": "film_tv_music",
+      "description": "1981 film whose theme the game plays as its menu and intermission music.",
+      "timestamp": "07:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chariots_of_Fire",
+          "label": "Wikipedia: Chariots of Fire",
+          "source": "wikipedia",
+          "note": "1981 film by Hugh Hudson"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Mike compares the game's seven mini-games to the original Mario Party.",
+      "timestamp": "09:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party_(video_game)",
+          "label": "Wikipedia: Mario Party (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "Nintendo's floor-mat accessory, discussed as a possible controller for this game.",
+      "timestamp": "11:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Stadium Events",
+      "kind": "game",
+      "description": "Bandai's extremely rare Power Pad game, rebranded as World Class Track Meet.",
+      "timestamp": "11:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/19066",
+          "label": "Stadium Events - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "069-stadium-events",
+      "episode_title": "STADIUM EVENTS"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Zapper game the hosts say has the better take on clay-shooting.",
+      "timestamp": "17:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun the hosts wish had worked with the skeet shooting event.",
+      "timestamp": "17:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Skeet shooting",
+      "kind": "event_or_term",
+      "description": "Event added in the NES version; the game calls it clay discs.",
+      "timestamp": "17:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skeet_shooting",
+          "label": "Wikipedia: Skeet shooting",
+          "source": "wikipedia",
+          "note": "Sport in which players use shotguns to hit clay disks"
+        }
+      ]
+    },
+    {
+      "name": "New York City Marathon",
+      "kind": "event_or_term",
+      "description": "Race Mike recently ran, which makes him the show's resident runner.",
+      "timestamp": "23:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_City_Marathon",
+          "label": "Wikipedia: New York City Marathon",
+          "source": "wikipedia",
+          "note": "American race"
+        }
+      ]
+    },
+    {
+      "name": "Hyper Sports",
+      "kind": "game",
+      "description": "1984 Konami arcade follow-up to Track & Field, and another name for the series.",
+      "timestamp": "25:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hyper_Sports",
+          "label": "Wikipedia: Hyper Sports",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "International Track & Field",
+      "kind": "game",
+      "description": "PlayStation entry in Konami's series, still built around button mashing.",
+      "timestamp": "25:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/International_Track_%26_Field",
+          "label": "Wikipedia: International Track & Field",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Track & Field II",
+      "kind": "game",
+      "description": "Sequel that comes to the NES in 1988, to be covered on the show.",
+      "timestamp": "25:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_II",
+          "label": "Wikipedia: Track & Field II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hyper Sports R",
+      "kind": "game",
+      "description": "Konami's announced Switch remake of Track & Field using Joy-Con motion controls.",
+      "timestamp": "26:34",
+      "links": [
+        {
+          "url": "https://www.nintendolife.com/games/nintendo-switch/hyper_sports_r",
+          "label": "Hyper Sports R - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console that Hyper Sports R was announced for.",
+      "timestamp": "26:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Olympic Decathlon",
+      "kind": "game",
+      "description": "1980 computer game with a similar concept and controls.",
+      "timestamp": "26:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Olympic_Decathlon",
+          "label": "Wikipedia: Olympic Decathlon",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ]
+    },
+    {
+      "name": "Activision Decathlon",
+      "kind": "game",
+      "description": "Activision's decathlon game, released the same year as Track & Field.",
+      "timestamp": "26:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Activision_Decathlon",
+          "label": "Wikipedia: The Activision Decathlon",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Daley Thompson's Decathlon",
+      "kind": "game",
+      "description": "1984 computer game named after the British decathlete, inspired by Track & Field.",
+      "timestamp": "26:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daley_Thompson's_Decathlon",
+          "label": "Wikipedia: Daley Thompson's Decathlon",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/daley-thompsons-decathlon",
+          "label": "Daley Thompson's Decathlon - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Daley Thompson",
+      "kind": "person",
+      "description": "British decathlete and double Olympic gold medalist, namesake of the game.",
+      "timestamp": "27:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daley_Thompson",
+          "label": "Wikipedia: Daley Thompson",
+          "source": "wikipedia",
+          "note": "English decathlete (born 1958)"
+        }
+      ]
+    },
+    {
+      "name": "Summer Games",
+      "kind": "game",
+      "description": "Epyx's 1984 multi-event Olympic game, one of the early Track & Field-style games.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Summer_Games_(video_game)",
+          "label": "Wikipedia: Summer Games (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Epyx",
+      "kind": "company",
+      "description": "Publisher of Summer Games in 1984.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Epyx",
+          "label": "Wikipedia: Epyx",
+          "source": "wikipedia",
+          "note": "Defunct video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Joked about as a game that should use button mashing to run.",
+      "timestamp": "28:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "1992 Summer Olympics",
+      "kind": "event_or_term",
+      "description": "Barcelona Games that prompted the European release.",
+      "timestamp": "29:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1992_Summer_Olympics",
+          "label": "Wikipedia: 1992 Summer Olympics",
+          "source": "wikipedia",
+          "note": "Multi-sport event in Barcelona, Catalonia, Spain"
+        }
+      ]
+    },
+    {
+      "name": "1984 Summer Olympics",
+      "kind": "event_or_term",
+      "description": "Los Angeles Games that a developer interview credits as inspiration for the game.",
+      "timestamp": "30:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1984_Summer_Olympics",
+          "label": "Wikipedia: 1984 Summer Olympics",
+          "source": "wikipedia",
+          "note": "Multi-sport event in Los Angeles, California, US"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Early human-versus-human video game cited in the developer interview.",
+      "timestamp": "30:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Konami code",
+      "kind": "event_or_term",
+      "description": "Cheat code the Gradius NES port developer says he used to get through the arcade game.",
+      "timestamp": "33:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami_Code",
+          "label": "Wikipedia: Konami Code",
+          "source": "wikipedia",
+          "note": "Cheat code, originally for Konami games"
+        }
+      ]
+    },
+    {
+      "name": "Silent Hills",
+      "kind": "game",
+      "description": "Canceled Konami horror game, mourned with a moment of silence.",
+      "timestamp": "33:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Hills",
+          "label": "Wikipedia: Silent Hills",
+          "source": "wikipedia",
+          "note": "Cancelled video game"
+        }
+      ]
+    },
+    {
+      "name": "Pachinko",
+      "kind": "event_or_term",
+      "description": "Gambling machines Konami now focuses on, per the hosts' joke.",
+      "timestamp": "33:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pachinko",
+          "label": "Wikipedia: Pachinko",
+          "source": "wikipedia",
+          "note": "Japanese arcade gambling game"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "Rare NES game the hosts joke will never be on the Essential Games list.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Burger Time",
+      "kind": "game",
+      "description": "Next week's game.",
+      "timestamp": "38:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Mike's mom collected all 120 stars in it.",
+      "timestamp": "38:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "P.T.",
+      "kind": "game",
+      "description": "Playable teaser for Silent Hills starring Norman Reedus; Mike watched a playthrough.",
+      "timestamp": "43:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/P.T._(video_game)",
+          "label": "Wikipedia: P.T. (video game)",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        },
+        {
+          "url": "https://www.gematsu.com/2014/08/p-t-revealed-new-silent-hill-hideo-kojima-guillermo-del-toro-starring-norman-reedus",
+          "label": "P.T. revealed - Gematsu",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Norman Reedus",
+      "kind": "person",
+      "description": "Actor whose likeness was the Silent Hills protagonist.",
+      "timestamp": "44:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Norman_Reedus",
+          "label": "Wikipedia: Norman Reedus",
+          "source": "wikipedia",
+          "note": "American actor (born 1969)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "episode": 43,
+  "title": "043 - Burgertime",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "37f7de985763",
+  "items": [
+    {
+      "name": "BurgerTime",
+      "kind": "game",
+      "description": "The episode's game: Data East's 1982 arcade hit about a chef building burgers, here in its 1987 NES port.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "https://tcrf.net/BurgerTime_(NES)",
+          "label": "BurgerTime (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/BurgerTime",
+          "label": "BurgerTime - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/BurgerTime%20%28USA%29_text.pdf",
+          "label": "BurgerTime NES manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "The developer and publisher of BurgerTime, going back to the 1982 arcade original.",
+      "timestamp": "00:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "The home console whose BurgerTime port made the game famous at home.",
+      "timestamp": "02:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Popeye",
+      "kind": "game",
+      "description": "Nintendo's earlier NES game whose clunky stairs the hosts compare to BurgerTime's ladders.",
+      "timestamp": "01:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_(video_game)",
+          "label": "Wikipedia: Popeye (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Compared for its ladder-and-platform movement and its stage order changing between versions.",
+      "timestamp": "09:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Sausage Party",
+      "kind": "film_tv_music",
+      "description": "The 2016 animated film about living food, which the hosts liken to BurgerTime's plot.",
+      "timestamp": "05:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sausage_Party",
+          "label": "Wikipedia: Sausage Party",
+          "source": "wikipedia",
+          "note": "2016 adult animated film by Conrad Vernon and Greg Tiernan"
+        }
+      ]
+    },
+    {
+      "name": "Jimmy Neutron",
+      "kind": "film_tv_music",
+      "description": "The cartoon whose living lima bean is mentioned when the hosts discuss the flying pickles.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Jimmy_Neutron%2C_Boy_Genius",
+          "label": "Wikipedia: The Adventures of Jimmy Neutron, Boy Genius",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Operation",
+      "kind": "other",
+      "description": "The board game whose patient the hosts say Peter Pepper resembles, with his big red nose.",
+      "timestamp": "07:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_(game)",
+          "label": "Wikipedia: Operation (game)",
+          "source": "wikipedia",
+          "note": "Battery-operated game of physical skill"
+        }
+      ]
+    },
+    {
+      "name": "Arkie Awards",
+      "kind": "event_or_term",
+      "description": "The arcade game awards where BurgerTime won a certificate of merit for 1984.",
+      "timestamp": "16:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Games",
+          "label": "Wikipedia: Electronic Games",
+          "source": "wikipedia",
+          "note": "US video game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Deseret News",
+      "kind": "website_or_article",
+      "description": "The newspaper that called BurgerTime a real surprise of 1983 for the Intellivision.",
+      "timestamp": "16:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deseret_News",
+          "label": "Wikipedia: Deseret News",
+          "source": "wikipedia",
+          "note": "Weekly newspaper in Salt Lake City, Utah"
+        }
+      ]
+    },
+    {
+      "name": "ColecoVision",
+      "kind": "hardware",
+      "description": "Another home console that got a BurgerTime version, rated three and a half stars.",
+      "timestamp": "16:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ColecoVision",
+          "label": "Wikipedia: ColecoVision",
+          "source": "wikipedia",
+          "note": "Second-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "The fighting series where the hosts joke about the fried egg joining, via Game & Watch.",
+      "timestamp": "17:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Mentioned in the Smash joke and as a character in the Futurama video game episode.",
+      "timestamp": "17:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Game & Watch",
+      "kind": "hardware",
+      "description": "Nintendo's handheld line, whose character flips fried eggs in Smash.",
+      "timestamp": "17:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_%26_Watch",
+          "label": "Wikipedia: Game & Watch",
+          "source": "wikipedia",
+          "note": "Series of handheld electronic games by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Futurama",
+      "kind": "film_tv_music",
+      "description": "The animated series with an anthology episode full of classic video game characters, including a fried egg.",
+      "timestamp": "17:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Futurama",
+          "label": "Wikipedia: Futurama",
+          "source": "wikipedia",
+          "note": "American animated sci-fi sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Anthology of Interest II",
+      "kind": "film_tv_music",
+      "description": "The Futurama episode whose Raiders of the Lost Arcade segment features arcade game characters.",
+      "timestamp": "17:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anthology_of_Interest_II",
+          "label": "Wikipedia: Anthology of Interest II",
+          "source": "wikipedia",
+          "note": "18th episode of the 3rd season of Futurama"
+        },
+        {
+          "url": "https://theinfosphere.org/50",
+          "label": "Anthology of Interest II - The Infosphere",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "The arcade game parodied by the villain Lrrr in the Futurama episode.",
+      "timestamp": "17:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Q*bert",
+      "kind": "game",
+      "description": "The arcade character who appears as an evil villain in the Futurama episode.",
+      "timestamp": "18:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Q*bert",
+          "label": "Wikipedia: Q*bert",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "163-q-bert",
+      "episode_title": "Q*Bert"
+    },
+    {
+      "name": "Philip J. Fry",
+      "kind": "other",
+      "description": "Futurama's main character, imagined as a BurgerTime player because of the fried egg.",
+      "timestamp": "18:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Philip_J._Fry",
+          "label": "Wikipedia: Philip J. Fry",
+          "source": "wikipedia",
+          "note": "Futurama character"
+        }
+      ]
+    },
+    {
+      "name": "Pixels",
+      "kind": "film_tv_music",
+      "description": "The Adam Sandler movie in which Peter Pepper appears.",
+      "timestamp": "19:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pixels_(2015_film)",
+          "label": "Wikipedia: Pixels (2015 film)",
+          "source": "wikipedia",
+          "note": "Film by Chris Columbus"
+        }
+      ]
+    },
+    {
+      "name": "Adam Sandler",
+      "kind": "person",
+      "description": "The star of Pixels.",
+      "timestamp": "19:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adam_Sandler",
+          "label": "Wikipedia: Adam Sandler",
+          "source": "wikipedia",
+          "note": "American comedian and actor (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Wreck-It Ralph",
+      "kind": "film_tv_music",
+      "description": "The Disney film in which Peter Pepper also appears.",
+      "timestamp": "19:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wreck-It_Ralph",
+          "label": "Wikipedia: Wreck-It Ralph",
+          "source": "wikipedia",
+          "note": "2012 animated film by Rich Moore"
+        }
+      ]
+    },
+    {
+      "name": "Ralph Breaks the Internet",
+      "kind": "film_tv_music",
+      "description": "The Wreck-It Ralph sequel the hosts joke about not having seen yet.",
+      "timestamp": "19:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ralph_Breaks_the_Internet",
+          "label": "Wikipedia: Ralph Breaks the Internet",
+          "source": "wikipedia",
+          "note": "2018 animated Disney film"
+        }
+      ]
+    },
+    {
+      "name": "Overcooked",
+      "kind": "game",
+      "description": "The cooking game three of the hosts recently played, offered as the modern food game.",
+      "timestamp": "21:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Overcooked",
+          "label": "Wikipedia: Overcooked",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cooking Mama",
+      "kind": "game",
+      "description": "Another cooking game suggested as an alternative to BurgerTime.",
+      "timestamp": "21:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cooking_Mama",
+          "label": "Wikipedia: Cooking Mama",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "The NES game the hosts say BurgerTime plays like and recommend instead.",
+      "timestamp": "25:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Nintendo's mascot, whose platform movement the hosts compare to BurgerTime's.",
+      "timestamp": "25:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo AVS",
+      "kind": "hardware",
+      "description": "The Advanced Video System, a computer-style prototype that preceded the Nintendo Entertainment System.",
+      "timestamp": "27:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo designer whom the show's website and articles cover.",
+      "timestamp": "27:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "I Have No Mouth, and I Must Scream",
+      "kind": "other",
+      "description": "The Harlan Ellison story the hosts riff on while joking about sentient microphones.",
+      "timestamp": "31:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/I_Have_No_Mouth%2C_and_I_Must_Scream",
+          "label": "Wikipedia: I Have No Mouth, and I Must Scream",
+          "source": "wikipedia",
+          "note": "1967 short story by Harlan Ellison"
+        }
+      ]
+    },
+    {
+      "name": "Sarah Michelle Gellar",
+      "kind": "person",
+      "description": "The actress a host jokes about having a crush on circa 1999.",
+      "timestamp": "31:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sarah_Michelle_Gellar",
+          "label": "Wikipedia: Sarah Michelle Gellar",
+          "source": "wikipedia",
+          "note": "American actress (born 1977)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running vote on whether each NES game is still worth playing today.",
+      "timestamp": "21:54",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

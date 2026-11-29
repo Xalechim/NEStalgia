@@ -1,0 +1,577 @@
+{
+  "episode": 50,
+  "title": "050 - Rygar",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "04485b6bbf8e",
+  "items": [
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "The episode's main game: Tecmo's 1987 NES action-adventure about a warrior collecting five items to defeat Ligar.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/rygar-nes/",
+          "label": "Rygar (NES) - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8609/rygar/reviews/",
+          "label": "Rygar - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Rygar_(NES)/Walkthrough",
+          "label": "Rygar (NES) Walkthrough - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Rygar%20%28USA%29_text.pdf",
+          "label": "Rygar (USA) manual - archive.org",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rygar (arcade game)",
+      "kind": "game",
+      "description": "The 1986 arcade original that the NES game loosely adapts.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://www.tcrf.net/Rygar_(NES)",
+          "label": "Rygar (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Reptar",
+      "kind": "film_tv_music",
+      "description": "The Rugrats dinosaur, brought up because Rygar sounds like how the kids say Reptar.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Reptar",
+          "label": "Wikipedia: Reptar",
+          "source": "wikipedia",
+          "note": "Fictional character from the Rugrats cartoon"
+        }
+      ]
+    },
+    {
+      "name": "Rugrats",
+      "kind": "film_tv_music",
+      "description": "The Nickelodeon cartoon the hosts compared Rygar's name to.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rugrats",
+          "label": "Wikipedia: Rugrats",
+          "source": "wikipedia",
+          "note": "American animated television series (1991–2004)"
+        }
+      ]
+    },
+    {
+      "name": "Russian Attack",
+      "kind": "game",
+      "description": "Early NES side-scroller the hosts compared Rygar's first level to.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rush'n_Attack",
+          "label": "Wikipedia: Rush'n Attack",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Zelda",
+      "kind": "game",
+      "description": "Top-down screen-to-screen movement in Rygar felt like The Legend of Zelda.",
+      "timestamp": "03:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kratos",
+      "kind": "other",
+      "description": "God of War hero, compared to Rygar because of the chain weapon.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kratos_(God_of_War)",
+          "label": "Wikipedia: Kratos (God of War)",
+          "source": "wikipedia",
+          "note": "Protagonist of the God of War series"
+        }
+      ]
+    },
+    {
+      "name": "God of War",
+      "kind": "game",
+      "description": "Series whose chained-weapon feel Joe felt in Rygar's disc weapon.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/God_of_War_(franchise)",
+          "label": "Wikipedia: God of War (franchise)",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Earlier episode game, cited for enemy-spawning pots and as a rival for Joe's Essential vote.",
+      "timestamp": "10:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Item-gated exploration in Rygar resembles Metroid, which came after it.",
+      "timestamp": "11:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "Example of manual or box copy protection involving a codec frequency.",
+      "timestamp": "23:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)",
+          "label": "Wikipedia: Metal Gear Solid (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's magazine, which also ran a game-help hotline.",
+      "timestamp": "23:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Retailer that also ran a game-help hotline.",
+      "timestamp": "23:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Digital rights management",
+      "kind": "event_or_term",
+      "description": "Manual-based codes used as copy protection, compared to DOS game serial keys.",
+      "timestamp": "23:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Digital_rights_management",
+          "label": "Wikipedia: Digital rights management",
+          "source": "wikipedia",
+          "note": "Technology to control access to copyrighted works and prevent unauthorized copying"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Used as the example of grinding that involves tactical choices.",
+      "timestamp": "32:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Comparison for backtracking to World 1-2 and for Goombas appearing as enemies.",
+      "timestamp": "33:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Red Devils there are placed carefully, unlike Rygar's spawns.",
+      "timestamp": "33:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "Brought up when discussing diagonal movement in top-down games.",
+      "timestamp": "35:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Earlier episode game where every plane sat on the same depth axis.",
+      "timestamp": "36:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Secret of Mana",
+      "kind": "game",
+      "description": "Action RPG used to compare boss design with Rygar.",
+      "timestamp": "1:07:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Secret_of_Mana",
+          "label": "Wikipedia: Secret of Mana",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo",
+      "kind": "company",
+      "description": "Developer and publisher of Rygar.",
+      "timestamp": "58:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo",
+          "label": "Wikipedia: Tecmo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Mighty Bomb Jack",
+      "kind": "game",
+      "description": "The previous episode's game, also by Tecmo.",
+      "timestamp": "58:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mighty_Bomb_Jack",
+          "label": "Wikipedia: Mighty Bomb Jack",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "049-mighty-bomb-jack",
+      "episode_title": "MIGHTY BOMB JACK"
+    },
+    {
+      "name": "Solomon's Key",
+      "kind": "game",
+      "description": "Tecmo game coming up in a couple of weeks.",
+      "timestamp": "58:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solomon's_Key",
+          "label": "Wikipedia: Solomon's Key",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "052-solomons-key",
+      "episode_title": "SOLOMON’S KEY"
+    },
+    {
+      "name": "Benj Edwards",
+      "kind": "person",
+      "description": "Vintage Computing and Gaming founder who said Rygar was his only NES game.",
+      "timestamp": "58:42",
+      "links": [
+        {
+          "url": "https://www.vintagecomputing.com/index.php/archives/tag/benj-edwards",
+          "label": "Vintage Computing and Gaming",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "Next week's episode game, a shoot 'em up.",
+      "timestamp": "1:10:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Wreck-It Ralph",
+      "kind": "film_tv_music",
+      "description": "Disney film; the hosts discussed its sequel's release timing.",
+      "timestamp": "57:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wreck-It_Ralph",
+          "label": "Wikipedia: Wreck-It Ralph",
+          "source": "wikipedia",
+          "note": "2012 animated film by Rich Moore"
+        }
+      ]
+    },
+    {
+      "name": "Ralph Breaks the Internet",
+      "kind": "film_tv_music",
+      "description": "The Wreck-It Ralph sequel the hosts thought was coming out.",
+      "timestamp": "57:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ralph_Breaks_the_Internet",
+          "label": "Wikipedia: Ralph Breaks the Internet",
+          "source": "wikipedia",
+          "note": "2018 animated Disney film"
+        }
+      ]
+    },
+    {
+      "name": "Better Call Saul",
+      "kind": "film_tv_music",
+      "description": "TV show Mike and Joe discussed in the post show.",
+      "timestamp": "1:13:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Better_Call_Saul",
+          "label": "Wikipedia: Better Call Saul",
+          "source": "wikipedia",
+          "note": "American legal crime drama television series (2015–2022)"
+        }
+      ]
+    },
+    {
+      "name": "Breaking Bad",
+      "kind": "film_tv_music",
+      "description": "Show whose vacuum cleaner repairman joke came up about moving Sam.",
+      "timestamp": "1:13:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breaking_Bad",
+          "label": "Wikipedia: Breaking Bad",
+          "source": "wikipedia",
+          "note": "American crime drama TV series"
+        }
+      ]
+    },
+    {
+      "name": "Napoleon Dynamite",
+      "kind": "film_tv_music",
+      "description": "Film whose liger joke came up during the final boss talk.",
+      "timestamp": "51:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Napoleon_Dynamite",
+          "label": "Wikipedia: Napoleon Dynamite",
+          "source": "wikipedia",
+          "note": "2004 film by Jared Hess"
+        }
+      ]
+    },
+    {
+      "name": "Liger",
+      "kind": "event_or_term",
+      "description": "Lion-tiger hybrid the hosts compared to Ligar the final boss.",
+      "timestamp": "51:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Liger",
+          "label": "Wikipedia: Liger",
+          "source": "wikipedia",
+          "note": "Lion and tigress hybrid"
+        }
+      ]
+    },
+    {
+      "name": "Chimera",
+      "kind": "event_or_term",
+      "description": "Mythical hybrid monster, suggested as a description of Ligar.",
+      "timestamp": "51:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chimera_(mythology)",
+          "label": "Wikipedia: Chimera (mythology)",
+          "source": "wikipedia",
+          "note": "Mythical or fictional creature with parts taken from various animals"
+        }
+      ]
+    },
+    {
+      "name": "Retron",
+      "kind": "hardware",
+      "description": "Retro console that can save game state, mentioned for playing without passwords.",
+      "timestamp": "48:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RetroN",
+          "label": "Wikipedia: RetroN",
+          "source": "wikipedia",
+          "note": "Video game console family"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console Rygar was released on in North America.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Mercury retrograde",
+      "kind": "event_or_term",
+      "description": "Joke comparing CDs falling out of favor to Mercury in retrograde.",
+      "timestamp": "24:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apparent_retrograde_motion",
+          "label": "Wikipedia: Apparent retrograde motion",
+          "source": "wikipedia",
+          "note": "Apparent backward motion of a planet"
+        }
+      ]
+    },
+    {
+      "name": "Lion King",
+      "kind": "film_tv_music",
+      "description": "Joe joked a sun in Rygar's background resembled the Lion King sun.",
+      "timestamp": "1:00:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lion_King",
+          "label": "Wikipedia: The Lion King",
+          "source": "wikipedia",
+          "note": "1994 American animated film"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, voted on each episode.",
+      "timestamp": "1:01:16",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Now That's What I Call Music!",
+      "kind": "film_tv_music",
+      "description": "Compilation series used to explain the Essential Games List as a greatest hits.",
+      "timestamp": "1:02:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Now_That's_What_I_Call_Music!",
+          "label": "Wikipedia: Now That's What I Call Music!",
+          "source": "wikipedia",
+          "note": "UK compilation album series"
+        }
+      ]
+    }
+  ]
+}

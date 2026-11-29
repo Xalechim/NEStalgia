@@ -1,0 +1,525 @@
+{
+  "episode": 28,
+  "title": "028 - Tag Team Wrestling",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "88eb89adb8f6",
+  "items": [
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "This episode's game, Data East's 1986 NES port of the 1983 Technos arcade wrestler with the odd menu-based move system.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/tag-team-wrestling/",
+          "label": "Tag Team Wrestling - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1397/tag-team-wrestling/ip-rights-licensing/",
+          "label": "Tag Team Wrestling - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-6068/",
+          "label": "Tag Team Wrestling - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Publisher of Tag Team Wrestling, the first third-party NES game and a company with a rough reputation, now bankrupt.",
+      "timestamp": "00:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Technōs Japan",
+      "kind": "company",
+      "description": "The actual developer of Tag Team Wrestling, also behind Double Dragon, River City Ransom and Super Dodge Ball; also bankrupt.",
+      "timestamp": "11:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Techn%C5%8Ds_Japan",
+          "label": "Wikipedia: Technōs Japan",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        },
+        {
+          "url": "https://www.mobygames.com/company/3033/technos-japan-corp/",
+          "label": "Technos Japan Corp - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Ten Yard Fight",
+      "kind": "game",
+      "description": "An earlier NES game from Irem, mentioned as one of the games made by other parties but published by Nintendo.",
+      "timestamp": "01:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Irem's Kung-Fu Master on NES, another earlier game made outside Nintendo.",
+      "timestamp": "01:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "Developer of Ten Yard Fight and Kung Fu for Nintendo.",
+      "timestamp": "01:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "Intelligent Systems",
+      "kind": "company",
+      "description": "Studio that sometimes handled development of early Nintendo-published games.",
+      "timestamp": "00:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intelligent_Systems",
+          "label": "Wikipedia: Intelligent Systems",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "Technos's big beat-'em-up, expected to be a highlight on NES.",
+      "timestamp": "11:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "River City Ransom",
+      "kind": "game",
+      "description": "Technos brawler-RPG, named as one of the company's notable games.",
+      "timestamp": "11:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Ransom",
+          "label": "Wikipedia: River City Ransom",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "264-river-city-ransom",
+      "episode_title": "River City Ransom"
+    },
+    {
+      "name": "Super Dodge Ball",
+      "kind": "game",
+      "description": "Technos sports game the hosts say is fun.",
+      "timestamp": "12:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Dodge_Ball_(1987_video_game)",
+          "label": "Wikipedia: Super Dodge Ball (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "201-super-dodge-ball",
+      "episode_title": "Super Dodge Ball"
+    },
+    {
+      "name": "Battletoads",
+      "kind": "game",
+      "description": "Franchise that crossed over with Double Dragon.",
+      "timestamp": "12:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battletoads",
+          "label": "Wikipedia: Battletoads",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Battletoads & Double Dragon",
+      "kind": "game",
+      "description": "The later crossover game where the two franchises team up, discussed after a mix-up over who made Battletoads.",
+      "timestamp": "12:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battletoads%2FDouble_Dragon",
+          "label": "Wikipedia: Battletoads/Double Dragon",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "Earlier Nintendo fighting game that required 125 wins to become champion.",
+      "timestamp": "12:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "WrestleMania II",
+      "kind": "event_or_term",
+      "description": "The WWF event held in March 1986, just before this game's release, to place wrestling's pop-culture peak.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_2",
+          "label": "Wikipedia: WrestleMania 2",
+          "source": "wikipedia",
+          "note": "1986 World Wrestling Federation pay-per-view event"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania I",
+      "kind": "event_or_term",
+      "description": "The first WrestleMania, held in 1985.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_I",
+          "label": "Wikipedia: WrestleMania I",
+          "source": "wikipedia",
+          "note": "1985 World Wrestling Federation closed-circuit television event"
+        }
+      ]
+    },
+    {
+      "name": "WWE",
+      "kind": "company",
+      "description": "The wrestling company, called WWF at the time, whose title belts the hosts compare to the game's.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE",
+          "label": "Wikipedia: WWE",
+          "source": "wikipedia",
+          "note": "American professional wrestling and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Hulkamania",
+      "kind": "event_or_term",
+      "description": "Hulk Hogan's fan craze running wild in America in 1986.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "WWF Intercontinental Championship",
+      "kind": "event_or_term",
+      "description": "The WWF belt between American and world titles, which the hosts say the game's title structure should have included.",
+      "timestamp": "14:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE_Intercontinental_Championship",
+          "label": "Wikipedia: WWE Intercontinental Championship",
+          "source": "wikipedia",
+          "note": "Men's professional wrestling championship"
+        }
+      ]
+    },
+    {
+      "name": "WWF WrestleMania 2000",
+      "kind": "game",
+      "description": "N64 wrestling game cited for letting a beaten wrestler be unable to kick out of a pin.",
+      "timestamp": "07:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_WrestleMania_2000_(video_game)",
+          "label": "Wikipedia: WWF WrestleMania 2000 (video game)",
+          "source": "wikipedia",
+          "note": "1999 professional wrestling video game"
+        }
+      ]
+    },
+    {
+      "name": "WWF No Mercy",
+      "kind": "game",
+      "description": "N64 wrestling game also cited for the pin-escape mechanic.",
+      "timestamp": "07:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_No_Mercy_(video_game)",
+          "label": "Wikipedia: WWF No Mercy (video game)",
+          "source": "wikipedia",
+          "note": "2000 professional wrestling video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Characters/Strong_Bad",
+          "label": "Strong Bad - Giant Bomb",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Strong Bad",
+      "kind": "person",
+      "description": "Homestar Runner character named after the game's Strong Bads wrestling team, with the same Mexican wrestler mask.",
+      "timestamp": "15:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Strong_Bad",
+          "label": "Wikipedia: Strong Bad",
+          "source": "wikipedia",
+          "note": "Fictional character from Homestar Runner"
+        }
+      ]
+    },
+    {
+      "name": "Homestar Runner",
+      "kind": "website_or_article",
+      "description": "Flash animation website (homestarrunner.com) whose Strong Bad character was inspired by this game.",
+      "timestamp": "15:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Homestar_Runner",
+          "label": "Wikipedia: Homestar Runner",
+          "source": "wikipedia",
+          "note": "American comedy Flash-animated web series"
+        }
+      ]
+    },
+    {
+      "name": "Angry Video Game Nerd",
+      "kind": "film_tv_music",
+      "description": "James Rolfe's web series from Cinemassacre, known for criticizing Data East games.",
+      "timestamp": "16:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angry_Video_Game_Nerd",
+          "label": "Wikipedia: Angry Video Game Nerd",
+          "source": "wikipedia",
+          "note": "American retro gaming review comedy web series"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Compared to today's console, where third-party support is highly wanted, unlike the NES's weak third-party start.",
+      "timestamp": "17:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Mentioned as the kind of third-party game people would hope for instead of this one.",
+      "timestamp": "17:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Video game crash of 1983",
+      "kind": "event_or_term",
+      "description": "The crash the hosts fear a flood of weak third-party games could repeat.",
+      "timestamp": "17:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Video_game_crash_of_1983",
+          "label": "Wikipedia: Video game crash of 1983",
+          "source": "wikipedia",
+          "note": "1983 US video gaming economic recession"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "One of the many platforms the arcade game was ported to.",
+      "timestamp": "17:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Game & Watch",
+      "kind": "hardware",
+      "description": "Nintendo handheld line the choppy animation reminded a host of.",
+      "timestamp": "18:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_%26_Watch",
+          "label": "Wikipedia: Game & Watch",
+          "source": "wikipedia",
+          "note": "Series of handheld electronic games by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Fire Pro Wrestling",
+      "kind": "game",
+      "description": "The wrestling game series a host was trying to recall as a modern alternative.",
+      "timestamp": "19:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Pro_Wrestling",
+          "label": "Wikipedia: Fire Pro Wrestling",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Wrestling",
+      "kind": "game",
+      "description": "Older wrestling game the hosts joke about when asked if people should play older wrestling games.",
+      "timestamp": "19:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Backyard_Wrestling%3A_Don't_Try_This_at_Home",
+          "label": "Wikipedia: Backyard Wrestling: Don't Try This at Home",
+          "source": "wikipedia",
+          "note": "2003 fighting video game"
+        }
+      ]
+    },
+    {
+      "name": "Insane Clown Posse",
+      "kind": "person",
+      "description": "The Juggalos' band, alluded to when joking about the backyard wrestling game.",
+      "timestamp": "19:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Insane_Clown_Posse",
+          "label": "Wikipedia: Insane Clown Posse",
+          "source": "wikipedia",
+          "note": "American hip-hop duo"
+        }
+      ]
+    },
+    {
+      "name": "Clothesline",
+      "kind": "event_or_term",
+      "description": "The wrestling move where a wrestler runs at an opponent with an arm out, which Sam recalls.",
+      "timestamp": "21:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Professional_wrestling_strikes",
+          "label": "Wikipedia: Professional wrestling strikes",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "Next episode's game, whose title the hosts joke about pronouncing.",
+      "timestamp": "23:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "Family Ties",
+      "kind": "film_tv_music",
+      "description": "The sitcom whose ending the hosts joke about when saying Sit, Ubu, sit.",
+      "timestamp": "26:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Family_Ties",
+          "label": "Wikipedia: Family Ties",
+          "source": "wikipedia",
+          "note": "American television sitcom (1982–1989)"
+        }
+      ]
+    }
+  ]
+}

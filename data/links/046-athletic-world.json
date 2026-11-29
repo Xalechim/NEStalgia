@@ -1,0 +1,622 @@
+{
+  "episode": 46,
+  "title": "046 - Athletic World",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "5ad2b21fa339",
+  "items": [
+    {
+      "name": "Athletic World",
+      "kind": "game",
+      "description": "The episode's game: a Bandai and Human Entertainment athletics game played on the Power Pad mat.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/14507",
+          "label": "Athletic World - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-17103/",
+          "label": "Athletic World - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Athletic%20World%20%28USA%29_text.pdf",
+          "label": "Athletic World manual (archive.org)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "The floor mat controller Athletic World requires, which the hosts could not get working.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        },
+        {
+          "url": "https://giantbomb.com/power-pad/3015-2753/",
+          "label": "Power Pad - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Human Entertainment",
+      "kind": "company",
+      "description": "Developer of Athletic World, also known for the Fire Pro Wrestling series.",
+      "timestamp": "01:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Human_Entertainment",
+          "label": "Wikipedia: Human Entertainment",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "Publisher of Athletic World and of the Family Trainer series.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Fire Pro Wrestling",
+      "kind": "game",
+      "description": "Wrestling series Human Entertainment worked on, still made today.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Pro_Wrestling",
+          "label": "Wikipedia: Fire Pro Wrestling",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Family Trainer",
+      "kind": "game",
+      "description": "Bandai's ten-game series for the Power Pad; Athletic World was the first.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://www.giantbomb.com/family-trainer/3025-2406/",
+          "label": "Family Trainer - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "Data East wrestling game, mixed up with Bandai's Muscle Tag Team.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "Another Bandai NES game the hosts name as part of its weak catalog.",
+      "timestamp": "02:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's robot accessory, compared with the Power Pad as a gimmick.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned as playable with Power Pad button mapping.",
+      "timestamp": "03:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "game",
+      "description": "Joked about as an NES game released around the Power Pad era.",
+      "timestamp": "04:22",
+      "links": [],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Power Glove",
+      "kind": "hardware",
+      "description": "Nintendo glove controller joked about in a coding aside.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Glove",
+          "label": "Wikipedia: Power Glove",
+          "source": "wikipedia",
+          "note": "Controller accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "Stadium Events",
+      "kind": "game",
+      "description": "The next Power Pad game, where the hosts hope to try a working pad.",
+      "timestamp": "05:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "069-stadium-events",
+      "episode_title": "STADIUM EVENTS"
+    },
+    {
+      "name": "Dance Dance Revolution",
+      "kind": "game",
+      "description": "Foot-controlled dance game Sean dislikes.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
+          "label": "Wikipedia: Dance Dance Revolution",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Track & Field",
+      "kind": "game",
+      "description": "Konami's NES game from a recent episode, compared favorably to Athletic World.",
+      "timestamp": "08:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+          "label": "Wikipedia: Track & Field (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "042-track-field",
+      "episode_title": "TRACK & FIELD"
+    },
+    {
+      "name": "Call of Duty",
+      "kind": "game",
+      "description": "Joked about being played on a 360-degree treadmill.",
+      "timestamp": "10:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call_of_Duty",
+          "label": "Wikipedia: Call of Duty",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Fallout",
+      "kind": "game",
+      "description": "Another game imagined with a treadmill controller.",
+      "timestamp": "10:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_(franchise)",
+          "label": "Wikipedia: Fallout (franchise)",
+          "source": "wikipedia",
+          "note": "Video game seriеs"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "description": "Imagined as played by running on a treadmill.",
+      "timestamp": "10:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii Fit",
+      "kind": "game",
+      "description": "Nintendo fitness game compared with Athletic World.",
+      "timestamp": "10:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Fit",
+          "label": "Wikipedia: Wii Fit",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Brought up for the Wii Fit Trainer character.",
+      "timestamp": "11:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Kinect",
+      "kind": "hardware",
+      "description": "Microsoft motion sensor, compared with the Power Pad as a gimmick.",
+      "timestamp": "17:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kinect",
+          "label": "Wikipedia: Kinect",
+          "source": "wikipedia",
+          "note": "Motion-sensing input device for the Xbox 360 and Xbox One"
+        }
+      ]
+    },
+    {
+      "name": "Kinect Star Wars",
+      "kind": "game",
+      "description": "Example of a game that exists only because of motion control.",
+      "timestamp": "17:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kinect_Star_Wars",
+          "label": "Wikipedia: Kinect Star Wars",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z for Kinect",
+      "kind": "game",
+      "description": "Another Kinect-only game the hosts mention.",
+      "timestamp": "17:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z%3A_For_Kinect",
+          "label": "Wikipedia: Dragon Ball Z: For Kinect",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Camera",
+      "kind": "hardware",
+      "description": "Mentioned alongside the Game Boy Printer when discussing printing a certificate.",
+      "timestamp": "21:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Camera",
+          "label": "Wikipedia: Game Boy Camera",
+          "source": "wikipedia",
+          "note": "Accessory for the Nintendo Game Boy"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Printer",
+      "kind": "hardware",
+      "description": "Printer accessory the hosts wish the NES had for certificates.",
+      "timestamp": "21:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Printer",
+          "label": "Wikipedia: Game Boy Printer",
+          "source": "wikipedia",
+          "note": "Printing accessory for the Nintendo Game Boy series of handheld games consoles"
+        }
+      ]
+    },
+    {
+      "name": "Camp Krusty",
+      "kind": "event_or_term",
+      "description": "The Simpsons episode with a dangerous camp, compared with the game's camp.",
+      "timestamp": "19:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kamp_Krusty",
+          "label": "Wikipedia: Kamp Krusty",
+          "source": "wikipedia",
+          "note": "1st episode of the 4th season of The Simpsons"
+        }
+      ]
+    },
+    {
+      "name": "LeapFrog",
+      "kind": "company",
+      "description": "Educational toy maker the game's graphics reminded Sean of.",
+      "timestamp": "22:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LeapFrog_Enterprises",
+          "label": "Wikipedia: LeapFrog Enterprises",
+          "source": "wikipedia",
+          "note": "American educational entertainment and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "VTech",
+      "kind": "company",
+      "description": "Educational toy company also compared to the game's look.",
+      "timestamp": "22:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/VTech",
+          "label": "Wikipedia: VTech",
+          "source": "wikipedia",
+          "note": "Hong Kongese company of children's electronic learning products"
+        }
+      ]
+    },
+    {
+      "name": "EyeToy",
+      "kind": "hardware",
+      "description": "Camera accessory Sean owned and loves; they call it iToy.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EyeToy",
+          "label": "Wikipedia: EyeToy",
+          "source": "wikipedia",
+          "note": "Webcam for the PlayStation 2"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation Move",
+      "kind": "hardware",
+      "description": "Motion controller one host did not want to buy.",
+      "timestamp": "23:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Move",
+          "label": "Wikipedia: PlayStation Move",
+          "source": "wikipedia",
+          "note": "Motion game controller by Sony Interactive Entertainment"
+        }
+      ]
+    },
+    {
+      "name": "Samba de Amigo",
+      "kind": "game",
+      "description": "Rhythm game with an EyeToy version Sean enjoyed.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Samba_de_Amigo",
+          "label": "Wikipedia: Samba de Amigo",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii Remote",
+      "kind": "hardware",
+      "description": "Motion controller the hosts mention owning.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Remote",
+          "label": "Wikipedia: Wii Remote",
+          "source": "wikipedia",
+          "note": "Game controller for the Wii and Wii U"
+        }
+      ]
+    },
+    {
+      "name": "Minority Report",
+      "kind": "film_tv_music",
+      "description": "Film whose gesture interface a host's brother tried to imitate with Kinect.",
+      "timestamp": "24:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minority_Report",
+          "label": "Wikipedia: Minority Report",
+          "source": "wikipedia",
+          "note": "2002 American film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "Educational NES game one host disliked.",
+      "timestamp": "27:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Donkey Konga",
+      "kind": "game",
+      "description": "Rhythm game with bongo controllers that Joe disliked and Mike loves.",
+      "timestamp": "27:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Konga",
+          "label": "Wikipedia: Donkey Konga",
+          "source": "wikipedia",
+          "note": "Donkey Kong spin-off video game series"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "The Legend of Zelda: Skyward Sword",
+      "kind": "game",
+      "description": "Motion-control Zelda game criticized for tutorials and rupee reminders.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Skyward_Sword",
+          "label": "Wikipedia: The Legend of Zelda: Skyward Sword",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "NES skiing game Joe once voted essential, asked about by a listener.",
+      "timestamp": "29:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "American Truck Simulator",
+      "kind": "game",
+      "description": "Suggested game to play while listening to the podcast.",
+      "timestamp": "30:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/American_Truck_Simulator",
+          "label": "Wikipedia: American Truck Simulator",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Euro Truck Simulator",
+      "kind": "game",
+      "description": "Also suggested as a game to play with the podcast.",
+      "timestamp": "30:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Euro_Truck_Simulator",
+          "label": "Wikipedia: Euro Truck Simulator",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Home Improvement",
+      "kind": "film_tv_music",
+      "description": "Sitcom the hosts joke about syncing the podcast to.",
+      "timestamp": "31:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Home_Improvement_(TV_series)",
+          "label": "Wikipedia: Home Improvement (TV series)",
+          "source": "wikipedia",
+          "note": "American sitcom (1991–1999)"
+        }
+      ]
+    },
+    {
+      "name": "Tim Allen",
+      "kind": "person",
+      "description": "Star of Home Improvement, whose grunts Sean imitates.",
+      "timestamp": "32:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tim_Allen",
+          "label": "Wikipedia: Tim Allen",
+          "source": "wikipedia",
+          "note": "American actor and comedian (born 1953)"
+        }
+      ]
+    },
+    {
+      "name": "Dark Side of the Rainbow",
+      "kind": "event_or_term",
+      "description": "The Pink Floyd and Wizard of Oz sync-up that the hosts want to copy.",
+      "timestamp": "32:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Rainbow",
+          "label": "Wikipedia: The Dark Side of the Rainbow",
+          "source": "wikipedia",
+          "note": "Pairing of Pink Floyd and The Wizard of Oz"
+        }
+      ]
+    }
+  ]
+}

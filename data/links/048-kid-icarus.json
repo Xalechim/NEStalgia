@@ -1,0 +1,598 @@
+{
+  "episode": 48,
+  "title": "048 - Kid Icarus",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "6563c5573ef3",
+  "items": [
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "The episode's game: Nintendo's 1986 action platformer with RPG elements, starring Pit.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10072/kid-icarus/specs/nes/",
+          "label": "Kid Icarus - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Kid_icarus",
+          "label": "Kid Icarus - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Kid_Icarus",
+          "label": "Kid Icarus - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Pit",
+      "kind": "other",
+      "description": "The angel hero the player controls, called Lil P by the hosts.",
+      "timestamp": "08:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus_(series)",
+          "label": "Wikipedia: Kid Icarus (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Palutena",
+      "kind": "other",
+      "description": "The goddess of light whom Pit must rescue from Medusa.",
+      "timestamp": "08:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus_(series)",
+          "label": "Wikipedia: Kid Icarus (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Medusa",
+      "kind": "other",
+      "description": "The villain who turns people to stone; the hosts link her to Castlevania's Medusa.",
+      "timestamp": "08:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Medusa",
+          "label": "Wikipedia: Medusa",
+          "source": "wikipedia",
+          "note": "Female monster in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus: Uprising",
+      "kind": "game",
+      "description": "The 2012 3DS sequel, directed by Sakurai, which picks up where the NES game ends.",
+      "timestamp": "05:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus%3A_Uprising",
+          "label": "Wikipedia: Kid Icarus: Uprising",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Melee",
+      "kind": "game",
+      "description": "Where Mike first learned of Kid Icarus, as a trophy.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee",
+          "label": "Wikipedia: Super Smash Bros. Melee",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Brawl",
+      "kind": "game",
+      "description": "The Smash game where Pit became a playable fighter.",
+      "timestamp": "05:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Brawl",
+          "label": "Wikipedia: Super Smash Bros. Brawl",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Ultimate",
+      "kind": "game",
+      "description": "Pit and Palutena are both fighters in this Smash game.",
+      "timestamp": "01:16:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Ultimate",
+          "label": "Wikipedia: Super Smash Bros. Ultimate",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Masahiro Sakurai",
+      "kind": "person",
+      "description": "Director of Kid Icarus: Uprising and the Super Smash Bros. series.",
+      "timestamp": "05:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masahiro_Sakurai",
+          "label": "Wikipedia: Masahiro Sakurai",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Franchise the hosts compare to Kid Icarus's renaissance; big in Japan first.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Previous episode's game, compared for difficulty, upgrades and the Medusa tie-in.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Nintendo game from the same era and team; Pit's engine and falling are compared to it.",
+      "timestamp": "06:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Released near Kid Icarus; its dungeon-style fortresses are compared.",
+      "timestamp": "06:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Benchmark for level design and jump feel.",
+      "timestamp": "12:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Famicom Disk System",
+      "kind": "hardware",
+      "description": "Japanese disk add-on where Kid Icarus first released, with real saves and no credits.",
+      "timestamp": "1:12:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Hikari_Shinwa:_Palutena_no_Kagami",
+          "label": "Hikari Shinwa: Palutena no Kagami - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Toru Osawa",
+      "kind": "person",
+      "description": "Original designer of Kid Icarus who told the story of its rushed development.",
+      "timestamp": "42:05",
+      "links": [
+        {
+          "url": "https://www.zeldadungeon.net/?p=5043",
+          "label": "The Birth Of Kid Icarus: One Lone Man's Ambition",
+          "source": "other"
+        },
+        {
+          "url": "https://metroiddatabase.com/old_site/m1/fds-interview-p8.php",
+          "label": "Famicom Disk System developer interview",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Yoshio Sakamoto",
+      "kind": "person",
+      "description": "Metroid director who took over and pushed the Kid Icarus team.",
+      "timestamp": "42:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshio_Sakamoto",
+          "label": "Wikipedia: Yoshio Sakamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Intelligent Systems",
+      "kind": "company",
+      "description": "Nintendo second-party developer Osawa may have worked with.",
+      "timestamp": "1:10:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intelligent_Systems",
+          "label": "Wikipedia: Intelligent Systems",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "TOSE",
+      "kind": "company",
+      "description": "Secretive contract developer that Osawa may have worked with.",
+      "timestamp": "1:09:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus: Of Myths and Monsters",
+      "kind": "game",
+      "description": "The 1991 Game Boy sequel with the same style but clunkier.",
+      "timestamp": "1:05:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus%3A_Of_Myths_and_Monsters",
+          "label": "Wikipedia: Kid Icarus: Of Myths and Monsters",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "Earlier NEStalgia game; the hosts joke about its 1970s setting.",
+      "timestamp": "1:00:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "Mighty Bomb Jack",
+      "kind": "game",
+      "description": "Earlier episode's game that also had multiple endings.",
+      "timestamp": "58:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mighty_Bomb_Jack",
+          "label": "Wikipedia: Mighty Bomb Jack",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "049-mighty-bomb-jack",
+      "episode_title": "MIGHTY BOMB JACK"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Game with breakable snake pots, compared to Kid Icarus's indestructible ones.",
+      "timestamp": "46:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Compared for its vertical levels.",
+      "timestamp": "12:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Its boss-fight music reminded a host of Kid Icarus's fortress theme.",
+      "timestamp": "1:07:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Compared for option-style power-ups and boss sweet spots.",
+      "timestamp": "35:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius_(video_game)",
+          "label": "Wikipedia: Gradius (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "SNES game with multiple endings and New Game Plus, as the hosts expected.",
+      "timestamp": "58:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "New Game Plus",
+      "kind": "event_or_term",
+      "description": "Replaying with progress kept; Kid Icarus restarts with your stats.",
+      "timestamp": "1:03:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Game_Plus",
+          "label": "Wikipedia: New Game Plus",
+          "source": "wikipedia",
+          "note": "Unlockable video game mode in some games"
+        }
+      ]
+    },
+    {
+      "name": "Deal or No Deal",
+      "kind": "film_tv_music",
+      "description": "Game show used to explain how many treasure chests to open.",
+      "timestamp": "29:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deal_or_No_Deal",
+          "label": "Wikipedia: Deal or No Deal",
+          "source": "wikipedia",
+          "note": "International game show franchise"
+        }
+      ]
+    },
+    {
+      "name": "Howie Mandel",
+      "kind": "person",
+      "description": "Host of Deal or No Deal, joked about in an aside.",
+      "timestamp": "30:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Howie_Mandel",
+          "label": "Wikipedia: Howie Mandel",
+          "source": "wikipedia",
+          "note": "Canadian actor and comedian (born 1955)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Mentioned when joking that the statues are like chained Toads.",
+      "timestamp": "10:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox 64",
+      "kind": "game",
+      "description": "Compared to the on-rails style of Uprising.",
+      "timestamp": "1:16:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_64",
+          "label": "Wikipedia: Star Fox 64",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cerberus",
+      "kind": "other",
+      "description": "Greek three-headed dog; the first boss Twin Bellows has two heads.",
+      "timestamp": "48:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cerberus",
+          "label": "Wikipedia: Cerberus",
+          "source": "wikipedia",
+          "note": "Multi-headed dog in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Pandora",
+      "kind": "other",
+      "description": "Greek myth figure whose name the final fortress boss shares, called the source of evil.",
+      "timestamp": "50:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pandora",
+          "label": "Wikipedia: Pandora",
+          "source": "wikipedia",
+          "note": "Greek mythological figure"
+        }
+      ]
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "Earlier game by Sakamoto and crew, mentioned in the development story.",
+      "timestamp": "1:11:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Soccer",
+      "kind": "game",
+      "description": "Intelligent Systems NES game that Sean put in his best of 1985.",
+      "timestamp": "1:10:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soccer_(1985_video_game)",
+          "label": "Wikipedia: Soccer (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "012-soccer",
+      "episode_title": "SOCCER"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Miyamoto's first game, cited as the model for letting a newcomer design.",
+      "timestamp": "1:09:47",
+      "links": [],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo designer whose story inspired giving Osawa his own project.",
+      "timestamp": "1:09:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games, where Kid Icarus got a vote.",
+      "timestamp": "1:16:49",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

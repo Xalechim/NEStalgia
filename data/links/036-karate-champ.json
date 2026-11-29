@@ -1,0 +1,360 @@
+{
+  "episode": 36,
+  "title": "036 - Karate Champ",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "5ca62238e93e",
+  "items": [
+    {
+      "name": "Karate Champ",
+      "kind": "game",
+      "description": "The episode's game: Data East's 1986 NES karate fighter with one-hit scoring and shaky controls.",
+      "timestamp": "02:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+          "label": "Wikipedia: Karate Champ",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://StrategyWiki.org/wiki/Karate_Champ",
+          "label": "StrategyWiki: Karate Champ",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Karate_Champ_(NES)",
+          "label": "TCRF: Karate Champ (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7793/karate-champ/ip-rights-licensing/",
+          "label": "MobyGames: Karate Champ",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "Earlier episode game that a listener, Dante, wrote in to say he beat on a real NES.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "025-gumshoe",
+      "episode_title": "GUMSHOE"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Earlier episode game that must be beaten twice for the true ending.",
+      "timestamp": "01:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Previous week's essential game, referenced for volcano backgrounds and pause sounds.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius_(video_game)",
+          "label": "Wikipedia: Gradius (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer and publisher of Karate Champ, blamed for a run of poor games.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "NES street-fighting game compared to Karate Champ; also has a flowerpot hazard.",
+      "timestamp": "11:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "NES martial-arts game praised for having many moves that detect well.",
+      "timestamp": "11:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Used in a joke about failing right at the start of a game.",
+      "timestamp": "12:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bubsy 3D",
+      "kind": "game",
+      "description": "Infamously bad 3D platformer used as a joke about terrible game developers.",
+      "timestamp": "18:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubsy_3D",
+          "label": "Wikipedia: Bubsy 3D",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "Earlier Data East NES game with clunky grapple controls.",
+      "timestamp": "19:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Muscle",
+      "kind": "game",
+      "description": "Data East NES wrestling game with chibi-style characters.",
+      "timestamp": "19:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Match%3A_M.U.S.C.L.E.",
+          "label": "Wikipedia: Tag Team Match: M.U.S.C.L.E.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "BurgerTime",
+      "kind": "game",
+      "description": "Next Data East game the hosts will cover, about assembling giant burgers.",
+      "timestamp": "20:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "Epyx",
+      "kind": "company",
+      "description": "Company that sued Data East, claiming Karate Champ copied World Karate Championship.",
+      "timestamp": "22:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Epyx",
+          "label": "Wikipedia: Epyx",
+          "source": "wikipedia",
+          "note": "Defunct video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "World Karate Championship",
+      "kind": "game",
+      "description": "Epyx game at the center of the lawsuit over Karate Champ.",
+      "timestamp": "22:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/International_Karate",
+          "label": "Wikipedia: International Karate",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Data East USA v. Epyx",
+      "kind": "event_or_term",
+      "description": "Ninth Circuit copyright case holding the two karate games were not substantially similar.",
+      "timestamp": "22:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East_USA%2C_Inc._v._Epyx%2C_Inc.",
+          "label": "Wikipedia: Data East USA, Inc. v. Epyx, Inc.",
+          "source": "wikipedia",
+          "note": "1988 legal case"
+        }
+      ]
+    },
+    {
+      "name": "Cloudy with a Chance of Meatballs",
+      "kind": "film_tv_music",
+      "description": "Animated film joked about as a hypothetical NES game alongside BurgerTime.",
+      "timestamp": "20:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cloudy_with_a_Chance_of_Meatballs_(film)",
+          "label": "Wikipedia: Cloudy with a Chance of Meatballs (film)",
+          "source": "wikipedia",
+          "note": "2009 Sony Pictures Animation film"
+        }
+      ]
+    },
+    {
+      "name": "Candy Crush Saga",
+      "kind": "game",
+      "description": "Mobile match-three game cited as a similar-mechanics clone example.",
+      "timestamp": "23:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Candy_Crush_Saga",
+          "label": "Wikipedia: Candy Crush Saga",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Joked about as the source for knockoff mobile titles with sound-alike names.",
+      "timestamp": "23:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Devil May Cry",
+      "kind": "game",
+      "description": "Dante's namesake game, joked about in the opening listener mail.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)",
+          "label": "Wikipedia: Devil May Cry (video game)",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Billy Joel",
+      "kind": "person",
+      "description": "Referenced via a lyric from Piano Man in the sign-off.",
+      "timestamp": "29:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Billy_Joel",
+          "label": "Wikipedia: Billy Joel",
+          "source": "wikipedia",
+          "note": "American singer, songwriter, and pianist (born 1949)"
+        }
+      ]
+    },
+    {
+      "name": "Piano Man",
+      "kind": "film_tv_music",
+      "description": "Billy Joel song whose 'nine o'clock on a Saturday' line the host quotes.",
+      "timestamp": "29:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Piano_Man",
+          "label": "Wikipedia: Piano Man",
+          "source": "wikipedia",
+          "note": "1973 single by Billy Joel"
+        }
+      ]
+    },
+    {
+      "name": "E3",
+      "kind": "event_or_term",
+      "description": "Games trade show where a Data East-related modern game was shown.",
+      "timestamp": "19:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E3",
+          "label": "Wikipedia: E3",
+          "source": "wikipedia",
+          "note": "American video game industry event (1995–2021)"
+        }
+      ]
+    },
+    {
+      "name": "NES Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on which games are essential.",
+      "timestamp": "06:38",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

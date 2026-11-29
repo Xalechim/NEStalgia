@@ -1,0 +1,454 @@
+{
+  "episode": 37,
+  "title": "037 - Trojan",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "2dad8441dd7c",
+  "items": [
+    {
+      "name": "Trojan",
+      "kind": "game",
+      "description": "This episode's game: Capcom's post-apocalyptic sword-and-shield side-scroller, an NES port of the 1986 arcade game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trojan_(video_game)",
+          "label": "Wikipedia: Trojan (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/trojan/",
+          "label": "Trojan - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/7187",
+          "label": "Trojan - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Trojan",
+          "label": "Trojan - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Developer of Trojan; the hosts discuss it as Capcom's early NES effort and its later fighting games.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "The earlier NES beat-'em-up the hosts compare Trojan to, for its health bar and enemy patterns.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Capcom's brutally hard knight platformer, compared to Trojan for its armor, overworld map and level design.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Earlier Capcom NES game cited as a one-hit-death title.",
+      "timestamp": "06:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Earlier Capcom NES game cited as a one-hit-death title.",
+      "timestamp": "06:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Its underground worlds are compared to Trojan's sewer secrets.",
+      "timestamp": "07:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "An earlier NES game played for score, unlike Trojan.",
+      "timestamp": "07:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Its volcano level is compared to dodging falling rocks in the King Shriek fight.",
+      "timestamp": "21:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius_(video_game)",
+          "label": "Wikipedia: Gradius (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Karate Champ",
+      "kind": "game",
+      "description": "An earlier NES game the hosts joke belongs in the jank folder.",
+      "timestamp": "28:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+          "label": "Wikipedia: Karate Champ",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "036-karate-champ",
+      "episode_title": "KARATE CHAMP"
+    },
+    {
+      "name": "Wolfenstein",
+      "kind": "game",
+      "description": "Mentioned as an example of a dictator's lair.",
+      "timestamp": "19:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolfenstein",
+          "label": "Wikipedia: Wolfenstein",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect 3",
+      "kind": "game",
+      "description": "Used to compare Trojan's cheap boss fight to Kai Leng, the villain who beats you in a cutscene.",
+      "timestamp": "16:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_3",
+          "label": "Wikipedia: Mass Effect 3",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Yoichi Egawa",
+      "kind": "person",
+      "description": "Capcom programmer on Trojan, now an executive officer, who shared the story of dropping the ROM chips.",
+      "timestamp": "31:49",
+      "links": [
+        {
+          "url": "https://www.capcom.co.jp/ir/english/interview/2016/vol05.html",
+          "label": "Capcom interview vol.05: Yoichi Egawa",
+          "source": "other"
+        },
+        {
+          "url": "https://www.mobygames.com/person/151749/youichi-egawa/",
+          "label": "Youichi Egawa - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Marvel vs. Capcom",
+      "kind": "game",
+      "description": "Capcom fighting-game series the hosts mention while discussing Trojan's versus mode.",
+      "timestamp": "37:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom",
+          "label": "Wikipedia: Marvel vs. Capcom",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Capcom's famous fighting series, which followed Trojan's first versus mode.",
+      "timestamp": "37:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tekken",
+      "kind": "game",
+      "description": "3D fighting series the hosts bring up when discussing the fighting-game scene.",
+      "timestamp": "37:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tekken",
+          "label": "Wikipedia: Tekken",
+          "source": "wikipedia",
+          "note": "Fighting video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mortal Kombat",
+      "kind": "game",
+      "description": "Fighting series that rose to challenge Capcom in the arcades.",
+      "timestamp": "37:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat",
+          "label": "Wikipedia: Mortal Kombat",
+          "source": "wikipedia",
+          "note": "Video game series and multimedia franchise"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter III",
+      "kind": "game",
+      "description": "Capcom's 2D fighter in development while 3D fighters rose.",
+      "timestamp": "37:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_III",
+          "label": "Wikipedia: Street Fighter III",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "1980s franchise joked about at the start and cited as similar side-scrolling arcade fare.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Trojan War",
+      "kind": "event_or_term",
+      "description": "The mythological war the hosts joke the game is based on.",
+      "timestamp": "00:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trojan_War",
+          "label": "Wikipedia: Trojan War",
+          "source": "wikipedia",
+          "note": "Legendary war in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Achilles",
+      "kind": "person",
+      "description": "Name of the game's final boss, the only other Trojan War reference.",
+      "timestamp": "22:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Achilles",
+          "label": "Wikipedia: Achilles",
+          "source": "wikipedia",
+          "note": "Greek mythological hero"
+        }
+      ]
+    },
+    {
+      "name": "Troy",
+      "kind": "film_tv_music",
+      "description": "Film in which Brad Pitt plays Achilles, compared to the final boss.",
+      "timestamp": "23:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Troy_(film)",
+          "label": "Wikipedia: Troy (film)",
+          "source": "wikipedia",
+          "note": "2004 film by Wolfgang Petersen"
+        }
+      ]
+    },
+    {
+      "name": "Kool-Aid Man",
+      "kind": "film_tv_music",
+      "description": "Pitcher mascot the hosts compare King Shriek's wall-breaking entrance to.",
+      "timestamp": "20:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kool-Aid_Man",
+          "label": "Wikipedia: Kool-Aid Man",
+          "source": "wikipedia",
+          "note": "Fictional character and mascot for Kool-Aid"
+        }
+      ]
+    },
+    {
+      "name": "The Iron Sheik",
+      "kind": "person",
+      "description": "WWF wrestler Mike jokes about when mishearing King Shriek's name.",
+      "timestamp": "36:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Iron_Sheik",
+          "label": "Wikipedia: The Iron Sheik",
+          "source": "wikipedia",
+          "note": "Iranian-American professional wrestler and actor (1942–2023)"
+        }
+      ]
+    },
+    {
+      "name": "Volkswagen Beetle",
+      "kind": "other",
+      "description": "The only cars in Trojan's backgrounds, joked to have survived the apocalypse.",
+      "timestamp": "02:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volkswagen_Beetle",
+          "label": "Wikipedia: Volkswagen Beetle",
+          "source": "wikipedia",
+          "note": "Small family car (1938–2003)"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Its controller is suggested as a better fit for Trojan's jump mapping.",
+      "timestamp": "12:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Fortnite",
+      "kind": "game",
+      "description": "What Joe's brother plays while Joe prefers Duck Hunt.",
+      "timestamp": "36:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fortnite",
+          "label": "Wikipedia: Fortnite",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "NES game Joe prefers to play with family.",
+      "timestamp": "36:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's recurring vote on whether each game is essential.",
+      "timestamp": "39:16",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

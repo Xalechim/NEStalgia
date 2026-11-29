@@ -1,0 +1,387 @@
+{
+  "episode": 52,
+  "title": "052 - Solomon’S Key",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "897b7a08fca1",
+  "items": [
+    {
+      "name": "Solomon's Key",
+      "kind": "game",
+      "description": "The episode's game: a Tecmo puzzle platformer where Dana creates and destroys blocks to reach each level's key and door.",
+      "timestamp": "00:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solomon's_Key",
+          "label": "Wikipedia: Solomon's Key",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/solomons-key/",
+          "label": "Solomon's Key - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/13104/solomons-key/releases/",
+          "label": "Solomon's Key - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Solomon%27s_Key",
+          "label": "Solomon's Key - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo",
+      "kind": "company",
+      "description": "The developer and publisher of Solomon's Key, back after Mighty Bomb Jack.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo",
+          "label": "Wikipedia: Tecmo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Super Bowl",
+      "kind": "game",
+      "description": "The Tecmo game the hosts keep saying they are still waiting to reach.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Super_Bowl",
+          "label": "Wikipedia: Tecmo Super Bowl",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mighty Bomb Jack",
+      "kind": "game",
+      "description": "The earlier Tecmo NES game the hosts played, a different game from the arcade Bomb Jack.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mighty_Bomb_Jack",
+          "label": "Wikipedia: Mighty Bomb Jack",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "049-mighty-bomb-jack",
+      "episode_title": "MIGHTY BOMB JACK"
+    },
+    {
+      "name": "Bomb Jack",
+      "kind": "game",
+      "description": "Michitaka Tsuruta's earlier arcade game, said to be hugely popular in Italy.",
+      "timestamp": "01:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomb_Jack",
+          "label": "Wikipedia: Bomb Jack",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Bomb_Jack",
+          "label": "Bomb Jack - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Michitaka Tsuruta",
+      "kind": "person",
+      "description": "The designer of Solomon's Key and Bomb Jack, quoted about the game's origin and his drawings.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://www.gamedeveloper.com/design/michitaka-tsuruta-a-history-of-tecmo-and-classic-platform-puzzlers",
+          "label": "Michitaka Tsuruta: A History of Tecmo and Classic Platform Puzzlers",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared to Bomb Jack's popularity in Italy and to adding question blocks anywhere.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Lode Runner",
+      "kind": "game",
+      "description": "The hit that inspired Tsuruta's idea of making blocks appear instead of disappear.",
+      "timestamp": "04:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner",
+          "label": "Wikipedia: Lode Runner",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "062-lode-runner",
+      "episode_title": "LODE RUNNER"
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "Another NES puzzle game the hosts compared with Solomon's Key's puzzle design.",
+      "timestamp": "06:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Factorio",
+      "kind": "game",
+      "description": "A PC game cited for showing percentile-style performance comparisons like the GDV.",
+      "timestamp": "16:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Factorio",
+          "label": "Wikipedia: Factorio",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "Poly Bridge",
+      "kind": "game",
+      "description": "Another PC game with histograms comparing how efficiently you solved a puzzle.",
+      "timestamp": "16:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Poly_Bridge",
+          "label": "Wikipedia: Poly Bridge",
+          "source": "wikipedia",
+          "note": "Video game series by Dry Cactus"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "The benchmark for legendary NES difficulty that Solomon's Key is said to fall just short of.",
+      "timestamp": "22:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Zodiac",
+      "kind": "event_or_term",
+      "description": "Zodiac signs hidden in levels lead to secret bonus rooms.",
+      "timestamp": "21:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Astrological_sign",
+          "label": "Wikipedia: Astrological sign",
+          "source": "wikipedia",
+          "note": "Twelve 30° sectors of the ecliptic, as defined by Western astrology"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Used as an example of a game where using a guide is more acceptable.",
+      "timestamp": "31:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Dishonored 2",
+      "kind": "game",
+      "description": "Joe's example of getting stuck and finally looking up where to go.",
+      "timestamp": "32:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dishonored_2",
+          "label": "Wikipedia: Dishonored 2",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect",
+      "kind": "game",
+      "description": "Used as an example of checking dialogue outcomes ahead of time and ruining the story.",
+      "timestamp": "33:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_(video_game)",
+          "label": "Wikipedia: Mass Effect (video game)",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "description": "Joe's example of optimizing a character instead of living the journey.",
+      "timestamp": "33:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Joked about as where players would have to call for answers instead of reaching the designer.",
+      "timestamp": "35:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Joked about as someone you couldn't call for help in Zelda.",
+      "timestamp": "35:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "One of the other platforms Mike tried Solomon's Key on.",
+      "timestamp": "36:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Sega Master System",
+      "kind": "hardware",
+      "description": "The version where the up-to-jump control felt stiff.",
+      "timestamp": "36:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_System",
+          "label": "Wikipedia: Master System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Joked about as a game where one jumps with up.",
+      "timestamp": "37:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Mario Maker",
+      "kind": "game",
+      "description": "Compared to a possible Solomon's Key level builder.",
+      "timestamp": "41:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker",
+          "label": "Wikipedia: Super Mario Maker",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fire 'n Ice",
+      "kind": "game",
+      "description": "The 1993 NES sequel, called Solomon's Key 2 elsewhere and one of the rarest, priciest NES games.",
+      "timestamp": "43:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solomon's_Key_2",
+          "label": "Wikipedia: Solomon's Key 2",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/solomons-key-2/",
+          "label": "Fire 'n Ice - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-1859/",
+          "label": "Fire 'n Ice - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    }
+  ]
+}

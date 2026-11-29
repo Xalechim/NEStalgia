@@ -1,0 +1,382 @@
+{
+  "episode": 30,
+  "title": "030 - Tag Team Match M.U.S.C.L.E",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ae313f549166",
+  "items": [
+    {
+      "name": "M.U.S.C.L.E.: Tag Team Match",
+      "kind": "game",
+      "description": "This episode's game, a Bandai wrestling game based on the Kinnikuman franchise, developed by Tose.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Match%3A_M.U.S.C.L.E.",
+          "label": "Wikipedia: Tag Team Match: M.U.S.C.L.E.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587426-muscle-tag-team-match",
+          "label": "M.U.S.C.L.E.: Tag Team Match - GameFAQs",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/11170",
+          "label": "M.U.S.C.L.E. - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/M.U.S.C.L.E.",
+          "label": "M.U.S.C.L.E. - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Kinnikuman",
+      "kind": "film_tv_music",
+      "description": "The long-running Japanese wrestling manga that the characters come from.",
+      "timestamp": "00:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kinnikuman",
+          "label": "Wikipedia: Kinnikuman",
+          "source": "wikipedia",
+          "note": "Japanese manga series"
+        }
+      ]
+    },
+    {
+      "name": "M.U.S.C.L.E. (toy line)",
+      "kind": "other",
+      "description": "The small eraser-like figurines sold in America, which gave the game its name.",
+      "timestamp": "00:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kinkeshi",
+          "label": "Wikipedia: Kinkeshi",
+          "source": "wikipedia",
+          "note": "Extensive and popular line of collectible erasers"
+        }
+      ]
+    },
+    {
+      "name": "Fox Box (4Kids TV)",
+      "kind": "film_tv_music",
+      "description": "The Fox kids programming block that aired the American anime adaptation.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/4Kids_TV",
+          "label": "Wikipedia: 4Kids TV",
+          "source": "wikipedia",
+          "note": "Former American children's programming block"
+        }
+      ]
+    },
+    {
+      "name": "4Kids Entertainment",
+      "kind": "company",
+      "description": "The company that licensed the anime for America, as it did Pokemon.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/4Kids_Entertainment",
+          "label": "Wikipedia: 4Kids Entertainment",
+          "source": "wikipedia",
+          "note": "Former American licensing company"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Muscle",
+      "kind": "film_tv_music",
+      "description": "The American anime version of Kinnikuman that aired on Fox Box and Cartoon Network.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://kinnikuman.fandom.com/wiki/Ultimate_Muscle",
+          "label": "Ultimate Muscle - Kinnikuman Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Toonami",
+      "kind": "film_tv_music",
+      "description": "Cartoon Network's action block, where the show also aired.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toonami",
+          "label": "Wikipedia: Toonami",
+          "source": "wikipedia",
+          "note": "US television animation programming block"
+        }
+      ]
+    },
+    {
+      "name": "Cartoon Network",
+      "kind": "company",
+      "description": "The cable channel that also aired the show.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cartoon_Network",
+          "label": "Wikipedia: Cartoon Network",
+          "source": "wikipedia",
+          "note": "American cable television network"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon",
+      "kind": "film_tv_music",
+      "description": "The franchise 4Kids also licensed for America.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(TV_series)",
+          "label": "Wikipedia: Pokémon (TV series)",
+          "source": "wikipedia",
+          "note": "Japanese anime television series"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z",
+      "kind": "film_tv_music",
+      "description": "Compared to the show's tone, mixed with Looney Tunes humor.",
+      "timestamp": "02:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z",
+          "label": "Wikipedia: Dragon Ball Z",
+          "source": "wikipedia",
+          "note": "1989–1996 television series based on the manga of the same name"
+        }
+      ]
+    },
+    {
+      "name": "Looney Tunes",
+      "kind": "film_tv_music",
+      "description": "Cartoon series compared to the show's loose, gag-filled style.",
+      "timestamp": "02:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Looney_Tunes",
+          "label": "Wikipedia: Looney Tunes",
+          "source": "wikipedia",
+          "note": "Animated short film series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "The publisher that takes the credit for the game.",
+      "timestamp": "02:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Tose",
+      "kind": "company",
+      "description": "The Japanese studio that actually developed the game.",
+      "timestamp": "02:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "The previous episode's NES wrestling game, used as the comparison point.",
+      "timestamp": "03:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Smash Ball (Super Smash Bros.)",
+      "kind": "game",
+      "description": "The power-up ball was compared to the Smash Ball.",
+      "timestamp": "05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Ultimate",
+          "label": "Wikipedia: Super Smash Bros. Ultimate",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Later fighting game where every character plays differently.",
+      "timestamp": "09:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hulk Hogan",
+      "kind": "person",
+      "description": "Wrestler that Terry Man's look and bulldogging headlock reminded them of.",
+      "timestamp": "11:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Die Hard",
+      "kind": "film_tv_music",
+      "description": "Film whose blond villain Terry Man reminded them of.",
+      "timestamp": "11:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Die_Hard",
+          "label": "Wikipedia: Die Hard",
+          "source": "wikipedia",
+          "note": "1988 film by John McTiernan"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Where a user posted on the game's message board about Buffalo Man.",
+      "timestamp": "15:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587426-muscle-tag-team-match/faqs/19285",
+          "label": "Move List and Guide - GameFAQs",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "NFL team joked about in the Buffalo Man forum post.",
+      "timestamp": "15:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon seizure episode (Dennō Senshi Porygon)",
+      "kind": "event_or_term",
+      "description": "The 1997 Pokemon episode that caused seizures, compared to the strobing ring.",
+      "timestamp": "20:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Denn%C5%8D_Senshi_Porygon",
+          "label": "Wikipedia: Dennō Senshi Porygon",
+          "source": "wikipedia",
+          "note": "38th episode of the 1st season of Pokémon"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "NEStalgia's list of essential NES games, voted on each episode.",
+      "timestamp": "20:30",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "WWF",
+      "kind": "company",
+      "description": "The wrestling company with NES games coming later.",
+      "timestamp": "21:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE",
+          "label": "Wikipedia: WWE",
+          "source": "wikipedia",
+          "note": "American professional wrestling and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Console whose graphics the game's look was compared to.",
+      "timestamp": "21:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Kid",
+      "kind": "game",
+      "description": "Next episode's game.",
+      "timestamp": "22:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Kid",
+          "label": "Wikipedia: Ninja Kid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "031-ninja-kid",
+      "episode_title": "NINJA KID"
+    }
+  ]
+}

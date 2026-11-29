@@ -1,0 +1,511 @@
+{
+  "episode": 29,
+  "title": "029 - Chubby Cherub",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "353657ef466a",
+  "items": [
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "The episode's NES game: a cherub flies through town, barking at dogs and rescuing kidnapped friends.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Chubby%20Cherub%20%28USA%29_text.pdf",
+          "label": "Chubby Cherub (USA) manual text",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/wd/3030-19535",
+          "label": "Chubby Cherub - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://gamesdatabase.org/game/nintendo-nes/chubby-cherub",
+          "label": "Chubby Cherub - Games Database",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tose",
+      "kind": "company",
+      "description": "The 'ghost developer' that made the game and leaves itself off credits for outsourced work.",
+      "timestamp": "05:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        },
+        {
+          "url": "https://gamedeveloper.com/business/interview-tose-game-development-ninjas",
+          "label": "Interview: Tose, Game Development Ninjas",
+          "source": "other"
+        },
+        {
+          "url": "https://www.mobygames.com/company/tose-co-ltd",
+          "label": "TOSE Co Ltd - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "The game's publisher, known for Dragon Ball, Digimon, Power Rangers and Gundam.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Cherub Rock",
+      "kind": "film_tv_music",
+      "description": "Smashing Pumpkins song from the 1990s that the hosts connect to the word cherub.",
+      "timestamp": "01:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cherub_Rock",
+          "label": "Wikipedia: Cherub Rock",
+          "source": "wikipedia",
+          "note": "1993 single by the Smashing Pumpkins"
+        }
+      ]
+    },
+    {
+      "name": "The Smashing Pumpkins",
+      "kind": "film_tv_music",
+      "description": "The band behind Cherub Rock; frontman Billy Corgan is joked about.",
+      "timestamp": "01:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Smashing_Pumpkins",
+          "label": "Wikipedia: The Smashing Pumpkins",
+          "source": "wikipedia",
+          "note": "American alternative rock band"
+        }
+      ]
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "An earlier NES episode game, mentioned as a bad influence and compared to this one.",
+      "timestamp": "01:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Doki Doki Panic",
+      "kind": "game",
+      "description": "Japanese game that became Super Mario Bros. 2 in the US, an example of Americanized Japanese games.",
+      "timestamp": "01:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Obake no Q Taro",
+      "kind": "film_tv_music",
+      "description": "The Fujiko Fujio manga and anime whose ghost character starred in the Japanese version of this game.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Obake_no_Q-Tar%C5%8D",
+          "label": "Wikipedia: Obake no Q-Tarō",
+          "source": "wikipedia",
+          "note": "Japanese manga series"
+        }
+      ]
+    },
+    {
+      "name": "Fujiko Fujio",
+      "kind": "person",
+      "description": "The manga artist duo behind the Q-Taro manga that the Japanese game was based on.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fujiko_Fujio",
+          "label": "Wikipedia: Fujiko Fujio",
+          "source": "wikipedia",
+          "note": "Pen name of Japanese manga writing duo"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese version of the NES, where the original game launched in 1985.",
+      "timestamp": "04:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's robot accessory, referenced for its quick Americanization of Japanese games.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball",
+      "kind": "film_tv_music",
+      "description": "Franchise Bandai holds, mentioned among its properties.",
+      "timestamp": "04:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball",
+          "label": "Wikipedia: Dragon Ball",
+          "source": "wikipedia",
+          "note": "Japanese media franchise created by Akira Toriyama"
+        }
+      ]
+    },
+    {
+      "name": "Digimon",
+      "kind": "film_tv_music",
+      "description": "Franchise Bandai holds, mentioned among its properties.",
+      "timestamp": "04:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Digimon",
+          "label": "Wikipedia: Digimon",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Power Rangers",
+      "kind": "film_tv_music",
+      "description": "Franchise Bandai holds, mentioned among its properties.",
+      "timestamp": "04:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Rangers",
+          "label": "Wikipedia: Power Rangers",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Yu-Gi-Oh!",
+      "kind": "film_tv_music",
+      "description": "Franchise the hosts debate whether Bandai owns.",
+      "timestamp": "04:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yu-Gi-Oh!",
+          "label": "Wikipedia: Yu-Gi-Oh!",
+          "source": "wikipedia",
+          "note": "Manga series by Kazuki Takahashi and its franchise"
+        }
+      ]
+    },
+    {
+      "name": "Gundam",
+      "kind": "film_tv_music",
+      "description": "Bandai's biggest property, huge in Japan but rarely seen in US games.",
+      "timestamp": "05:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gundam",
+          "label": "Wikipedia: Gundam",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Zoids",
+      "kind": "other",
+      "description": "Toy line the host saw more of than Gundam growing up.",
+      "timestamp": "05:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zoids",
+          "label": "Wikipedia: Zoids",
+          "source": "wikipedia",
+          "note": "Science fiction toy franchise"
+        }
+      ]
+    },
+    {
+      "name": "Bandai Namco Holdings",
+      "kind": "company",
+      "description": "The partnership that made Bandai more familiar to modern gamers.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai_Namco_Holdings",
+          "label": "Wikipedia: Bandai Namco Holdings",
+          "source": "wikipedia",
+          "note": "Japanese media conglomerate"
+        }
+      ]
+    },
+    {
+      "name": "Onigiri",
+      "kind": "event_or_term",
+      "description": "The triangular rice ball the manual mistranslates as a hamburger.",
+      "timestamp": "10:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Onigiri",
+          "label": "Wikipedia: Onigiri",
+          "source": "wikipedia",
+          "note": "Japanese rice ball"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "film_tv_music",
+      "description": "Anime where Brock calls onigiri donuts.",
+      "timestamp": "10:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(TV_series)",
+          "label": "Wikipedia: Pokémon (TV series)",
+          "source": "wikipedia",
+          "note": "Japanese anime television series"
+        }
+      ]
+    },
+    {
+      "name": "Chow Chow",
+      "kind": "other",
+      "description": "The dog breed that is the invincible enemy in the manual.",
+      "timestamp": "15:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chow_Chow",
+          "label": "Wikipedia: Chow Chow",
+          "source": "wikipedia",
+          "note": "Dog breed"
+        }
+      ]
+    },
+    {
+      "name": "Cerberus",
+      "kind": "other",
+      "description": "Three-headed hellhound the hosts joke about when discussing the dogs.",
+      "timestamp": "13:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cerberus",
+          "label": "Wikipedia: Cerberus",
+          "source": "wikipedia",
+          "note": "Multi-headed dog in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Compared to the cherub's flight, like the raccoon suit and P-meter.",
+      "timestamp": "16:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The NES hit that Chubby Cherub is compared to unfavorably.",
+      "timestamp": "17:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Earlier NES episode game called the other character action side scroller.",
+      "timestamp": "17:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Score-focused NES game used as a comparison.",
+      "timestamp": "18:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "NES game with an epic soundtrack, compared to this game's looping song.",
+      "timestamp": "21:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Unity",
+      "kind": "other",
+      "description": "Game engine one host used when learning game development.",
+      "timestamp": "19:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Unity_(game_engine)",
+          "label": "Wikipedia: Unity (game engine)",
+          "source": "wikipedia",
+          "note": "Cross-platform video game and simulation engine"
+        }
+      ]
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "Earlier NES episode game compared with this one.",
+      "timestamp": "26:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "Nickelodeon (cinema)",
+      "kind": "event_or_term",
+      "description": "Early movie theaters used in the film history analogy for early video games.",
+      "timestamp": "28:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nickelodeon_(movie_theater)",
+          "label": "Wikipedia: Nickelodeon (movie theater)",
+          "source": "wikipedia",
+          "note": "Type of early movie theater"
+        }
+      ]
+    },
+    {
+      "name": "A Trip to the Moon",
+      "kind": "film_tv_music",
+      "description": "Early film cited in the analogy to early gaming.",
+      "timestamp": "29:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Trip_to_the_Moon",
+          "label": "Wikipedia: A Trip to the Moon",
+          "source": "wikipedia",
+          "note": "1902 French short film by Georges Méliès"
+        }
+      ]
+    },
+    {
+      "name": "D. W. Griffith",
+      "kind": "person",
+      "description": "Early feature film director cited in the film analogy.",
+      "timestamp": "29:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/D._W._Griffith",
+          "label": "Wikipedia: D. W. Griffith",
+          "source": "wikipedia",
+          "note": "American filmmaker (1875–1948)"
+        }
+      ]
+    },
+    {
+      "name": "Transformers: Dark of the Moon",
+      "kind": "film_tv_music",
+      "description": "Movie joked about as someone's favorite film.",
+      "timestamp": "30:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Transformers%3A_Dark_of_the_Moon",
+          "label": "Wikipedia: Transformers: Dark of the Moon",
+          "source": "wikipedia",
+          "note": "2011 film by Michael Bay"
+        }
+      ]
+    }
+  ]
+}

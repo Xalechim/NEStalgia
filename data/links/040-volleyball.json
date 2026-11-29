@@ -1,0 +1,435 @@
+{
+  "episode": 40,
+  "title": "040 - Volleyball",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e30e468024fe",
+  "items": [
+    {
+      "name": "Volleyball",
+      "kind": "game",
+      "description": "The episode's game: Nintendo and Pax Softnica's six-on-six indoor volleyball game with bump, set and spike controls.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volleyball_(video_game)",
+          "label": "Wikipedia: Volleyball (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Volleyball",
+          "label": "Volleyball - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Volleyball_(NES)",
+          "label": "Volleyball (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Volleyball_(NES)",
+          "label": "Volleyball (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Pax Softnica",
+      "kind": "company",
+      "description": "The co-developer of Volleyball, later renamed just Softnica.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/company/9029/pax-softnica/",
+          "label": "Pax Softnica - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Co-developer of Volleyball and maker of the first-party sports games the hosts compare it to.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "NES Baseball",
+      "kind": "game",
+      "description": "Earlier Nintendo sports game the hosts compare against, including its uncontrollable outfield.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Soccer",
+      "kind": "game",
+      "description": "Earlier Nintendo NES sports game with the same startup theme music.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soccer_(1985_video_game)",
+          "label": "Wikipedia: Soccer (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "012-soccer",
+      "episode_title": "SOCCER"
+    },
+    {
+      "name": "Tennis",
+      "kind": "game",
+      "description": "Earlier Nintendo sports game whose Z-axis problems come up again in Volleyball.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tennis_(1984_video_game)",
+          "label": "Wikipedia: Tennis (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "015-tennis",
+      "episode_title": "TENNIS"
+    },
+    {
+      "name": "Sharp X1",
+      "kind": "hardware",
+      "description": "Japan-only computer that received Nintendo games ported by Hudson Soft, as Mike recalls.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sharp_X1",
+          "label": "Wikipedia: Sharp X1",
+          "source": "wikipedia",
+          "note": "Series of home computers"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Developer that had a relationship with Nintendo and ported games to Japanese computers.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Golf",
+      "kind": "game",
+      "description": "Nintendo's golf game, ported to a Japanese computer with the same theme music.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golf_(1984_video_game)",
+          "label": "Wikipedia: Golf (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://kotaku.com/nintendo-games-used-to-be-released-on-japanese-pcs-1818499561",
+          "label": "Nintendo games used to be released on Japanese PCs - Kotaku",
+          "source": "other"
+        }
+      ],
+      "episode_key": "006-golf",
+      "episode_title": "GOLF"
+    },
+    {
+      "name": "Wii Sports",
+      "kind": "game",
+      "description": "Mentioned because the Nintendo sports theme music doesn't seem to appear in it.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Sports",
+          "label": "Wikipedia: Wii Sports",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Volleyball",
+      "kind": "event_or_term",
+      "description": "The real sport, whose bump, set and spike rules the hosts know from gym class.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volleyball",
+          "label": "Wikipedia: Volleyball",
+          "source": "wikipedia",
+          "note": "Team sport"
+        }
+      ]
+    },
+    {
+      "name": "Dead or Alive Xtreme Beach Volleyball",
+      "kind": "game",
+      "description": "The beach volleyball game most people know, contrasted with this six-on-six indoor game.",
+      "timestamp": "04:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dead_or_Alive_Xtreme_Beach_Volleyball",
+          "label": "Wikipedia: Dead or Alive Xtreme Beach Volleyball",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "I Have No Mouth, and I Must Scream",
+      "kind": "film_tv_music",
+      "description": "Short story quoted as a joke about the guy trapped playing the demo.",
+      "timestamp": "07:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/I_Have_No_Mouth%2C_and_I_Must_Scream",
+          "label": "Wikipedia: I Have No Mouth, and I Must Scream",
+          "source": "wikipedia",
+          "note": "1967 short story by Harlan Ellison"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "Nintendo football game where you control one player while the team moves as a group.",
+      "timestamp": "08:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console whose extra buttons might have solved the control problem.",
+      "timestamp": "08:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Foosball",
+      "kind": "event_or_term",
+      "description": "Table game compared to controlling rows of players at once.",
+      "timestamp": "09:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Foosball",
+          "label": "Wikipedia: Foosball",
+          "source": "wikipedia",
+          "note": "Table-top game similar to association football"
+        }
+      ]
+    },
+    {
+      "name": "Mario Tennis Aces",
+      "kind": "game",
+      "description": "Modern game with a simple mode and a trick-shot mode, which Volleyball could have used.",
+      "timestamp": "14:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Tennis_Aces",
+          "label": "Wikipedia: Mario Tennis Aces",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tunisia",
+      "kind": "other",
+      "description": "One of the countries in Volleyball's team lineup, which Joe played against.",
+      "timestamp": "15:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tunisia",
+          "label": "Wikipedia: Tunisia",
+          "source": "wikipedia",
+          "note": "Country in North Africa"
+        }
+      ]
+    },
+    {
+      "name": "Soviet Union",
+      "kind": "other",
+      "description": "Another country in the game's lineup, sitting oddly next to Tunisia.",
+      "timestamp": "15:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soviet_Union",
+          "label": "Wikipedia: Soviet Union",
+          "source": "wikipedia",
+          "note": "Country in Eurasia from 1922 to 1991"
+        }
+      ]
+    },
+    {
+      "name": "Brazil",
+      "kind": "other",
+      "description": "Country the hosts guess is a volleyball powerhouse.",
+      "timestamp": "16:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brazil_men's_national_volleyball_team",
+          "label": "Wikipedia: Brazil men's national volleyball team",
+          "source": "wikipedia",
+          "note": "Men's national volleyball team representing Brazil"
+        }
+      ]
+    },
+    {
+      "name": "Belgium",
+      "kind": "other",
+      "description": "Another country in the lineup that the hosts think is strong at volleyball.",
+      "timestamp": "16:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Belgium_men's_national_volleyball_team",
+          "label": "Wikipedia: Belgium men's national volleyball team",
+          "source": "wikipedia",
+          "note": "Men's national volleyball team representing Belgium"
+        }
+      ]
+    },
+    {
+      "name": "South Korea",
+      "kind": "other",
+      "description": "Country in the lineup that surprised the hosts as a volleyball team.",
+      "timestamp": "16:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/South_Korea_men's_national_volleyball_team",
+          "label": "Wikipedia: South Korea men's national volleyball team",
+          "source": "wikipedia",
+          "note": "Men's national volleyball team representing South Korea"
+        }
+      ]
+    },
+    {
+      "name": "China",
+      "kind": "other",
+      "description": "The People's Republic of China, one of the teams in the game.",
+      "timestamp": "16:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/China",
+          "label": "Wikipedia: China",
+          "source": "wikipedia",
+          "note": "Country in East Asia"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Site hosting the walkthrough with the ceiling fan comment at the end.",
+      "timestamp": "17:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Mentioned as built for sharing offhand details like the FAQ's ceiling fan story.",
+      "timestamp": "18:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "Rush'n Attack",
+      "kind": "game",
+      "description": "The next episode's game, which the hosts joke about the title of.",
+      "timestamp": "21:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rush'n_Attack",
+          "label": "Wikipedia: Rush'n Attack",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "041-rushn-attack",
+      "episode_title": "RUSH'N ATTACK"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of NES games still worth playing today; Volleyball did not make it.",
+      "timestamp": "19:19",
+      "links": [
+        {
+          "url": "https://medium.com/@Espothoughts/is-nes-baseball-haunted-f0275f11d398",
+          "label": "Is NES Baseball Haunted? - Medium",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Designer whose intentions for the NES launch games are covered in a site article.",
+      "timestamp": "22:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    }
+  ]
+}

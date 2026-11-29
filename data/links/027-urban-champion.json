@@ -1,0 +1,426 @@
+{
+  "episode": 27,
+  "title": "027 - Urban Champion",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "fcf1d29b95cc",
+  "items": [
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "The episode's game, a Nintendo one-on-one street brawler the hosts found tedious and not essential.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/urban-champion/3030-8980/",
+          "label": "Urban Champion - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/12035/-/adblurbs/",
+          "label": "Urban Champion - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://StrategyWiki.org/wiki/Urban_Champion",
+          "label": "Urban Champion - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Game & Watch",
+      "kind": "hardware",
+      "description": "Nintendo's early-80s line of handheld LCD games that the boxing game behind Urban Champion came from.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_%26_Watch",
+          "label": "Wikipedia: Game & Watch",
+          "source": "wikipedia",
+          "note": "Series of handheld electronic games by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Tiger Electronics",
+      "kind": "company",
+      "description": "Maker of cheap handheld LCD games later given away or sold in kids' meals.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger_Electronics",
+          "label": "Wikipedia: Tiger Electronics",
+          "source": "wikipedia",
+          "note": "American toy manufacturer"
+        }
+      ]
+    },
+    {
+      "name": "Game & Watch Gallery",
+      "kind": "game",
+      "description": "Game Boy collections of Game & Watch games, including Mario-themed remakes, one of which Mike played as a kid.",
+      "timestamp": "02:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_%26_Watch_Gallery",
+          "label": "Wikipedia: Game & Watch Gallery",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Manhole",
+      "kind": "game",
+      "description": "A Game & Watch game remade with Yoshi in the Game & Watch collection.",
+      "timestamp": "02:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Manhole_(video_game)",
+          "label": "Wikipedia: Manhole (video game)",
+          "source": "wikipedia",
+          "note": "1981 LCD game"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo designer credited as a producer of Urban Champion and once responsible for picking NES color palettes.",
+      "timestamp": "03:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Mario Bros.",
+      "kind": "game",
+      "description": "Miyamoto's earlier game whose leftover ideas the hosts joked ended up in Urban Champion.",
+      "timestamp": "03:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Bros.",
+          "label": "Wikipedia: Mario Bros.",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "022-mario-bros",
+      "episode_title": "MARIO BROS."
+    },
+    {
+      "name": "Urban Champion (3D Classics)",
+      "kind": "game",
+      "description": "The rare 3D Classics remake for Nintendo 3DS that rebuilt the 8-bit art in 3D.",
+      "timestamp": "04:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/3D_Classics",
+          "label": "Wikipedia: 3D Classics",
+          "source": "wikipedia",
+          "note": "Label applied to certain updates of old games for the Nintendo 3DS"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 3DS",
+      "kind": "hardware",
+      "description": "The handheld that received the 3D Classics version of Urban Champion.",
+      "timestamp": "04:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+          "label": "Wikipedia: Nintendo 3DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Nidhogg",
+      "kind": "game",
+      "description": "Modern sword-dueling game Joe compared to Urban Champion, and the hosts' recommended alternative.",
+      "timestamp": "05:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nidhogg_(video_game)",
+          "label": "Wikipedia: Nidhogg (video game)",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        },
+        {
+          "url": "https://messhof.com/nidhogg",
+          "label": "Nidhogg - Messhof official page",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Capcom fighting game cited as the landmark that Urban Champion preceded.",
+      "timestamp": "10:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "NES Advantage",
+      "kind": "hardware",
+      "description": "Nintendo's arcade-style NES controller with turbo buttons, suggested for mashing in Urban Champion.",
+      "timestamp": "11:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Advantage",
+          "label": "Wikipedia: NES Advantage",
+          "source": "wikipedia",
+          "note": "Accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "Punch-Out!!",
+      "kind": "game",
+      "description": "Nintendo boxing series whose varied punches the hosts contrasted with Urban Champion; coming later on the show.",
+      "timestamp": "12:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Sam compared Urban Champion's goal of knocking opponents off the course to Smash Bros.",
+      "timestamp": "13:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "The Adventures of Jimmy Neutron: Boy Genius",
+      "kind": "film_tv_music",
+      "description": "Cartoon the hosts compared to Urban Champion's repeating backgrounds, then talked about for minutes.",
+      "timestamp": "14:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Jimmy_Neutron%2C_Boy_Genius",
+          "label": "Wikipedia: The Adventures of Jimmy Neutron, Boy Genius",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "An earlier NES episode named among the games that shook Mike's faith in the project.",
+      "timestamp": "16:36",
+      "links": [],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "An earlier NES game named as one of the worst the hosts had played.",
+      "timestamp": "16:36",
+      "links": [],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "An earlier NES game named among the bad ones so far.",
+      "timestamp": "16:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Nintendo game whose many re-releases the hosts compared to Urban Champion's.",
+      "timestamp": "16:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Dragon Ball FighterZ",
+      "kind": "game",
+      "description": "Modern fighting game mentioned while discussing fighting games that came after Urban Champion.",
+      "timestamp": "21:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_FighterZ",
+          "label": "Wikipedia: Dragon Ball FighterZ",
+          "source": "wikipedia",
+          "note": "2018 2.5D Dragon Ball fighting game"
+        }
+      ]
+    },
+    {
+      "name": "Mighty Morphin Power Rangers: The Fighting Edition",
+      "kind": "game",
+      "description": "Joked about as a later fighting game, listed after Street Fighter II.",
+      "timestamp": "20:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mighty_Morphin_Power_Rangers%3A_The_Fighting_Edition",
+          "label": "Wikipedia: Mighty Morphin Power Rangers: The Fighting Edition",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Praised on an earlier episode for taking many ideas and making them good, unlike Urban Champion.",
+      "timestamp": "21:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Citizen Kane",
+      "kind": "film_tv_music",
+      "description": "Film used as a comparison for Super Mario Bros.' influence.",
+      "timestamp": "21:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Citizen_Kane",
+          "label": "Wikipedia: Citizen Kane",
+          "source": "wikipedia",
+          "note": "1941 drama film by Orson Welles"
+        }
+      ]
+    },
+    {
+      "name": "Popeye",
+      "kind": "game",
+      "description": "Nintendo NES game Sean said Urban Champion should have played like, given its looks.",
+      "timestamp": "22:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_(video_game)",
+          "label": "Wikipedia: Popeye (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "Next episode's game, which the hosts predicted could be even worse.",
+      "timestamp": "23:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Tennis",
+      "kind": "game",
+      "description": "NES game Mike thought was pretty bad, though others found it tough rather than worse.",
+      "timestamp": "26:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tennis_(1984_video_game)",
+          "label": "Wikipedia: Tennis (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "015-tennis",
+      "episode_title": "TENNIS"
+    },
+    {
+      "name": "Batman: Arkham Knight",
+      "kind": "game",
+      "description": "Joked about as the rating scale for the worst game played, per a listener's gaming history.",
+      "timestamp": "26:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_Knight",
+          "label": "Wikipedia: Batman: Arkham Knight",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Drakengard",
+      "kind": "game",
+      "description": "Dark action RPG the hosts confused with the episode's game in a tangent.",
+      "timestamp": "27:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Drakengard_and_Nier",
+          "label": "Wikipedia: Drakengard and Nier",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "episode": 23,
+  "title": "023 - Popeye",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e34694e34866",
+  "items": [
+    {
+      "name": "Popeye",
+      "kind": "game",
+      "description": "The NES port of Nintendo's 1982 arcade game, this episode's game and Nintendo's first licensed title.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_(video_game)",
+          "label": "Wikipedia: Popeye (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/174817/popeye/",
+          "label": "Popeye - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Popeye",
+          "label": "Popeye - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Popeye the Sailor",
+      "kind": "other",
+      "description": "The classic cartoon and comic character, around since the 1930s, whom Miyamoto loved.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye",
+          "label": "Wikipedia: Popeye",
+          "source": "wikipedia",
+          "note": "Comic and cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo designer who had wanted to make a Popeye game since the original Donkey Kong.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        },
+        {
+          "url": "https://www.pockettactics.com/donkey-kong-popeye",
+          "label": "Donkey Kong and Popeye: Miyamoto's account",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Miyamoto's arcade game began as a Popeye project before Nintendo lost the license.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2023/01/early-donkey-kong-design-document-from-miyamoto-showcases-popeye-origin",
+          "label": "Early Donkey Kong design document showcases Popeye origin",
+          "source": "other"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "King Kong",
+      "kind": "film_tv_music",
+      "description": "The movie monster Nintendo turned to after the Popeye rights fell through.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_Kong",
+          "label": "Wikipedia: King Kong",
+          "source": "wikipedia",
+          "note": "Fictional monster"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Nintendo's console in North America, where Popeye arrived in 1986.",
+      "timestamp": "01:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Family Computer",
+      "kind": "hardware",
+      "description": "Japan's version of the NES, where Popeye was a 1983 launch game.",
+      "timestamp": "01:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "The other Famicom launch game the hosts have already covered.",
+      "timestamp": "01:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Sean wanted to count this game as the first licensed NES game, but it adapts a game, not a film.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Carmen Sandiego",
+      "kind": "game",
+      "description": "Running joke about Joe's absence, referencing the character who is always on the run.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carmen_Sandiego_(video_game_series)",
+          "label": "Wikipedia: Carmen Sandiego (video game series)",
+          "source": "wikipedia",
+          "note": "American educational mystery video game series"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "The hosts said the stairs and limitations felt like this older console.",
+      "timestamp": "04:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Olive Oyl",
+      "kind": "other",
+      "description": "Popeye's girlfriend, who drops hearts, notes and cries for help.",
+      "timestamp": "05:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Olive_Oyl",
+          "label": "Wikipedia: Olive Oyl",
+          "source": "wikipedia",
+          "note": "Character from Popeye"
+        }
+      ]
+    },
+    {
+      "name": "Bluto",
+      "kind": "other",
+      "description": "Popeye's enemy, called Brutus in the manual, who throws bottles and chases you.",
+      "timestamp": "06:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bluto",
+          "label": "Wikipedia: Bluto",
+          "source": "wikipedia",
+          "note": "Fictional character from Popeye"
+        }
+      ]
+    },
+    {
+      "name": "Sea Hag",
+      "kind": "other",
+      "description": "Villain who appears after the first round and drops skulls, making the game much harder.",
+      "timestamp": "05:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sea_Hag",
+          "label": "Wikipedia: Sea Hag",
+          "source": "wikipedia",
+          "note": "Fictional character from Popeye"
+        }
+      ]
+    },
+    {
+      "name": "Swee'Pea",
+      "kind": "other",
+      "description": "Baby on the second level worth 500 points when touched.",
+      "timestamp": "06:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Swee'Pea",
+          "label": "Wikipedia: Swee'Pea",
+          "source": "wikipedia",
+          "note": "Fictional character from Popeye"
+        }
+      ]
+    },
+    {
+      "name": "The Vulture (Marvel)",
+      "kind": "other",
+      "description": "A joke comparing the Popeye vulture to the Marvel villain Vulture.",
+      "timestamp": "06:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vulture_(Marvel_Comics)",
+          "label": "Wikipedia: Vulture (Marvel Comics)",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Pluto",
+      "kind": "other",
+      "description": "Disney's dog, mixed up with Bluto in a joke.",
+      "timestamp": "06:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pluto_(Disney)",
+          "label": "Wikipedia: Pluto (Disney)",
+          "source": "wikipedia",
+          "note": "Cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Goofy",
+      "kind": "other",
+      "description": "Disney character mentioned in the Pluto joke.",
+      "timestamp": "06:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goofy",
+          "label": "Wikipedia: Goofy",
+          "source": "wikipedia",
+          "note": "Disney cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned in the alternate history where Nintendo got the Popeye license.",
+      "timestamp": "23:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Nintendo's mascot, imagined being replaced by Popeye in the hosts' alternate history.",
+      "timestamp": "23:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Mickey Mouse",
+      "kind": "other",
+      "description": "Compared to Mario as a famous animated character.",
+      "timestamp": "25:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Mouse",
+          "label": "Wikipedia: Mickey Mouse",
+          "source": "wikipedia",
+          "note": "Disney cartoon character and mascot"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "The joke console name Popeye 64 plays on it.",
+      "timestamp": "25:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Popeye no Eigo Asobi",
+      "kind": "game",
+      "description": "The Japan-only Famicom English-teaching sequel built from Popeye's assets.",
+      "timestamp": "29:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_no_Eigo_Asobi",
+          "label": "Wikipedia: Popeye no Eigo Asobi",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/47953/popeye-no-eigo-asobi/",
+          "label": "Popeye no Eigo Asobi - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.destructoid.com/learn-japanese-using-the-power-of-love-and-violence-in-nintendos-popeye-no-eigo-asobi/",
+          "label": "Famicom Friday: Popeye no Eigo Asobi",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "Nintendo's educational game that also reused arcade assets, a Famicom launch title.",
+      "timestamp": "29:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Bandai Namco",
+      "kind": "company",
+      "description": "Company behind a mobile version of Popeye the hosts mentioned.",
+      "timestamp": "31:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment",
+          "label": "Wikipedia: Bandai Namco Entertainment",
+          "source": "wikipedia",
+          "note": "Japanese video game publisher"
+        },
+        {
+          "url": "https://www.pocketgamer.com/popeye/popeye-goes-mobile",
+          "label": "Popeye goes mobile - Pocket Gamer",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Named among games that pushed Miyamoto's boundaries.",
+      "timestamp": "32:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "The hosts recall a Game Boy Popeye game that may be a port.",
+      "timestamp": "33:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Developer and publisher of Popeye, the company the hosts speculate about.",
+      "timestamp": "23:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Platform where Mike can be found, mentioned at the end.",
+      "timestamp": "35:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "episode": 39,
+  "title": "039 - Slalom",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "c2f497b88581",
+  "items": [
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "The episode's game: a downhill skiing race by Rare, published by Nintendo, with gates, obstacles and a time limit.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/slalom/3030-2599/",
+          "label": "Slalom - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.engadget.com/2008/10/23/virtually-overlooked-slalom/",
+          "label": "Virtually Overlooked: Slalom",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "British developer of Slalom, short for Rare Designs of the Future; Nintendo's first Western developer.",
+      "timestamp": "01:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        },
+        {
+          "url": "https://www.mobygames.com/company/1939/rare-limited/",
+          "label": "Rare Limited - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tim and Chris Stamper",
+      "kind": "person",
+      "description": "Brothers who founded Ultimate Play the Game and Rare, and developed Slalom.",
+      "timestamp": "02:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stamper_brothers",
+          "label": "Wikipedia: Stamper brothers",
+          "source": "wikipedia",
+          "note": "Video game developers"
+        }
+      ]
+    },
+    {
+      "name": "David Wise",
+      "kind": "person",
+      "description": "Slalom's composer, who worked at Rare from 1985 to 2009 and later scored Yooka-Laylee.",
+      "timestamp": "02:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Wise_(composer)",
+          "label": "Wikipedia: David Wise (composer)",
+          "source": "wikipedia",
+          "note": "English video game composer"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2020/12/feature_ex-rare_composers_david_wise_and_grant_kirkhope_on_writing_for_yooka-laylee_their_inspirations_and_working_from_home",
+          "label": "David Wise and Grant Kirkhope on Yooka-Laylee",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Play the Game",
+      "kind": "company",
+      "description": "The Stampers' earlier company, which mostly made ZX Spectrum games.",
+      "timestamp": "02:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultimate_Play_the_Game",
+          "label": "Wikipedia: Ultimate Play the Game",
+          "source": "wikipedia",
+          "note": "Defunct video games developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "ZX Spectrum",
+      "kind": "hardware",
+      "description": "British home microcomputer that Ultimate made games for.",
+      "timestamp": "02:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ZX_Spectrum",
+          "label": "Wikipedia: ZX Spectrum",
+          "source": "wikipedia",
+          "note": "1982 home computer"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Published Slalom and made Rare its first Western developer.",
+      "timestamp": "02:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Kyoto",
+      "kind": "other",
+      "description": "Where the Stamper brothers flew to show game samples to Nintendo executives.",
+      "timestamp": "02:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kyoto",
+          "label": "Wikipedia: Kyoto",
+          "source": "wikipedia",
+          "note": "City in the Kansai region of Japan"
+        }
+      ]
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Earlier NES game with similar fake-3D graphics, compared with Slalom throughout and already on the Essential Games List.",
+      "timestamp": "03:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/18651/mach-rider",
+          "label": "Mach Rider - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "Rare series whose music David Wise composed, all three games.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Diddy Kong Racing",
+      "kind": "game",
+      "description": "Rare racing game with a David Wise soundtrack.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diddy_Kong_Racing",
+          "label": "Wikipedia: Diddy Kong Racing",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Yooka-Laylee",
+      "kind": "game",
+      "description": "Recent spiritual successor to Banjo-Kazooie, scored by David Wise and Grant Kirkhope.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yooka-Laylee",
+          "label": "Wikipedia: Yooka-Laylee",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Banjo-Kazooie",
+      "kind": "game",
+      "description": "Rare platformer scored by Grant Kirkhope, inspiration for Yooka-Laylee.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Banjo-Kazooie_(video_game)",
+          "label": "Wikipedia: Banjo-Kazooie (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Grant Kirkhope",
+      "kind": "person",
+      "description": "Banjo-Kazooie composer who collaborated with David Wise on Yooka-Laylee.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grant_Kirkhope",
+          "label": "Wikipedia: Grant Kirkhope",
+          "source": "wikipedia",
+          "note": "British composer"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo VS. System",
+      "kind": "hardware",
+      "description": "Nintendo's arcade hardware, where Slalom debuted in 1986 as VS. Slalom before the NES release.",
+      "timestamp": "04:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_VS._System",
+          "label": "Wikipedia: Nintendo VS. System",
+          "source": "wikipedia",
+          "note": "Arcade cabinet series"
+        },
+        {
+          "url": "https://arcade-museum.com/Videogame/vs-slalom",
+          "label": "VS. Slalom - Arcade Museum",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared for its opening screen, which shows the actual game instead of a menu.",
+      "timestamp": "05:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Slalom instruction manual",
+      "kind": "website_or_article",
+      "description": "The hosts consulted the manual for solo bonus points and the chance of landing on your feet.",
+      "timestamp": "08:18",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Slalom%20%28USA%29_text.pdf",
+          "label": "Slalom (USA) manual text",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Mentioned when discussing extra buttons for remapping controls.",
+      "timestamp": "11:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Cited as the first NES game with a save battery, so Slalom's high scores only last until reset.",
+      "timestamp": "28:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Its Olympus Coliseum tournaments inspired one host's idea for unlocking level select.",
+      "timestamp": "29:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
+          "label": "Wikipedia: Kingdom Hearts (video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 2",
+      "kind": "hardware",
+      "description": "Console of Kingdom Hearts, joked about as a non-NES reference.",
+      "timestamp": "29:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+          "label": "Wikipedia: PlayStation 2",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Windows 95",
+      "kind": "hardware",
+      "description": "Joke about a game with an abominable snowman on Windows 95 (Skifree).",
+      "timestamp": "29:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_95",
+          "label": "Wikipedia: Windows 95",
+          "source": "wikipedia",
+          "note": "1995 Microsoft operating system version"
+        }
+      ]
+    },
+    {
+      "name": "WWF WrestleMania",
+      "kind": "game",
+      "description": "Rare's upcoming NES wrestling game that one host jumped ahead to see.",
+      "timestamp": "36:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_WrestleMania_(1989_video_game)",
+          "label": "Wikipedia: WWF WrestleMania (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "159-wwf-wrestlemania",
+      "episode_title": "WWF Wrestlemania"
+    },
+    {
+      "name": "SSX Tricky",
+      "kind": "game",
+      "description": "Modern snowboarding game compared with Slalom, though it focuses on tricks.",
+      "timestamp": "38:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SSX_Tricky",
+          "label": "Wikipedia: SSX Tricky",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "Earlier Essential Games List pick that one host voted for.",
+      "timestamp": "39:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "One of the earlier games on the Essential Games List.",
+      "timestamp": "40:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "One of the earlier games on the Essential Games List.",
+      "timestamp": "40:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "One of the earlier games on the Essential Games List.",
+      "timestamp": "40:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of NES games still worth playing; Slalom was voted in.",
+      "timestamp": "33:23",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Volleyball",
+      "kind": "game",
+      "description": "Next episode's game (Volleyball for the NES).",
+      "timestamp": "40:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volleyball_(video_game)",
+          "label": "Wikipedia: Volleyball (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "040-volleyball",
+      "episode_title": "VOLLEYBALL"
+    },
+    {
+      "name": "Twitch",
+      "kind": "website_or_article",
+      "description": "Joke about a Twitch channel yelling the Mach Rider theme.",
+      "timestamp": "43:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twitch_(service)",
+          "label": "Wikipedia: Twitch (service)",
+          "source": "wikipedia",
+          "note": "American live-streaming platform"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,439 @@
+{
+  "episode": 53,
+  "title": "053 - Arkanoid",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "7d02efb4d3ed",
+  "items": [
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "The episode's main game: Taito's Breakout-style arcade port, programmed for the NES with Atlas.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://strategywiki.org:443/wiki/Arkanoid",
+          "label": "StrategyWiki: Arkanoid",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Arkanoid_(NES)",
+          "label": "The Cutting Room Floor: Arkanoid (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Arkanoid/Walkthrough",
+          "label": "StrategyWiki: Arkanoid Walkthrough",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Arcade developer behind Arkanoid, Space Invaders and Bubble Bobble.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Atlas",
+      "kind": "company",
+      "description": "Publisher credited with bringing Arkanoid over; now owned by Sega and known for Shin Megami Tensei and Persona.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atlus",
+          "label": "Wikipedia: Atlus",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Taito's arcade classic, compared for its slow-building sense of doom and a Space Invaders level pattern in Arkanoid.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bubble Bobble",
+      "kind": "game",
+      "description": "Another Taito arcade game, named as a Taito credit.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubble_Bobble",
+          "label": "Wikipedia: Bubble Bobble",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "136-bubble-bobble",
+      "episode_title": "BUBBLE BOBBLE"
+    },
+    {
+      "name": "Shin Megami Tensei",
+      "kind": "game",
+      "description": "Sega-owned Atlus's famous JRPG series.",
+      "timestamp": "03:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Megami_Tensei",
+          "label": "Wikipedia: Megami Tensei",
+          "source": "wikipedia",
+          "note": "Japanese video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Persona",
+      "kind": "game",
+      "description": "Atlus's JRPG series, mentioned with Shin Megami Tensei.",
+      "timestamp": "03:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Persona_(franchise)",
+          "label": "Wikipedia: Persona (franchise)",
+          "source": "wikipedia",
+          "note": "Japanese video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "RPG Maker",
+      "kind": "game",
+      "description": "Atlus ported the original RPG Maker to the PlayStation.",
+      "timestamp": "03:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RPG_Maker",
+          "label": "Wikipedia: RPG Maker",
+          "source": "wikipedia",
+          "note": "Video game creation system software series"
+        }
+      ]
+    },
+    {
+      "name": "Breakout",
+      "kind": "game",
+      "description": "The Atari game Arkanoid is based on: a paddle, a ball and blocks.",
+      "timestamp": "04:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
+          "label": "Wikipedia: Breakout (video game)",
+          "source": "wikipedia",
+          "note": "1976 action video game"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Arkanoid is described as one-player Pong.",
+      "timestamp": "04:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "2001: A Space Odyssey",
+      "kind": "film_tv_music",
+      "description": "The space baby ending compared to the story's mysterious 'someone'.",
+      "timestamp": "06:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2001%3A_A_Space_Odyssey",
+          "label": "Wikipedia: 2001: A Space Odyssey",
+          "source": "wikipedia",
+          "note": "1968 film by Stanley Kubrick"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "July 1987 game; Sean and Joe would have picked it.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "July 1987 game; Sean's pick of the month.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Mighty Bomb Jack",
+      "kind": "game",
+      "description": "July 1987 game jokingly compared to solitaire.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mighty_Bomb_Jack",
+          "label": "Wikipedia: Mighty Bomb Jack",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "049-mighty-bomb-jack",
+      "episode_title": "MIGHTY BOMB JACK"
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "July 1987 game in the recap.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Solomon's Key",
+      "kind": "game",
+      "description": "July 1987 game in the recap.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solomon's_Key",
+          "label": "Wikipedia: Solomon's Key",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "052-solomons-key",
+      "episode_title": "SOLOMON’S KEY"
+    },
+    {
+      "name": "Clu Clu Land",
+      "kind": "game",
+      "description": "An earlier arcade port, said to have more strategic depth than Arkanoid.",
+      "timestamp": "11:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clu_Clu_Land",
+          "label": "Wikipedia: Clu Clu Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "003-clu-clu-land",
+      "episode_title": "CLU CLU LAND"
+    },
+    {
+      "name": "Breaking Down Breakout",
+      "kind": "website_or_article",
+      "description": "Gamasutra (now Game Developer) design essay on Breakout-style games, to be linked in the show notes.",
+      "timestamp": "16:23",
+      "links": [
+        {
+          "url": "https://www.gamedeveloper.com/design/breaking-down-breakout-system-and-level-design-for-breakout-style-games",
+          "label": "Breaking Down Breakout (Game Developer)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Doh",
+      "kind": "other",
+      "description": "The final boss, a moai-like head in the arcade game and NES port.",
+      "timestamp": "24:30",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Characters/Doh",
+          "label": "Giant Bomb: Doh",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Moai",
+      "kind": "other",
+      "description": "The Easter Island statues that inspired the Doh boss and appear in Gradius.",
+      "timestamp": "25:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moai",
+          "label": "Wikipedia: Moai",
+          "source": "wikipedia",
+          "note": "Monolithic statues on Easter Island"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shooter with moai head enemies, joked about in the Doh discussion.",
+      "timestamp": "25:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Easter Island",
+      "kind": "other",
+      "description": "Home of the moai statues.",
+      "timestamp": "25:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Easter_Island",
+          "label": "Wikipedia: Easter Island",
+          "source": "wikipedia",
+          "note": "Island in the southeastern Pacific"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Another game with moai heads.",
+      "timestamp": "28:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania",
+          "label": "Wikipedia: Castlevania",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Arkanoid: Revenge of Doh",
+      "kind": "game",
+      "description": "The sequel, called Arkanoid II on the NES.",
+      "timestamp": "28:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid%3A_Revenge_of_Doh",
+          "label": "Wikipedia: Arkanoid: Revenge of Doh",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Arkanoid_Revenge_of_DOH",
+          "label": "Giant Bomb: Arkanoid: Revenge of DOH",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Arkanoid: Doh It Again",
+      "kind": "game",
+      "description": "The Super Nintendo sequel the hosts joke about.",
+      "timestamp": "29:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid%3A_Doh_It_Again",
+          "label": "Wikipedia: Arkanoid: Doh It Again",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Solitaire",
+      "kind": "game",
+      "description": "The hosts compare Arkanoid to the PC time-waster.",
+      "timestamp": "30:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solitaire",
+          "label": "Wikipedia: Solitaire",
+          "source": "wikipedia",
+          "note": "Genre of card games"
+        }
+      ]
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Compared with Arkanoid for strategy and escalating stakes.",
+      "timestamp": "21:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games.",
+      "timestamp": "30:26",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

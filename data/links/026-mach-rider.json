@@ -1,0 +1,618 @@
+{
+  "episode": 26,
+  "title": "026 - Mach Rider",
+  "generated": "2026-11-29",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "b863962d31d9",
+  "items": [
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "The episode's game: a post-apocalyptic motorcycle combat racer with a course creator, part of Nintendo's Black Box series.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/18651/mach-rider",
+          "label": "Mach Rider - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Mach%20Rider%20%28Japan%2C%20USA%29_text.pdf",
+          "label": "Mach Rider NES manual (archive.org)",
+          "source": "reference"
+        },
+        {
+          "url": "https://datacrystal.tcrf.net/wiki/Mach_Rider",
+          "label": "Mach Rider - Data Crystal",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "The first programmable Black Box game; its course creator is compared to Mach Rider's.",
+      "timestamp": "35:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "The other programmable game, where Joe built memorable levels.",
+      "timestamp": "35:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "F-Zero",
+      "kind": "game",
+      "description": "Seen as Mach Rider's spiritual successor, a futuristic racer; also source of a driving trick.",
+      "timestamp": "19:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/F-Zero",
+          "label": "Wikipedia: F-Zero",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max",
+      "kind": "film_tv_music",
+      "description": "The post-apocalyptic movie series the hosts say Mach Rider resembles.",
+      "timestamp": "07:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max",
+          "label": "Wikipedia: Mad Max",
+          "source": "wikipedia",
+          "note": "Australian media franchise"
+        }
+      ],
+      "episode_key": "343-mad-max",
+      "episode_title": "Mad Max"
+    },
+    {
+      "name": "Tron",
+      "kind": "film_tv_music",
+      "description": "The 1982 film whose light bikes the hosts see echoed in the game.",
+      "timestamp": "08:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tron",
+          "label": "Wikipedia: Tron",
+          "source": "wikipedia",
+          "note": "1982 film by Steven Lisberger"
+        }
+      ]
+    },
+    {
+      "name": "Evel Knievel",
+      "kind": "person",
+      "description": "Famous 1970s stunt motorcyclist, mentioned as a possible influence.",
+      "timestamp": "08:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Evel_Knievel",
+          "label": "Wikipedia: Evel Knievel",
+          "source": "wikipedia",
+          "note": "American stunt performer (1938–2007)"
+        }
+      ]
+    },
+    {
+      "name": "Rush",
+      "kind": "film_tv_music",
+      "description": "The band whose album 2112 the hosts joke explains the game's year.",
+      "timestamp": "07:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rush_(band)",
+          "label": "Wikipedia: Rush (band)",
+          "source": "wikipedia",
+          "note": "Canadian rock band"
+        }
+      ]
+    },
+    {
+      "name": "Samus Aran",
+      "kind": "other",
+      "description": "Metroid's heroine, whose surprise reveal the hosts compare to Mach Rider being a woman.",
+      "timestamp": "10:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Samus_Aran",
+          "label": "Wikipedia: Samus Aran",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Nintendo game whose reveal of a female hero came after Mach Rider's.",
+      "timestamp": "10:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Mach Rider (toy)",
+      "kind": "other",
+      "description": "A 1972 Nintendo toy race car sharing the game's name.",
+      "timestamp": "11:25",
+      "links": [
+        {
+          "url": "https://www.mentalfloss.com/article/73753/8-nintendo-products-arent-video-games",
+          "label": "8 Nintendo Products That Aren't Video Games",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Hosts note Nintendo's toy light-gun heritage led to it; also compared for feeling like a badass.",
+      "timestamp": "11:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Nintendo Labo",
+      "kind": "hardware",
+      "description": "Nintendo's cardboard Switch accessory line, joked about as a way to revive old toys.",
+      "timestamp": "11:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Labo",
+          "label": "Wikipedia: Nintendo Labo",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's robot accessory that reused toy-making experience.",
+      "timestamp": "11:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Earlier NES game compared on feeling powerful, and on essential-list vote.",
+      "timestamp": "15:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Ice Climber",
+      "kind": "game",
+      "description": "NES game compared for enemies, and chosen over Mach Rider for Smash Bros.",
+      "timestamp": "15:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+          "label": "Wikipedia: Ice Climber",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "009-ice-climber",
+      "episode_title": "ICE CLIMBER"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Suggested as the closest earlier NES game to feeling like a badass.",
+      "timestamp": "15:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Road Rash",
+      "kind": "game",
+      "description": "Motorcycle racing-combat game Sean likes and recommends as an alternative.",
+      "timestamp": "13:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Road_Rash",
+          "label": "Wikipedia: Road Rash",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Twisted Metal",
+      "kind": "game",
+      "description": "Vehicular combat series recalled for bumping cars into each other.",
+      "timestamp": "21:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twisted_Metal",
+          "label": "Wikipedia: Twisted Metal",
+          "source": "wikipedia",
+          "note": "Vehicular combat video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared when wishing to practice level 8-4 directly, and for simplicity.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Gran Turismo 4",
+      "kind": "game",
+      "description": "Mentioned for its mandatory driver's license tests.",
+      "timestamp": "30:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_4",
+          "label": "Wikipedia: Gran Turismo 4",
+          "source": "wikipedia",
+          "note": "2004 sim racing video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Melee",
+      "kind": "game",
+      "description": "Where Mach Rider was reportedly considered as a character but became a trophy.",
+      "timestamp": "43:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee",
+          "label": "Wikipedia: Super Smash Bros. Melee",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Burnout Paradise",
+      "kind": "game",
+      "description": "Open-world racer imagined as a model for a Mach Rider sequel.",
+      "timestamp": "44:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Burnout_Paradise",
+          "label": "Wikipedia: Burnout Paradise",
+          "source": "wikipedia",
+          "note": "2008 open world racing video game"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max (2015 video game)",
+      "kind": "game",
+      "description": "The modern Mad Max game Sean recommends for a similar feel.",
+      "timestamp": "49:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_(2015_video_game)",
+          "label": "Wikipedia: Mad Max (2015 video game)",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Need for Speed: Underground 2",
+      "kind": "game",
+      "description": "Racing game Sam played.",
+      "timestamp": "50:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Need_for_Speed%3A_Underground_2",
+          "label": "Wikipedia: Need for Speed: Underground 2",
+          "source": "wikipedia",
+          "note": "2004 racing video game"
+        }
+      ]
+    },
+    {
+      "name": "Need for Speed: Carbon",
+      "kind": "game",
+      "description": "Racing game Sam played.",
+      "timestamp": "50:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Need_for_Speed%3A_Carbon",
+          "label": "Wikipedia: Need for Speed: Carbon",
+          "source": "wikipedia",
+          "note": "2006 racing video game"
+        }
+      ]
+    },
+    {
+      "name": "Burnout",
+      "kind": "game",
+      "description": "Racing game series Sam played.",
+      "timestamp": "50:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Burnout_(series)",
+          "label": "Wikipedia: Burnout (series)",
+          "source": "wikipedia",
+          "note": "Racing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart",
+      "kind": "game",
+      "description": "Racing series Sam plays a lot.",
+      "timestamp": "50:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart",
+          "label": "Wikipedia: Mario Kart",
+          "source": "wikipedia",
+          "note": "Video game series by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Out Run",
+      "kind": "game",
+      "description": "Sega arcade racer cited as a game that followed Mach Rider.",
+      "timestamp": "51:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Out_Run",
+          "label": "Wikipedia: Out Run",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "The next episode's game.",
+      "timestamp": "56:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "Fallout",
+      "kind": "game",
+      "description": "Post-apocalyptic RPG series Sean has been playing through.",
+      "timestamp": "13:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+          "label": "Wikipedia: Fallout (video game)",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Halo",
+      "kind": "game",
+      "description": "Series Sam keeps replaying, including Halo 5.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo_(franchise)",
+          "label": "Wikipedia: Halo (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Vagrant Story",
+      "kind": "game",
+      "description": "PlayStation RPG a host still wants to play.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vagrant_Story",
+          "label": "Wikipedia: Vagrant Story",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "RPG with a combat system people argue over.",
+      "timestamp": "05:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Crusader Kings",
+      "kind": "game",
+      "description": "Paradox grand strategy series a host has been playing.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crusader_Kings",
+          "label": "Wikipedia: Crusader Kings",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Stellaris",
+      "kind": "game",
+      "description": "Paradox space strategy game a host has been playing.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stellaris_(video_game)",
+          "label": "Wikipedia: Stellaris (video game)",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Civilization",
+      "kind": "game",
+      "description": "Strategy series compared to Paradox games.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_(series)",
+          "label": "Wikipedia: Civilization (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Rayman Origins",
+      "kind": "game",
+      "description": "Platformer that made a host realize they like platformers.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rayman_Origins",
+          "label": "Wikipedia: Rayman Origins",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Fighting series a host plays more than anything.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Friday Night Lights",
+      "kind": "film_tv_music",
+      "description": "TV show known for the line 'clear eyes, full hearts.'",
+      "timestamp": "22:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_Night_Lights_(TV_series)",
+          "label": "Wikipedia: Friday Night Lights (TV series)",
+          "source": "wikipedia",
+          "note": "2006 American sports drama television series"
+        }
+      ]
+    },
+    {
+      "name": "Paradox Interactive",
+      "kind": "company",
+      "description": "Publisher of the grand strategy games mentioned.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paradox_Interactive",
+          "label": "Wikipedia: Paradox Interactive",
+          "source": "wikipedia",
+          "note": "Swedish video game publisher"
+        }
+      ]
+    }
+  ]
+}
