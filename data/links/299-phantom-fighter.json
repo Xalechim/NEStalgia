@@ -1,0 +1,318 @@
+{
+  "episode": 299,
+  "title": "299 - Phantom Fighter",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), links verified by script",
+  "transcript_hash": "4e02cd784535",
+  "items": [
+    {
+      "name": "Phantom Fighter",
+      "kind": "game",
+      "description": "This episode's game: a 1990 side-scrolling action game where you hunt hopping Chinese vampires across eight villages.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phantom_Fighter",
+          "label": "Wikipedia: Phantom Fighter",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mr. Vampire",
+      "kind": "film_tv_music",
+      "description": "The 1985 Hong Kong movie that Phantom Fighter is based on.",
+      "timestamp": "00:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mr._Vampire",
+          "label": "Wikipedia: Mr. Vampire",
+          "source": "wikipedia",
+          "note": "1985 Hong Kong film by Ricky Lau"
+        }
+      ]
+    },
+    {
+      "name": "Jiangshi",
+      "kind": "event_or_term",
+      "description": "The hopping Chinese vampires or phantoms (the hosts say Kyonshi) that you fight in the game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jiangshi",
+          "label": "Wikipedia: Jiangshi",
+          "source": "wikipedia",
+          "note": "Type of creature from Chinese legend and folklore"
+        }
+      ]
+    },
+    {
+      "name": "FCI",
+      "kind": "company",
+      "description": "The game's publisher, which put out other NES games the show has played.",
+      "timestamp": "04:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pony_Canyon",
+          "label": "Wikipedia: Pony Canyon",
+          "source": "wikipedia",
+          "note": "Japanese publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Prince of Persia",
+      "kind": "game",
+      "description": "Compared for its long, smooth animation loops from a single button press.",
+      "timestamp": "03:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)",
+          "label": "Wikipedia: Prince of Persia (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "game",
+      "description": "An earlier movie tie-in game that made up its own rules.",
+      "timestamp": "03:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+          "label": "Wikipedia: Ghostbusters (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Jaws",
+      "kind": "game",
+      "description": "Another earlier NES movie tie-in that did its own thing.",
+      "timestamp": "03:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "081-jaws",
+      "episode_title": "JAWS"
+    },
+    {
+      "name": "Perfection",
+      "kind": "game",
+      "description": "The board game with a timer and pop-up pieces, used as an example of anxious tension.",
+      "timestamp": "06:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Perfection_(board_game)",
+          "label": "Wikipedia: Perfection (board game)",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "Ultima",
+      "kind": "game",
+      "description": "A trivia question in the game asks who created Ultima.",
+      "timestamp": "10:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_(series)",
+          "label": "Wikipedia: Ultima (series)",
+          "source": "wikipedia",
+          "note": "Role-playing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Lord British",
+      "kind": "person",
+      "description": "The answer to the Ultima trivia question: creator Richard Garriott's in-game persona.",
+      "timestamp": "10:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_Garriott",
+          "label": "Wikipedia: Richard Garriott",
+          "source": "wikipedia",
+          "note": "American video game developer, entrepreneur and space tourist (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy XVI",
+      "kind": "game",
+      "description": "Mentioned in a joke about the word Ultima appearing in Square games.",
+      "timestamp": "11:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_XVI",
+          "label": "Wikipedia: Final Fantasy XVI",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "The 1985 NES game Phantom Fighter's room-by-room fighting resembles.",
+      "timestamp": "15:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used to argue that a well-placed Goomba is harder than any fight in Phantom Fighter.",
+      "timestamp": "23:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Chip 'n Dale Rescue Rangers",
+      "kind": "game",
+      "description": "The upcoming game where the hosts joke you can play as Dale, who has fireballs.",
+      "timestamp": "29:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chip_'n_Dale_Rescue_Rangers_(video_game)",
+          "label": "Wikipedia: Chip 'n Dale Rescue Rangers (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Magic Johnson's Fast Break",
+      "kind": "game",
+      "description": "Another obscure NES game compared to Phantom Fighter for being little known.",
+      "timestamp": "34:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson's_Fast_Break",
+          "label": "Wikipedia: Magic Johnson's Fast Break",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "289-magic-johnsons-fast-break",
+      "episode_title": "Magic Johnson's Fast Break"
+    },
+    {
+      "name": "Pinbot",
+      "kind": "game",
+      "description": "The NES pinball game that will be episode 300.",
+      "timestamp": "36:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pin_Bot_(video_game)",
+          "label": "Wikipedia: Pin Bot (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "300-pin-bot",
+      "episode_title": "Pin*Bot"
+    },
+    {
+      "name": "Major League Baseball",
+      "kind": "game",
+      "description": "The NES game that was episode 100.",
+      "timestamp": "37:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Baseball_(video_game)",
+          "label": "Wikipedia: Major League Baseball (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "100-major-league-baseball",
+      "episode_title": "MAJOR LEAGUE BASEBALL"
+    },
+    {
+      "name": "Atlas",
+      "kind": "company",
+      "description": "The developer of Major League Baseball, also known for the Persona games.",
+      "timestamp": "37:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atlus",
+          "label": "Wikipedia: Atlus",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Super Dodge Ball",
+      "kind": "game",
+      "description": "The NES dodgeball game the Famicom dodgeball title will be compared with.",
+      "timestamp": "39:16",
+      "links": [],
+      "episode_key": "201-super-dodge-ball",
+      "episode_title": "Super Dodge Ball"
+    },
+    {
+      "name": "Blockbuster",
+      "kind": "company",
+      "description": "The video rental chain where a kid could rent FCI games.",
+      "timestamp": "17:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+          "label": "Wikipedia: Blockbuster (retailer)",
+          "source": "wikipedia",
+          "note": "American video rental corporation (1985–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Goomba",
+      "kind": "event_or_term",
+      "description": "The Super Mario Bros. enemy used as a comparison for enemy design.",
+      "timestamp": "23:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goomba",
+          "label": "Wikipedia: Goomba",
+          "source": "wikipedia",
+          "note": "Super Mario character"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

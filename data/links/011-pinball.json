@@ -1,0 +1,483 @@
+{
+  "episode": 11,
+  "title": "011 - Pinball",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "25514177afac",
+  "items": [
+    {
+      "name": "Pinball",
+      "kind": "game",
+      "description": "The episode's game: Nintendo's 1984 pinball title with two stacked tables, programmed by Satoru Iwata.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinball_(1984_video_game)",
+          "label": "Wikipedia: Pinball (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Pinball_(NES)",
+          "label": "Pinball (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8176/pinball/credits/",
+          "label": "Pinball - MobyGames credits",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Pinball_(NES)",
+          "label": "Pinball (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Satoru Iwata",
+      "kind": "person",
+      "description": "Future Nintendo president who programmed this game early in his career at HAL.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Satoru_Iwata",
+          "label": "Wikipedia: Satoru Iwata",
+          "source": "wikipedia",
+          "note": "Japanese video game executive (1959–2015)"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Developed and published Pinball; the hosts note it did not invent pinball.",
+      "timestamp": "01:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "3D Pinball for Windows: Space Cadet",
+      "kind": "game",
+      "description": "The Windows XP pinball game the hosts compare against the NES version.",
+      "timestamp": "01:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Full_Tilt!_Pinball",
+          "label": "Wikipedia: Full Tilt! Pinball",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Windows XP",
+      "kind": "hardware",
+      "description": "The operating system that came with Space Cadet and Minesweeper preloaded.",
+      "timestamp": "01:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_XP",
+          "label": "Wikipedia: Windows XP",
+          "source": "wikipedia",
+          "note": "2001 Microsoft operating system version"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon Pinball",
+      "kind": "game",
+      "description": "Game Boy Color pinball with a rumble pack and a two-screen table, like this game.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Pinball",
+          "label": "Wikipedia: Pokémon Pinball",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Black Hole",
+      "kind": "other",
+      "description": "Gottlieb's 1981 pinball cabinet with a lower playfield, compared to the NES bonus area.",
+      "timestamp": "05:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Hole_(pinball)",
+          "label": "Wikipedia: Black Hole (pinball)",
+          "source": "wikipedia",
+          "note": "1981 pinball machine"
+        },
+        {
+          "url": "https://pinside.com/pinball/machine/black-hole",
+          "label": "Black Hole - Pinside",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Tales of the Arabian Nights",
+      "kind": "other",
+      "description": "Williams pinball cabinet with story-driven goals that one host has beaten.",
+      "timestamp": "06:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tales_of_the_Arabian_Nights_(pinball)",
+          "label": "Wikipedia: Tales of the Arabian Nights (pinball)",
+          "source": "wikipedia",
+          "note": "1996 pinball machine"
+        },
+        {
+          "url": "https://www.pinside.com/pinball/machine/816",
+          "label": "Tales of the Arabian Nights - Pinside",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Theatre of Magic",
+      "kind": "other",
+      "description": "Bally pinball cabinet with a trunk and card objectives, used as an example of themed tables.",
+      "timestamp": "06:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Theatre_of_Magic",
+          "label": "Wikipedia: Theatre of Magic",
+          "source": "wikipedia",
+          "note": "1995 pinball machine"
+        },
+        {
+          "url": "https://www.pinside.com/pinball/machine/theatre-of-magic",
+          "label": "Theatre of Magic - Pinside",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Pauline",
+      "kind": "person",
+      "description": "The character at the top of the Mario bonus stage; the manual calls her Lady.",
+      "timestamp": "09:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pauline_(Nintendo)",
+          "label": "Wikipedia: Pauline (Nintendo)",
+          "source": "wikipedia",
+          "note": "Fictional character in Nintendo's Mario and Donkey Kong franchises"
+        }
+      ]
+    },
+    {
+      "name": "Mario",
+      "kind": "game",
+      "description": "Appears as the paddle in the bonus stage, referred to as Mario in the manual.",
+      "timestamp": "09:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Breakout",
+      "kind": "game",
+      "description": "The bonus stage plays like this brick-breaking arcade classic.",
+      "timestamp": "08:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
+          "label": "Wikipedia: Breakout (video game)",
+          "source": "wikipedia",
+          "note": "1976 action video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Source of the Pauline character in the bonus game.",
+      "timestamp": "09:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Nintendo VS. System",
+      "kind": "hardware",
+      "description": "Nintendo's arcade hardware that got an arcade version of Pinball.",
+      "timestamp": "17:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_VS._System",
+          "label": "Wikipedia: Nintendo VS. System",
+          "source": "wikipedia",
+          "note": "Arcade cabinet series"
+        }
+      ]
+    },
+    {
+      "name": "Skee-Ball",
+      "kind": "other",
+      "description": "The hosts joke about a digital Skee-Ball game from Nintendo.",
+      "timestamp": "17:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skee-Ball",
+          "label": "Wikipedia: Skee-Ball",
+          "source": "wikipedia",
+          "note": "Arcade game"
+        }
+      ]
+    },
+    {
+      "name": "Pin-Bot",
+      "kind": "game",
+      "description": "Rare's later NES pinball game that the hosts hope will scratch the itch.",
+      "timestamp": "19:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pin_Bot_(video_game)",
+          "label": "Wikipedia: Pin Bot (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8689/pin-bot/reviews/",
+          "label": "Pin-Bot - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/PIN%C2%B7BOT_(NES)",
+          "label": "Pin-Bot (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "300-pin-bot",
+      "episode_title": "Pin*Bot"
+    },
+    {
+      "name": "Sonic Adventure 2 Battle",
+      "kind": "game",
+      "description": "The hosts' running joke for a game that has aged badly, recently on Steam.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Adventure_2",
+          "label": "Wikipedia: Sonic Adventure 2",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Steam",
+      "kind": "website_or_article",
+      "description": "Valve's storefront where Sonic Adventure 2 Battle was on sale.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steam_(service)",
+          "label": "Wikipedia: Steam (service)",
+          "source": "wikipedia",
+          "note": "Video game distribution platform"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The reference point for what counts as an essential NES game.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "NES game on the essential list.",
+      "timestamp": "21:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "The previous episode's game, which did not make the essential list.",
+      "timestamp": "21:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "An earlier episode's game; Pinball feels more like its subject than that one does.",
+      "timestamp": "04:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "An earlier NES sports game compared to Pinball for accuracy.",
+      "timestamp": "04:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "Minesweeper",
+      "kind": "game",
+      "description": "The other classic Windows game, which one host played in speed tournaments.",
+      "timestamp": "16:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minesweeper_(video_game)",
+          "label": "Wikipedia: Minesweeper (video game)",
+          "source": "wikipedia",
+          "note": "Puzzle video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Solitaire",
+      "kind": "game",
+      "description": "The only Windows game before XP, per the hosts.",
+      "timestamp": "16:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft_Solitaire",
+          "label": "Wikipedia: Microsoft Solitaire",
+          "source": "wikipedia",
+          "note": "Card game that is included in Microsoft Windows"
+        }
+      ]
+    },
+    {
+      "name": "Pinball Arcade",
+      "kind": "game",
+      "description": "Digital collection where Black Hole could be played.",
+      "timestamp": "22:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Pinball_Arcade",
+          "label": "Wikipedia: The Pinball Arcade",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Dreamcast",
+      "kind": "hardware",
+      "description": "One of the consoles where Sonic Adventure 2 Battle's origin is noted.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dreamcast",
+          "label": "Wikipedia: Dreamcast",
+          "source": "wikipedia",
+          "note": "Sega video game console"
+        }
+      ]
+    },
+    {
+      "name": "GameCube",
+      "kind": "hardware",
+      "description": "Another console where Sonic Adventure 2 Battle was released.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameCube",
+          "label": "Wikipedia: GameCube",
+          "source": "wikipedia",
+          "note": "Video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that Sam uses to make chiptune music, including the show's songs.",
+      "timestamp": "19:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of NES games that still hold up.",
+      "timestamp": "19:42",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

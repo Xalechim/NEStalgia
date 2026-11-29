@@ -1,0 +1,437 @@
+{
+  "episode": 17,
+  "title": "017 - Wrecking Crew",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "fe57642e9f56",
+  "items": [
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "The episode's game: Mario and Luigi demolish walls and ladders across 100 puzzle stages, with a design mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Vs._Wrecking_Crew",
+          "label": "StrategyWiki: Wrecking Crew",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7681/wrecking-crew/specs/",
+          "label": "MobyGames: Wrecking Crew",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Wrecking_Crew",
+          "label": "Giant Bomb: Wrecking Crew",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Nintendo's mascot, starring here as a demolition worker instead of a plumber.",
+      "timestamp": "02:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Luigi",
+      "kind": "other",
+      "description": "Mario's brother, the second-player character, whose palette is not green in this game.",
+      "timestamp": "02:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_(character)",
+          "label": "Wikipedia: Luigi (character)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The hammer from this arcade game returns as the player's main tool.",
+      "timestamp": "02:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "The Koopa king, jokingly blamed for the fireball that kills players who linger.",
+      "timestamp": "04:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Golf",
+      "kind": "game",
+      "description": "An earlier NES launch game the hosts compared for being built from very few elements.",
+      "timestamp": "05:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golf_(1984_video_game)",
+          "label": "Wikipedia: Golf (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "006-golf",
+      "episode_title": "GOLF"
+    },
+    {
+      "name": "Yoshio Sakamoto",
+      "kind": "person",
+      "description": "Producer of Wrecking Crew, better known for Super Metroid.",
+      "timestamp": "06:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshio_Sakamoto",
+          "label": "Wikipedia: Yoshio Sakamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Super Metroid",
+      "kind": "game",
+      "description": "Sakamoto's most famous game, mentioned as a contrast to his early puzzle work.",
+      "timestamp": "06:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Metroid",
+          "label": "Wikipedia: Super Metroid",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wired interview with Yoshio Sakamoto",
+      "kind": "website_or_article",
+      "description": "The 2010 Wired Q&A where Sakamoto describes making Wrecking Crew with only a vague idea of wall-breaking puzzles.",
+      "timestamp": "06:32",
+      "links": [
+        {
+          "url": "https://www.engadget.com/2010/03/12/interview-metroid-other-m-producer-yoshio-sakamoto/",
+          "label": "Engadget: Sakamoto interview (2010)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo's famed designer who reportedly told the team to put Mario and Luigi in the game.",
+      "timestamp": "07:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Foreman Spike",
+      "kind": "other",
+      "description": "The shadowy rival in Wrecking Crew who follows you and wrecks your puzzles.",
+      "timestamp": "07:54",
+      "links": [
+        {
+          "url": "https://mariowiki.com/Foreman_Spike",
+          "label": "Super Mario Wiki: Foreman Spike",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rick and Morty",
+      "kind": "film_tv_music",
+      "description": "Animated series used for a joke about the enemy designs.",
+      "timestamp": "08:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_and_Morty",
+          "label": "Wikipedia: Rick and Morty",
+          "source": "wikipedia",
+          "note": "American adult animated science fiction sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Stranger Things",
+      "kind": "film_tv_music",
+      "description": "The Upside Down joke about the enemies hidden behind doors.",
+      "timestamp": "12:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stranger_Things",
+          "label": "Wikipedia: Stranger Things",
+          "source": "wikipedia",
+          "note": "American television series (2016–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Birdo",
+      "kind": "other",
+      "description": "Obscure Mario character fans want to see in more games, compared to Spike.",
+      "timestamp": "18:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Birdo",
+          "label": "Wikipedia: Birdo",
+          "source": "wikipedia",
+          "note": "Fictional character in the Mario franchise"
+        }
+      ]
+    },
+    {
+      "name": "Waluigi",
+      "kind": "other",
+      "description": "Another obscure Mario character people want in their own game.",
+      "timestamp": "18:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Waluigi",
+          "label": "Wikipedia: Waluigi",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Series where the hosts want Spike to make an appearance.",
+      "timestamp": "18:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mario Tennis Aces",
+      "kind": "game",
+      "description": "Switch game the hosts suggest Spike should appear in.",
+      "timestamp": "18:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Tennis_Aces",
+          "label": "Wikipedia: Mario Tennis Aces",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "Launch game with a level editor, compared to Wrecking Crew's design mode.",
+      "timestamp": "19:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The hosts say it could have used a level editor, which Super Mario Maker later delivered.",
+      "timestamp": "19:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario Maker",
+      "kind": "game",
+      "description": "Level-creation game that arrived about 30 years after Excitebike's editor.",
+      "timestamp": "19:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker",
+          "label": "Wikipedia: Super Mario Maker",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk's Pro Skater 2",
+      "kind": "game",
+      "description": "Joe's example of a create-a-park mode he loved as a kid.",
+      "timestamp": "27:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk's_Pro_Skater_2",
+          "label": "Wikipedia: Tony Hawk's Pro Skater 2",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "Series compared for introducing an idea early in a level and mastering it by the end.",
+      "timestamp": "26:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The studio behind Donkey Kong Country, used as a design benchmark.",
+      "timestamp": "26:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Site with a Wrecking Crew walkthrough featuring ASCII art for all 100 levels.",
+      "timestamp": "28:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "StrategyWiki",
+      "kind": "website_or_article",
+      "description": "Wiki with a layout and walkthrough for every level using actual NES graphics.",
+      "timestamp": "29:39",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Wrecking_Crew/Stages_1_-_10",
+          "label": "StrategyWiki: Wrecking Crew stages",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NES Remix",
+      "kind": "game",
+      "description": "Compilation that remixed Wrecking Crew music and content.",
+      "timestamp": "30:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Remix",
+          "label": "Wikipedia: NES Remix",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Series featuring Wrecking Crew as a stage and music.",
+      "timestamp": "30:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Mario Bros.",
+      "kind": "game",
+      "description": "The original sewer arcade game that gets more attention than Wrecking Crew.",
+      "timestamp": "30:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Bros.",
+          "label": "Wikipedia: Mario Bros.",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "022-mario-bros",
+      "episode_title": "MARIO BROS."
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's segment deciding which games are still worth playing today.",
+      "timestamp": "32:30",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

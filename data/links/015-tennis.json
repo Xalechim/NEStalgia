@@ -1,0 +1,432 @@
+{
+  "episode": 15,
+  "title": "015 - Tennis",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "47a2bb2dcbfd",
+  "items": [
+    {
+      "name": "Tennis",
+      "kind": "game",
+      "description": "The NES launch game this episode covers, with singles and doubles modes and a Z-axis the hosts found tricky.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tennis_(1984_video_game)",
+          "label": "Wikipedia: Tennis (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Tennis_(NES)",
+          "label": "Tennis (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/4279/tennis/releases/",
+          "label": "Tennis - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Tennis_1984",
+          "label": "Tennis 1984 - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tennis for Two",
+      "kind": "game",
+      "description": "The 1950s oscilloscope tennis game one host calls the first video game, to be linked in the show notes.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tennis_for_Two",
+          "label": "Wikipedia: Tennis for Two",
+          "source": "wikipedia",
+          "note": "1958 video game"
+        },
+        {
+          "url": "https://www.bnl.gov/about/history/firstvideo.php",
+          "label": "The First Video Game? - Brookhaven National Laboratory",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "The arcade tennis game whose success convinced people to try arcade games.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Computer Space",
+      "kind": "game",
+      "description": "An older arcade video game than Pong, mentioned as a commonly known early example.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_Space",
+          "label": "Wikipedia: Computer Space",
+          "source": "wikipedia",
+          "note": "1971 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Arcade hit that followed Pong's success in getting people to play arcade games.",
+      "timestamp": "01:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Frogger",
+      "kind": "game",
+      "description": "Another arcade game listed among those that grew out of Pong's success.",
+      "timestamp": "01:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frogger",
+          "label": "Wikipedia: Frogger",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Video game crash of 1983",
+      "kind": "event_or_term",
+      "description": "The industry crash that followed the arcade boom; the hosts joke that tennis games did not cause it.",
+      "timestamp": "01:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Video_game_crash_of_1983",
+          "label": "Wikipedia: Video game crash of 1983",
+          "source": "wikipedia",
+          "note": "1983 US video gaming economic recession"
+        }
+      ]
+    },
+    {
+      "name": "E.T. the Extra-Terrestrial",
+      "kind": "game",
+      "description": "The Atari 2600 game blamed for the crash, which a host defends as not the worst game ever.",
+      "timestamp": "01:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(video_game)",
+          "label": "Wikipedia: E.T. the Extra-Terrestrial (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "NES launch game whose title music Tennis reuses; both were made by the same teams.",
+      "timestamp": "02:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "Intelligent Systems",
+      "kind": "company",
+      "description": "Developer that worked with Nintendo R&D1 on both Baseball and Tennis.",
+      "timestamp": "02:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intelligent_Systems",
+          "label": "Wikipedia: Intelligent Systems",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo R&D1",
+      "kind": "company",
+      "description": "Nintendo's internal development team that worked on both Baseball and Tennis.",
+      "timestamp": "02:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Research_%26_Development_1",
+          "label": "Wikipedia: Nintendo Research & Development 1",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Soccer",
+      "kind": "game",
+      "description": "NES soccer game praised for player movement that felt like it had traction and momentum.",
+      "timestamp": "10:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soccer_(1985_video_game)",
+          "label": "Wikipedia: Soccer (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "012-soccer",
+      "episode_title": "SOCCER"
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Credited as designer of Tennis and Baseball, and of Super Mario Bros. praised last episode.",
+      "timestamp": "11:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Previous episode's game, praised as Miyamoto's work.",
+      "timestamp": "11:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Cited as the level of design polish Miyamoto had not yet reached at the time of Tennis.",
+      "timestamp": "12:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japan's version of the NES, which received a new Nintendo game each month.",
+      "timestamp": "12:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Roger Federer",
+      "kind": "person",
+      "description": "Tennis champion the hosts joke the hardest-level sunburned opponent resembles.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roger_Federer",
+          "label": "Wikipedia: Roger Federer",
+          "source": "wikipedia",
+          "note": "Swiss tennis player (born 1981)"
+        }
+      ]
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Nintendo mascot who appears as the referee in Tennis.",
+      "timestamp": "18:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Golf",
+      "kind": "game",
+      "description": "NES game where Mario appears as the opposing golfer, which the hosts say has a Japan-only backstory.",
+      "timestamp": "19:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golf_(1984_video_game)",
+          "label": "Wikipedia: Golf (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "006-golf",
+      "episode_title": "GOLF"
+    },
+    {
+      "name": "Mario Tennis",
+      "kind": "game",
+      "description": "Later Mario tennis game, joked to be a prequel to the NES Tennis referee's story.",
+      "timestamp": "19:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Tennis",
+          "label": "Wikipedia: Mario Tennis",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party 10",
+      "kind": "game",
+      "description": "Joked about as a place for a Mario lifeguard mini game.",
+      "timestamp": "20:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party_10",
+          "label": "Wikipedia: Mario Party 10",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Waluigi",
+      "kind": "other",
+      "description": "Mario character joked about drowning in a hypothetical lifeguard game.",
+      "timestamp": "20:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Waluigi",
+          "label": "Wikipedia: Waluigi",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Site hosting fan-written guides; a host read a charming guide to NES Tennis from 2004.",
+      "timestamp": "23:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Linkin Park",
+      "kind": "person",
+      "description": "Band thanked in the closing credits of the 2004 GameFAQs Tennis guide.",
+      "timestamp": "24:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Linkin_Park",
+          "label": "Wikipedia: Linkin Park",
+          "source": "wikipedia",
+          "note": "American rock band"
+        }
+      ]
+    },
+    {
+      "name": "NES Tennis manual",
+      "kind": "website_or_article",
+      "description": "The game manual, whose control descriptions confused the hosts and which explains doubles mode.",
+      "timestamp": "07:18",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Tennis%20%28Japan%2C%20USA%29_text.pdf",
+          "label": "Tennis (Japan, USA) manual text - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Virtua Tennis 4",
+      "kind": "game",
+      "description": "Modern tennis game mentioned when discussing alternatives to retro tennis games.",
+      "timestamp": "27:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtua_Tennis_4",
+          "label": "Wikipedia: Virtua Tennis 4",
+          "source": "wikipedia",
+          "note": "2011 sports video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii Sports",
+      "kind": "game",
+      "description": "Wii game whose tennis mode a host ranks well above NES Tennis.",
+      "timestamp": "27:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Sports",
+          "label": "Wikipedia: Wii Sports",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's list of NES games still worth playing today, where Tennis was voted out.",
+      "timestamp": "26:27",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

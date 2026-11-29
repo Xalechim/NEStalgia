@@ -1,0 +1,606 @@
+{
+  "episode": 3,
+  "title": "003 - Clu Clu Land",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1628c4ab87dc",
+  "items": [
+    {
+      "name": "Clu Clu Land",
+      "kind": "game",
+      "description": "The episode's game: Nintendo's 1984 arcade-style maze game where you swing around pegs to uncover gold ingots.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clu_Clu_Land",
+          "label": "Wikipedia: Clu Clu Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10182/clu-clu-land/releases/",
+          "label": "Clu Clu Land - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Clu_Clu_Land/Gameplay",
+          "label": "Clu Clu Land/Gameplay - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "The hosts compare Clu Clu Land's grid and enemies to Namco's classic maze game.",
+      "timestamp": "01:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Wikipedia",
+      "kind": "website_or_article",
+      "description": "One host skipped the manual and read the Clu Clu Land Wikipedia entry to learn the basics.",
+      "timestamp": "02:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wikipedia",
+          "label": "Wikipedia: Wikipedia",
+          "source": "wikipedia",
+          "note": "Free online crowdsourced encyclopedia"
+        }
+      ]
+    },
+    {
+      "name": "Clu Clu Land 3DS Virtual Console release",
+      "kind": "game",
+      "description": "The game was re-released on the Nintendo 3DS eShop.",
+      "timestamp": "02:47",
+      "links": [
+        {
+          "url": "https://www.timeextension.com/games/nes/clu_clu_land",
+          "label": "Clu Clu Land - Time Extension",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo e-Reader",
+      "kind": "hardware",
+      "description": "A Game Boy Advance card scanner that let Clu Clu Land be released on cards.",
+      "timestamp": "02:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_e-Reader",
+          "label": "Wikipedia: Nintendo e-Reader",
+          "source": "wikipedia",
+          "note": "Add-on for the Game Boy Advance"
+        }
+      ]
+    },
+    {
+      "name": "Animal Crossing",
+      "kind": "game",
+      "description": "The GameCube game where Clu Clu Land could be collected and played in your house.",
+      "timestamp": "02:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Animal_Crossing_(video_game)",
+          "label": "Wikipedia: Animal Crossing (video game)",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Unira (sea urchins)",
+      "kind": "other",
+      "description": "Clu Clu Land's enemies, called sea urchins in English, which also appear as items in Smash Bros.",
+      "timestamp": "04:19",
+      "links": [
+        {
+          "url": "https://ssbwiki.com/Unira",
+          "label": "Unira - SmashWiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Nintendo's crossover fighting series, where the Clu Clu Land urchins show up as items.",
+      "timestamp": "04:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Bubbles",
+      "kind": "other",
+      "description": "The red balloonfish heroine of Clu Clu Land, discussed as possibly the first female NES protagonist.",
+      "timestamp": "05:19",
+      "links": [
+        {
+          "url": "https://www.mariowiki.com/Bubbles_(Clu_Clu_Land)",
+          "label": "Bubbles (Clu Clu Land) - Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "The hosts note Clu Clu Land's ingots look like Zelda's rupees.",
+      "timestamp": "14:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://zeldauniverse.net/2020/06/16/zeldas-study-clu-clu-land-and-the-original-legend-of-zelda-rupee/",
+          "label": "Clu Clu Land and the original Zelda rupee - Zelda Universe",
+          "source": "other"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "DK: King of Swing",
+      "kind": "game",
+      "description": "A Game Boy Advance spiritual successor with similar peg-swinging controls; Bubbles is unlockable there.",
+      "timestamp": "15:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DK_King_of_Swing",
+          "label": "Wikipedia: DK King of Swing",
+          "source": "wikipedia",
+          "note": "2005 puzzle-platform video game"
+        },
+        {
+          "url": "https://www.mariowiki.com/DK:_King_of_Swing",
+          "label": "DK: King of Swing - Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Nintendo's handheld that hosted DK: King of Swing.",
+      "timestamp": "15:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The Nintendo ape character who stars in DK: King of Swing.",
+      "timestamp": "15:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(character)",
+          "label": "Wikipedia: Donkey Kong (character)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Virtual Console",
+      "kind": "other",
+      "description": "Nintendo's download service where Clu Clu Land has been re-released several times.",
+      "timestamp": "15:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtual_Console",
+          "label": "Wikipedia: Virtual Console",
+          "source": "wikipedia",
+          "note": "Line of downloadable video games for several Nintendo platforms"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of NES games considered worth playing today, decided by vote.",
+      "timestamp": "15:55",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Mentioned as a current console with good games.",
+      "timestamp": "16:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Mentioned as a current console alongside PC and Switch.",
+      "timestamp": "16:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Ms. Pac-Man",
+      "kind": "game",
+      "description": "Raised as a possible early female game protagonist.",
+      "timestamp": "22:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ms._Pac-Man",
+          "label": "Wikipedia: Ms. Pac-Man",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "kind": "company",
+      "description": "The family restaurant and arcade where one host played games as a kid.",
+      "timestamp": "24:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chuck_E._Cheese",
+          "label": "Wikipedia: Chuck E. Cheese",
+          "source": "wikipedia",
+          "note": "American entertainment restaurant chain"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Arcade fighting series from the hosts' childhoods.",
+      "timestamp": "24:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Virtua Fighter",
+      "kind": "game",
+      "description": "Sega's 3D arcade fighting series mentioned alongside Street Fighter.",
+      "timestamp": "24:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtua_Fighter",
+          "label": "Wikipedia: Virtua Fighter",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "The House of the Dead",
+      "kind": "game",
+      "description": "Arcade light-gun game found in movie theater arcades, with scary low-poly zombies.",
+      "timestamp": "24:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(video_game)",
+          "label": "Wikipedia: The House of the Dead (video game)",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Centipede",
+      "kind": "game",
+      "description": "A classic arcade game the hosts feel they missed.",
+      "timestamp": "25:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Centipede_(video_game)",
+          "label": "Wikipedia: Centipede (video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Sony's console with many arcade ports in the 1990s.",
+      "timestamp": "25:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "Sega console loved by arcade fans for its ports.",
+      "timestamp": "25:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Home console that brought arcade games home.",
+      "timestamp": "25:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Home console that, with the SNES, made arcade games playable at home.",
+      "timestamp": "25:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Dave & Buster's",
+      "kind": "company",
+      "description": "Arcade restaurant chain with ticket games and racing cabinets.",
+      "timestamp": "26:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dave_%26_Buster's",
+          "label": "Wikipedia: Dave & Buster's",
+          "source": "wikipedia",
+          "note": "American restaurant and entertainment business"
+        }
+      ]
+    },
+    {
+      "name": "Dance Dance Revolution",
+      "kind": "game",
+      "description": "Popular arcade dance game where the player is the controller.",
+      "timestamp": "27:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
+          "label": "Wikipedia: Dance Dance Revolution",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "X-Men (arcade game)",
+      "kind": "game",
+      "description": "A four-player arcade brawler the hosts think of as the definitive arcade experience.",
+      "timestamp": "28:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X-Men_(1992_video_game)",
+          "label": "Wikipedia: X-Men (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Simpsons Arcade Game",
+      "kind": "game",
+      "description": "Konami's four-player brawler, hard to play anywhere but its cabinet.",
+      "timestamp": "28:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons_(video_game)",
+          "label": "Wikipedia: The Simpsons (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles (arcade game)",
+      "kind": "game",
+      "description": "The four-player Ninja Turtles arcade brawler.",
+      "timestamp": "28:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(arcade_game)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (arcade game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Xbox 360",
+      "kind": "hardware",
+      "description": "Console whose Xbox Live Arcade store carried re-releases of arcade games.",
+      "timestamp": "28:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_360",
+          "label": "Wikipedia: Xbox 360",
+          "source": "wikipedia",
+          "note": "Microsoft video game console"
+        }
+      ]
+    },
+    {
+      "name": "Barcade",
+      "kind": "company",
+      "description": "Bar chain with classic arcade cabinets.",
+      "timestamp": "29:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barcade",
+          "label": "Wikipedia: Barcade",
+          "source": "wikipedia",
+          "note": "American company"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles IV: Turtles in Time",
+      "kind": "game",
+      "description": "The SNES Ninja Turtles brawler, mentioned as a likely childhood favorite.",
+      "timestamp": "29:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles: Turtles in Time",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Air hockey",
+      "kind": "event_or_term",
+      "description": "Non-video arcade game one host prefers.",
+      "timestamp": "30:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Air_hockey",
+          "label": "Wikipedia: Air hockey",
+          "source": "wikipedia",
+          "note": "Tabletop sport"
+        }
+      ]
+    },
+    {
+      "name": "Skee-Ball",
+      "kind": "event_or_term",
+      "description": "Classic arcade ticket game one host grew up on.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skee-Ball",
+          "label": "Wikipedia: Skee-Ball",
+          "source": "wikipedia",
+          "note": "Arcade game"
+        }
+      ]
+    },
+    {
+      "name": "Mortal Kombat",
+      "kind": "game",
+      "description": "Arcade fighter that ate quarters with hard continues.",
+      "timestamp": "31:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)",
+          "label": "Wikipedia: Mortal Kombat (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 fighting game"
+        }
+      ]
+    },
+    {
+      "name": "Museum of the Moving Image",
+      "kind": "event_or_term",
+      "description": "Queens museum with a playable arcade exhibit that made one host feel old.",
+      "timestamp": "32:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Museum_of_the_Moving_Image",
+          "label": "Wikipedia: Museum of the Moving Image",
+          "source": "wikipedia",
+          "note": "Museum and archive in Queens, New York"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Joked to be the next console to end up in a museum.",
+      "timestamp": "32:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Video game preservation",
+      "kind": "event_or_term",
+      "description": "The effort to save old games, which the hosts say they have opinions about.",
+      "timestamp": "32:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Video_game_preservation",
+          "label": "Wikipedia: Video game preservation",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

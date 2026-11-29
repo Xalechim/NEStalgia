@@ -1,0 +1,432 @@
+{
+  "episode": 1,
+  "title": "001 - 10-Yard Fight",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ff4b8c57b2d4",
+  "items": [
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "The episode's game: Irem's 1983 arcade football title, ported to the NES at launch in 1985.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/48760",
+          "label": "10-Yard Fight - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/10_Yard_Fight",
+          "label": "10-Yard Fight - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/10-Yard%20Fight%20%28USA%2C%20Europe%29_text.pdf",
+          "label": "10-Yard Fight NES manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console launched in North America in October 1985, which the show explores game by game.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Video game crash of 1983",
+      "kind": "event_or_term",
+      "description": "The collapse of the North American home console market just before the NES arrived.",
+      "timestamp": "01:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Video_game_crash_of_1983",
+          "label": "Wikipedia: Video game crash of 1983",
+          "source": "wikipedia",
+          "note": "1983 US video gaming economic recession"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Console the hosts compare the NES against, with its blocky shapes and early football games.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "The robot accessory that launched with the NES deluxe set.",
+      "timestamp": "03:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Accessories/R_O_B",
+          "label": "R.O.B. - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun accessory that came out with the NES launch.",
+      "timestamp": "03:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Nintendo's launch-era platformer, listed among the first-party NES launch games.",
+      "timestamp": "03:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Nintendo arcade hit that introduced many Americans to Nintendo before the NES.",
+      "timestamp": "03:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "The long-running football series the hosts use as the modern yardstick for football games.",
+      "timestamp": "03:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Flea flicker",
+      "kind": "event_or_term",
+      "description": "A trick play where the ball is pitched back to the quarterback to throw; the hosts compare it to the game's double passes.",
+      "timestamp": "07:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flea_flicker",
+          "label": "Wikipedia: Flea flicker",
+          "source": "wikipedia",
+          "note": "Trick play in American football"
+        },
+        {
+          "url": "https://www.espn.com/blog/detroit-lions/post/_/id/36002/from-darrell-bevell-to-boobie-miles-the-anatomy-of-a-lions-flea-flicker",
+          "label": "Anatomy of a flea flicker - ESPN",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Lateral pass",
+      "kind": "event_or_term",
+      "description": "A legal sideways or backward pass, which the hosts say the game's second pass really is.",
+      "timestamp": "06:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lateral_pass",
+          "label": "Wikipedia: Lateral pass",
+          "source": "wikipedia",
+          "note": "Type of short pass in football"
+        }
+      ]
+    },
+    {
+      "name": "Line of scrimmage",
+      "kind": "event_or_term",
+      "description": "The football concept the hosts say is hard to see in the game.",
+      "timestamp": "06:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Line_of_scrimmage",
+          "label": "Wikipedia: Line of scrimmage",
+          "source": "wikipedia",
+          "note": "Transverse line in American football"
+        }
+      ]
+    },
+    {
+      "name": "First-down line",
+      "kind": "event_or_term",
+      "description": "The yellow line added to TV football broadcasts in 1998, which the hosts say the game lacks.",
+      "timestamp": "06:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1st_%26_Ten_(graphics_system)",
+          "label": "Wikipedia: 1st & Ten (graphics system)",
+          "source": "wikipedia",
+          "note": "Computer system that inserts graphics into televised coverage of American football"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Used as an analogy: the game is football's minimalist Pong.",
+      "timestamp": "11:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "Developer of the original arcade 10-Yard Fight and its NES port.",
+      "timestamp": "13:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "Super Bowl",
+      "kind": "event_or_term",
+      "description": "The NFL championship, which is the game's top difficulty and a recurring joke.",
+      "timestamp": "14:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl",
+          "label": "Wikipedia: Super Bowl",
+          "source": "wikipedia",
+          "note": "National Football League championship game"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL 18",
+      "kind": "game",
+      "description": "Modern football game the hosts say they would play instead.",
+      "timestamp": "22:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL_18",
+          "label": "Wikipedia: Madden NFL 18",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "ESPN NFL 2K5",
+      "kind": "game",
+      "description": "Football game the hosts praise as a better football experience, including the house-design feature.",
+      "timestamp": "22:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ESPN_NFL_2K5",
+          "label": "Wikipedia: ESPN NFL 2K5",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "The next episode's game, which the hosts tell listeners to play along with.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "NES Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, decided by vote.",
+      "timestamp": "20:07",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "Sean's favorite team, discussed in the post show.",
+      "timestamp": "25:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "New England Patriots",
+      "kind": "team_or_league",
+      "description": "Opponent in the Super Bowl at recording time; the hosts joke about their fans.",
+      "timestamp": "28:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_England_Patriots",
+          "label": "Wikipedia: New England Patriots",
+          "source": "wikipedia",
+          "note": "NFL team in Foxborough, Massachusetts"
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Eagles",
+      "kind": "team_or_league",
+      "description": "Patriots' Super Bowl opponent, then still without a championship.",
+      "timestamp": "28:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Philadelphia_Eagles",
+          "label": "Wikipedia: Philadelphia Eagles",
+          "source": "wikipedia",
+          "note": "NFL team in Philadelphia, Pennsylvania"
+        }
+      ]
+    },
+    {
+      "name": "Minnesota Vikings",
+      "kind": "team_or_league",
+      "description": "Another team that had never won a Super Bowl at the time.",
+      "timestamp": "28:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minnesota_Vikings",
+          "label": "Wikipedia: Minnesota Vikings",
+          "source": "wikipedia",
+          "note": "NFL team in Minneapolis, Minnesota"
+        }
+      ]
+    },
+    {
+      "name": "Boston Red Sox",
+      "kind": "team_or_league",
+      "description": "Baseball team whose World Series win led to celebrations in Boston.",
+      "timestamp": "29:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boston_Red_Sox",
+          "label": "Wikipedia: Boston Red Sox",
+          "source": "wikipedia",
+          "note": "Major League Baseball franchise"
+        }
+      ]
+    },
+    {
+      "name": "Philadelphia Phillies",
+      "kind": "team_or_league",
+      "description": "Baseball team mixed up with the Red Sox in the post show.",
+      "timestamp": "29:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Philadelphia_Phillies",
+          "label": "Wikipedia: Philadelphia Phillies",
+          "source": "wikipedia",
+          "note": "American Major League Baseball team"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console several hosts grew up on.",
+      "timestamp": "00:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console Sean started with.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

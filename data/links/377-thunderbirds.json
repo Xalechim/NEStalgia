@@ -1,0 +1,507 @@
+{
+  "episode": 377,
+  "title": "377 - Thunderbirds",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget was exhausted; Wikipedia only)",
+  "transcript_hash": "ebaffcb2eb3d",
+  "items": [
+    {
+      "name": "Thunderbirds (TV series)",
+      "kind": "film_tv_music",
+      "description": "The 1960s British puppet show the game is based on, which the hosts watched an episode of.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thunderbirds_(TV_series)",
+          "label": "Wikipedia: Thunderbirds (TV series)",
+          "source": "wikipedia",
+          "note": "British science fiction television series (1965–1966)"
+        }
+      ]
+    },
+    {
+      "name": "Supermarionation",
+      "kind": "event_or_term",
+      "description": "The puppet filming technique Gerry Anderson's shows used, which the hosts kept mispronouncing.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Supermarionation",
+          "label": "Wikipedia: Supermarionation",
+          "source": "wikipedia",
+          "note": "Style of television and film production"
+        }
+      ]
+    },
+    {
+      "name": "Marionette",
+      "kind": "event_or_term",
+      "description": "The string puppet type that sparked a joke about a forbidden word.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marionette",
+          "label": "Wikipedia: Marionette",
+          "source": "wikipedia",
+          "note": "Puppet controlled from above using wires or strings"
+        }
+      ]
+    },
+    {
+      "name": "Team America: World Police",
+      "kind": "film_tv_music",
+      "description": "Puppet action comedy that Mike guesses borrows heavily from Thunderbirds.",
+      "timestamp": "02:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Team_America%3A_World_Police",
+          "label": "Wikipedia: Team America: World Police",
+          "source": "wikipedia",
+          "note": "2004 comedy film"
+        }
+      ]
+    },
+    {
+      "name": "The Muppets",
+      "kind": "film_tv_music",
+      "description": "Henson puppets the hosts cite as their main TV puppet exposure.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Muppets",
+          "label": "Wikipedia: The Muppets",
+          "source": "wikipedia",
+          "note": "Puppet characters created by Jim Henson"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "Children's show with Henson puppets, mentioned among puppet TV.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "Fraggle Rock",
+      "kind": "film_tv_music",
+      "description": "Henson Company puppet series mentioned as another puppet show.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fraggle_Rock",
+          "label": "Wikipedia: Fraggle Rock",
+          "source": "wikipedia",
+          "note": "Children's television series"
+        }
+      ]
+    },
+    {
+      "name": "The Jim Henson Company",
+      "kind": "company",
+      "description": "Puppet studio behind Sesame Street Muppets and Fraggle Rock.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Jim_Henson_Company",
+          "label": "Wikipedia: The Jim Henson Company",
+          "source": "wikipedia",
+          "note": "American entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Thunderbirds (2004 film)",
+      "kind": "film_tv_music",
+      "description": "Live-action Thunderbirds movie starring Bill Paxton, which dropped the puppetry.",
+      "timestamp": "04:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thunderbirds_(2004_film)",
+          "label": "Wikipedia: Thunderbirds (2004 film)",
+          "source": "wikipedia",
+          "note": "Film by Jonathan Frakes"
+        }
+      ]
+    },
+    {
+      "name": "Bill Paxton",
+      "kind": "person",
+      "description": "Actor who starred in the 2004 live-action Thunderbirds movie.",
+      "timestamp": "04:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Paxton",
+          "label": "Wikipedia: Bill Paxton",
+          "source": "wikipedia",
+          "note": "American actor (1955–2017)"
+        }
+      ]
+    },
+    {
+      "name": "Speed Racer (film)",
+      "kind": "film_tv_music",
+      "description": "The Wachowskis' stylized 2008 movie, compared and contrasted with the Thunderbirds film.",
+      "timestamp": "04:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Speed_Racer_(film)",
+          "label": "Wikipedia: Speed Racer (film)",
+          "source": "wikipedia",
+          "note": "2008 film by the Wachowskis"
+        }
+      ]
+    },
+    {
+      "name": "The Wachowskis",
+      "kind": "person",
+      "description": "Directors of Speed Racer.",
+      "timestamp": "04:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Wachowskis",
+          "label": "Wikipedia: The Wachowskis",
+          "source": "wikipedia",
+          "note": "American filmmakers"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shmup whose power-up system the hosts say Thunderbirds splits across vehicles.",
+      "timestamp": "07:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shmup the hosts compare Thunderbirds to.",
+      "timestamp": "10:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "XCOM",
+      "kind": "game",
+      "description": "Strategy series with a time-pressure meta game, compared to the 60-day timer.",
+      "timestamp": "15:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/XCOM",
+          "label": "Wikipedia: XCOM",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "The White Lotus",
+      "kind": "film_tv_music",
+      "description": "HBO series joked about in reference to the family dating-sim feel.",
+      "timestamp": "24:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_White_Lotus",
+          "label": "Wikipedia: The White Lotus",
+          "source": "wikipedia",
+          "note": "2021 American television series"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Gold and Silver",
+      "kind": "game",
+      "description": "Games with a day-night cycle, suggested as a model for the day system.",
+      "timestamp": "25:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+          "label": "Wikipedia: Pokémon Gold and Silver",
+          "source": "wikipedia",
+          "note": "1999 video games"
+        }
+      ]
+    },
+    {
+      "name": "ZX Spectrum",
+      "kind": "hardware",
+      "description": "British home computer that got several earlier Thunderbirds games.",
+      "timestamp": "26:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ZX_Spectrum",
+          "label": "Wikipedia: ZX Spectrum",
+          "source": "wikipedia",
+          "note": "1982 home computer"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox",
+      "kind": "game",
+      "description": "Nintendo shooter Mike wonders was inspired by Thunderbirds puppetry.",
+      "timestamp": "26:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+          "label": "Wikipedia: Star Fox (1993 video game)",
+          "source": "wikipedia",
+          "note": "On-rails shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox 64",
+      "kind": "game",
+      "description": "N64 Star Fox with puppet-like talking characters and mission panels.",
+      "timestamp": "26:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_64",
+          "label": "Wikipedia: Star Fox 64",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo designer whose Star Fox may have drawn on Thunderbirds.",
+      "timestamp": "26:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console of Star Fox 64.",
+      "timestamp": "26:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Eurogamer",
+      "kind": "website_or_article",
+      "description": "Site whose 2011 article claimed Star Fox was partly inspired by Thunderbirds.",
+      "timestamp": "27:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eurogamer",
+          "label": "Wikipedia: Eurogamer",
+          "source": "wikipedia",
+          "note": "Video games news and reviews website"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox Zero",
+      "kind": "game",
+      "description": "Wii U Star Fox game promoted with a puppet Nintendo Direct.",
+      "timestamp": "27:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_Zero",
+          "label": "Wikipedia: Star Fox Zero",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii U",
+      "kind": "hardware",
+      "description": "Console of the newest Star Fox game mentioned.",
+      "timestamp": "27:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_U",
+          "label": "Wikipedia: Wii U",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox Adventures",
+      "kind": "game",
+      "description": "GameCube game that started as Dinosaur Planet.",
+      "timestamp": "27:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_Adventures",
+          "label": "Wikipedia: Star Fox Adventures",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld that got a Thunderbirds game.",
+      "timestamp": "27:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 2",
+      "kind": "hardware",
+      "description": "Console that got a Thunderbirds game in Europe.",
+      "timestamp": "27:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+          "label": "Wikipedia: PlayStation 2",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Thunderbirds Are Go (2015 TV series)",
+      "kind": "film_tv_music",
+      "description": "2015 CGI and live-action-model reboot the hosts found uncanny.",
+      "timestamp": "28:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thunderbirds_Are_Go_(TV_series)",
+          "label": "Wikipedia: Thunderbirds Are Go (TV series)",
+          "source": "wikipedia",
+          "note": "Animated series"
+        }
+      ]
+    },
+    {
+      "name": "Amazon Prime Video",
+      "kind": "website_or_article",
+      "description": "Where the hosts say Thunderbirds Are Go is streaming.",
+      "timestamp": "28:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_Prime_Video",
+          "label": "Wikipedia: Amazon Prime Video",
+          "source": "wikipedia",
+          "note": "American video streaming service"
+        }
+      ]
+    },
+    {
+      "name": "Patrick Mahomes",
+      "kind": "person",
+      "description": "Football star whose hairstyle the hosts joke about.",
+      "timestamp": "28:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patrick_Mahomes",
+          "label": "Wikipedia: Patrick Mahomes",
+          "source": "wikipedia",
+          "note": "American football player (born 1995)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list where each game gets a vote.",
+      "timestamp": "29:11",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Jeff Tracy",
+      "kind": "person",
+      "description": "Patriarch of the Tracy family who assigns missions.",
+      "timestamp": "21:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tracy_family",
+          "label": "Wikipedia: Tracy family",
+          "source": "wikipedia",
+          "note": "Fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "other",
+      "description": "Franchise used for a Donatello joke about character-specific levels.",
+      "timestamp": "22:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Street Fighter 2010: The Final Fight",
+      "kind": "game",
+      "description": "NES game set 50 years before Thunderbirds' 2060 setting.",
+      "timestamp": "31:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_2010%3A_The_Final_Fight",
+          "label": "Wikipedia: Street Fighter 2010: The Final Fight",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "376-street-fighter-2010-the-final-fight",
+      "episode_title": "Street Fighter 2010: The Final Fight"
+    }
+  ]
+}

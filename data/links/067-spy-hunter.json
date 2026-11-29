@@ -1,0 +1,449 @@
+{
+  "episode": 67,
+  "title": "067 - Spy Hunter",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia-only (web search budget exhausted)",
+  "transcript_hash": "cf8d7c834d1b",
+  "items": [
+    {
+      "name": "Spy Hunter (NES)",
+      "kind": "game",
+      "description": "The episode's game: the 1987 NES port of Bally Midway's top-down car-combat arcade hit.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Midway Games",
+      "kind": "company",
+      "description": "Bally Midway, the arcade maker and publisher of Spy Hunter, and the hosts' first game from them.",
+      "timestamp": "00:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Midway_Games",
+          "label": "Wikipedia: Midway Games",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "James Bond",
+      "kind": "film_tv_music",
+      "description": "The spy film series that inspired Spy Hunter's concept and the license the game never got.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared to Spy Hunter as another top-down NES game, but with a car on rails.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Spy Hunter (2001)",
+      "kind": "game",
+      "description": "The PlayStation 2 remake that several hosts remembered, with the car-to-boat transformation.",
+      "timestamp": "03:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SpyHunter",
+          "label": "Wikipedia: SpyHunter",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 2",
+      "kind": "hardware",
+      "description": "The console the 2001 Spy Hunter remake was played on.",
+      "timestamp": "03:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+          "label": "Wikipedia: PlayStation 2",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "An earlier NES driving game the hosts kept comparing Spy Hunter to.",
+      "timestamp": "04:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "George Gomez",
+      "kind": "person",
+      "description": "Designer of the arcade Spy Hunter, inspired by a cassette of James Bond tunes.",
+      "timestamp": "14:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/George_Gomez",
+          "label": "Wikipedia: George Gomez",
+          "source": "wikipedia",
+          "note": "Cuban-American video game designer"
+        }
+      ]
+    },
+    {
+      "name": "Tron (arcade game)",
+      "kind": "game",
+      "description": "Another Midway arcade game Tom Leon worked on, which the hosts doubt will reach the NES.",
+      "timestamp": "15:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tron_(video_game)",
+          "label": "Wikipedia: Tron (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Albert R. Broccoli",
+      "kind": "person",
+      "description": "Producer of the Bond films, whose company was strict about licensing and kept the Bond music out of the game.",
+      "timestamp": "16:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Albert_R._Broccoli",
+          "label": "Wikipedia: Albert R. Broccoli",
+          "source": "wikipedia",
+          "note": "American film producer (1909–1996)"
+        }
+      ]
+    },
+    {
+      "name": "Ian Fleming",
+      "kind": "person",
+      "description": "Author of James Bond, whose film rights were bought cheaply, as the hosts joke.",
+      "timestamp": "16:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ian_Fleming",
+          "label": "Wikipedia: Ian Fleming",
+          "source": "wikipedia",
+          "note": "British writer (1908–1964)"
+        }
+      ]
+    },
+    {
+      "name": "Henry Mancini",
+      "kind": "person",
+      "description": "Composer of the Peter Gunn theme, which the game used in an electronic arrangement.",
+      "timestamp": "16:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Henry_Mancini",
+          "label": "Wikipedia: Henry Mancini",
+          "source": "wikipedia",
+          "note": "American film composer (1924–1994)"
+        }
+      ]
+    },
+    {
+      "name": "Peter Gunn theme",
+      "kind": "film_tv_music",
+      "description": "The spy-sounding tune used as Spy Hunter's music instead of the Bond theme.",
+      "timestamp": "16:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Gunn",
+          "label": "Wikipedia: Peter Gunn",
+          "source": "wikipedia",
+          "note": "American private eye television series (1958–1961)"
+        }
+      ]
+    },
+    {
+      "name": "Tapwave Zodiac",
+      "kind": "hardware",
+      "description": "A 2003-era handheld that shipped with a Spy Hunter game as its system seller; the hosts recommend looking it up.",
+      "timestamp": "20:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tapwave_Zodiac",
+          "label": "Wikipedia: Tapwave Zodiac",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Game.com",
+      "kind": "hardware",
+      "description": "A 1997 handheld console the hosts say the Tapwave resembles.",
+      "timestamp": "20:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game.com",
+          "label": "Wikipedia: Game.com",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Bally Manufacturing",
+      "kind": "company",
+      "description": "Midway's parent, a big pinball maker, which explains the pinball version.",
+      "timestamp": "21:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bally_Technologies",
+          "label": "Wikipedia: Bally Technologies",
+          "source": "wikipedia",
+          "note": "American gambling technology company"
+        }
+      ]
+    },
+    {
+      "name": "Terminator 2: Judgment Day (pinball)",
+      "kind": "other",
+      "description": "A feature-packed 1991 pinball machine the hosts recommend trying.",
+      "timestamp": "22:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Terminator_2%3A_Judgment_Day_(pinball)",
+          "label": "Wikipedia: Terminator 2: Judgment Day (pinball)",
+          "source": "wikipedia",
+          "note": "1991 pinball machine"
+        }
+      ]
+    },
+    {
+      "name": "Spy Hunter II",
+      "kind": "game",
+      "description": "The arcade-only 1987 sequel that jumped to a 3D behind-the-car view.",
+      "timestamp": "23:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter_II",
+          "label": "Wikipedia: Spy Hunter II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spelunker II",
+      "kind": "game",
+      "description": "Another sequel from an earlier episode, mentioned as a comparison.",
+      "timestamp": "23:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_II%3A_Y%C5%ABja_e_no_Ch%C5%8Dsen",
+          "label": "Wikipedia: Spelunker II: Yūja e no Chōsen",
+          "source": "wikipedia",
+          "note": "1987 platformer video game"
+        }
+      ]
+    },
+    {
+      "name": "Rampage",
+      "kind": "game",
+      "description": "Another Midway arcade game with famous characters but no long series, compared to Spy Hunter.",
+      "timestamp": "24:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_(video_game)",
+          "label": "Wikipedia: Rampage (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "149-rampage",
+      "episode_title": "RAMPAGE"
+    },
+    {
+      "name": "Dwayne Johnson",
+      "kind": "person",
+      "description": "Signed to star in the planned Spy Hunter film and appears in Nowhere to Run.",
+      "timestamp": "25:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dwayne_Johnson",
+          "label": "Wikipedia: Dwayne Johnson",
+          "source": "wikipedia",
+          "note": "American actor and professional wrestler (born 1972)"
+        }
+      ]
+    },
+    {
+      "name": "Universal Pictures",
+      "kind": "company",
+      "description": "The studio that bought the Spy Hunter film rights in 2003.",
+      "timestamp": "25:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Universal_Pictures",
+          "label": "Wikipedia: Universal Pictures",
+          "source": "wikipedia",
+          "note": "American film and distribution company"
+        }
+      ]
+    },
+    {
+      "name": "John Woo",
+      "kind": "person",
+      "description": "Director hired in 2004 for the Spy Hunter film, who left in 2005.",
+      "timestamp": "26:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Woo",
+          "label": "Wikipedia: John Woo",
+          "source": "wikipedia",
+          "note": "Hong Kong filmmaker (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Paul W. S. Anderson",
+      "kind": "person",
+      "description": "Director hired for the film later; known for Mortal Kombat, Resident Evil and Event Horizon.",
+      "timestamp": "27:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_W._S._Anderson",
+          "label": "Wikipedia: Paul W. S. Anderson",
+          "source": "wikipedia",
+          "note": "English filmmaker (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Event Horizon",
+      "kind": "film_tv_music",
+      "description": "Anderson's 1997 sci-fi horror film, which the host calls a cult classic.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Event_Horizon_(film)",
+          "label": "Wikipedia: Event Horizon (film)",
+          "source": "wikipedia",
+          "note": "1997 film by Paul Anderson"
+        }
+      ]
+    },
+    {
+      "name": "Mortal Kombat (1995 film)",
+      "kind": "film_tv_music",
+      "description": "A video game movie directed by Paul W. S. Anderson.",
+      "timestamp": "27:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1995_film)",
+          "label": "Wikipedia: Mortal Kombat (1995 film)",
+          "source": "wikipedia",
+          "note": "1995 film by Paul Anderson"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil (film series)",
+      "kind": "film_tv_music",
+      "description": "Anderson's long-running video game film series.",
+      "timestamp": "27:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_(film_series)",
+          "label": "Wikipedia: Resident Evil (film series)",
+          "source": "wikipedia",
+          "note": "Film series based on video games"
+        }
+      ]
+    },
+    {
+      "name": "Milla Jovovich",
+      "kind": "person",
+      "description": "Actress who married Paul W. S. Anderson; the host jokes about her name.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Milla_Jovovich",
+          "label": "Wikipedia: Milla Jovovich",
+          "source": "wikipedia",
+          "note": "American actress (born 1975)"
+        }
+      ]
+    },
+    {
+      "name": "Spy Hunter: Nowhere to Run",
+      "kind": "game",
+      "description": "The 2006 PS3 and Xbox 360 game starring Dwayne Johnson, meant as a movie tie-in.",
+      "timestamp": "29:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SpyHunter%3A_Nowhere_to_Run",
+          "label": "Wikipedia: SpyHunter: Nowhere to Run",
+          "source": "wikipedia",
+          "note": "2006 action racing video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. (film)",
+      "kind": "film_tv_music",
+      "description": "The 1993 movie the hosts joke had fewer rewrites than the Spy Hunter script.",
+      "timestamp": "30:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._(film)",
+          "label": "Wikipedia: Super Mario Bros. (film)",
+          "source": "wikipedia",
+          "note": "1993 film by Rocky Morton and Annabel Jankel"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games, which the hosts vote on at the end of each episode.",
+      "timestamp": "31:07",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

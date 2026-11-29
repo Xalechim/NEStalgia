@@ -1,0 +1,348 @@
+{
+  "episode": 25,
+  "title": "025 - Gumshoe",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "6555c3c78b8c",
+  "items": [
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "The episode's game: an auto-scrolling Zapper game where you shoot your own hero to make him jump.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Is Missing!",
+      "kind": "game",
+      "description": "Educational detective game where Luigi asks questions in real-world cities, compared to what Sean expected Gumshoe to be.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Is_Missing!",
+          "label": "Wikipedia: Mario Is Missing!",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Paint",
+      "kind": "game",
+      "description": "The Super Nintendo drawing game with a cursor, mistaken for Mario Is Missing.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Paint",
+          "label": "Wikipedia: Mario Paint",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The Nintendo light gun used to play Gumshoe.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's toy robot accessory, joked about as never leaving the closet again.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Sean's imagined open-world version of Gumshoe is compared to it.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Wild Gunman",
+      "kind": "game",
+      "description": "Early Zapper game whose fast reflexes Gumshoe is said to combine with Duck Hunt and Hogan's Alley.",
+      "timestamp": "06:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wild_Gunman",
+          "label": "Wikipedia: Wild Gunman",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "016-wild-gunman",
+      "episode_title": "WILD GUNMAN"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Zapper game providing the accuracy element, and the origin of the trick of holding the gun against the TV.",
+      "timestamp": "06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Zapper game about telling targets from bystanders; also has a shooting gallery mode.",
+      "timestamp": "06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "The previous essential game, also from Sakamoto's team, and the reason balloons appear in Gumshoe.",
+      "timestamp": "08:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Donkey Kong 3",
+      "kind": "game",
+      "description": "Compared as another game where a good mechanic is buried under a mess of other things.",
+      "timestamp": "24:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+          "label": "Wikipedia: Donkey Kong 3",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "020-donkey-kong-3",
+      "episode_title": "DONKEY KONG 3"
+    },
+    {
+      "name": "Prince of Persia: The Sands of Time",
+      "kind": "game",
+      "description": "Cited for its rewind feature, like the emulator rewind used to finish Gumshoe.",
+      "timestamp": "13:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prince_of_Persia%3A_The_Sands_of_Time",
+          "label": "Wikipedia: Prince of Persia: The Sands of Time",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Bowl",
+      "kind": "event_or_term",
+      "description": "Used in a joke comparing Gumshoe's repeat ending to a previous game's Super Bowl plot.",
+      "timestamp": "19:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl",
+          "label": "Wikipedia: Super Bowl",
+          "source": "wikipedia",
+          "note": "National Football League championship game"
+        }
+      ]
+    },
+    {
+      "name": "Black Panther",
+      "kind": "film_tv_music",
+      "description": "The hosts puzzle over why the diamonds are called Black Panther diamonds; the Black Panthers existed by then.",
+      "timestamp": "21:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Panther_Party",
+          "label": "Wikipedia: Black Panther Party",
+          "source": "wikipedia",
+          "note": "American political organization (1966–1982)"
+        }
+      ]
+    },
+    {
+      "name": "Film noir",
+      "kind": "event_or_term",
+      "description": "One theory for why Gumshoe never came out in Japan; described as film noir on LSD.",
+      "timestamp": "22:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Film_noir",
+          "label": "Wikipedia: Film noir",
+          "source": "wikipedia",
+          "note": "Crime films with cynical atmosphere"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Cited as a challenging but still essential game.",
+      "timestamp": "26:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "The older console that early NES games are contrasted with.",
+      "timestamp": "28:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Mentioned in the outtake joke about skipping ahead.",
+      "timestamp": "32:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "The next episode's game, announced at the end.",
+      "timestamp": "29:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Subject of a promised website article on his contribution to early Miyamoto games.",
+      "timestamp": "30:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Other M",
+      "kind": "game",
+      "description": "Sakamoto's Metroid game, jokingly cited as a reason people are disappointed in him.",
+      "timestamp": "28:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid%3A_Other_M",
+          "label": "Wikipedia: Metroid: Other M",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Yoshio Sakamoto",
+      "kind": "person",
+      "description": "Nintendo developer credited with Gumshoe and Balloon Fight; has never discussed Gumshoe in interviews.",
+      "timestamp": "08:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshio_Sakamoto",
+          "label": "Wikipedia: Yoshio Sakamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Emulator",
+      "kind": "event_or_term",
+      "description": "How two of the hosts finished Gumshoe, using save and rewind features.",
+      "timestamp": "12:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Video_game_console_emulator",
+          "label": "Wikipedia: Video game console emulator",
+          "source": "wikipedia",
+          "note": "Program that reproduces video game console's behavior"
+        }
+      ]
+    }
+  ]
+}

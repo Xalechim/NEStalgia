@@ -1,0 +1,547 @@
+{
+  "episode": 114,
+  "title": "114 - Galaga: Demons of Death",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), verified by script",
+  "transcript_hash": "47cb3c2bfe86",
+  "items": [
+    {
+      "name": "Galaga: Demons of Death",
+      "kind": "game",
+      "description": "The episode's game, the 1988 NES port of the 1981 Namco arcade shooter with a new subtitle.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "The developer of Galaga, already publishing games on the NES.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Compared to Galaga, except the enemies move and have attack patterns.",
+      "timestamp": "04:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre the hosts debate whether Galaga belongs to.",
+      "timestamp": "04:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "A later shmup that learned from Galaga's success.",
+      "timestamp": "06:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Final Fantasy X/X-2 HD Remaster",
+      "kind": "game",
+      "description": "Example of an old game re-released on new systems with few changes.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_X%2FX-2_HD_Remaster",
+          "label": "Wikipedia: Final Fantasy X/X-2 HD Remaster",
+          "source": "wikipedia",
+          "note": "Remastered video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Console that received the Final Fantasy X HD remaster.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Compared for replayability and for its bonus balloon-popping challenge stages.",
+      "timestamp": "10:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Used as a contrast: you would not replay its first level for fun.",
+      "timestamp": "10:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Namco's 1980 hit whose between-level interludes inspired Galaga's challenge stages.",
+      "timestamp": "18:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Running joke tying Kingdom Hearts and its spin-off to Galaga's challenge mode.",
+      "timestamp": "19:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
+          "label": "Wikipedia: Kingdom Hearts (video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts: Chain of Memories",
+      "kind": "game",
+      "description": "The game released between Kingdom Hearts 1 and 2, joked about as a Galaga challenge mode.",
+      "timestamp": "19:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts%3A_Chain_of_Memories",
+          "label": "Wikipedia: Kingdom Hearts: Chain of Memories",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "The hosts thought Galaga's start-of-game music sounds like Star Wars.",
+      "timestamp": "24:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+          "label": "Wikipedia: Star Wars (film)",
+          "source": "wikipedia",
+          "note": "1977 film by George Lucas"
+        }
+      ]
+    },
+    {
+      "name": "The Nutcracker",
+      "kind": "film_tv_music",
+      "description": "Suggested, perhaps wrongly, as the source of Galaga's opening music.",
+      "timestamp": "25:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Nutcracker",
+          "label": "Wikipedia: The Nutcracker",
+          "source": "wikipedia",
+          "note": "1892 ballet by Pyotr Ilyich Tchaikovsky"
+        }
+      ]
+    },
+    {
+      "name": "Pocahontas",
+      "kind": "film_tv_music",
+      "description": "Joked to be the true plot of Star Wars.",
+      "timestamp": "26:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pocahontas_(1995_film)",
+          "label": "Wikipedia: Pocahontas (1995 film)",
+          "source": "wikipedia",
+          "note": "1995 American animated film"
+        }
+      ]
+    },
+    {
+      "name": "Dances with Wolves",
+      "kind": "film_tv_music",
+      "description": "Joked to be the true plot of Star Wars.",
+      "timestamp": "26:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dances_With_Wolves",
+          "label": "Wikipedia: Dances With Wolves",
+          "source": "wikipedia",
+          "note": "1990 film by Kevin Costner"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty",
+      "kind": "game",
+      "description": "Its rank emblems were compared to Galaga's stage badges.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call_of_Duty",
+          "label": "Wikipedia: Call of Duty",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Jimmy Carter",
+      "kind": "person",
+      "description": "Joked to have created the Medal of Honor after playing Galaga.",
+      "timestamp": "30:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jimmy_Carter",
+          "label": "Wikipedia: Jimmy Carter",
+          "source": "wikipedia",
+          "note": "President of the United States from 1977 to 1981"
+        }
+      ]
+    },
+    {
+      "name": "Medal of Honor",
+      "kind": "event_or_term",
+      "description": "Joke about Galaga inspiring the first Medal of Honor.",
+      "timestamp": "30:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Medal_of_Honor",
+          "label": "Wikipedia: Medal of Honor",
+          "source": "wikipedia",
+          "note": "Highest award in the United States Armed Forces"
+        }
+      ]
+    },
+    {
+      "name": "Ronald Reagan",
+      "kind": "person",
+      "description": "Mashed into a joke name with Jimmy Carter.",
+      "timestamp": "30:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+          "label": "Wikipedia: Ronald Reagan",
+          "source": "wikipedia",
+          "note": "President of the United States from 1981 to 1989"
+        }
+      ]
+    },
+    {
+      "name": "Galaxian",
+      "kind": "game",
+      "description": "The 1979 Namco arcade game that Galaga is a sequel to.",
+      "timestamp": "30:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaxian",
+          "label": "Wikipedia: Galaxian",
+          "source": "wikipedia",
+          "note": "1979 video game"
+        }
+      ]
+    },
+    {
+      "name": "SG-1000",
+      "kind": "hardware",
+      "description": "Sega console that received the first home version of Galaga in 1983.",
+      "timestamp": "32:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SG-1000",
+          "label": "Wikipedia: SG-1000",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Gaplus",
+      "kind": "game",
+      "description": "The 1984 arcade sequel to Galaga that lets you move up and down.",
+      "timestamp": "33:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gaplus",
+          "label": "Wikipedia: Gaplus",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Mentioned when asking whether shmups let you go the full height of the screen.",
+      "timestamp": "34:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Galaga '88",
+      "kind": "game",
+      "description": "The 1988 entry with power-ups and more enemy types, called the best of the series.",
+      "timestamp": "34:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga_'88",
+          "label": "Wikipedia: Galaga '88",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Galaxian 3: Project Dragoon",
+      "kind": "game",
+      "description": "Six-player on-rails arcade game with laser discs and a special cabinet, later on PlayStation.",
+      "timestamp": "36:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaxian3%3A_Project_Dragoon",
+          "label": "Wikipedia: Galaxian3: Project Dragoon",
+          "source": "wikipedia",
+          "note": "1990 rail shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Laserdisc video game",
+      "kind": "event_or_term",
+      "description": "Galaxian 3 used two laser discs for background and foreground.",
+      "timestamp": "36:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LaserDisc",
+          "label": "Wikipedia: LaserDisc",
+          "source": "wikipedia",
+          "note": "Optical analog video disc format"
+        }
+      ]
+    },
+    {
+      "name": "Attack of the Zolgear",
+      "kind": "game",
+      "description": "Sequel to Galaxian 3 that reused its cabinet hardware, with no Galaga in the title.",
+      "timestamp": "40:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Attack_of_the_Zolgear",
+          "label": "Wikipedia: Attack of the Zolgear",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Galaga: Destination Earth",
+      "kind": "game",
+      "description": "PlayStation entry mixing 2.5D horizontal, vertical and full 3D stages across the solar system.",
+      "timestamp": "40:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga%3A_Destination_Earth",
+          "label": "Wikipedia: Galaga: Destination Earth",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox",
+      "kind": "game",
+      "description": "Compared to Destination Earth's first-person on-rails sections.",
+      "timestamp": "40:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+          "label": "Wikipedia: Star Fox (1993 video game)",
+          "source": "wikipedia",
+          "note": "On-rails shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation (console)",
+      "kind": "hardware",
+      "description": "Home of Galaxian 3, Destination Earth and a Space Invaders game.",
+      "timestamp": "36:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Mentioned with early PlayStation as era of janky 3D games.",
+      "timestamp": "41:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders (PlayStation)",
+      "kind": "game",
+      "description": "1999 PlayStation Space Invaders with a solar system theme, starting at Pluto.",
+      "timestamp": "41:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders_(1999_video_game)",
+          "label": "Wikipedia: Space Invaders (1999 video game)",
+          "source": "wikipedia",
+          "note": "1999 video game by Activision"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones and the Temple of Doom",
+      "kind": "film_tv_music",
+      "description": "Joked as a Mode B for Galaga alongside Kingdom Hearts.",
+      "timestamp": "45:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Temple_of_Doom",
+          "label": "Wikipedia: Indiana Jones and the Temple of Doom",
+          "source": "wikipedia",
+          "note": "1984 film by Steven Spielberg"
+        }
+      ],
+      "episode_key": "145-indiana-jones-and-the-temple-of-doom",
+      "episode_title": "Indiana Jones and the Temple of Doom"
+    },
+    {
+      "name": "Grand Theft Auto: San Andreas",
+      "kind": "game",
+      "description": "Joked as what Galaga's Mode B should have been.",
+      "timestamp": "45:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_San_Andreas",
+          "label": "Wikipedia: Grand Theft Auto: San Andreas",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Golgo 13: Top Secret Episode",
+      "kind": "game",
+      "description": "The next episode's game, a secret-agent game, misnamed Galigo 13 in the discussion.",
+      "timestamp": "46:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "115-golgo-13-top-secret-episode",
+      "episode_title": "GOLGO 13: TOP SECRET EPISODE"
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Where listeners were invited to contact the hosts.",
+      "timestamp": "46:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    }
+  ]
+}

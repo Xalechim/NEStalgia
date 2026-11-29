@@ -1,0 +1,645 @@
+{
+  "episode": 134,
+  "title": "134 - Anticipation",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia-only (web search budget exhausted)",
+  "transcript_hash": "948468420594",
+  "items": [
+    {
+      "name": "Anticipation",
+      "kind": "game",
+      "description": "The episode's game: Rare and Mattel's 1988 Pictionary-like NES board game where the computer draws pictures.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anticipation_(video_game)",
+          "label": "Wikipedia: Anticipation (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "British developer of Anticipation, also behind Slalom, Wizards & Warriors and R.C. Pro-Am.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Mattel",
+      "kind": "company",
+      "description": "Toy company that published Anticipation and was accused of borrowing Nintendo's tagline.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattel",
+          "label": "Wikipedia: Mattel",
+          "source": "wikipedia",
+          "note": "American multinational toy manufacturing and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Fortune Street",
+      "kind": "game",
+      "description": "Nintendo and Square Enix board game series, offered as Nintendo's real first video board game.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Itadaki_Street",
+          "label": "Wikipedia: Itadaki Street",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary",
+      "kind": "other",
+      "description": "Drawing and guessing board game that Anticipation is compared to.",
+      "timestamp": "01:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary",
+          "label": "Wikipedia: Pictionary",
+          "source": "wikipedia",
+          "note": "Word guessing game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Monopoly",
+      "kind": "other",
+      "description": "Classic board game the hosts expected from a video board game.",
+      "timestamp": "01:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+          "label": "Wikipedia: Monopoly (game)",
+          "source": "wikipedia",
+          "note": "Property-trading board game"
+        }
+      ]
+    },
+    {
+      "name": "Trivial Pursuit",
+      "kind": "other",
+      "description": "Trivia board game with colored categories, referenced on the box and in the color mechanic.",
+      "timestamp": "01:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trivial_Pursuit",
+          "label": "Wikipedia: Trivial Pursuit",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "Color a Dinosaur",
+      "kind": "game",
+      "description": "NES coloring game the hosts joke they must wait for to actually draw on the NES.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Color_a_Dinosaur",
+          "label": "Wikipedia: Color a Dinosaur",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "game",
+      "description": "Earlier NES trivia game with a similar computer-opponent problem.",
+      "timestamp": "07:52",
+      "links": [],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "game",
+      "description": "Earlier Rare-made NES game show adaptation with a similar letter-picking input and computer guesses.",
+      "timestamp": "11:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_video_games",
+          "label": "Wikipedia: Wheel of Fortune video games",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "NES Four Score",
+      "kind": "hardware",
+      "description": "Accessory that let four controllers be used at once, called a multi-tap today.",
+      "timestamp": "13:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        }
+      ]
+    },
+    {
+      "name": "My Neighbor Totoro",
+      "kind": "film_tv_music",
+      "description": "Studio Ghibli film; a crab drawing was said to resemble Totoro.",
+      "timestamp": "15:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/My_Neighbor_Totoro",
+          "label": "Wikipedia: My Neighbor Totoro",
+          "source": "wikipedia",
+          "note": "1988 film by Hayao Miyazaki"
+        }
+      ]
+    },
+    {
+      "name": "Chansey",
+      "kind": "other",
+      "description": "Pokemon the hosts thought the crab drawing looked like.",
+      "timestamp": "15:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_generation_I_Pok%C3%A9mon",
+          "label": "Wikipedia: List of generation I Pokémon",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Snakes and ladders",
+      "kind": "other",
+      "description": "Board game compared to the drop-out squares on the fourth level.",
+      "timestamp": "19:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snakes_and_ladders",
+          "label": "Wikipedia: Snakes and ladders",
+          "source": "wikipedia",
+          "note": "Ancient Indian board game"
+        }
+      ]
+    },
+    {
+      "name": "Candy Land",
+      "kind": "other",
+      "description": "Children's board game of pure chance, compared to Anticipation's gameplay.",
+      "timestamp": "22:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Candy_Land",
+          "label": "Wikipedia: Candy Land",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Board game style series with different tiles doing different things, suggested as a better model.",
+      "timestamp": "25:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "NES game whose overworld map feels like a board game.",
+      "timestamp": "26:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Dragon Ball Z: Budokai 2",
+      "kind": "game",
+      "description": "Fighting game whose story mode used a board game map.",
+      "timestamp": "26:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z%3A_Budokai_2",
+          "label": "Wikipedia: Dragon Ball Z: Budokai 2",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Joe Pesci",
+      "kind": "person",
+      "description": "Actor joked to appear in the box art.",
+      "timestamp": "27:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Pesci",
+          "label": "Wikipedia: Joe Pesci",
+          "source": "wikipedia",
+          "note": "American actor (born 1943)"
+        }
+      ]
+    },
+    {
+      "name": "Bob Saget",
+      "kind": "person",
+      "description": "Comedian and America's Funniest Home Videos host the hosts thought they saw on the box art.",
+      "timestamp": "28:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bob_Saget",
+          "label": "Wikipedia: Bob Saget",
+          "source": "wikipedia",
+          "note": "American comedian and actor (1956–2022)"
+        }
+      ]
+    },
+    {
+      "name": "Zac Efron",
+      "kind": "person",
+      "description": "Actor the hosts also saw in the box art and joked could star in a Full House remake.",
+      "timestamp": "28:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zac_Efron",
+          "label": "Wikipedia: Zac Efron",
+          "source": "wikipedia",
+          "note": "American actor (born 1987)"
+        }
+      ]
+    },
+    {
+      "name": "Full House",
+      "kind": "film_tv_music",
+      "description": "Sitcom starring Bob Saget, mentioned in a joke about remaking it.",
+      "timestamp": "29:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Full_House",
+          "label": "Wikipedia: Full House",
+          "source": "wikipedia",
+          "note": "American television sitcom (1987–1995)"
+        }
+      ]
+    },
+    {
+      "name": "The Cosby Show",
+      "kind": "film_tv_music",
+      "description": "Sitcom the hosts joked about remaking with a different actor.",
+      "timestamp": "29:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Cosby_Show",
+          "label": "Wikipedia: The Cosby Show",
+          "source": "wikipedia",
+          "note": "American television sitcom (1984–1992)"
+        }
+      ]
+    },
+    {
+      "name": "Stanley Cup",
+      "kind": "event_or_term",
+      "description": "NHL trophy, compared to the trophy ending where your icon stands on the others.",
+      "timestamp": "31:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stanley_Cup",
+          "label": "Wikipedia: Stanley Cup",
+          "source": "wikipedia",
+          "note": "National Hockey League championship trophy"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Sabres",
+      "kind": "team_or_league",
+      "description": "NHL team joked to have nothing to worry about, never having won the Cup.",
+      "timestamp": "32:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Sabres",
+          "label": "Wikipedia: Buffalo Sabres",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Buffalo, New York"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "Rare's earlier NES skiing game.",
+      "timestamp": "32:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "Rare's NES fantasy platformer.",
+      "timestamp": "32:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "Rare's NES racing game with remote-control cars.",
+      "timestamp": "32:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "097-r-c-pro-am",
+      "episode_title": "R.C. PRO-AM"
+    },
+    {
+      "name": "Spy vs. Spy",
+      "kind": "game",
+      "description": "NES game from earlier in 1988, voted on and later reimagined as an open world.",
+      "timestamp": "33:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_vs._Spy_(1984_video_game)",
+          "label": "Wikipedia: Spy vs. Spy (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "132-spy-vs-spy",
+      "episode_title": "SPY VS SPY"
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Nintendo game played just before this episode; one of the three S games of October 1988.",
+      "timestamp": "34:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Lunar Pool",
+      "kind": "game",
+      "description": "NES pool game that Mike would remake as a cyberpunk moon colony open world RPG.",
+      "timestamp": "39:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_Pool",
+          "label": "Wikipedia: Lunar Pool",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "075-lunar-pool",
+      "episode_title": "LUNAR POOL"
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Publisher the hosts joke about pitching an open world remake to.",
+      "timestamp": "39:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Skyrim",
+      "kind": "game",
+      "description": "Open world RPG used to describe the scope of a Spy vs. Spy remake.",
+      "timestamp": "41:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jaws",
+      "kind": "game",
+      "description": "NES game based on the film, imagined as an open world RPG.",
+      "timestamp": "42:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "081-jaws",
+      "episode_title": "JAWS"
+    },
+    {
+      "name": "Steven Spielberg",
+      "kind": "person",
+      "description": "Director of Jaws, imagined as a playable documentary filmmaker.",
+      "timestamp": "42:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+          "label": "Wikipedia: Steven Spielberg",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Red Dead Online",
+      "kind": "game",
+      "description": "Online mode cited in the Jaws online multiplayer idea.",
+      "timestamp": "43:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Dead_Online",
+          "label": "Wikipedia: Red Dead Online",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Capcom's hard NES platformer, suggested as a cartoony Dark Souls-like.",
+      "timestamp": "44:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Dark Souls",
+      "kind": "game",
+      "description": "Series that defined the Souls-like genre.",
+      "timestamp": "44:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls",
+          "label": "Wikipedia: Dark Souls",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars Jedi: Fallen Order",
+      "kind": "game",
+      "description": "Souls-like with more levity, cited as the exception.",
+      "timestamp": "44:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_Jedi%3A_Fallen_Order",
+          "label": "Wikipedia: Star Wars Jedi: Fallen Order",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Blaster Master",
+      "kind": "game",
+      "description": "Next episode's game, with many sequels and a new life on Switch.",
+      "timestamp": "45:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blaster_Master",
+          "label": "Wikipedia: Blaster Master",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "135-blaster-master",
+      "episode_title": "BLASTER MASTER"
+    },
+    {
+      "name": "Math Blaster",
+      "kind": "game",
+      "description": "Educational game the hosts confuse with Blaster Master.",
+      "timestamp": "46:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Math_Blaster!",
+          "label": "Wikipedia: Math Blaster!",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Number Munchers",
+      "kind": "game",
+      "description": "Educational game mentioned in the confusion of math games.",
+      "timestamp": "46:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Number_Munchers",
+          "label": "Wikipedia: Number Munchers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Frog Fractions",
+      "kind": "game",
+      "description": "Web game the hosts keep mixing up with other educational games.",
+      "timestamp": "46:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frog_Fractions",
+          "label": "Wikipedia: Frog Fractions",
+          "source": "wikipedia",
+          "note": "Browser game developed by Twinbeard Studios"
+        }
+      ]
+    },
+    {
+      "name": "The Fresh Prince of Bel-Air",
+      "kind": "film_tv_music",
+      "description": "Sitcom Mike joked about watching on HBO Max.",
+      "timestamp": "46:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air",
+          "label": "Wikipedia: The Fresh Prince of Bel-Air",
+          "source": "wikipedia",
+          "note": "American television sitcom (1990–1996)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+{
+  "episode": 147,
+  "title": "147 - Paperboy",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links verified by script; web search budget was exhausted so no non-Wikipedia pages were searched",
+  "transcript_hash": "43f17b78963f",
+  "items": [
+    {
+      "name": "Paperboy (NES)",
+      "kind": "game",
+      "description": "The episode's game: a bike-riding newspaper delivery game with a strange suburban obstacle course.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wreck-It Ralph",
+      "kind": "film_tv_music",
+      "description": "The 2012 Disney film where Paperboy makes a cameo among classic game characters.",
+      "timestamp": "45:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wreck-It_Ralph",
+          "label": "Wikipedia: Wreck-It Ralph",
+          "source": "wikipedia",
+          "note": "2012 animated film by Rich Moore"
+        }
+      ]
+    },
+    {
+      "name": "Pixels",
+      "kind": "film_tv_music",
+      "description": "The Adam Sandler film in which Paperboy also appears.",
+      "timestamp": "45:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pixels_(2015_film)",
+          "label": "Wikipedia: Pixels (2015 film)",
+          "source": "wikipedia",
+          "note": "Film by Chris Columbus"
+        }
+      ]
+    },
+    {
+      "name": "Ready Player One",
+      "kind": "film_tv_music",
+      "description": "The book and movie the hosts joke should have featured Paperboy.",
+      "timestamp": "46:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ready_Player_One",
+          "label": "Wikipedia: Ready Player One",
+          "source": "wikipedia",
+          "note": "2011 science fiction novel by Ernest Cline"
+        }
+      ]
+    },
+    {
+      "name": "Atari Games",
+      "kind": "company",
+      "description": "The arcade company behind Paperboy, whose code message warned against copying.",
+      "timestamp": "39:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Games",
+          "label": "Wikipedia: Atari Games",
+          "source": "wikipedia",
+          "note": "American arcade game developer"
+        }
+      ]
+    },
+    {
+      "name": "Tengen",
+      "kind": "company",
+      "description": "Atari's NES publishing label, mentioned as a workaround to Nintendo's licensing rules.",
+      "timestamp": "39:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tengen_(company)",
+          "label": "Wikipedia: Tengen (company)",
+          "source": "wikipedia",
+          "note": "American video game publisher and developer"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Another arcade maker whose games were copied and rebranded in the 1980s.",
+      "timestamp": "39:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Game Developers Conference",
+      "kind": "event_or_term",
+      "description": "Where Paperboy's co-creator gave an hour-long talk on how the game was programmed and designed.",
+      "timestamp": "40:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Developers_Conference",
+          "label": "Wikipedia: Game Developers Conference",
+          "source": "wikipedia",
+          "note": "Annual video game developer conference"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Mike compares Paperboy's short-burst play to this better NES game on the Essential Games List.",
+      "timestamp": "49:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games, where Paperboy was passed over.",
+      "timestamp": "46:46",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "A game Mike played with friends at home during high school lunch breaks.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero_(video_game)",
+          "label": "Wikipedia: Guitar Hero (video game)",
+          "source": "wikipedia",
+          "note": "2005 music rhythm video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Another game played with friends at lunch in high school.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Applebee's",
+      "kind": "company",
+      "description": "Restaurant that richer kids could afford for lunch off campus.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Applebee's",
+          "label": "Wikipedia: Applebee's",
+          "source": "wikipedia",
+          "note": "American casual dining chain"
+        }
+      ]
+    },
+    {
+      "name": "Nathan's Famous",
+      "kind": "company",
+      "description": "Hot dog brand mentioned while joking about cheap school lunch prices.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nathan's_Famous",
+          "label": "Wikipedia: Nathan's Famous",
+          "source": "wikipedia",
+          "note": "Fast food restaurant chain"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo News",
+      "kind": "website_or_article",
+      "description": "The newspaper Sean's stepbrothers once delivered as paperboys.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Buffalo_News",
+          "label": "Wikipedia: The Buffalo News",
+          "source": "wikipedia",
+          "note": "Newspaper in Buffalo, New York, US"
+        }
+      ]
+    },
+    {
+      "name": "Grim Reaper",
+      "kind": "other",
+      "description": "One of the odd obstacles chasing the paperboy down the street.",
+      "timestamp": "05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grim_Reaper",
+          "label": "Wikipedia: Grim Reaper",
+          "source": "wikipedia",
+          "note": "Popular personification of death"
+        }
+      ]
+    },
+    {
+      "name": "Homeowner association",
+      "kind": "event_or_term",
+      "description": "The joke about who would force non-subscribers to paint their houses red.",
+      "timestamp": "04:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Homeowner_association",
+          "label": "Wikipedia: Homeowner association",
+          "source": "wikipedia",
+          "note": "Private association of real estate property owners"
+        }
+      ]
+    },
+    {
+      "name": "Isometric video game graphics",
+      "kind": "event_or_term",
+      "description": "The angled viewpoint the hosts blame for confusing hitboxes and cramped movement.",
+      "timestamp": "23:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Isometric_video_game_graphics",
+          "label": "Wikipedia: Isometric video game graphics",
+          "source": "wikipedia",
+          "note": "Type of video game graphics"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "Genre Mike contrasts with Paperboy's constant forward auto-scrolling.",
+      "timestamp": "09:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "Computer whose Paperboy port ends with a bare 'you are fired' headline.",
+      "timestamp": "35:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console on which Mike owns a copy of Paperboy.",
+      "timestamp": "49:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that also had a Paperboy version.",
+      "timestamp": "49:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console for Paperboy 64, which had a built-in memory pack manager.",
+      "timestamp": "42:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Psychonauts",
+      "kind": "game",
+      "description": "Sam Smith compared Paperboy 64's unsettling look to this game.",
+      "timestamp": "43:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Psychonauts",
+          "label": "Wikipedia: Psychonauts",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rocket League",
+      "kind": "game",
+      "description": "Mike's example of a quick-round game he returns to instead of a 60-hour one.",
+      "timestamp": "49:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocket_League",
+          "label": "Wikipedia: Rocket League",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "One of the game characters spotted in Wreck-It Ralph alongside Paperboy.",
+      "timestamp": "45:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Zangief",
+      "kind": "other",
+      "description": "Street Fighter character who appears in Wreck-It Ralph with Paperboy.",
+      "timestamp": "45:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zangief",
+          "label": "Wikipedia: Zangief",
+          "source": "wikipedia",
+          "note": "Street Fighter character"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "other",
+      "description": "Sega mascot who also cameos in Wreck-It Ralph.",
+      "timestamp": "45:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(character)",
+          "label": "Wikipedia: Sonic the Hedgehog (character)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Tinder",
+      "kind": "website_or_article",
+      "description": "Dating app joked about as a place to send a link to the podcast.",
+      "timestamp": "51:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tinder_(app)",
+          "label": "Wikipedia: Tinder (app)",
+          "source": "wikipedia",
+          "note": "American online dating app"
+        }
+      ]
+    },
+    {
+      "name": "Bumble",
+      "kind": "website_or_article",
+      "description": "Another dating app named in the joke about sharing the podcast.",
+      "timestamp": "51:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bumble",
+          "label": "Wikipedia: Bumble",
+          "source": "wikipedia",
+          "note": "American social media company (founded 2014)"
+        }
+      ]
+    },
+    {
+      "name": "Hinge",
+      "kind": "website_or_article",
+      "description": "Third dating app named in the same joke.",
+      "timestamp": "51:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hinge_(app)",
+          "label": "Wikipedia: Hinge (app)",
+          "source": "wikipedia",
+          "note": "American online dating app"
+        }
+      ]
+    }
+  ]
+}

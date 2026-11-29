@@ -1,0 +1,557 @@
+{
+  "episode": 72,
+  "title": "072 - Tiger Heli",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "d0728e8e7b90",
+  "items": [
+    {
+      "name": "Tiger Heli",
+      "kind": "game",
+      "description": "The episode's game: Toaplan's 1985 vertical shooter, ported to the NES in 1987 by Micronics and published by Acclaim.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Toaplan",
+      "kind": "company",
+      "description": "The arcade developer behind Tiger Heli, founded in 1984, known for shmups, bankrupt in 1994.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toaplan",
+          "label": "Wikipedia: Toaplan",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "Published the NES version of Tiger Heli, mostly financing distribution.",
+      "timestamp": "07:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Zero Wing",
+      "kind": "game",
+      "description": "1989 Toaplan arcade shooter whose villain gave us the \"All your base\" line; never released on the NES.",
+      "timestamp": "03:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zero_Wing",
+          "label": "Wikipedia: Zero Wing",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "All your base are belong to us",
+      "kind": "event_or_term",
+      "description": "The early internet meme from Zero Wing's badly translated intro.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/All_your_base_are_belong_to_us",
+          "label": "Wikipedia: All your base are belong to us",
+          "source": "wikipedia",
+          "note": "Internet meme from a video game"
+        }
+      ]
+    },
+    {
+      "name": "Operation Wolf",
+      "kind": "game",
+      "description": "The Zapper-style shooter Joe confused Tiger Heli with.",
+      "timestamp": "00:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_Wolf",
+          "label": "Wikipedia: Operation Wolf",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "182-operation-wolf",
+      "episode_title": "Operation Wolf"
+    },
+    {
+      "name": "Twin Cobra",
+      "kind": "game",
+      "description": "Toaplan's helicopter shooter and Tiger Heli's spiritual successor; it comes to the NES in 1990.",
+      "timestamp": "29:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twin_Cobra",
+          "label": "Wikipedia: Twin Cobra",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "269-twin-cobra",
+      "episode_title": "Twin Cobra"
+    },
+    {
+      "name": "Twin Cobra II",
+      "kind": "game",
+      "description": "The 1995 arcade sequel, finished by Takumi after Toaplan closed.",
+      "timestamp": "31:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twin_Cobra_II",
+          "label": "Wikipedia: Twin Cobra II",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Takumi Corporation",
+      "kind": "company",
+      "description": "Taito offshoot that finished Twin Cobra II after Toaplan dissolved.",
+      "timestamp": "32:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Takumi_Corporation",
+          "label": "Wikipedia: Takumi Corporation",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Arcade company that allowed its offshoot Takumi to finish Twin Cobra II.",
+      "timestamp": "32:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "The jetpack shooter the hosts rated two out of five.",
+      "timestamp": "02:08",
+      "links": [],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shooter held up as the best example of shmup power-ups.",
+      "timestamp": "01:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shooter the hosts joke should never be essential.",
+      "timestamp": "01:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "The previous episode's shooter, praised for enemy variety and power-ups.",
+      "timestamp": "19:51",
+      "links": [],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Star Voyager",
+      "kind": "game",
+      "description": "Space combat game debated as shmup versus simulation.",
+      "timestamp": "30:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Voyager",
+          "label": "Wikipedia: Star Voyager",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "070-star-voyager",
+      "episode_title": "STAR VOYAGER"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Capcom arcade classic whose NES port by Micronics looked far worse than the arcade original.",
+      "timestamp": "06:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Elevator Action",
+      "kind": "game",
+      "description": "Another Taito game Micronics ported to the NES.",
+      "timestamp": "06:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action",
+          "label": "Wikipedia: Elevator Action",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "055-elevator-action",
+      "episode_title": "ELEVATOR ACTION"
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "SNK shooter Micronics ported to the NES.",
+      "timestamp": "06:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "SNK arcade game ported to the NES by Micronics.",
+      "timestamp": "06:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Zapper game joked about as FBI training.",
+      "timestamp": "24:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Super Mario World",
+      "kind": "game",
+      "description": "Super Nintendo game used as an example of cartridge-wiggling glitches.",
+      "timestamp": "27:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_World",
+          "label": "Wikipedia: Super Mario World",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Console where you could swap the CD mid-game to change the music.",
+      "timestamp": "27:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Cold",
+      "kind": "person",
+      "description": "The band whose music video featured PsiOps game footage.",
+      "timestamp": "36:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cold_(band)",
+          "label": "Wikipedia: Cold (band)",
+          "source": "wikipedia",
+          "note": "American rock band"
+        }
+      ]
+    },
+    {
+      "name": "Kirby's Avalanche",
+      "kind": "game",
+      "description": "Puzzle game joked about in the post show.",
+      "timestamp": "41:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby's_Avalanche",
+          "label": "Wikipedia: Kirby's Avalanche",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Link's Awakening",
+      "kind": "game",
+      "description": "Game Boy Zelda joked about in the post show.",
+      "timestamp": "41:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Link's_Awakening",
+          "label": "Wikipedia: The Legend of Zelda: Link's Awakening",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console known as the Mega Drive in Europe, which got Zero Wing.",
+      "timestamp": "03:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "Console that got Twin Cobra II.",
+      "timestamp": "31:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Dancing Baby",
+      "kind": "event_or_term",
+      "description": "The spinning baby, an early internet animation passed around in emails.",
+      "timestamp": "04:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dancing_baby",
+          "label": "Wikipedia: Dancing baby",
+          "source": "wikipedia",
+          "note": "Short CGI video and internet meme"
+        }
+      ]
+    },
+    {
+      "name": "Newgrounds",
+      "kind": "website_or_article",
+      "description": "Flash animation and games site the hosts congregated on.",
+      "timestamp": "05:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Newgrounds",
+          "label": "Wikipedia: Newgrounds",
+          "source": "wikipedia",
+          "note": "American entertainment website"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty",
+      "kind": "game",
+      "description": "Compared with Tiger Heli's house-bombing as a war game.",
+      "timestamp": "07:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call_of_Duty",
+          "label": "Wikipedia: Call of Duty",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "James Comey",
+      "kind": "person",
+      "description": "Former FBI director, joked about in the Hogan's Alley bit.",
+      "timestamp": "25:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Comey",
+          "label": "Wikipedia: James Comey",
+          "source": "wikipedia",
+          "note": "American lawyer (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "IGN",
+      "kind": "website_or_article",
+      "description": "Gaming site the hosts joke about sending a cease and desist.",
+      "timestamp": "38:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IGN",
+          "label": "Wikipedia: IGN",
+          "source": "wikipedia",
+          "note": "American entertainment website"
+        }
+      ]
+    },
+    {
+      "name": "Overcast",
+      "kind": "website_or_article",
+      "description": "Podcast app with smart playback that rewinds slightly on pause.",
+      "timestamp": "39:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Overcast_(app)",
+          "label": "Wikipedia: Overcast (app)",
+          "source": "wikipedia",
+          "note": "Podcast app"
+        }
+      ]
+    },
+    {
+      "name": "Marco Arment",
+      "kind": "person",
+      "description": "Developer of Overcast, Instapaper and an early Tumblr engineer.",
+      "timestamp": "39:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marco_Arment",
+          "label": "Wikipedia: Marco Arment",
+          "source": "wikipedia",
+          "note": "American software developer and podcaster (born 1982)"
+        }
+      ]
+    },
+    {
+      "name": "Instapaper",
+      "kind": "website_or_article",
+      "description": "Read-later app created by Marco Arment.",
+      "timestamp": "39:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Instapaper",
+          "label": "Wikipedia: Instapaper",
+          "source": "wikipedia",
+          "note": "Social bookmarking service"
+        }
+      ]
+    },
+    {
+      "name": "Tumblr",
+      "kind": "website_or_article",
+      "description": "Blogging platform Marco Arment helped build.",
+      "timestamp": "39:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tumblr",
+          "label": "Wikipedia: Tumblr",
+          "source": "wikipedia",
+          "note": "Microblogging and social networking website"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "NFL team joked about as the episode's sponsor.",
+      "timestamp": "41:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "Onitsuka Tiger",
+      "kind": "company",
+      "description": "Shoe brand joked about in the Takumi aside.",
+      "timestamp": "32:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Onitsuka_Tiger",
+          "label": "Wikipedia: Onitsuka Tiger",
+          "source": "wikipedia",
+          "note": "Japanese fashion brand owned by Asics"
+        }
+      ]
+    }
+  ]
+}

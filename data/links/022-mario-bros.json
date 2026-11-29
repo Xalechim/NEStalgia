@@ -1,0 +1,613 @@
+{
+  "episode": 22,
+  "title": "022 - Mario Bros.",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "c0456cfb34ce",
+  "items": [
+    {
+      "name": "Mario Bros.",
+      "kind": "game",
+      "description": "The episode's game: Nintendo's 1983 two-player arcade game and its 1986 NES port.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Bros.",
+          "label": "Wikipedia: Mario Bros.",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7301/mario-bros/",
+          "label": "MobyGames: Mario Bros.",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Mario%20Bros.%20%28World%29_text.pdf",
+          "label": "Mario Bros. NES manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Co-designer of Mario Bros.; said in an interview that the game takes place in New York.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        },
+        {
+          "url": "https://www.npr.org/transcripts/415456813",
+          "label": "NPR: Miyamoto Q&A on Nintendo's characters",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Gunpei Yokoi",
+      "kind": "person",
+      "description": "Co-designed the game with Miyamoto and talked him out of a death-by-falling mechanic.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gunpei_Yokoi",
+          "label": "Wikipedia: Gunpei Yokoi",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (1941–1997)"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The 1981 arcade game before this one, where Mario was a carpenter.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "The 1982 game where Mario appears as the villain, released just before Mario Bros.",
+      "timestamp": "01:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Donkey Kong 3",
+      "kind": "game",
+      "description": "The 1983 game where Donkey Kong terrorizes a greenhouse.",
+      "timestamp": "01:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+          "label": "Wikipedia: Donkey Kong 3",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "020-donkey-kong-3",
+      "episode_title": "DONKEY KONG 3"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The 1985 platformer people assume came right after Donkey Kong; its jumping feels different.",
+      "timestamp": "06:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Ice Climber",
+      "kind": "game",
+      "description": "Another NES game with similar jumping; the hosts rank Mario Bros. jumping above it.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+          "label": "Wikipedia: Ice Climber",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Ice_Climber",
+          "label": "StrategyWiki: Ice Climber",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "009-ice-climber",
+      "episode_title": "ICE CLIMBER"
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Mario's first game as a plumber, and the origin of his name.",
+      "timestamp": "03:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        },
+        {
+          "url": "https://knowyourmeme.com/news/nintendo-officially-announces-that-mario-is-no-longer-a-plumber",
+          "label": "Know Your Meme: Nintendo says Mario is no longer a plumber",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Luigi",
+      "kind": "person",
+      "description": "Mario's brother, introduced in this game as the second-player character.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_(character)",
+          "label": "Wikipedia: Luigi (character)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "The game's developer and publisher; hosts joke about its character-naming history.",
+      "timestamp": "01:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. (1993 film)",
+      "kind": "film_tv_music",
+      "description": "The live-action movie set in New York that one host loved as a kid.",
+      "timestamp": "06:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._(film)",
+          "label": "Wikipedia: Super Mario Bros. (film)",
+          "source": "wikipedia",
+          "note": "1993 film by Rocky Morton and Annabel Jankel"
+        }
+      ]
+    },
+    {
+      "name": "Paper Mario",
+      "kind": "game",
+      "description": "Cited as a game where Mario and Luigi share a house, Staten Island joke included.",
+      "timestamp": "05:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paper_Mario",
+          "label": "Wikipedia: Paper Mario",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Hirokazu Tanaka",
+      "kind": "person",
+      "description": "Sound designer on this game, later president of Creatures Inc.",
+      "timestamp": "06:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hirokazu_Tanaka",
+          "label": "Wikipedia: Hirokazu Tanaka",
+          "source": "wikipedia",
+          "note": "Japanese video game composer"
+        },
+        {
+          "url": "https://www.vgmpf.com/Wiki/index.php/Hirokazu%20Tanaka",
+          "label": "VGMPF: Hirokazu Tanaka",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Game Tanaka went on to compose as lead sound designer.",
+      "timestamp": "06:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid",
+          "label": "Wikipedia: Metroid",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Creatures Inc.",
+      "kind": "company",
+      "description": "Pokemon-related company Tanaka now leads; owns a stake in The Pokemon Company.",
+      "timestamp": "07:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Creatures_Inc.",
+          "label": "Wikipedia: Creatures Inc.",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon",
+      "kind": "other",
+      "description": "The franchise whose company Creatures Inc. holds a stake in.",
+      "timestamp": "07:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon",
+          "label": "Wikipedia: Pokémon",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Wolfgang Amadeus Mozart",
+      "kind": "person",
+      "description": "Composer of the melody used in the game's start jingle.",
+      "timestamp": "07:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+          "label": "Wikipedia: Wolfgang Amadeus Mozart",
+          "source": "wikipedia",
+          "note": "Composer and musician (1756–1791)"
+        }
+      ]
+    },
+    {
+      "name": "Eine kleine Nachtmusik",
+      "kind": "film_tv_music",
+      "description": "The Mozart piece the game-start jingle is taken from.",
+      "timestamp": "07:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eine_kleine_Nachtmusik",
+          "label": "Wikipedia: Eine kleine Nachtmusik",
+          "source": "wikipedia",
+          "note": "1787 composition by Wolfgang Amadeus Mozart"
+        },
+        {
+          "url": "https://www.mariowiki.com/Eine_kleine_Nachtmusik:_I._Allegro",
+          "label": "Super Mario Wiki: Eine kleine Nachtmusik",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Mario Segale",
+      "kind": "person",
+      "description": "Nintendo's landlord, reportedly the namesake of Mario.",
+      "timestamp": "08:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Segale",
+          "label": "Wikipedia: Mario Segale",
+          "source": "wikipedia",
+          "note": "American businessman (1934–2018)"
+        },
+        {
+          "url": "https://www.npr.org/2018/11/02/663372770/mario-segale-inspiration-for-nintendos-hero-plumber-has-died",
+          "label": "NPR: Mario Segale, namesake of Mario, has died",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Kirby",
+      "kind": "other",
+      "description": "The Nintendo character reportedly named after the company's lawyer John Kirby.",
+      "timestamp": "08:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby_(series)",
+          "label": "Wikipedia: Kirby (series)",
+          "source": "wikipedia",
+          "note": "Multimedia franchise owned by HAL Laboratory"
+        }
+      ]
+    },
+    {
+      "name": "John Kirby",
+      "kind": "person",
+      "description": "Lawyer who won Universal v. Nintendo and is the namesake of Kirby.",
+      "timestamp": "08:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Kirby_(attorney)",
+          "label": "Wikipedia: John Kirby (attorney)",
+          "source": "wikipedia",
+          "note": "American attorney (1939–2019)"
+        },
+        {
+          "url": "https://kotaku.com/john-kirby-former-nintendo-lawyer-and-kirbys-namesake-1838778467",
+          "label": "Kotaku: John Kirby, Kirby's namesake",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Universal City Studios, Inc. v. Nintendo Co., Ltd.",
+      "kind": "event_or_term",
+      "description": "The lawsuit claiming Donkey Kong ripped off King Kong.",
+      "timestamp": "09:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Universal_City_Studios%2C_Inc._v._Nintendo_Co.%2C_Ltd.",
+          "label": "Wikipedia: Universal City Studios, Inc. v. Nintendo Co., Ltd.",
+          "source": "wikipedia",
+          "note": "1983 legal case"
+        }
+      ]
+    },
+    {
+      "name": "King Kong",
+      "kind": "film_tv_music",
+      "description": "The movie monster Universal said Donkey Kong copied.",
+      "timestamp": "09:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_Kong",
+          "label": "Wikipedia: King Kong",
+          "source": "wikipedia",
+          "note": "Fictional monster"
+        }
+      ]
+    },
+    {
+      "name": "Popeye",
+      "kind": "game",
+      "description": "Next episode's game; the character Nintendo originally wanted for Donkey Kong.",
+      "timestamp": "09:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_(video_game)",
+          "label": "Wikipedia: Popeye (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Contains a Mario Bros. bonus game; Joe's favorite Mario game.",
+      "timestamp": "10:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.mariowiki.com/Mario_Bros._(Super_Mario_Bros._3)",
+          "label": "Super Mario Wiki: Mario Bros. in SMB3",
+          "source": "other"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Super Mario Bros. Deluxe",
+      "kind": "game",
+      "description": "Game Boy Color release where you can also play Mario Bros.",
+      "timestamp": "10:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._Deluxe",
+          "label": "Wikipedia: Super Mario Bros. Deluxe",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Cited as a later game with red coins.",
+      "timestamp": "18:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console whose naming the hosts tie to the Super Mario Bros. naming.",
+      "timestamp": "13:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Gunpei Yokoi's famous invention.",
+      "timestamp": "02:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "The NES shooter whose shirtless-looking target the hosts joked about.",
+      "timestamp": "19:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The light-gun game the hosts joke Joe would excel at.",
+      "timestamp": "34:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "Joked comparison to the mutated sewer creatures in the game.",
+      "timestamp": "26:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "Switch Mario game used to frame the essential-games discussion.",
+      "timestamp": "38:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's vote on whether each game is essential to the NES library.",
+      "timestamp": "37:36",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Joked designer of a hypothetical game C.",
+      "timestamp": "37:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Dave & Buster's",
+      "kind": "company",
+      "description": "Place the host suggests to find the arcade version.",
+      "timestamp": "41:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dave_%26_Buster's",
+          "label": "Wikipedia: Dave & Buster's",
+          "source": "wikipedia",
+          "note": "American restaurant and entertainment business"
+        }
+      ]
+    },
+    {
+      "name": "Manga",
+      "kind": "event_or_term",
+      "description": "Miyamoto said the pipes were inspired by manga.",
+      "timestamp": "25:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Manga",
+          "label": "Wikipedia: Manga",
+          "source": "wikipedia",
+          "note": "Japanese comics or graphic novels"
+        }
+      ]
+    }
+  ]
+}

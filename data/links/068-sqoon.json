@@ -1,0 +1,303 @@
+{
+  "episode": 68,
+  "title": "068 - Sqoon",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget was exhausted, Wikipedia links only)",
+  "transcript_hash": "37bcf531e049",
+  "items": [
+    {
+      "name": "Sqoon",
+      "kind": "game",
+      "description": "This episode's game: a 1986 Irem side-scrolling underwater shooter where you rescue people and fight the Neptunians.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sqoon",
+          "label": "Wikipedia: Sqoon",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "The developer of Sqoon, their first game made originally for the NES, and the company behind R-Type.",
+      "timestamp": "01:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "R-Type",
+      "kind": "game",
+      "description": "Irem's famous shoot-em-up series, mentioned as what the company would become known for.",
+      "timestamp": "01:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R-Type",
+          "label": "Wikipedia: R-Type",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "BurgerTime",
+      "kind": "game",
+      "description": "A food-themed arcade and NES game the hosts joked Sqoon might resemble.",
+      "timestamp": "00:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "Earth Defense Force",
+      "kind": "game",
+      "description": "A campy game series the hosts jokingly called a sequel to Sqoon, since the manual has an Earth Defense Army.",
+      "timestamp": "10:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Earth_Defense_Force_(video_game)",
+          "label": "Wikipedia: Earth Defense Force (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shoot-em-up whose enemy patterns and power-ups the hosts compared with Sqoon.",
+      "timestamp": "17:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Kingdom Hearts III",
+      "kind": "game",
+      "description": "Used as a price comparison for how expensive a loose copy of Sqoon is.",
+      "timestamp": "26:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_III",
+          "label": "Wikipedia: Kingdom Hearts III",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Metroid",
+      "kind": "game",
+      "description": "Used as an example of a game that costs more because people want to play it, not because it is rare.",
+      "timestamp": "27:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Metroid",
+          "label": "Wikipedia: Super Metroid",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Broderbund",
+      "kind": "company",
+      "description": "Publisher of Sqoon in North America, part of the September 1987 batch of Broderbund NES releases.",
+      "timestamp": "27:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Broderbund",
+          "label": "Wikipedia: Broderbund",
+          "source": "wikipedia",
+          "note": "American software company"
+        }
+      ]
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "A poorly regarded NES game also published by Broderbund, mentioned as an example of their weirder output.",
+      "timestamp": "27:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Hyper Light Drifter",
+      "kind": "game",
+      "description": "Mike's comparison for what a modern Sqoon remake could feel like.",
+      "timestamp": "34:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hyper_Light_Drifter",
+          "label": "Wikipedia: Hyper Light Drifter",
+          "source": "wikipedia",
+          "note": "2016 action role-playing video game"
+        }
+      ]
+    },
+    {
+      "name": "Unity",
+      "kind": "other",
+      "description": "The game engine Sam was jokingly asked to use to recreate Sqoon in 20 minutes.",
+      "timestamp": "43:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Unity_(game_engine)",
+          "label": "Wikipedia: Unity (game engine)",
+          "source": "wikipedia",
+          "note": "Cross-platform video game and simulation engine"
+        }
+      ]
+    },
+    {
+      "name": "Yellow Submarine",
+      "kind": "film_tv_music",
+      "description": "The Beatles animated film the hosts thought of when seeing the pink submarine, imagining a Beatles ROM hack.",
+      "timestamp": "42:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yellow_Submarine_(film)",
+          "label": "Wikipedia: Yellow Submarine (film)",
+          "source": "wikipedia",
+          "note": "1968 film by George Dunning"
+        }
+      ]
+    },
+    {
+      "name": "The Hunt for Red October",
+      "kind": "film_tv_music",
+      "description": "Submarine film with Sean Connery, joked about as a crossover.",
+      "timestamp": "42:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+          "label": "Wikipedia: The Hunt for Red October (film)",
+          "source": "wikipedia",
+          "note": "1990 film directed by John McTiernan"
+        }
+      ],
+      "episode_key": "424-the-hunt-for-red-october",
+      "episode_title": "The Hunt for Red October"
+    },
+    {
+      "name": "The Beatles",
+      "kind": "person",
+      "description": "Band the hosts imagined as the characters in a Yellow Submarine ROM hack of Sqoon.",
+      "timestamp": "42:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Beatles",
+          "label": "Wikipedia: The Beatles",
+          "source": "wikipedia",
+          "note": "English rock band (1960–1970)"
+        }
+      ]
+    },
+    {
+      "name": "Sean Connery",
+      "kind": "person",
+      "description": "Actor in The Hunt for Red October, mentioned in the submarine crossover joke.",
+      "timestamp": "42:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sean_Connery",
+          "label": "Wikipedia: Sean Connery",
+          "source": "wikipedia",
+          "note": "Scottish actor and producer (1930–2020)"
+        }
+      ]
+    },
+    {
+      "name": "The Pentagon",
+      "kind": "event_or_term",
+      "description": "The Japanese manual names the Pentagon where the English manual says the Earth Defense Army.",
+      "timestamp": "09:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Pentagon",
+          "label": "Wikipedia: The Pentagon",
+          "source": "wikipedia",
+          "note": "Headquarters of the U.S. Department of Defense"
+        }
+      ]
+    },
+    {
+      "name": "Moai",
+      "kind": "event_or_term",
+      "description": "The stone heads of Easter Island, joked about as the Neptunians' earlier food source.",
+      "timestamp": "20:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moai",
+          "label": "Wikipedia: Moai",
+          "source": "wikipedia",
+          "note": "Monolithic statues on Easter Island"
+        }
+      ]
+    },
+    {
+      "name": "Orca",
+      "kind": "other",
+      "description": "The black and white sea animal the hosts argued about, versus sharks and dolphins, among Sqoon's enemies.",
+      "timestamp": "11:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Orca",
+          "label": "Wikipedia: Orca",
+          "source": "wikipedia",
+          "note": "Largest living species of dolphin"
+        }
+      ]
+    },
+    {
+      "name": "Decompression sickness",
+      "kind": "event_or_term",
+      "description": "The bends, joked about as what freed humans would suffer from deep-sea pressure.",
+      "timestamp": "14:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Decompression_sickness",
+          "label": "Wikipedia: Decompression sickness",
+          "source": "wikipedia",
+          "note": "Disorder caused by dissolved gases forming bubbles in tissues"
+        }
+      ]
+    }
+  ]
+}

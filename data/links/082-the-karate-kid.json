@@ -1,0 +1,627 @@
+{
+  "episode": 82,
+  "title": "082 - The Karate Kid",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (no web search results available: search budget exhausted, Wikipedia only)",
+  "transcript_hash": "7ad9dc245bc8",
+  "items": [
+    {
+      "name": "The Karate Kid",
+      "kind": "game",
+      "description": "The main game: LJN's 1987 NES adaptation, mostly based on Part II, with a tournament and side-scrolling levels.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid (1984 film)",
+      "kind": "film_tv_music",
+      "description": "The 1984 original movie; Sean saw it for the first time before recording.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid",
+          "label": "Wikipedia: The Karate Kid",
+          "source": "wikipedia",
+          "note": "1984 film by John Avildsen"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid Part II",
+      "kind": "film_tv_music",
+      "description": "The 1986 sequel set in Okinawa, which most of the NES game is based on.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid_Part_II",
+          "label": "Wikipedia: The Karate Kid Part II",
+          "source": "wikipedia",
+          "note": "1986 American film"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid Part III",
+      "kind": "film_tv_music",
+      "description": "The 1989 third movie, where Daniel defends his title against John Kreese.",
+      "timestamp": "35:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid_Part_III",
+          "label": "Wikipedia: The Karate Kid Part III",
+          "source": "wikipedia",
+          "note": "1989 American martial arts drama film"
+        }
+      ]
+    },
+    {
+      "name": "The Next Karate Kid",
+      "kind": "film_tv_music",
+      "description": "The 1994 fourth film starring Hilary Swank, which Joe saw many times.",
+      "timestamp": "02:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Next_Karate_Kid",
+          "label": "Wikipedia: The Next Karate Kid",
+          "source": "wikipedia",
+          "note": "1994 American martial arts drama film by Christopher Cain"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid (2010 film)",
+      "kind": "film_tv_music",
+      "description": "The 2010 remake set in Beijing with Jackie Chan and Jaden Smith.",
+      "timestamp": "39:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid_(2010_film)",
+          "label": "Wikipedia: The Karate Kid (2010 film)",
+          "source": "wikipedia",
+          "note": "Film by Harald Zwart"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid animated series",
+      "kind": "film_tv_music",
+      "description": "A short-lived 1989 NBC cartoon spinoff of the movies.",
+      "timestamp": "40:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid_(TV_series)",
+          "label": "Wikipedia: The Karate Kid (TV series)",
+          "source": "wikipedia",
+          "note": "Television series"
+        }
+      ]
+    },
+    {
+      "name": "Cobra Kai",
+      "kind": "film_tv_music",
+      "description": "The sequel series, originally on YouTube Premium, following Daniel and Johnny's rivalry.",
+      "timestamp": "30:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Kai",
+          "label": "Wikipedia: Cobra Kai",
+          "source": "wikipedia",
+          "note": "American martial arts comedy drama television series (2018–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Ralph Macchio",
+      "kind": "person",
+      "description": "The actor who plays Daniel LaRusso, compared to Rocky-era Stallone.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ralph_Macchio",
+          "label": "Wikipedia: Ralph Macchio",
+          "source": "wikipedia",
+          "note": "American actor (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Pat Morita",
+      "kind": "person",
+      "description": "Actor behind Mr. Miyagi, who appears as a pickup in the game.",
+      "timestamp": "02:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pat_Morita",
+          "label": "Wikipedia: Pat Morita",
+          "source": "wikipedia",
+          "note": "American actor and comedian (1932–2005)"
+        }
+      ]
+    },
+    {
+      "name": "Hilary Swank",
+      "kind": "person",
+      "description": "Actress starring in The Next Karate Kid.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hilary_Swank",
+          "label": "Wikipedia: Hilary Swank",
+          "source": "wikipedia",
+          "note": "American actress (born 1974)"
+        }
+      ]
+    },
+    {
+      "name": "Jackie Chan",
+      "kind": "person",
+      "description": "Star of the 2010 Karate Kid remake.",
+      "timestamp": "39:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "label": "Wikipedia: Jackie Chan",
+          "source": "wikipedia",
+          "note": "Hong Kong martial artist and actor (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Jaden Smith",
+      "kind": "person",
+      "description": "Star of the 2010 Karate Kid remake.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaden_Smith",
+          "label": "Wikipedia: Jaden Smith",
+          "source": "wikipedia",
+          "note": "American rapper and actor (born 1998)"
+        }
+      ]
+    },
+    {
+      "name": "William Zabka",
+      "kind": "person",
+      "description": "Actor who played Johnny Lawrence, the lead of Cobra Kai.",
+      "timestamp": "41:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/William_Zabka",
+          "label": "Wikipedia: William Zabka",
+          "source": "wikipedia",
+          "note": "American actor (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Psycho (1998 film)",
+      "kind": "film_tv_music",
+      "description": "The shot-for-shot remake with Vince Vaughn, mentioned as a movie remake example.",
+      "timestamp": "00:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Psycho_(1998_film)",
+          "label": "Wikipedia: Psycho (1998 film)",
+          "source": "wikipedia",
+          "note": "Film by Gus Van Sant"
+        }
+      ]
+    },
+    {
+      "name": "Christopher Nolan",
+      "kind": "person",
+      "description": "Joked about as director of Psycho; his first film was Following.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+          "label": "Wikipedia: Christopher Nolan",
+          "source": "wikipedia",
+          "note": "British and American filmmaker (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Following (film)",
+      "kind": "film_tv_music",
+      "description": "Christopher Nolan's first film, discussed in a joke about its title.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Following",
+          "label": "Wikipedia: Following",
+          "source": "wikipedia",
+          "note": "1998 film by Christopher Nolan"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "The toy and game publisher behind The Karate Kid, Jaws and many licensed NES games.",
+      "timestamp": "27:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Irem's earlier episode-five NES game, compared to Karate Kid and recommended instead.",
+      "timestamp": "15:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Jaws",
+      "kind": "game",
+      "description": "LJN's earlier NES game, called jankier than the Karate Kid.",
+      "timestamp": "07:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "081-jaws",
+      "episode_title": "JAWS"
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "Konami's NES sequel, which the hosts wrongly thought was an LJN game.",
+      "timestamp": "08:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer of The Goonies II.",
+      "timestamp": "33:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "The fighting game series the opening tournament mode reminded them of.",
+      "timestamp": "12:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "M.U.S.C.L.E.",
+      "kind": "game",
+      "description": "An earlier NES fighting game Joe would rather play than Karate Kid.",
+      "timestamp": "47:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Match%3A_M.U.S.C.L.E.",
+          "label": "Wikipedia: Tag Team Match: M.U.S.C.L.E.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "A weirder game already on the Essential Games List.",
+      "timestamp": "43:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stinger_(1983_video_game)",
+          "label": "Wikipedia: Stinger (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Slalom (video game)",
+      "kind": "game",
+      "description": "Another game on the Essential Games List.",
+      "timestamp": "43:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "A game on the Essential Games List.",
+      "timestamp": "43:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "A game on the Essential Games List.",
+      "timestamp": "43:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Friday the 13th",
+      "kind": "game",
+      "description": "An upcoming LJN game.",
+      "timestamp": "33:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_the_13th_(1989_video_game)",
+          "label": "Wikipedia: Friday the 13th (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "161-friday-the-13th",
+      "episode_title": "Friday the 13th"
+    },
+    {
+      "name": "Who Framed Roger Rabbit",
+      "kind": "game",
+      "description": "An upcoming LJN tie-in game.",
+      "timestamp": "34:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit_(1989_video_game)",
+          "label": "Wikipedia: Who Framed Roger Rabbit (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "224-who-framed-roger-rabbit",
+      "episode_title": "Who Framed Roger Rabbit?"
+    },
+    {
+      "name": "Mr. Mosquito",
+      "kind": "game",
+      "description": "A PS2 game about killing mosquitoes, joked about as a spiritual sequel to the fly-catching minigame.",
+      "timestamp": "44:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mister_Mosquito",
+          "label": "Wikipedia: Mister Mosquito",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Paint",
+      "kind": "game",
+      "description": "Original home of the fly-swatter minigame.",
+      "timestamp": "45:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Paint",
+          "label": "Wikipedia: Mario Paint",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Maker",
+      "kind": "game",
+      "description": "Contains a fly-swatter minigame the hosts mention.",
+      "timestamp": "28:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker",
+          "label": "Wikipedia: Super Mario Maker",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nidhogg",
+      "kind": "game",
+      "description": "A PS4 dueling game Joe likes, where the stage scrolls endlessly.",
+      "timestamp": "30:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nidhogg_(video_game)",
+          "label": "Wikipedia: Nidhogg (video game)",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Evolution Championship Series",
+      "kind": "event_or_term",
+      "description": "The fighting game tournament where nobody plays Karate Kid.",
+      "timestamp": "29:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Evolution_Championship_Series",
+          "label": "Wikipedia: Evolution Championship Series",
+          "source": "wikipedia",
+          "note": "Annual United States fighting game tournament"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter V",
+      "kind": "game",
+      "description": "Top-level players of this game were imagined playing Karate Kid.",
+      "timestamp": "29:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_V",
+          "label": "Wikipedia: Street Fighter V",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hey Arnold!",
+      "kind": "film_tv_music",
+      "description": "Episode where Grandma teaches Arnold to catch bugs by hand.",
+      "timestamp": "45:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hey_Arnold!",
+          "label": "Wikipedia: Hey Arnold!",
+          "source": "wikipedia",
+          "note": "American animated television series (1996-2004)"
+        }
+      ]
+    },
+    {
+      "name": "Jurassic Park (film)",
+      "kind": "film_tv_music",
+      "description": "Mr. Miyagi's cartoon safari outfit reminded them of John Hammond.",
+      "timestamp": "40:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jurassic_Park",
+          "label": "Wikipedia: Jurassic Park",
+          "source": "wikipedia",
+          "note": "1993 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "David Hasselhoff",
+      "kind": "person",
+      "description": "The hosts compared John Kreese's look to him.",
+      "timestamp": "35:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Hasselhoff",
+          "label": "Wikipedia: David Hasselhoff",
+          "source": "wikipedia",
+          "note": "American actor, singer, and television personality (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Boy Meets World",
+      "kind": "film_tv_music",
+      "description": "Show whose Mr. Turner had a similar haircut.",
+      "timestamp": "36:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boy_Meets_World",
+          "label": "Wikipedia: Boy Meets World",
+          "source": "wikipedia",
+          "note": "American television sitcom (1993–2000)"
+        }
+      ]
+    },
+    {
+      "name": "Rick and Morty",
+      "kind": "film_tv_music",
+      "description": "Mr. Poopy Butthole joke about the Goonies II mermaid.",
+      "timestamp": "49:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_and_Morty",
+          "label": "Wikipedia: Rick and Morty",
+          "source": "wikipedia",
+          "note": "American adult animated science fiction sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Rocky",
+      "kind": "film_tv_music",
+      "description": "The boxing movie the first Karate Kid is compared to.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocky",
+          "label": "Wikipedia: Rocky",
+          "source": "wikipedia",
+          "note": "1976 film by John G. Avildsen"
+        }
+      ]
+    },
+    {
+      "name": "YouTube Premium",
+      "kind": "website_or_article",
+      "description": "Streaming service where Cobra Kai originally aired.",
+      "timestamp": "30:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/YouTube_Premium",
+          "label": "Wikipedia: YouTube Premium",
+          "source": "wikipedia",
+          "note": "Paid streaming subscription service"
+        }
+      ]
+    }
+  ]
+}

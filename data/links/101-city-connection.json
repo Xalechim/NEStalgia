@@ -1,0 +1,374 @@
+{
+  "episode": 101,
+  "title": "101 - City Connection",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia-only (web search budget exhausted), links verified by script",
+  "transcript_hash": "1e65a4d9af03",
+  "items": [
+    {
+      "name": "City Connection",
+      "kind": "game",
+      "description": "The episode's game: a Jaleco arcade driving game ported to the NES where you paint every road by driving over it.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/City_Connection",
+          "label": "Wikipedia: City Connection",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "The Japanese developer and publisher behind City Connection, founded in 1974; their parent company went bankrupt in 2014.",
+      "timestamp": "01:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Honda City",
+      "kind": "other",
+      "description": "The Honda hatchback the player drives in the game, licensed from Honda; the hosts found a 1985 one sold at auction.",
+      "timestamp": "01:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Honda_City",
+          "label": "Wikipedia: Honda City",
+          "source": "wikipedia",
+          "note": "Subcompact car by Honda, since 1981"
+        }
+      ]
+    },
+    {
+      "name": "Bases Loaded",
+      "kind": "game",
+      "description": "Jaleco's baseball game, coming up soon on the show.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_(video_game)",
+          "label": "Wikipedia: Bases Loaded (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "106-bases-loaded",
+      "episode_title": "BASES LOADED"
+    },
+    {
+      "name": "Tose",
+      "kind": "company",
+      "description": "The Japanese development studio Jaleco mainly worked with; the hosts joke about how to pronounce it.",
+      "timestamp": "02:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Compared to City Connection: eat all the dots on a fully visible maze versus painting roads you can barely see.",
+      "timestamp": "07:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Splatoon",
+      "kind": "game",
+      "description": "The hosts joke that painting roads is exactly like Splatoon's paint-covering gameplay.",
+      "timestamp": "08:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Splatoon",
+          "label": "Wikipedia: Splatoon",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "148-platoon",
+      "episode_title": "Platoon"
+    },
+    {
+      "name": "Karate Champ",
+      "kind": "game",
+      "description": "Mentioned (as Karate Jam) for its good backgrounds despite being a bad game.",
+      "timestamp": "16:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+          "label": "Wikipedia: Karate Champ",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "036-karate-champ",
+      "episode_title": "KARATE CHAMP"
+    },
+    {
+      "name": "Highway Star",
+      "kind": "film_tv_music",
+      "description": "The Deep Purple song remixed in the NES version's music.",
+      "timestamp": "18:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Highway_Star_(song)",
+          "label": "Wikipedia: Highway Star (song)",
+          "source": "wikipedia",
+          "note": "1972 single by Deep Purple"
+        }
+      ]
+    },
+    {
+      "name": "Deep Purple",
+      "kind": "person",
+      "description": "The British hard rock band whose song Highway Star appears in the game, apparently unlicensed.",
+      "timestamp": "18:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deep_Purple",
+          "label": "Wikipedia: Deep Purple",
+          "source": "wikipedia",
+          "note": "British rock band"
+        }
+      ]
+    },
+    {
+      "name": "Radiohead",
+      "kind": "person",
+      "description": "Joked about in connection with the game's 'Flow Waltzer' track; the joke is a mishearing.",
+      "timestamp": "18:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Radiohead",
+          "label": "Wikipedia: Radiohead",
+          "source": "wikipedia",
+          "note": "English rock band"
+        }
+      ]
+    },
+    {
+      "name": "Cruis'n USA",
+      "kind": "game",
+      "description": "The racing series the hosts note has no connection to the earlier arcade Cruisin'.",
+      "timestamp": "27:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cruis'n_USA",
+          "label": "Wikipedia: Cruis'n USA",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "The hosts ask whether being chased by cops in City Connection feels like playing GTA.",
+      "timestamp": "24:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "Mentioned as one of the few female characters on the NES so far, alongside Samus.",
+      "timestamp": "05:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Samus Aran",
+      "kind": "person",
+      "description": "Metroid's heroine, named as one of the few women representatives on the NES at this point.",
+      "timestamp": "05:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Samus_Aran",
+          "label": "Wikipedia: Samus Aran",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Cited as the adventure through Hyrule that the NES can do, unlike controlling a car well.",
+      "timestamp": "33:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned in a joke that Mario didn't steal from anybody, regarding licensed music.",
+      "timestamp": "18:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Speed",
+      "kind": "film_tv_music",
+      "description": "The 1994 movie about a bus that can't slow down, joked about as showing the dangers of bus driving.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Speed_(1994_film)",
+          "label": "Wikipedia: Speed (1994 film)",
+          "source": "wikipedia",
+          "note": "1994 action film by Jan de Bont"
+        }
+      ]
+    },
+    {
+      "name": "Taxi Driver",
+      "kind": "film_tv_music",
+      "description": "Joked about at the start when discussing the dangers of driving taxis.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taxi_Driver",
+          "label": "Wikipedia: Taxi Driver",
+          "source": "wikipedia",
+          "note": "1976 film by Martin Scorsese"
+        }
+      ]
+    },
+    {
+      "name": "Sylvester Stallone",
+      "kind": "person",
+      "description": "Joked about as the special guest on the next Rambo episode.",
+      "timestamp": "33:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
+          "label": "Wikipedia: Sylvester Stallone",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Cruella de Vil",
+      "kind": "film_tv_music",
+      "description": "Joked about as a listener looking for Dalmatians when the hosts say episode 101.",
+      "timestamp": "33:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cruella_de_Vil",
+          "label": "Wikipedia: Cruella de Vil",
+          "source": "wikipedia",
+          "note": "Character in One Hundred and One Dalmatians"
+        }
+      ]
+    },
+    {
+      "name": "Banksy",
+      "kind": "person",
+      "description": "Joked comparison: the painter-heroine vandalizing cities is like the street artist.",
+      "timestamp": "31:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Banksy",
+          "label": "Wikipedia: Banksy",
+          "source": "wikipedia",
+          "note": "Graffiti artist, political activist and painter"
+        }
+      ]
+    },
+    {
+      "name": "Sherwin-Williams",
+      "kind": "company",
+      "description": "Used in a joke about the exclusive New York paint store from the manual versus a regular paint brand.",
+      "timestamp": "32:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sherwin-Williams",
+          "label": "Wikipedia: Sherwin-Williams",
+          "source": "wikipedia",
+          "note": "American paint and coating company"
+        }
+      ]
+    },
+    {
+      "name": "Schrödinger's cat",
+      "kind": "event_or_term",
+      "description": "Joke about the cat that appears unpredictably in front of you.",
+      "timestamp": "06:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Schr%C3%B6dinger's_cat",
+          "label": "Wikipedia: Schrödinger's cat",
+          "source": "wikipedia",
+          "note": "Thought experiment in quantum mechanics"
+        }
+      ]
+    },
+    {
+      "name": "NYPD",
+      "kind": "company",
+      "description": "The game's New York stage uses NYPD-style police cars.",
+      "timestamp": "17:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_City_Police_Department",
+          "label": "Wikipedia: New York City Police Department",
+          "source": "wikipedia",
+          "note": "American municipal police force"
+        }
+      ]
+    }
+  ]
+}

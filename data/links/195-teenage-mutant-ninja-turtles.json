@@ -1,0 +1,532 @@
+{
+  "episode": 195,
+  "title": "195 - Teenage Mutant Ninja Turtles",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links verified by script; no web search results available (search budget exhausted)",
+  "transcript_hash": "f81ee9b2fe1e",
+  "items": [
+    {
+      "name": "Teenage Mutant Ninja Turtles (NES)",
+      "kind": "game",
+      "description": "The episode's game: Konami's action-adventure platformer with a top-down overworld and switchable turtles.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(NES_video_game)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "The gigantic franchise the game belongs to, which began as a gritty comic.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles (1987 TV series)",
+      "kind": "film_tv_music",
+      "description": "The 1989-era cartoon that made the Turtles hugely popular and produced the toys.",
+      "timestamp": "01:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (1987 TV series)",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+      "kind": "film_tv_music",
+      "description": "The second live-action movie, which one host loves because the turtles barely fight.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_II%3A_The_Secret_of_the_Ooze",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+          "source": "wikipedia",
+          "note": "1991 film by Michael Pressman"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles (2014 film)",
+      "kind": "film_tv_music",
+      "description": "The Michael Bay-produced CGI Turtles movie, compared against the suit-based originals.",
+      "timestamp": "03:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(2014_film)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (2014 film)",
+          "source": "wikipedia",
+          "note": "Film by Jonathan Liebesman"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles (1990 film)",
+      "kind": "film_tv_music",
+      "description": "The first live-action movie, with its obvious people-in-suits Turtles.",
+      "timestamp": "02:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1990_film)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (1990 film)",
+          "source": "wikipedia",
+          "note": "Film by Steve Barron"
+        }
+      ]
+    },
+    {
+      "name": "Michael Bay",
+      "kind": "person",
+      "description": "Producer of the 2014 CGI Turtles movie.",
+      "timestamp": "03:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Bay",
+          "label": "Wikipedia: Michael Bay",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Shredder",
+      "kind": "other",
+      "description": "The Turtles' main villain and final boss of the game.",
+      "timestamp": "07:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shredder_(Teenage_Mutant_Ninja_Turtles)",
+          "label": "Wikipedia: Shredder (Teenage Mutant Ninja Turtles)",
+          "source": "wikipedia",
+          "note": "Supervillain in the Teenage Mutant Ninja Turtles franchise"
+        }
+      ]
+    },
+    {
+      "name": "April O'Neil",
+      "kind": "other",
+      "description": "The reporter whose kidnapping starts the game; she then gives tips from the sidelines.",
+      "timestamp": "07:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/April_O'Neil",
+          "label": "Wikipedia: April O'Neil",
+          "source": "wikipedia",
+          "note": "Fictional character in the Teenage Mutant Ninja Turtles universe"
+        }
+      ]
+    },
+    {
+      "name": "Bebop and Rocksteady",
+      "kind": "other",
+      "description": "The mutant warthog and rhino henchmen who kidnap April and appear as early bosses.",
+      "timestamp": "07:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bebop_and_Rocksteady",
+          "label": "Wikipedia: Bebop and Rocksteady",
+          "source": "wikipedia",
+          "note": "Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Splinter",
+      "kind": "other",
+      "description": "The Turtles' rat sensei, captured by Shredder.",
+      "timestamp": "07:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Splinter_(Teenage_Mutant_Ninja_Turtles)",
+          "label": "Wikipedia: Splinter (Teenage Mutant Ninja Turtles)",
+          "source": "wikipedia",
+          "note": "Fictional mutant rat and martial arts instructor"
+        }
+      ]
+    },
+    {
+      "name": "Krang",
+      "kind": "other",
+      "description": "The alien villain the hosts were surprised not to see in the game.",
+      "timestamp": "36:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Krang",
+          "label": "Wikipedia: Krang",
+          "source": "wikipedia",
+          "note": "Fictional Teenage Mutant Ninja Turtles character"
+        }
+      ]
+    },
+    {
+      "name": "Foot Clan",
+      "kind": "other",
+      "description": "Shredder's ninja army, which the hosts joke could explain the game's invented enemies.",
+      "timestamp": "33:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Foot_Clan",
+          "label": "Wikipedia: Foot Clan",
+          "source": "wikipedia",
+          "note": "Fictional ninja clan in the TMNT franchise"
+        }
+      ]
+    },
+    {
+      "name": "Kevin Eastman and Peter Laird",
+      "kind": "person",
+      "description": "Creators of the original Turtles comic; Eastman is credited by name for the Daredevil ooze origin.",
+      "timestamp": "52:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kevin_Eastman",
+          "label": "Wikipedia: Kevin Eastman",
+          "source": "wikipedia",
+          "note": "American comic book artist and writer"
+        }
+      ]
+    },
+    {
+      "name": "Daredevil",
+      "kind": "other",
+      "description": "The Marvel hero whose radioactive ooze origin inspired the Turtles' mutation in the original comic.",
+      "timestamp": "52:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_character)",
+          "label": "Wikipedia: Daredevil (Marvel Comics character)",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Frank Miller",
+      "kind": "person",
+      "description": "Daredevil and Dark Knight Returns writer-artist who influenced the Turtles' gritty comic.",
+      "timestamp": "52:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+          "label": "Wikipedia: Frank Miller",
+          "source": "wikipedia",
+          "note": "American writer, artist, and director (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "The Dark Knight Returns",
+      "kind": "other",
+      "description": "Frank Miller's dark Batman comic, compared to the original Turtles comic's tone.",
+      "timestamp": "53:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Returns",
+          "label": "Wikipedia: The Dark Knight Returns",
+          "source": "wikipedia",
+          "note": "1986 four-issue comic book miniseries by Frank Miller"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Compared for its overworld map, which the Turtles game replaces with a free-roaming city view.",
+      "timestamp": "11:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Cited as the supposed first game to turn the save-the-princess trope on its head.",
+      "timestamp": "08:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "The tight-controlling platformer the hosts wish the Turtles had moved like.",
+      "timestamp": "16:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Another large-sprite NES game that the hosts say still feels better to control.",
+      "timestamp": "18:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Another large-sprite NES game that the hosts say feels better than the Turtles.",
+      "timestamp": "18:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "The NES ninja game on the Essential Games List, held up as how a ninja should control.",
+      "timestamp": "18:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles III: The Manhattan Project",
+      "kind": "game",
+      "description": "The third NES Turtles game, which Joe loved as a kid.",
+      "timestamp": "47:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_III%3A_The_Manhattan_Project",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles III: The Manhattan Project",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+      "kind": "game",
+      "description": "The late-era NES Turtles fighting game, now a collectible.",
+      "timestamp": "48:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Tournament_Fighters",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles: Tournament Fighters",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Turtles in Time",
+      "kind": "game",
+      "description": "The beloved arcade and Super Nintendo Turtles game that the show likely won't reach.",
+      "timestamp": "47:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles: Turtles in Time",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles (2012 TV series)",
+      "kind": "film_tv_music",
+      "description": "The CGI Turtles show one host worked on.",
+      "timestamp": "50:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(2012_TV_series)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (2012 TV series)",
+          "source": "wikipedia",
+          "note": "Animated series"
+        }
+      ]
+    },
+    {
+      "name": "Rise of the Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "The recent TV series that changed the formula and was cancelled.",
+      "timestamp": "51:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rise_of_the_Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Rise of the Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Bart Simpson",
+      "kind": "other",
+      "description": "The Simpsons character the host associates with the word cowabunga.",
+      "timestamp": "53:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bart_Simpson",
+          "label": "Wikipedia: Bart Simpson",
+          "source": "wikipedia",
+          "note": "Fictional character from The Simpsons franchise"
+        }
+      ]
+    },
+    {
+      "name": "Cowboy Bebop",
+      "kind": "film_tv_music",
+      "description": "The anime a host jokingly mixed up with Bebop from the Turtles.",
+      "timestamp": "30:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cowboy_Bebop",
+          "label": "Wikipedia: Cowboy Bebop",
+          "source": "wikipedia",
+          "note": "1998 space western anime television series"
+        }
+      ]
+    },
+    {
+      "name": "Track & Field II",
+      "kind": "game",
+      "description": "Next week's game, the sequel to Track & Field.",
+      "timestamp": "1:00:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_II",
+          "label": "Wikipedia: Track & Field II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Track & Field",
+      "kind": "game",
+      "description": "The original game the hosts previously rated a Play It.",
+      "timestamp": "1:00:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+          "label": "Wikipedia: Track & Field (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "042-track-field",
+      "episode_title": "TRACK & FIELD"
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "Mentioned for its environmental storytelling similar to the no-radar message.",
+      "timestamp": "45:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared for its clear grid-room map, unlike the Turtles map.",
+      "timestamp": "45:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "The game's publisher, credited with the Turtles NES release.",
+      "timestamp": "07:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "other",
+      "description": "Used as an example of a property whose rights are split between companies.",
+      "timestamp": "37:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man",
+          "label": "Wikipedia: Spider-Man",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    }
+  ]
+}

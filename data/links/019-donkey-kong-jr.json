@@ -1,0 +1,478 @@
+{
+  "episode": 19,
+  "title": "019 - Donkey Kong Jr.",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "5c78fdbe43d7",
+  "items": [
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "The episode's game: Mario has caged Donkey Kong, and you play his son climbing vines and chains to free him.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7302/",
+          "label": "Donkey Kong Junior (MobyGames)",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Donkey_Kong_Junior",
+          "label": "Donkey Kong Junior (StrategyWiki)",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Donkey%20Kong%20Classics%20%28USA%2C%20Europe%29_text.pdf",
+          "label": "Donkey Kong Classics manual (archive.org)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The 1981 arcade game and previous episode, whose level structure this sequel copies.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Nintendo's mascot, here the villain; this is the first game where he is universally called Mario.",
+      "timestamp": "00:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The earlier game most kids played first, making Mario as a villain feel strange.",
+      "timestamp": "01:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Pauline",
+      "kind": "other",
+      "description": "Mario's girlfriend from the first Donkey Kong, joked to have left him.",
+      "timestamp": "04:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pauline_(Nintendo)",
+          "label": "Wikipedia: Pauline (Nintendo)",
+          "source": "wikipedia",
+          "note": "Fictional character in Nintendo's Mario and Donkey Kong franchises"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Creator of Donkey Kong and Donkey Kong Jr., quoted from an interview about the sequel.",
+      "timestamp": "12:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Yoshio Sakamoto",
+      "kind": "person",
+      "description": "Metroid designer who did some pixel art on this game and designed Wrecking Crew.",
+      "timestamp": "12:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshio_Sakamoto",
+          "label": "Wikipedia: Yoshio Sakamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Popeye",
+      "kind": "film_tv_music",
+      "description": "Cartoon sailor Miyamoto originally wanted to adapt, before Donkey Kong; the Popeye episode is coming.",
+      "timestamp": "15:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye",
+          "label": "Wikipedia: Popeye",
+          "source": "wikipedia",
+          "note": "Comic and cartoon character"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "One of two R.O.B. games; the only major Nintendo games without an arcade version.",
+      "timestamp": "10:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/7323/gyromite/",
+          "label": "Gyromite (MobyGames)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "The other R.O.B. game, also lacking an arcade port.",
+      "timestamp": "10:00",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Robot_Block",
+          "label": "Robot Block (Stack-Up) (StrategyWiki)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's robot accessory used by Gyromite and Stack-Up; the hosts joke they are never done with Rob.",
+      "timestamp": "10:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Accessories/R_O_B",
+          "label": "R.O.B. (Giant Bomb)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "Educational spin-off that the hosts thought was Junior's last appearance.",
+      "timestamp": "18:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-18503/",
+          "label": "Donkey Kong Jr. Math (Giant Bomb)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "Rare game that made Cranky Kong the original Donkey Kong and muddled the family tree.",
+      "timestamp": "18:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country 2: Diddy's Kong Quest",
+      "kind": "game",
+      "description": "Its manual has Cranky Kong calling the current Donkey Kong his son.",
+      "timestamp": "19:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_2",
+          "label": "Wikipedia: Donkey Kong Country 2",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cranky Kong",
+      "kind": "other",
+      "description": "Elderly ape in Donkey Kong Country, said to be the original arcade Donkey Kong.",
+      "timestamp": "18:34",
+      "links": [
+        {
+          "url": "https://www.nintendoworldreport.com/feature/74520",
+          "label": "The Donkey Kong family tree explained",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Diddy Kong",
+      "kind": "other",
+      "description": "Donkey Kong's sidekick; Sean suggests Junior evolved into him.",
+      "timestamp": "18:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diddy_Kong",
+          "label": "Wikipedia: Diddy Kong",
+          "source": "wikipedia",
+          "note": "Donkey Kong character"
+        }
+      ]
+    },
+    {
+      "name": "Mario Tennis (Nintendo 64)",
+      "kind": "game",
+      "description": "Donkey Kong Jr.'s last appearance, according to the hosts.",
+      "timestamp": "18:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Tennis",
+          "label": "Wikipedia: Mario Tennis",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        },
+        {
+          "url": "https://www.mariowiki.com/DK_Jr",
+          "label": "Donkey Kong Jr. (Super Mario Wiki)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Kart",
+      "kind": "game",
+      "description": "Donkey Kong Jr. is playable there even though Donkey Kong is not.",
+      "timestamp": "18:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Kart",
+          "label": "Wikipedia: Super Mario Kart",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong 3",
+      "kind": "game",
+      "description": "Next week's episode and the end of the Donkey Kong month.",
+      "timestamp": "26:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+          "label": "Wikipedia: Donkey Kong 3",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "020-donkey-kong-3",
+      "episode_title": "DONKEY KONG 3"
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "NES launch-era game Sakamoto designed.",
+      "timestamp": "13:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7681/wrecking-crew/credits/nes/",
+          "label": "Wrecking Crew credits (MobyGames)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Comparison for a short game made of five hard levels.",
+      "timestamp": "24:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Ridley",
+      "kind": "other",
+      "description": "Metroid villain, used as a joke about characters too big to be playable.",
+      "timestamp": "14:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ridley_(Metroid)",
+          "label": "Wikipedia: Ridley (Metroid)",
+          "source": "wikipedia",
+          "note": "Metroid antagonist"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Where fans keep asking for Ridley, in the joke about big characters.",
+      "timestamp": "14:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Tron",
+      "kind": "film_tv_music",
+      "description": "The third stage's electric, techy look reminded the hosts of Tron.",
+      "timestamp": "07:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tron",
+          "label": "Wikipedia: Tron",
+          "source": "wikipedia",
+          "note": "1982 film by Steven Lisberger"
+        }
+      ]
+    },
+    {
+      "name": "Avengers: Infinity War",
+      "kind": "film_tv_music",
+      "description": "The 2018 movie the hosts joke you could watch instead of playing.",
+      "timestamp": "22:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Avengers%3A_Infinity_War",
+          "label": "Wikipedia: Avengers: Infinity War",
+          "source": "wikipedia",
+          "note": "2018 Marvel Studios film"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Joked about as a future game where Mario might be the villain.",
+      "timestamp": "17:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Planet of the Apes",
+      "kind": "film_tv_music",
+      "description": "Movie franchise the hosts compare to playing as a gorilla.",
+      "timestamp": "11:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Planet_of_the_Apes",
+          "label": "Wikipedia: Planet of the Apes",
+          "source": "wikipedia",
+          "note": "American science fiction media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Green Lantern",
+      "kind": "other",
+      "description": "Comic character used to joke about changing character identities.",
+      "timestamp": "20:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Green_Lantern",
+          "label": "Wikipedia: Green Lantern",
+          "source": "wikipedia",
+          "note": "Multiple superheroes from the DC universe"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of NES games worth playing today.",
+      "timestamp": "22:29",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Miyamoto interview with Official Nintendo Magazine",
+      "kind": "website_or_article",
+      "description": "Interview quoted for how Donkey Kong Jr. came about and why Mario is the villain.",
+      "timestamp": "13:30",
+      "links": [
+        {
+          "url": "https://zeldadungeon.net/wiki/Interview:Official_Nintendo_Magazine_September_14th_2003",
+          "label": "Official Nintendo Magazine interview (Zelda Dungeon wiki)",
+          "source": "other"
+        }
+      ]
+    }
+  ]
+}

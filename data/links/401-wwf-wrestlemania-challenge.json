@@ -1,0 +1,460 @@
+{
+  "episode": 401,
+  "title": "401 - WWF Wrestlemania Challenge",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a7c76fb21739",
+  "items": [
+    {
+      "name": "WWF WrestleMania Challenge",
+      "kind": "game",
+      "description": "The episode's game: a 1990 NES wrestling game with an isometric ring and a custom wrestler called Yourself.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_WrestleMania_Challenge",
+          "label": "Wikipedia: WWF WrestleMania Challenge",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "WWF WrestleMania",
+      "kind": "game",
+      "description": "The first NES WWF game, with a fixed-angle ring view, which this sequel improves on.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_WrestleMania_(1989_video_game)",
+          "label": "Wikipedia: WWF WrestleMania (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "159-wwf-wrestlemania",
+      "episode_title": "WWF Wrestlemania"
+    },
+    {
+      "name": "WWE",
+      "kind": "company",
+      "description": "The wrestling company, called the WWF in 1990; hosts joke about the name change.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE",
+          "label": "Wikipedia: WWE",
+          "source": "wikipedia",
+          "note": "American professional wrestling and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Hulk Hogan",
+      "kind": "person",
+      "description": "Wrestling megastar on the box, fading from favor as the Ultimate Warrior rose.",
+      "timestamp": "03:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Warrior",
+      "kind": "person",
+      "description": "The biggest WWF draw in 1990, who beat Hogan for the title at WrestleMania VI.",
+      "timestamp": "03:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultimate_Warrior",
+          "label": "Wikipedia: Ultimate Warrior",
+          "source": "wikipedia",
+          "note": "American professional wrestler and bodybuilder (1959–2014)"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania VI",
+      "kind": "other",
+      "description": "The 1990 pay-per-view where the Ultimate Warrior took the title from Hulk Hogan.",
+      "timestamp": "03:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_VI",
+          "label": "Wikipedia: WrestleMania VI",
+          "source": "wikipedia",
+          "note": "1990 World Wrestling Federation pay-per-view event"
+        }
+      ]
+    },
+    {
+      "name": "Randy Savage",
+      "kind": "person",
+      "description": "Macho Man, a host's favorite, shown here as the Macho King.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Randy_Savage",
+          "label": "Wikipedia: Randy Savage",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1952–2011)"
+        }
+      ]
+    },
+    {
+      "name": "Big Boss Man",
+      "kind": "person",
+      "description": "Wrestler who played a police officer character and looks plain in the game.",
+      "timestamp": "04:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Boss_Man",
+          "label": "Wikipedia: Big Boss Man",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1963–2004)"
+        }
+      ]
+    },
+    {
+      "name": "Rick Rude",
+      "kind": "person",
+      "description": "Ravishing Rick Rude, a good-looking-gimmick wrestler in the roster.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_Rude",
+          "label": "Wikipedia: Rick Rude",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1958–1999)"
+        }
+      ]
+    },
+    {
+      "name": "Pomp and Circumstance",
+      "kind": "film_tv_music",
+      "description": "Graduation march that was Macho Man's entrance theme.",
+      "timestamp": "05:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pomp_and_Circumstance_Marches",
+          "label": "Wikipedia: Pomp and Circumstance Marches",
+          "source": "wikipedia",
+          "note": "Series of marches for orchestra by Edward Elgar"
+        }
+      ]
+    },
+    {
+      "name": "Stone Cold Steve Austin",
+      "kind": "person",
+      "description": "Wrestler whose theme song could be picked for custom characters in THQ games.",
+      "timestamp": "07:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stone_Cold_Steve_Austin",
+          "label": "Wikipedia: Stone Cold Steve Austin",
+          "source": "wikipedia",
+          "note": "American wrestler & actor (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "THQ",
+      "kind": "company",
+      "description": "Publisher of later wrestling games with create-a-character modes.",
+      "timestamp": "07:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/THQ",
+          "label": "Wikipedia: THQ",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Miss Elizabeth",
+      "kind": "person",
+      "description": "Randy Savage's manager, whom he was rude to as Macho King.",
+      "timestamp": "10:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Miss_Elizabeth",
+          "label": "Wikipedia: Miss Elizabeth",
+          "source": "wikipedia",
+          "note": "American professional wrestling manager (1960–2003)"
+        }
+      ]
+    },
+    {
+      "name": "Richard Belzer",
+      "kind": "person",
+      "description": "Comedian Hulk Hogan choked unconscious in a 1985 TV segment.",
+      "timestamp": "13:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_Belzer",
+          "label": "Wikipedia: Richard Belzer",
+          "source": "wikipedia",
+          "note": "American actor and comedian (1944–2023)"
+        }
+      ]
+    },
+    {
+      "name": "Hacksaw Jim Duggan",
+      "kind": "person",
+      "description": "First opponent in the game's title run.",
+      "timestamp": "20:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jim_Duggan",
+          "label": "Wikipedia: Jim Duggan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Brutus Beefcake",
+      "kind": "person",
+      "description": "Brutus the Barber Beefcake, an opponent in the title run.",
+      "timestamp": "20:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brutus_Beefcake",
+          "label": "Wikipedia: Brutus Beefcake",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Andre the Giant",
+      "kind": "person",
+      "description": "Giant wrestler with the best sprite; the only one who can't climb the ropes.",
+      "timestamp": "20:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_the_Giant",
+          "label": "Wikipedia: André the Giant",
+          "source": "wikipedia",
+          "note": "French wrestler and actor (1946–1993)"
+        }
+      ]
+    },
+    {
+      "name": "The Rock",
+      "kind": "person",
+      "description": "Wrestler cited for his arm-raising entrance style.",
+      "timestamp": "21:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dwayne_Johnson",
+          "label": "Wikipedia: Dwayne Johnson",
+          "source": "wikipedia",
+          "note": "American actor and professional wrestler (born 1972)"
+        }
+      ]
+    },
+    {
+      "name": "Triple H",
+      "kind": "person",
+      "description": "Wrestler cited for spitting on the crowd in his entrance.",
+      "timestamp": "21:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Triple_H",
+          "label": "Wikipedia: Triple H",
+          "source": "wikipedia",
+          "note": "American business executive, professional wrestling promoter and wrestler (born 1969)"
+        }
+      ]
+    },
+    {
+      "name": "Bobby Heenan",
+      "kind": "person",
+      "description": "Andre the Giant's manager, Bobby the Brain Heenan, who could have had an entrance.",
+      "timestamp": "22:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bobby_Heenan",
+          "label": "Wikipedia: Bobby Heenan",
+          "source": "wikipedia",
+          "note": "American wrestling commentator and manager (1944–2017)"
+        }
+      ]
+    },
+    {
+      "name": "Marvel vs. Capcom",
+      "kind": "game",
+      "description": "Fighting game compared to the Survivor Series three-on-three elimination mode.",
+      "timestamp": "19:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom",
+          "label": "Wikipedia: Marvel vs. Capcom",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Survivor Series",
+      "kind": "other",
+      "description": "WWF event whose elimination format inspired a three-on-three mode.",
+      "timestamp": "19:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Survivor_Series",
+          "label": "Wikipedia: Survivor Series",
+          "source": "wikipedia",
+          "note": "WWE pay-per-view and livestreaming event series"
+        }
+      ]
+    },
+    {
+      "name": "WWE Legends of WrestleMania",
+      "kind": "game",
+      "description": "Xbox 360 game where Andre the Giant can't be slammed.",
+      "timestamp": "24:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE_Legends_of_WrestleMania",
+          "label": "Wikipedia: WWE Legends of WrestleMania",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "WCW",
+      "kind": "company",
+      "description": "Rival wrestling promotion whose games also had easy controls.",
+      "timestamp": "28:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Championship_Wrestling",
+          "label": "Wikipedia: World Championship Wrestling",
+          "source": "wikipedia",
+          "note": "American professional wrestling company"
+        }
+      ]
+    },
+    {
+      "name": "The Undertaker",
+      "kind": "person",
+      "description": "Wrestler famous for his half rise after being knocked down.",
+      "timestamp": "30:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Undertaker",
+          "label": "Wikipedia: The Undertaker",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "World Wide Fund for Nature",
+      "kind": "company",
+      "description": "The World Wildlife Fund, jokingly upset about the WWF initials.",
+      "timestamp": "33:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Wildlife_Fund",
+          "label": "Wikipedia: World Wildlife Fund",
+          "source": "wikipedia",
+          "note": "International non-governmental environmental organization"
+        }
+      ]
+    },
+    {
+      "name": "Phobos",
+      "kind": "event_or_term",
+      "description": "Mars moon used to joke about Earth's temporary second moon.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phobos_(moon)",
+          "label": "Wikipedia: Phobos (moon)",
+          "source": "wikipedia",
+          "note": "Larger of the two moons of Mars"
+        }
+      ]
+    },
+    {
+      "name": "King of the Ring",
+      "kind": "other",
+      "description": "WWF pay-per-view; Savage won it and became the Macho King.",
+      "timestamp": "40:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_of_the_Ring_(1987)",
+          "label": "Wikipedia: King of the Ring (1987)",
+          "source": "wikipedia",
+          "note": "Professional wrestling tournament by World Wrestling Federation"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania VII",
+      "kind": "other",
+      "description": "1991 show with Hulk Hogan versus Sergeant Slaughter.",
+      "timestamp": "40:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_VII",
+          "label": "Wikipedia: WrestleMania VII",
+          "source": "wikipedia",
+          "note": "1991 World Wrestling Federation pay-per-view event"
+        }
+      ]
+    },
+    {
+      "name": "Sergeant Slaughter",
+      "kind": "person",
+      "description": "Wrestler whose Iraqi sympathizer storyline during the Gulf War drew death threats.",
+      "timestamp": "40:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sgt._Slaughter",
+          "label": "Wikipedia: Sgt. Slaughter",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1948)"
+        }
+      ]
+    },
+    {
+      "name": "The Super Mario Bros. Super Show!",
+      "kind": "film_tv_music",
+      "description": "Cartoon whose live-action segments featured Sergeant Slaughter.",
+      "timestamp": "41:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Super_Mario_Bros._Super_Show!",
+          "label": "Wikipedia: The Super Mario Bros. Super Show!",
+          "source": "wikipedia",
+          "note": "1989 American TV series"
+        }
+      ]
+    },
+    {
+      "name": "Gulf War",
+      "kind": "event_or_term",
+      "description": "The conflict during which Slaughter's heel turn caused backlash.",
+      "timestamp": "40:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gulf_War",
+          "label": "Wikipedia: Gulf War",
+          "source": "wikipedia",
+          "note": "1990–1991 conflict in the Middle East"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "episode": 95,
+  "title": "095 - Dragon Power",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript; web search budget exhausted so Wikipedia-only",
+  "transcript_hash": "77411a1dded5",
+  "items": [
+    {
+      "name": "Dragon Power",
+      "kind": "game",
+      "description": "The episode's NES game, the US release of the Japanese Dragon Ball: Shenron no Nazo with Dragon Ball references removed.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball",
+      "kind": "film_tv_music",
+      "description": "The Japanese franchise Dragon Power was adapted from; the hosts compare the anime and the game.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball",
+          "label": "Wikipedia: Dragon Ball",
+          "source": "wikipedia",
+          "note": "Japanese media franchise created by Akira Toriyama"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z",
+      "kind": "film_tv_music",
+      "description": "The sequel anime that reached America first and that the hosts grew up watching on Cartoon Network.",
+      "timestamp": "00:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z",
+          "label": "Wikipedia: Dragon Ball Z",
+          "source": "wikipedia",
+          "note": "1989–1996 television series based on the manga of the same name"
+        }
+      ]
+    },
+    {
+      "name": "Cartoon Network",
+      "kind": "company",
+      "description": "The US cable channel where the hosts watched Dragon Ball Z.",
+      "timestamp": "00:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cartoon_Network",
+          "label": "Wikipedia: Cartoon Network",
+          "source": "wikipedia",
+          "note": "American cable television network"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "film_tv_music",
+      "description": "Joe's childhood obsession, named alongside Dragon Ball Z and Sailor Moon as accessible Japanese shows.",
+      "timestamp": "02:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon",
+          "label": "Wikipedia: Pokémon",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Sailor Moon",
+      "kind": "film_tv_music",
+      "description": "One of three Japanese shows the hosts call accessible to Western audiences.",
+      "timestamp": "02:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sailor_Moon",
+          "label": "Wikipedia: Sailor Moon",
+          "source": "wikipedia",
+          "note": "Japanese manga series by Naoko Takeuchi"
+        }
+      ]
+    },
+    {
+      "name": "TOSE",
+      "kind": "company",
+      "description": "The shadow developer that made the game for Bandai.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "The publisher behind Dragon Power and Chubby Cherub.",
+      "timestamp": "04:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Goku",
+      "kind": "person",
+      "description": "The main character, whose name stayed in the US version even though Dragon Ball did not.",
+      "timestamp": "03:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goku",
+          "label": "Wikipedia: Goku",
+          "source": "wikipedia",
+          "note": "Fictional character and protagonist of the Dragon Ball series"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Compared for its bad box art and for a manual that warns you away from the magnet beam.",
+      "timestamp": "04:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "Another Bandai NES game, adapted from a Japanese ghost series (Obake no Q-tarō) for American audiences.",
+      "timestamp": "04:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "Karate Champ",
+      "kind": "game",
+      "description": "Early karate fighting game cited as why the US version leaned on a karate theme.",
+      "timestamp": "05:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+          "label": "Wikipedia: Karate Champ",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "036-karate-champ",
+      "episode_title": "KARATE CHAMP"
+    },
+    {
+      "name": "The Karate Kid",
+      "kind": "film_tv_music",
+      "description": "Film cited as proof that kids loved karate.",
+      "timestamp": "05:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid",
+          "label": "Wikipedia: The Karate Kid",
+          "source": "wikipedia",
+          "note": "1984 film by John Avildsen"
+        }
+      ],
+      "episode_key": "082-the-karate-kid",
+      "episode_title": "THE KARATE KID"
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "The 2D fighter that did not exist yet, and how most people know Dragon Ball games today.",
+      "timestamp": "05:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "The top-down game Dragon Power's overhead stages are compared to.",
+      "timestamp": "05:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Some side-view levels in Dragon Power look like Mario levels.",
+      "timestamp": "06:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Oolong",
+      "kind": "person",
+      "description": "The Dragon Ball character who becomes Pudgy in the manual's tips.",
+      "timestamp": "07:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+          "label": "Wikipedia: List of Dragon Ball characters",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Funimation",
+      "kind": "company",
+      "description": "Company behind the English dub of Dragon Ball, asked about regarding an uncut scene.",
+      "timestamp": "08:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Funimation",
+          "label": "Wikipedia: Funimation",
+          "source": "wikipedia",
+          "note": "Defunct American video streaming service"
+        }
+      ]
+    },
+    {
+      "name": "Bulma",
+      "kind": "person",
+      "description": "Renamed Nora in the US game; she is turned into a carrot.",
+      "timestamp": "11:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bulma",
+          "label": "Wikipedia: Bulma",
+          "source": "wikipedia",
+          "note": "Fictional character from Dragon Ball"
+        }
+      ]
+    },
+    {
+      "name": "Master Roshi",
+      "kind": "person",
+      "description": "Called Hermit in the game; he trades a crystal ball for a sandwich.",
+      "timestamp": "14:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_Roshi",
+          "label": "Wikipedia: Master Roshi",
+          "source": "wikipedia",
+          "note": "Fictional character from Dragon Ball"
+        }
+      ]
+    },
+    {
+      "name": "One Piece",
+      "kind": "film_tv_music",
+      "description": "Another long-running Japanese adventure anime, mentioned in a quick aside.",
+      "timestamp": "15:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/One_Piece",
+          "label": "Wikipedia: One Piece",
+          "source": "wikipedia",
+          "note": "Japanese manga series by Eiichiro Oda"
+        }
+      ]
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Compared as a better-paced big-scope NES adventure.",
+      "timestamp": "18:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Emperor Pilaf",
+      "kind": "person",
+      "description": "The villain of the first Dragon Ball arc, fought at stage seven.",
+      "timestamp": "18:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+          "label": "Wikipedia: List of Dragon Ball characters",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball GT",
+      "kind": "film_tv_music",
+      "description": "The non-canon anime-original sequel series.",
+      "timestamp": "20:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_GT",
+          "label": "Wikipedia: Dragon Ball GT",
+          "source": "wikipedia",
+          "note": "Japanese anime television series"
+        }
+      ]
+    },
+    {
+      "name": "Shenron",
+      "kind": "person",
+      "description": "The wish-granting dragon that gives you four wish choices; the Japanese title refers to him.",
+      "timestamp": "21:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_characters",
+          "label": "Wikipedia: List of Dragon Ball characters",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "The Fairly OddParents",
+      "kind": "film_tv_music",
+      "description": "Joe's dream of a wish-based Fairly OddParents game with Cosmo and Wanda.",
+      "timestamp": "24:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Fairly_OddParents",
+          "label": "Wikipedia: The Fairly OddParents",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "A Boy and His Blob",
+      "kind": "game",
+      "description": "The NES game Joe imagines as a template for a Fairly OddParents game.",
+      "timestamp": "24:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Boy_and_His_Blob%3A_Trouble_on_Blobolonia",
+          "label": "Wikipedia: A Boy and His Blob: Trouble on Blobolonia",
+          "source": "wikipedia",
+          "note": "1989 NES video game"
+        }
+      ],
+      "episode_key": "253-a-boy-and-his-blob",
+      "episode_title": "A Boy and His Blob"
+    },
+    {
+      "name": "Scribblenauts",
+      "kind": "game",
+      "description": "Wish-driven game the four-wish system reminds the hosts of.",
+      "timestamp": "25:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scribblenauts",
+          "label": "Wikipedia: Scribblenauts",
+          "source": "wikipedia",
+          "note": "Series of puzzle video games by 5th Cell"
+        }
+      ]
+    },
+    {
+      "name": "Krillin",
+      "kind": "person",
+      "description": "Goku's friend who he fights in the kung fu tournament in the anime.",
+      "timestamp": "26:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Krillin",
+          "label": "Wikipedia: Krillin",
+          "source": "wikipedia",
+          "note": "Character in the Dragon Ball franchise"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "Joke comparison for the game's non-sequitur writing.",
+      "timestamp": "20:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Yamcha",
+      "kind": "person",
+      "description": "Dragon Ball character the hosts wish a boss fight had his Wolf Fang Fist for.",
+      "timestamp": "41:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yamcha",
+          "label": "Wikipedia: Yamcha",
+          "source": "wikipedia",
+          "note": "Fictional character from Dragon Ball"
+        }
+      ]
+    },
+    {
+      "name": "Super Cassette Vision",
+      "kind": "hardware",
+      "description": "Epoch's console, home of the first Dragon Ball console game in 1986.",
+      "timestamp": "51:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Cassette_Vision",
+          "label": "Wikipedia: Super Cassette Vision",
+          "source": "wikipedia",
+          "note": "Home video game console by Epoch Co."
+        }
+      ]
+    },
+    {
+      "name": "Epoch",
+      "kind": "company",
+      "description": "Developer and publisher of the first Dragon Ball console game.",
+      "timestamp": "52:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Epoch_Co.",
+          "label": "Wikipedia: Epoch Co.",
+          "source": "wikipedia",
+          "note": "Japanese toy and computer games company"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z Gaiden: Saiya-jin Zetsumetsu Keikaku",
+      "kind": "game",
+      "description": "The last Famicom Dragon Ball game, 1993, whose story became an OVA.",
+      "timestamp": "58:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z_Side_Story%3A_Plan_to_Eradicate_the_Saiyans",
+          "label": "Wikipedia: Dragon Ball Z Side Story: Plan to Eradicate the Saiyans",
+          "source": "wikipedia",
+          "note": "Japanese video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z: Kakarot",
+      "kind": "game",
+      "description": "Open-world Dragon Ball Z game mentioned among modern titles.",
+      "timestamp": "59:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z%3A_Kakarot",
+          "label": "Wikipedia: Dragon Ball Z: Kakarot",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Xenoverse",
+      "kind": "game",
+      "description": "Modern Dragon Ball game the hosts mention.",
+      "timestamp": "59:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Xenoverse",
+          "label": "Wikipedia: Dragon Ball Xenoverse",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball FighterZ",
+      "kind": "game",
+      "description": "The big esports Dragon Ball fighter.",
+      "timestamp": "59:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_FighterZ",
+          "label": "Wikipedia: Dragon Ball FighterZ",
+          "source": "wikipedia",
+          "note": "2018 2.5D Dragon Ball fighting game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z: Budokai",
+      "kind": "game",
+      "description": "The fun, silly Budokai fighting game series.",
+      "timestamp": "59:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z%3A_Budokai",
+          "label": "Wikipedia: Dragon Ball Z: Budokai",
+          "source": "wikipedia",
+          "note": "Fighting video game series"
+        }
+      ]
+    },
+    {
+      "name": "Akira Toriyama",
+      "kind": "person",
+      "description": "Creator of Dragon Ball.",
+      "timestamp": "59:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Akira_Toriyama",
+          "label": "Wikipedia: Akira Toriyama",
+          "source": "wikipedia",
+          "note": "Japanese manga artist (1955–2024)"
+        }
+      ]
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "Sean calls Dragon Power a better, clearer take on the same idea.",
+      "timestamp": "1:02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Compared as a game where finishing a few stages feels unrewarding.",
+      "timestamp": "1:03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "The Legacy of Goku",
+      "kind": "game",
+      "description": "Game Boy Advance Dragon Ball Z series Joe recommends for a similar idea with RPG elements.",
+      "timestamp": "1:03:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z%3A_The_Legacy_of_Goku",
+          "label": "Wikipedia: Dragon Ball Z: The Legacy of Goku",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z for Kinect",
+      "kind": "game",
+      "description": "Motion-control game for Microsoft Kinect the hosts joke about.",
+      "timestamp": "1:04:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z%3A_For_Kinect",
+          "label": "Wikipedia: Dragon Ball Z: For Kinect",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    }
+  ]
+}

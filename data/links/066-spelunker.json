@@ -1,0 +1,519 @@
+{
+  "episode": 66,
+  "title": "066 - Spelunker",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia-only (web search budget exhausted), links verified by script",
+  "transcript_hash": "e490826e0de5",
+  "items": [
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "The episode's game: a cave-exploring platformer where you collect keys while managing an air supply.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari 8-bit family",
+      "kind": "hardware",
+      "description": "The home computer line where Spelunker first appeared in 1983.",
+      "timestamp": "02:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+          "label": "Wikipedia: Atari 8-bit computers",
+          "source": "wikipedia",
+          "note": "1979–1991 home computer series"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Computer that got a Spelunker port before the NES version.",
+      "timestamp": "02:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Broderbund",
+      "kind": "company",
+      "description": "Publisher that brought Spelunker and other computer games to the NES in North America.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Broderbund",
+          "label": "Wikipedia: Broderbund",
+          "source": "wikipedia",
+          "note": "American software company"
+        }
+      ]
+    },
+    {
+      "name": "Will Wright",
+      "kind": "person",
+      "description": "Designer of Raid on Bungeling Bay, who later made SimCity.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Will_Wright_(game_designer)",
+          "label": "Wikipedia: Will Wright (game designer)",
+          "source": "wikipedia",
+          "note": "American video game designer and entrepreneur (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "SimCity",
+      "kind": "game",
+      "description": "Will Wright's later city-building game, mentioned as his big follow-up.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimCity",
+          "label": "Wikipedia: SimCity",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Raid on Bungeling Bay",
+      "kind": "game",
+      "description": "Will Wright's earlier Broderbund NES game, covered in a previous episode.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        }
+      ],
+      "episode_key": "063-raid-on-bungeling-bay",
+      "episode_title": "RAID ON BUNGELING BAY"
+    },
+    {
+      "name": "Douglas Smith",
+      "kind": "person",
+      "description": "Designer of Lode Runner, another Broderbund computer game ported to the NES.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Douglas_E._Smith",
+          "label": "Wikipedia: Douglas E. Smith",
+          "source": "wikipedia",
+          "note": "American video game programmer (1960–2014)"
+        }
+      ]
+    },
+    {
+      "name": "Lode Runner",
+      "kind": "game",
+      "description": "Douglas Smith's Broderbund puzzle platformer, compared with Spelunker several times.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner",
+          "label": "Wikipedia: Lode Runner",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "062-lode-runner",
+      "episode_title": "LODE RUNNER"
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "Infamously poor Broderbund NES game the hosts joke about having already covered.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console where indie games thrive and where a new Spelunker game was released.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Console",
+      "kind": "hardware",
+      "description": "Nintendo's download service, which also released Spelunker.",
+      "timestamp": "07:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtual_Console",
+          "label": "Wikipedia: Virtual Console",
+          "source": "wikipedia",
+          "note": "Line of downloadable video games for several Nintendo platforms"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japan's version of the NES, which got Spelunker and Lode Runner early.",
+      "timestamp": "07:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Spelunky",
+      "kind": "game",
+      "description": "Later roguelike inspired by Spelunker, with an untouchable ghost.",
+      "timestamp": "10:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunky",
+          "label": "Wikipedia: Spelunky",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Popeye",
+      "kind": "game",
+      "description": "NES game the hosts call the worst-looking they have covered.",
+      "timestamp": "11:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_(video_game)",
+          "label": "Wikipedia: Popeye (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared for its map and large world, and for its cave intro.",
+      "timestamp": "12:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Example of an NES game with a much bigger world than Spelunker.",
+      "timestamp": "13:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Another NES game with a larger world than Spelunker.",
+      "timestamp": "13:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Another NES game with bigger worlds than this cave.",
+      "timestamp": "14:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Sky Kid",
+      "kind": "game",
+      "description": "Recent NES game where doing nothing at the start kills you.",
+      "timestamp": "20:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sky_Kid",
+          "label": "Wikipedia: Sky Kid",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "065-sky-kid",
+      "episode_title": "SKY KID"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Early Nintendo game where Jumpman moves clunkily, compared with Spelunker's character.",
+      "timestamp": "19:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Contrasted with Spelunker, which can kill you on your first input.",
+      "timestamp": "19:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Its scrolling title screen was compared to Spelunker's opening.",
+      "timestamp": "25:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Bandersnatch",
+      "kind": "film_tv_music",
+      "description": "Netflix interactive film about 1980s game creators, which Sean had just watched.",
+      "timestamp": "26:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Mirror%3A_Bandersnatch",
+          "label": "Wikipedia: Black Mirror: Bandersnatch",
+          "source": "wikipedia",
+          "note": "2018 interactive film by David Slade"
+        }
+      ]
+    },
+    {
+      "name": "Dig Dug",
+      "kind": "game",
+      "description": "Arcade digging game recommended as a more satisfying take on the concept.",
+      "timestamp": "27:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug",
+          "label": "Wikipedia: Dig Dug",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "SteamWorld Dig",
+      "kind": "game",
+      "description": "Metroidvania-style digging game recommended as a better Spelunker alternative.",
+      "timestamp": "28:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SteamWorld_Dig",
+          "label": "Wikipedia: SteamWorld Dig",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spelunker II",
+      "kind": "game",
+      "description": "Japan-only Famicom sequel, released the same month as the NA original.",
+      "timestamp": "29:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_II%3A_Y%C5%ABja_e_no_Ch%C5%8Dsen",
+          "label": "Wikipedia: Spelunker II: Yūja e no Chōsen",
+          "source": "wikipedia",
+          "note": "1987 platformer video game"
+        }
+      ]
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "Publisher of Spelunker II in Japan.",
+      "timestamp": "29:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "Irem sports game the hosts tried to recall.",
+      "timestamp": "29:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "Spelunker HD",
+      "kind": "game",
+      "description": "PlayStation 3 remake of the original with HD graphics and 100 levels.",
+      "timestamp": "30:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_HD",
+          "label": "Wikipedia: Spelunker HD",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 3",
+      "kind": "hardware",
+      "description": "Console that got Spelunker HD and Spelunker Black.",
+      "timestamp": "30:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3",
+          "label": "Wikipedia: PlayStation 3",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Tetris: The Grand Master",
+      "kind": "game",
+      "description": "Arcade Tetris where blocks turn invisible at high levels, compared to Spelunker Black.",
+      "timestamp": "31:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris%3A_The_Grand_Master",
+          "label": "Wikipedia: Tetris: The Grand Master",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Awesome Games Done Quick",
+      "kind": "event_or_term",
+      "description": "Charity speedrun marathon, joked about as a place Spelunker would be played.",
+      "timestamp": "31:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Games_Done_Quick",
+          "label": "Wikipedia: Games Done Quick",
+          "source": "wikipedia",
+          "note": "Semiannual video game speedrun charity marathon"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "Next week's game.",
+      "timestamp": "40:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    }
+  ]
+}

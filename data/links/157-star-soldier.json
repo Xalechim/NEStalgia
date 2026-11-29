@@ -1,0 +1,623 @@
+{
+  "episode": 157,
+  "title": "157 - Star Soldier",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), links verified by script",
+  "transcript_hash": "4b62433f6dda",
+  "items": [
+    {
+      "name": "Star Soldier",
+      "kind": "game",
+      "description": "This episode's game: a 1989 NES vertical shmup by Hudson Soft where you pilot the starship Caesar against Star Brains.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Soldier",
+          "label": "Wikipedia: Star Soldier",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Star Force",
+      "kind": "game",
+      "description": "The 1987 Tecmo shmup Star Soldier is loosely based on; the hosts revisited it as the template shmup.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Force",
+          "label": "Wikipedia: Star Force",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "084-star-force",
+      "episode_title": "STAR FORCE"
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Developer of Star Soldier and its sequels.",
+      "timestamp": "36:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shmup whose named ship, the Vic Viper, and power-up choices came up as comparisons.",
+      "timestamp": "05:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "Konami shmup the hosts called the best on the NES so far, with varied power-ups.",
+      "timestamp": "18:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Star Voyager",
+      "kind": "game",
+      "description": "NES space sim played earlier on the show; Joe accidentally played it instead of Star Force.",
+      "timestamp": "15:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Voyager",
+          "label": "Wikipedia: Star Voyager",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "070-star-voyager",
+      "episode_title": "STAR VOYAGER"
+    },
+    {
+      "name": "1943: The Battle of Midway",
+      "kind": "game",
+      "description": "Earlier shmup where the hosts joked about all planes sharing your exact plane.",
+      "timestamp": "15:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1943%3A_The_Battle_of_Midway",
+          "label": "Wikipedia: 1943: The Battle of Midway",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "122-1943-the-battle-of-midway",
+      "episode_title": "1943: The Battle of Midway"
+    },
+    {
+      "name": "Sqoon",
+      "kind": "game",
+      "description": "Earlier NES submarine shmup the hosts joked about (\"no scoon\") as more interesting than space again.",
+      "timestamp": "21:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sqoon",
+          "label": "Wikipedia: Sqoon",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "068-sqoon",
+      "episode_title": "SQOON"
+    },
+    {
+      "name": "Starship Hector",
+      "kind": "game",
+      "description": "1990 NES shooter, the third game in the loosely connected Star trilogy; the hosts joked about its name.",
+      "timestamp": "43:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Starship_Hector",
+          "label": "Wikipedia: Starship Hector",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "333-starship-hector",
+      "episode_title": "Starship Hector"
+    },
+    {
+      "name": "Super Star Soldier",
+      "kind": "game",
+      "description": "1990 TurboGrafx-16 sequel with color-coded power-up chains that reset if you grab the wrong one.",
+      "timestamp": "45:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Star_Soldier",
+          "label": "Wikipedia: Super Star Soldier",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Soldier",
+      "kind": "game",
+      "description": "Japan-only PC Engine entry that lets you choose your weapon loadout before play.",
+      "timestamp": "45:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Soldier",
+          "label": "Wikipedia: Final Soldier",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Soldier Blade",
+      "kind": "game",
+      "description": "1992 TurboGrafx-16 entry with a helper robot and a power-up sacrifice ultimate attack.",
+      "timestamp": "47:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soldier_Blade",
+          "label": "Wikipedia: Soldier Blade",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Parodier",
+      "kind": "game",
+      "description": "Japan-only PC Engine Super CD parody shmup where Bomberman is a playable ship.",
+      "timestamp": "48:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Parodier",
+          "label": "Wikipedia: Star Parodier",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Soldier: Vanishing Earth",
+      "kind": "game",
+      "description": "The N64 entry that took the series to 3D with an overhead view.",
+      "timestamp": "50:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Soldier%3A_Vanishing_Earth",
+          "label": "Wikipedia: Star Soldier: Vanishing Earth",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Soldier R",
+      "kind": "game",
+      "description": "Later entry the hosts joked marked Hudson and Konami finally merging.",
+      "timestamp": "50:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Soldier_R",
+          "label": "Wikipedia: Star Soldier R",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "TurboGrafx-16",
+      "kind": "hardware",
+      "description": "NEC's console, home of most Star Soldier sequels (the PC Engine in Japan).",
+      "timestamp": "44:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+          "label": "Wikipedia: TurboGrafx-16",
+          "source": "wikipedia",
+          "note": "Fourth-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Bomberman",
+      "kind": "game",
+      "description": "Hudson mascot who appears as a playable ship in Star Parodier.",
+      "timestamp": "48:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman",
+          "label": "Wikipedia: Bomberman",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "155-bomberman",
+      "episode_title": "BOMBERMAN"
+    },
+    {
+      "name": "Star Fox 64",
+      "kind": "game",
+      "description": "N64 on-rails shooter the hosts debated as a shmup.",
+      "timestamp": "49:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_64",
+          "label": "Wikipedia: Star Fox 64",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars: Rogue Squadron",
+      "kind": "game",
+      "description": "N64 flight shooter the hosts called an arcade flight sim, not a shmup.",
+      "timestamp": "49:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Rogue_Squadron",
+          "label": "Wikipedia: Star Wars: Rogue Squadron",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console where the series went 3D with Vanishing Earth.",
+      "timestamp": "49:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Shmup giant that teamed with Hudson on Star Soldier R; joked to have moved into pachinko.",
+      "timestamp": "50:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Takahashi Meijin",
+      "kind": "person",
+      "description": "Former Hudson Soft executive whose interview quotes on shmups and scoring the hosts read.",
+      "timestamp": "36:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Takahashi_Meijin",
+          "label": "Wikipedia: Takahashi Meijin",
+          "source": "wikipedia",
+          "note": "Japanese businessman"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre of Star Soldier; Japanese developers call it STG, for shooting games.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Ikaruga",
+      "kind": "game",
+      "description": "Modern bullet-hell shmup Mike asked the hosts about.",
+      "timestamp": "38:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikaruga",
+          "label": "Wikipedia: Ikaruga",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Galaga",
+      "kind": "game",
+      "description": "Compared to Star Soldier's controlled fleet enemy patterns.",
+      "timestamp": "27:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as an analogy for a game with only the basics, and for fair-but-hard design.",
+      "timestamp": "03:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Contrast: players identify with Mega Man but not with the ship Caesar.",
+      "timestamp": "06:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "Galactic Empire joke about whether the Empire post-episodes IV to VI is good.",
+      "timestamp": "07:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars",
+          "label": "Wikipedia: Star Wars",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Planet of the Apes",
+      "kind": "film_tv_music",
+      "description": "Joke about machines and apes being bad enough already.",
+      "timestamp": "08:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Planet_of_the_Apes",
+          "label": "Wikipedia: Planet of the Apes",
+          "source": "wikipedia",
+          "note": "American science fiction media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Millennium Falcon",
+      "kind": "other",
+      "description": "Iconic named spaceship cited when asking whether a ship needs a name.",
+      "timestamp": "05:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Millennium_Falcon",
+          "label": "Wikipedia: Millennium Falcon",
+          "source": "wikipedia",
+          "note": "Fictional starship in the Star Wars franchise"
+        }
+      ]
+    },
+    {
+      "name": "Cadence of Hyrule",
+      "kind": "game",
+      "description": "Sam's game from the previous week, brought up as punishing but retry-friendly.",
+      "timestamp": "36:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+          "label": "Wikipedia: Cadence of Hyrule",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Speedrunning",
+      "kind": "event_or_term",
+      "description": "Cited as a modern example of skill-focused play.",
+      "timestamp": "35:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Speedrunning",
+          "label": "Wikipedia: Speedrunning",
+          "source": "wikipedia",
+          "note": "Act of playing a video game as quickly as possible"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Used to joke about fans wanting games to stop appealing to a broad audience.",
+      "timestamp": "42:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Naughty Dog",
+      "kind": "company",
+      "description": "Used in an analogy about returning to Crash Bandicoot instead of The Last of Us.",
+      "timestamp": "42:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Naughty_Dog",
+          "label": "Wikipedia: Naughty Dog",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us",
+      "kind": "game",
+      "description": "Naughty Dog game used in the analogy about going backward.",
+      "timestamp": "42:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us",
+          "label": "Wikipedia: The Last of Us",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "Naughty Dog's earlier series, used in the same analogy.",
+      "timestamp": "42:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Baseball",
+      "kind": "game",
+      "description": "Next week's episode.",
+      "timestamp": "56:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Baseball",
+          "label": "Wikipedia: Tecmo Baseball",
+          "source": "wikipedia",
+          "note": "1989 baseball video game"
+        }
+      ],
+      "episode_key": "158-tecmo-baseball",
+      "episode_title": "Tecmo Baseball"
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "Tecmo's football game the hosts contrasted with baseball and wanted more football.",
+      "timestamp": "56:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "Lunar Pool",
+      "kind": "game",
+      "description": "Earlier episode game the hosts compared to Star Soldier as playable but forgettable.",
+      "timestamp": "54:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_Pool",
+          "label": "Wikipedia: Lunar Pool",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "075-lunar-pool",
+      "episode_title": "LUNAR POOL"
+    },
+    {
+      "name": "Angels in the Outfield",
+      "kind": "film_tv_music",
+      "description": "Baseball movie joked about as proof baseball is haunted.",
+      "timestamp": "57:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angels_in_the_Outfield_(1994_film)",
+          "label": "Wikipedia: Angels in the Outfield (1994 film)",
+          "source": "wikipedia",
+          "note": "American sports film by William Dear"
+        }
+      ]
+    },
+    {
+      "name": "Field of Dreams",
+      "kind": "film_tv_music",
+      "description": "Source of the 'if you build it, they will come' ghost line joke.",
+      "timestamp": "57:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Field_of_Dreams",
+          "label": "Wikipedia: Field of Dreams",
+          "source": "wikipedia",
+          "note": "1989 film by Phil Alden Robinson"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running verdict on whether each game is essential; Star Soldier was voted not essential.",
+      "timestamp": "51:37",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

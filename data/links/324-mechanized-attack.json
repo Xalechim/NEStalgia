@@ -1,0 +1,242 @@
+{
+  "episode": 324,
+  "title": "324 - Mechanized Attack",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (no web search available; Wikipedia only)",
+  "transcript_hash": "fa1c2ef5e4e0",
+  "items": [
+    {
+      "name": "Mechanized Attack",
+      "kind": "game",
+      "description": "The episode's game: SNK's 1989 arcade-style shooter ported to the NES, playable with the Zapper or controller.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mechanized_Attack",
+          "label": "Wikipedia: Mechanized Attack",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Operation Wolf",
+      "kind": "game",
+      "description": "The first Uzi-style light gun shooter, compared throughout and once on the Essential Games list.",
+      "timestamp": "04:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_Wolf",
+          "label": "Wikipedia: Operation Wolf",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "182-operation-wolf",
+      "episode_title": "Operation Wolf"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Nintendo's light gun, which the game supports alongside the standard controller.",
+      "timestamp": "06:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "Third-party developer and publisher of the game, who didn't make their own Zapper.",
+      "timestamp": "06:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The Zapper classic used as the yardstick for enemy speed and hitboxes.",
+      "timestamp": "16:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Another Zapper shooting-gallery game cited for its surprising enemy behavior.",
+      "timestamp": "13:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "The Terminator",
+      "kind": "film_tv_music",
+      "description": "The 1984 film the robot enemies seemed to draw inspiration from.",
+      "timestamp": "10:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Terminator",
+          "label": "Wikipedia: The Terminator",
+          "source": "wikipedia",
+          "note": "1984 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "Arnold Schwarzenegger",
+      "kind": "person",
+      "description": "The actor the arcade cabinet poster appears to depict without permission.",
+      "timestamp": "10:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+          "label": "Wikipedia: Arnold Schwarzenegger",
+          "source": "wikipedia",
+          "note": "Austrian and American bodybuilder, actor and politician (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Uzi",
+      "kind": "other",
+      "description": "The submachine gun the game's logo and box art are modeled on.",
+      "timestamp": "03:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uzi",
+          "label": "Wikipedia: Uzi",
+          "source": "wikipedia",
+          "note": "Family of Israeli submachine guns"
+        }
+      ]
+    },
+    {
+      "name": "Light gun shooter",
+      "kind": "event_or_term",
+      "description": "The genre of shooters played with a gun peripheral, which Operation Wolf helped define.",
+      "timestamp": "04:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Light-gun_shooter",
+          "label": "Wikipedia: Light-gun shooter",
+          "source": "wikipedia",
+          "note": "Shooter video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Debug menu",
+      "kind": "event_or_term",
+      "description": "The hidden 'system construction figure' screen with the stripping woman cursor.",
+      "timestamp": "18:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Debug_menu",
+          "label": "Wikipedia: Debug menu",
+          "source": "wikipedia",
+          "note": "User interface for debugging"
+        }
+      ]
+    },
+    {
+      "name": "The Cutting Room Floor",
+      "kind": "website_or_article",
+      "description": "Website documenting unused and hidden content in games, including this debug screen.",
+      "timestamp": "24:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Cutting_Room_Floor_(website)",
+          "label": "Wikipedia: The Cutting Room Floor (website)",
+          "source": "wikipedia",
+          "note": "Video game wiki"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Mentioned as another franchise with extensive cut content catalogued online.",
+      "timestamp": "24:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Touchdown Fever",
+      "kind": "game",
+      "description": "The programmer's other NES game, which has a formation debug screen.",
+      "timestamp": "25:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Touchdown_Fever",
+          "label": "Wikipedia: Touchdown Fever",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "446-touchdown-fever",
+      "episode_title": "Touchdown Fever"
+    },
+    {
+      "name": "Madison Square Garden",
+      "kind": "other",
+      "description": "The New York arena where a host attended an event on April 28th.",
+      "timestamp": "32:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madison_Square_Garden",
+          "label": "Wikipedia: Madison Square Garden",
+          "source": "wikipedia",
+          "note": "Multi-purpose indoor arena in New York City, U.S."
+        }
+      ]
+    },
+    {
+      "name": "Abbey Road",
+      "kind": "film_tv_music",
+      "description": "The Beatles album joked about at the end of the episode.",
+      "timestamp": "32:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Abbey_Road",
+          "label": "Wikipedia: Abbey Road",
+          "source": "wikipedia",
+          "note": "1969 studio album by the Beatles"
+        }
+      ]
+    }
+  ]
+}

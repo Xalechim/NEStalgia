@@ -1,0 +1,269 @@
+{
+  "episode": 358,
+  "title": "358 - Classic Concentration",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript; web search budget was exhausted so only Wikipedia links",
+  "transcript_hash": "e76415c0d0b9",
+  "items": [
+    {
+      "name": "Classic Concentration (TV show)",
+      "kind": "film_tv_music",
+      "description": "The game show the video game adapts, hosted by Alex Trebek.",
+      "timestamp": "01:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Concentration_(game_show)",
+          "label": "Wikipedia: Concentration (game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Alex Trebek",
+      "kind": "person",
+      "description": "Host of Classic Concentration and Jeopardy, absent from the NES game.",
+      "timestamp": "01:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alex_Trebek",
+          "label": "Wikipedia: Alex Trebek",
+          "source": "wikipedia",
+          "note": "Canadian-American TV personality (1940–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "Trebek's best-known show; the hosts covered its NES games earlier.",
+      "timestamp": "01:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Game Show Network",
+      "kind": "company",
+      "description": "Cable channel Mike watched a lot, yet never saw this show.",
+      "timestamp": "01:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Show_Network",
+          "label": "Wikipedia: Game Show Network",
+          "source": "wikipedia",
+          "note": "American pay television channel"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Its card-matching mini game is compared to this game's matching round.",
+      "timestamp": "02:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "film_tv_music",
+      "description": "Game show compared for revealing letters and prizes like a trip to Miami.",
+      "timestamp": "08:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+          "label": "Wikipedia: Wheel of Fortune (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Pictionary",
+      "kind": "game",
+      "description": "Drawing game used to compare guessing from partial information.",
+      "timestamp": "08:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary",
+          "label": "Wikipedia: Pictionary",
+          "source": "wikipedia",
+          "note": "Word guessing game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Rebus",
+      "kind": "event_or_term",
+      "description": "Picture-and-word puzzles, which the puzzle round resembles.",
+      "timestamp": "18:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rebus",
+          "label": "Wikipedia: Rebus",
+          "source": "wikipedia",
+          "note": "Allusional device that uses pictures to represent words or parts of words"
+        }
+      ]
+    },
+    {
+      "name": "Concentration (card game)",
+      "kind": "event_or_term",
+      "description": "The memory matching card game the show is named after.",
+      "timestamp": "15:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Concentration_(card_game)",
+          "label": "Wikipedia: Concentration (card game)",
+          "source": "wikipedia",
+          "note": "Memory-based card game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Official red logo appears on the title screen.",
+      "timestamp": "20:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Sega",
+      "kind": "company",
+      "description": "Joked about getting in trouble for acting independently of its Japanese parent.",
+      "timestamp": "21:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega",
+          "label": "Wikipedia: Sega",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "The Price Is Right",
+      "kind": "film_tv_music",
+      "description": "Game show known for odd prizes, compared with this game's prizes.",
+      "timestamp": "24:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Price_Is_Right",
+          "label": "Wikipedia: The Price Is Right",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Nickelodeon",
+      "kind": "company",
+      "description": "Kids network whose shows gave away a Toys R Us shopping spree.",
+      "timestamp": "25:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nickelodeon",
+          "label": "Wikipedia: Nickelodeon",
+          "source": "wikipedia",
+          "note": "American children's pay television channel"
+        }
+      ]
+    },
+    {
+      "name": "Toys \"R\" Us",
+      "kind": "company",
+      "description": "Toy store whose shopping sprees were a kids' show prize.",
+      "timestamp": "25:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Site where the FAQ for this game was found to be incomplete.",
+      "timestamp": "25:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list of essential NES games; this game did not make it.",
+      "timestamp": "19:38",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "The Newlywed Game",
+      "kind": "film_tv_music",
+      "description": "Suggested as an even worse game show to turn into a video game.",
+      "timestamp": "29:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Newlywed_Game",
+          "label": "Wikipedia: The Newlywed Game",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "The Game of Life",
+      "kind": "game",
+      "description": "Joked about as a style of mode for a Newlywed Game adaptation.",
+      "timestamp": "29:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Game_of_Life",
+          "label": "Wikipedia: The Game of Life",
+          "source": "wikipedia",
+          "note": "Board game created in 1960"
+        }
+      ]
+    }
+  ]
+}

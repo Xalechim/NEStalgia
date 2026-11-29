@@ -1,0 +1,549 @@
+{
+  "episode": 129,
+  "title": "129 - Pac-Man",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e06c47291701",
+  "items": [
+    {
+      "name": "Tengen",
+      "kind": "company",
+      "description": "Atari Games' spinoff label that made the unlicensed NES Pac-Man and reverse engineered the lockout chip.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tengen_(company)",
+          "label": "Wikipedia: Tengen (company)",
+          "source": "wikipedia",
+          "note": "American video game publisher and developer"
+        }
+      ]
+    },
+    {
+      "name": "Atari",
+      "kind": "company",
+      "description": "Parent company that created Tengen to get around Nintendo's yearly game-release limits.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Games",
+          "label": "Wikipedia: Atari Games",
+          "source": "wikipedia",
+          "note": "American arcade game developer"
+        }
+      ]
+    },
+    {
+      "name": "10NES lockout chip",
+      "kind": "event_or_term",
+      "description": "The security chip Tengen reverse engineered to make unlicensed cartridges.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CIC_(Nintendo)",
+          "label": "Wikipedia: CIC (Nintendo)",
+          "source": "wikipedia",
+          "note": "Security lockout chip used in Nintendo game consoles"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Pac-Man's creator; released its own NES version in 1993 after Tengen was barred from selling it.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man 256",
+      "kind": "game",
+      "description": "Endless Pac-Man game Joe remembered playing on a Roku TV, named for the 256th-level kill screen.",
+      "timestamp": "03:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_256",
+          "label": "Wikipedia: Pac-Man 256",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "One of the games on Sean's grandmother's NES.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Paperboy",
+      "kind": "game",
+      "description": "Another game on that NES.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "147-paperboy",
+      "episode_title": "Paperboy"
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Given as a game so simple anyone can enjoy it.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Centipede",
+      "kind": "game",
+      "description": "Offered as another simple game with broad appeal.",
+      "timestamp": "05:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Centipede_(video_game)",
+          "label": "Wikipedia: Centipede (video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Suggested as likelier than Centipede to be a universally enjoyed simple game.",
+      "timestamp": "05:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Early console with Pac-Man clones before the official port.",
+      "timestamp": "07:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "ColecoVision",
+      "kind": "hardware",
+      "description": "Early console that also had Pac-Man clones.",
+      "timestamp": "07:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ColecoVision",
+          "label": "Wikipedia: ColecoVision",
+          "source": "wikipedia",
+          "note": "Second-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "Another early console with Pac-Man clones.",
+      "timestamp": "07:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Plus",
+      "kind": "game",
+      "description": "Arcade variant with a green maze, bonus items and unpredictable power pellets.",
+      "timestamp": "13:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Plus",
+          "label": "Wikipedia: Pac-Man Plus",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Pac-Man",
+      "kind": "game",
+      "description": "Arcade sequel where Pac-Man can grow to double size.",
+      "timestamp": "13:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Pac-Man",
+          "label": "Wikipedia: Super Pac-Man",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Baby Pac-Man",
+      "kind": "game",
+      "description": "Arcade game combining a maze with a pinball table.",
+      "timestamp": "13:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baby_Pac-Man",
+          "label": "Wikipedia: Baby Pac-Man",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Professor Pac-Man",
+      "kind": "game",
+      "description": "Arcade quiz game starring Pac-Man.",
+      "timestamp": "13:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Professor_Pac-Man",
+          "label": "Wikipedia: Professor Pac-Man",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac & Pal",
+      "kind": "game",
+      "description": "Another early Pac-Man arcade spinoff.",
+      "timestamp": "13:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac_%26_Pal",
+          "label": "Wikipedia: Pac & Pal",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Coca-Cola",
+      "kind": "company",
+      "description": "A can of Coke appears as a bonus item in Pac-Man Plus.",
+      "timestamp": "14:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Coca-Cola",
+          "label": "Wikipedia: Coca-Cola",
+          "source": "wikipedia",
+          "note": "Cola soft drink"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Land",
+      "kind": "game",
+      "description": "Side-scrolling Pac-Man game Mike had never heard of, with extra lore.",
+      "timestamp": "23:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Land",
+          "label": "Wikipedia: Pac-Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Championship Edition",
+      "kind": "game",
+      "description": "Modern remake praised for its flowing, changing mazes.",
+      "timestamp": "24:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition",
+          "label": "Wikipedia: Pac-Man Championship Edition",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ms. Pac-Man",
+      "kind": "game",
+      "description": "The direct arcade follow-up, hugely successful in North America, with story cutscenes.",
+      "timestamp": "24:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ms._Pac-Man",
+          "label": "Wikipedia: Ms. Pac-Man",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Puck-Man",
+      "kind": "other",
+      "description": "Pac-Man's original Japanese name, changed over vandalism worries.",
+      "timestamp": "29:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man World",
+      "kind": "game",
+      "description": "3D platformer series for PlayStation and later consoles.",
+      "timestamp": "32:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_World",
+          "label": "Wikipedia: Pac-Man World",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Showed how a 2D hero could jump to 3D.",
+      "timestamp": "36:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Adventure",
+      "kind": "game",
+      "description": "Another 3D platformer that inspired the Pac-Man World idea.",
+      "timestamp": "36:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Adventure",
+          "label": "Wikipedia: Sonic Adventure",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Championship Edition DX",
+      "kind": "game",
+      "description": "Mike's pick for a top five game of the 2010s.",
+      "timestamp": "37:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition_DX",
+          "label": "Wikipedia: Pac-Man Championship Edition DX",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Attack",
+      "kind": "game",
+      "description": "Tetris-style puzzle game from the Pac-Man brand.",
+      "timestamp": "39:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Attack",
+          "label": "Wikipedia: Pac-Attack",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Alien: Isolation",
+      "kind": "game",
+      "description": "Survival horror game Sean said might already resemble first-person Pac-Man.",
+      "timestamp": "40:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alien%3A_Isolation",
+          "label": "Wikipedia: Alien: Isolation",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 5",
+      "kind": "hardware",
+      "description": "Console named as a possible home for VR Pac-Man.",
+      "timestamp": "40:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+          "label": "Wikipedia: PlayStation 5",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Vs.",
+      "kind": "game",
+      "description": "GameCube game where three Game Boy Advances control the ghosts.",
+      "timestamp": "41:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Vs.",
+          "label": "Wikipedia: Pac-Man Vs.",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld used as ghost controllers in Pac-Man Vs.",
+      "timestamp": "41:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "GameCube",
+      "kind": "hardware",
+      "description": "Console running Pac-Man Vs.",
+      "timestamp": "41:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameCube",
+          "label": "Wikipedia: GameCube",
+          "source": "wikipedia",
+          "note": "Video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Championship Edition 2",
+      "kind": "game",
+      "description": "Sequel that added more elements and lost the magic.",
+      "timestamp": "42:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition_2",
+          "label": "Wikipedia: Pac-Man Championship Edition 2",
+          "source": "wikipedia",
+          "note": "2016 maze video game"
+        }
+      ]
+    },
+    {
+      "name": "Racket Attack",
+      "kind": "game",
+      "description": "Next week's NES game, possibly a tennis game.",
+      "timestamp": "46:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Racket_Attack",
+          "label": "Wikipedia: Racket Attack",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "130-racket-attack",
+      "episode_title": "RACKET ATTACK"
+    },
+    {
+      "name": "Mario Paint",
+      "kind": "game",
+      "description": "Super Nintendo title with a fly swatting game.",
+      "timestamp": "46:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Paint",
+          "label": "Wikipedia: Mario Paint",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Compared to Pac-Man as universally playable.",
+      "timestamp": "48:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of must-play NES games, which Pac-Man did not make.",
+      "timestamp": "43:29",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NES Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

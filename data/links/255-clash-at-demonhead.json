@@ -1,0 +1,383 @@
+{
+  "episode": 255,
+  "title": "255 - Clash at Demonhead",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget exhausted; Wikipedia and site links only)",
+  "transcript_hash": "9831cf9f7512",
+  "items": [
+    {
+      "name": "Clash at Demonhead",
+      "kind": "game",
+      "description": "This episode's game: a platformer-adventure-RPG hybrid starring Billy \"Big Bang\" Blitz with over 40 branching routes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clash_at_Demonhead",
+          "label": "Wikipedia: Clash at Demonhead",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Terminator",
+      "kind": "film_tv_music",
+      "description": "Compared to the Engine of Destruction nickname when the hosts debate which title is better.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Terminator",
+          "label": "Wikipedia: The Terminator",
+          "source": "wikipedia",
+          "note": "1984 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "The platforming and boss pattern-learning feel like Mega Man, and the 20XX-style date echoes it.",
+      "timestamp": "06:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Cited for exploring and talking to people, and as a seamless side-scrolling alternative.",
+      "timestamp": "06:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared for its cutesy look and for restarting at world 1-1 after dying.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Dragon Quest",
+      "kind": "game",
+      "description": "Brought up as an RPG where you keep returning to town to report to the king.",
+      "timestamp": "16:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Mentioned as a game where drawing your own map is part of playing.",
+      "timestamp": "18:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Zelda dungeons are used as the example of games where you draw your own map.",
+      "timestamp": "19:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "A game coming up on the show, compared for not making you replay beaten levels.",
+      "timestamp": "22:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Super Mario World",
+      "kind": "game",
+      "description": "Its world map marks beaten levels so you can skip them, unlike this game.",
+      "timestamp": "22:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_World",
+          "label": "Wikipedia: Super Mario World",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Used as an example of an RPG where you would not skip fights in places already visited.",
+      "timestamp": "23:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Faxanadu",
+      "kind": "game",
+      "description": "Cited as another NES game that mixes side-scrolling with backtracking, though without an overworld.",
+      "timestamp": "25:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Faxanadu",
+          "label": "Wikipedia: Faxanadu",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "207-faxanadu",
+      "episode_title": "Faxanadu"
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "film_tv_music",
+      "description": "Joked about as someone who would be called in for a real emergency by the Special Assault Brigade.",
+      "timestamp": "31:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+          "label": "Wikipedia: Knight Rider (1982 TV series)",
+          "source": "wikipedia",
+          "note": "American crime drama television series (1982–1986)"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "Prometheus",
+      "kind": "film_tv_music",
+      "description": "Used to joke about the alien-created-humanity backstory of the doomsday bomb.",
+      "timestamp": "35:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prometheus_(2012_film)",
+          "label": "Wikipedia: Prometheus (2012 film)",
+          "source": "wikipedia",
+          "note": "Film by Ridley Scott"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Used to compare buying guns for Barret to this game's limited-use weapons.",
+      "timestamp": "45:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "The hosts joke it ripped off the breakable, limited-use gear in this game.",
+      "timestamp": "45:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Twilight Princess",
+      "kind": "game",
+      "description": "Mentioned when comparing Breath of the Wild to older Zelda games.",
+      "timestamp": "47:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Twilight_Princess",
+          "label": "Wikipedia: The Legend of Zelda: Twilight Princess",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ant-Man",
+      "kind": "film_tv_music",
+      "description": "Joked that the Ant-Man movies are secretly based on this game's micro-size power.",
+      "timestamp": "48:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ant-Man_(film)",
+          "label": "Wikipedia: Ant-Man (film)",
+          "source": "wikipedia",
+          "note": "2015 Marvel Studios film"
+        }
+      ]
+    },
+    {
+      "name": "Scott Pilgrim",
+      "kind": "film_tv_music",
+      "description": "The band in the Scott Pilgrim comics and movie is named Clash at Demonhead, the closest thing to related media.",
+      "timestamp": "53:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scott_Pilgrim",
+          "label": "Wikipedia: Scott Pilgrim",
+          "source": "wikipedia",
+          "note": "Canadian series of graphic novels"
+        }
+      ]
+    },
+    {
+      "name": "Scott Pilgrim vs. the World",
+      "kind": "film_tv_music",
+      "description": "The 2010 movie, starring Michael Cera, features a band named Clash at Demonhead.",
+      "timestamp": "53:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scott_Pilgrim_vs._the_World",
+          "label": "Wikipedia: Scott Pilgrim vs. the World",
+          "source": "wikipedia",
+          "note": "2010 film by Edgar Wright"
+        }
+      ]
+    },
+    {
+      "name": "Michael Cera",
+      "kind": "person",
+      "description": "Starred in the Scott Pilgrim movie where the hosts heard the game's name.",
+      "timestamp": "53:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Cera",
+          "label": "Wikipedia: Michael Cera",
+          "source": "wikipedia",
+          "note": "Canadian actor (born 1988)"
+        }
+      ]
+    },
+    {
+      "name": "Bases Loaded II: Second Season",
+      "kind": "game",
+      "description": "Oddly got a World of Power tie-in book instead of this game.",
+      "timestamp": "52:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_II%3A_Second_Season",
+          "label": "Wikipedia: Bases Loaded II: Second Season",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "252-bases-loaded-ii-the-second-season",
+      "episode_title": "Bases Loaded II - The Second Season"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Cited as an NES game the hosts still could not get far in.",
+      "timestamp": "1:02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins_(video_game)",
+          "label": "Wikipedia: Ghosts 'n Goblins (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Demon Sword",
+      "kind": "game",
+      "description": "Next week's episode, not to be confused with Clash at Demonhead.",
+      "timestamp": "1:03:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Demon_Sword",
+          "label": "Wikipedia: Demon Sword",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "256-demon-sword",
+      "episode_title": "Demon Sword"
+    },
+    {
+      "name": "The NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's recurring list of must-play NES games, voted on each episode.",
+      "timestamp": "55:19",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

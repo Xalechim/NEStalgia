@@ -1,0 +1,622 @@
+{
+  "episode": 79,
+  "title": "079 - The Goonies II",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget was exhausted, so no non-Wikipedia links)",
+  "transcript_hash": "358eacf9df18",
+  "items": [
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "Konami's 1987 NES adventure, the episode's game, a sequel to Konami's Goonies rather than to the movie.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies",
+      "kind": "film_tv_music",
+      "description": "The 1985 movie the games are based on; the hosts rewatched it and rated it 3.5 out of 5.",
+      "timestamp": "03:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies",
+          "label": "Wikipedia: The Goonies",
+          "source": "wikipedia",
+          "note": "1985 film by Richard Donner"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies (Famicom game)",
+      "kind": "game",
+      "description": "Konami's earlier Goonies game for MSX and Famicom; the NES sequel follows it.",
+      "timestamp": "04:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_(Famicom_video_game)",
+          "label": "Wikipedia: The Goonies (Famicom video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer and publisher of The Goonies II, Gradius and Metal Gear.",
+      "timestamp": "04:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Ultima",
+      "kind": "game",
+      "description": "RPG series the first-person room exploration reminded the hosts of.",
+      "timestamp": "14:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_(series)",
+          "label": "Wikipedia: Ultima (series)",
+          "source": "wikipedia",
+          "note": "Role-playing video game series"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Game whose success Goonies II seems to ride, down to similar manual art.",
+      "timestamp": "24:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Sequel with the line 'I am Error' bad translation, not yet covered on the show.",
+      "timestamp": "17:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Mentioned as a game letting you play different characters with different abilities.",
+      "timestamp": "30:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Praised for its balanced death penalty of restarting a world.",
+      "timestamp": "39:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "Cited for losing coins instead of lives on death.",
+      "timestamp": "38:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Compared for backtracking that makes you learn the map.",
+      "timestamp": "28:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shooter whose Moai heads reappear in Goonies II's water level.",
+      "timestamp": "43:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Moai",
+      "kind": "event_or_term",
+      "description": "Easter Island stone heads that Konami uses as a recurring game motif.",
+      "timestamp": "43:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moai",
+          "label": "Wikipedia: Moai",
+          "source": "wikipedia",
+          "note": "Monolithic statues on Easter Island"
+        }
+      ]
+    },
+    {
+      "name": "TwinBee",
+      "kind": "game",
+      "description": "Konami series the hosts mention as part of the Konami universe.",
+      "timestamp": "43:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TwinBee",
+          "label": "Wikipedia: TwinBee",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Series the hosts compared the early spiders, snakes and crows to.",
+      "timestamp": "34:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania",
+          "label": "Wikipedia: Castlevania",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "Game with a long-delayed movie; joke about Dwayne Johnson starring.",
+      "timestamp": "43:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Earlier NES game the hosts debate as an unofficial licensed property.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Metal Gear Solid 4: Guns of the Patriots",
+      "kind": "game",
+      "description": "Game with a famously long cut scene near the end.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_4%3A_Guns_of_the_Patriots",
+          "label": "Wikipedia: Metal Gear Solid 4: Guns of the Patriots",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "Hideo Kojima series one host has never played.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear",
+          "label": "Wikipedia: Metal Gear",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Series cited for its large amount of cut scenes.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts III",
+      "kind": "game",
+      "description": "Game with long cut scenes before you resume control.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_III",
+          "label": "Wikipedia: Kingdom Hearts III",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Injustice: Gods Among Us",
+      "kind": "game",
+      "description": "Fighting game whose cut scenes are edited into a two-hour movie on YouTube.",
+      "timestamp": "01:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Injustice%3A_Gods_Among_Us",
+          "label": "Wikipedia: Injustice: Gods Among Us",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hideo Kojima",
+      "kind": "person",
+      "description": "Designer of Metal Gear, associated with cinematic cut scenes.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+          "label": "Wikipedia: Hideo Kojima",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Doom",
+      "kind": "game",
+      "description": "Mentioned as a first-person game where you are the main character.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+          "label": "Wikipedia: Doom (1993 video game)",
+          "source": "wikipedia",
+          "note": "First-person shooter game"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us",
+      "kind": "game",
+      "description": "Example of modern games that respawn you right before an encounter.",
+      "timestamp": "38:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us",
+          "label": "Wikipedia: The Last of Us",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Uncharted",
+      "kind": "game",
+      "description": "Series that respawns you quickly; also a long-in-development movie.",
+      "timestamp": "38:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uncharted%3A_Drake's_Fortune",
+          "label": "Wikipedia: Uncharted: Drake's Fortune",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Silent Hill 2",
+      "kind": "game",
+      "description": "Konami game mentioned among Konami properties and movie adaptations.",
+      "timestamp": "43:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Hill_2",
+          "label": "Wikipedia: Silent Hill 2",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pachinko",
+      "kind": "event_or_term",
+      "description": "Japanese gambling machines that Konami now makes with its game characters.",
+      "timestamp": "43:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pachinko",
+          "label": "Wikipedia: Pachinko",
+          "source": "wikipedia",
+          "note": "Japanese arcade gambling game"
+        }
+      ]
+    },
+    {
+      "name": "Josh Brolin",
+      "kind": "person",
+      "description": "Actor who played Brand in The Goonies and later Thanos.",
+      "timestamp": "07:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Josh_Brolin",
+          "label": "Wikipedia: Josh Brolin",
+          "source": "wikipedia",
+          "note": "American actor (born 1968)"
+        }
+      ]
+    },
+    {
+      "name": "Stranger Things",
+      "kind": "film_tv_music",
+      "description": "Series that revived kids riding bikes in 1980s settings.",
+      "timestamp": "07:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stranger_Things",
+          "label": "Wikipedia: Stranger Things",
+          "source": "wikipedia",
+          "note": "American television series (2016–2025)"
+        }
+      ]
+    },
+    {
+      "name": "E.T. the Extra-Terrestrial",
+      "kind": "film_tv_music",
+      "description": "Movie that started the 1980s trend of kids on bikes.",
+      "timestamp": "06:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial",
+          "label": "Wikipedia: E.T. the Extra-Terrestrial",
+          "source": "wikipedia",
+          "note": "1982 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Steven Spielberg",
+      "kind": "person",
+      "description": "Producer of The Goonies, joked about reinventing himself with a sequel.",
+      "timestamp": "58:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+          "label": "Wikipedia: Steven Spielberg",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Drive",
+      "kind": "film_tv_music",
+      "description": "Sean's pick for the Essential Games List, a 2011 film.",
+      "timestamp": "53:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Drive_(2011_film)",
+          "label": "Wikipedia: Drive (2011 film)",
+          "source": "wikipedia",
+          "note": "American action drama film by Nicolas Winding Refn"
+        }
+      ]
+    },
+    {
+      "name": "Why Him?",
+      "kind": "film_tv_music",
+      "description": "Comedy mentioned for its statue gag, joked as a spiritual Goonies sequel.",
+      "timestamp": "56:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Why_Him%3F",
+          "label": "Wikipedia: Why Him?",
+          "source": "wikipedia",
+          "note": "2016 American film"
+        }
+      ]
+    },
+    {
+      "name": "The Ref",
+      "kind": "film_tv_music",
+      "description": "Christmas movie with Denis Leary the hosts suggest watching.",
+      "timestamp": "56:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Ref",
+          "label": "Wikipedia: The Ref",
+          "source": "wikipedia",
+          "note": "1994 film by Ted Demme"
+        }
+      ]
+    },
+    {
+      "name": "Die Hard",
+      "kind": "film_tv_music",
+      "description": "Movie in the debate over whether it is a Christmas film.",
+      "timestamp": "56:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Die_Hard",
+          "label": "Wikipedia: Die Hard",
+          "source": "wikipedia",
+          "note": "1988 film by John McTiernan"
+        }
+      ]
+    },
+    {
+      "name": "Astoria, Oregon",
+      "kind": "event_or_term",
+      "description": "Real town where The Goonies is set, the Goondocks neighborhood.",
+      "timestamp": "47:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Astoria%2C_Oregon",
+          "label": "Wikipedia: Astoria, Oregon",
+          "source": "wikipedia",
+          "note": "City in Oregon, United States"
+        }
+      ]
+    },
+    {
+      "name": "Letterboxd",
+      "kind": "website_or_article",
+      "description": "Movie rating site the hosts use for their movie scores.",
+      "timestamp": "50:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Letterboxd",
+          "label": "Wikipedia: Letterboxd",
+          "source": "wikipedia",
+          "note": "Film discovery platform"
+        }
+      ]
+    },
+    {
+      "name": "Meghan Trainor",
+      "kind": "person",
+      "description": "Singer joked about as a guest listener for the Rygar episode.",
+      "timestamp": "01:05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Meghan_Trainor",
+          "label": "Wikipedia: Meghan Trainor",
+          "source": "wikipedia",
+          "note": "American singer-songwriter (born 1993)"
+        }
+      ]
+    },
+    {
+      "name": "Keanu Reeves",
+      "kind": "person",
+      "description": "Actor joked about as a past special guest listener.",
+      "timestamp": "1:00:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Keanu_Reeves",
+          "label": "Wikipedia: Keanu Reeves",
+          "source": "wikipedia",
+          "note": "Canadian actor (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Episode 50 game, referenced in the guest listener joke.",
+      "timestamp": "1:05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Game from the episode before the Keanu Reeves joke.",
+      "timestamp": "1:00:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    }
+  ]
+}

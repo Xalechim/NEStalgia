@@ -1,0 +1,596 @@
+{
+  "episode": 389,
+  "title": "389 - Dr. Mario",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search unavailable; Wikipedia only)",
+  "transcript_hash": "727971a10154",
+  "items": [
+    {
+      "name": "Dr. Mario",
+      "kind": "game",
+      "description": "The episode's game: a falling-capsule puzzle game where Mario clears colored viruses.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Mario",
+          "label": "Wikipedia: Dr. Mario",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Nintendo's mascot, here a doctor; the hosts debate whether Dr. Mario is a different Mario.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Cited for treating Dr. Mario as a separate selectable version of Mario.",
+      "timestamp": "01:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Hulk Hogan",
+      "kind": "person",
+      "description": "Wrestler famous for telling kids to take their vitamins, compared to the game's vitamin message.",
+      "timestamp": "02:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo R&D1",
+      "kind": "company",
+      "description": "The Nintendo team that developed Dr. Mario, also behind Metroid, Duck Hunt and Balloon Fight.",
+      "timestamp": "02:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Research_%26_Development_1",
+          "label": "Wikipedia: Nintendo Research & Development 1",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned as a Nintendo game made by a different team than R&D1.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Cited as a game from Nintendo R&D4.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "One of R&D1's three Essential games in the hosts' developer breakdown.",
+      "timestamp": "03:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Another R&D1 Essential game.",
+      "timestamp": "03:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "The third R&D1 Essential game.",
+      "timestamp": "03:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "The falling-block game that Dr. Mario follows; R&D1's previous game and the main comparison.",
+      "timestamp": "03:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Soviet Union",
+      "kind": "event_or_term",
+      "description": "Joked about as the owner of the Tetris rights, which made licensing tricky.",
+      "timestamp": "04:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soviet_Union",
+          "label": "Wikipedia: Soviet Union",
+          "source": "wikipedia",
+          "note": "Country in Eurasia from 1922 to 1991"
+        }
+      ]
+    },
+    {
+      "name": "LeBron James",
+      "kind": "person",
+      "description": "Used in an analogy about whether you play as the player or the ball.",
+      "timestamp": "05:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LeBron_James",
+          "label": "Wikipedia: LeBron James",
+          "source": "wikipedia",
+          "note": "American basketball player (born 1984)"
+        }
+      ]
+    },
+    {
+      "name": "NBA 2K",
+      "kind": "game",
+      "description": "Basketball video game series used in the same analogy.",
+      "timestamp": "05:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_2K",
+          "label": "Wikipedia: NBA 2K",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Barker Bill's Trick Shooting",
+      "kind": "game",
+      "description": "Nintendo NES game that the hosts say could have starred Mario but did not.",
+      "timestamp": "06:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barker_Bill's_Trick_Shooting",
+          "label": "Wikipedia: Barker Bill's Trick Shooting",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "347-barker-bills-trick-shooting",
+      "episode_title": "Barker Bill's Trick Shooting"
+    },
+    {
+      "name": "Puyo Puyo",
+      "kind": "game",
+      "description": "Match-four puzzle series that the hosts compare Dr. Mario's gameplay to.",
+      "timestamp": "11:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Puyo_Puyo",
+          "label": "Wikipedia: Puyo Puyo",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Puyo Puyo Tetris",
+      "kind": "game",
+      "description": "Crossover game merging Puyo Puyo and Tetris.",
+      "timestamp": "11:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Puyo_Puyo_Tetris",
+          "label": "Wikipedia: Puyo Puyo Tetris",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo handheld that also got Dr. Mario and Tetris, seen as the game's real home.",
+      "timestamp": "17:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "NES game where Mario is a demolition worker, listed among his jobs.",
+      "timestamp": "22:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Mario's original arcade game, where he is a construction worker.",
+      "timestamp": "22:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Operation",
+      "kind": "game",
+      "description": "Surgery-themed board game the hosts say Dr. Mario could have resembled.",
+      "timestamp": "23:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_(game)",
+          "label": "Wikipedia: Operation (game)",
+          "source": "wikipedia",
+          "note": "Battery-operated game of physical skill"
+        }
+      ]
+    },
+    {
+      "name": "Trauma Center",
+      "kind": "game",
+      "description": "Surgery video game series joked about as Dr. Mario done 20 years early.",
+      "timestamp": "23:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trauma_Center_(video_game_series)",
+          "label": "Wikipedia: Trauma Center (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Game & Watch",
+      "kind": "hardware",
+      "description": "Nintendo handheld line, home of Mario Cement Factory.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_%26_Watch",
+          "label": "Wikipedia: Game & Watch",
+          "source": "wikipedia",
+          "note": "Series of handheld electronic games by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Mario Cement Factory",
+      "kind": "game",
+      "description": "Game & Watch game where Mario works in a cement factory.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario's_Cement_Factory",
+          "label": "Wikipedia: Mario's Cement Factory",
+          "source": "wikipedia",
+          "note": "1983 handheld electronic game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Cited for its intermission cut scenes, a model for a Dr. Mario story.",
+      "timestamp": "25:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Mario's rival, imagined as a competing doctor developing a vaccine.",
+      "timestamp": "25:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Tetris & Dr. Mario",
+      "kind": "game",
+      "description": "Super Nintendo compilation that added a versus-the-computer mode.",
+      "timestamp": "25:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_%26_Dr._Mario",
+          "label": "Wikipedia: Tetris & Dr. Mario",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Mario 64",
+      "kind": "game",
+      "description": "Nintendo 64 sequel with four-player play and a story mode starring Wario.",
+      "timestamp": "26:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Mario_64",
+          "label": "Wikipedia: Dr. Mario 64",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wario",
+      "kind": "other",
+      "description": "Rival character who replaces Bowser in Dr. Mario 64's story mode.",
+      "timestamp": "26:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wario",
+          "label": "Wikipedia: Wario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Mario Express",
+      "kind": "game",
+      "description": "DSiWare version of Dr. Mario.",
+      "timestamp": "26:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Mario_Express",
+          "label": "Wikipedia: Dr. Mario Express",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo DSi",
+      "kind": "hardware",
+      "description": "Handheld that introduced downloadable DSiWare games.",
+      "timestamp": "26:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DSi",
+          "label": "Wikipedia: Nintendo DSi",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Mario Online Rx",
+      "kind": "game",
+      "description": "WiiWare entry that added online multiplayer.",
+      "timestamp": "27:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Mario_Online_Rx",
+          "label": "Wikipedia: Dr. Mario Online Rx",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console with four controller ports, noted for four-player Dr. Mario 64.",
+      "timestamp": "26:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart 64",
+      "kind": "game",
+      "description": "The game the host wanted to play on McDonald's N64 kiosks instead.",
+      "timestamp": "27:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart_64",
+          "label": "Wikipedia: Mario Kart 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "McDonald's",
+      "kind": "company",
+      "description": "Restaurant chain that had N64 demo stations.",
+      "timestamp": "27:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/McDonald's",
+          "label": "Wikipedia: McDonald's",
+          "source": "wikipedia",
+          "note": "American multinational fast-food chain"
+        }
+      ]
+    },
+    {
+      "name": "Blockbuster",
+      "kind": "company",
+      "description": "Video rental chain also remembered for N64 demo stations.",
+      "timestamp": "27:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+          "label": "Wikipedia: Blockbuster (retailer)",
+          "source": "wikipedia",
+          "note": "American video rental corporation (1985–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Its box carried a Mario Mania ribbon, showing the era's Mario hype.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Released around the same time, amid the Mario craze.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Mega Man 3",
+      "kind": "game",
+      "description": "The next episode's game, which the hosts expect to treat as a bigger deal.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_3",
+          "label": "Wikipedia: Mega Man 3",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "394-mega-man-3",
+      "episode_title": "Mega Man 3"
+    },
+    {
+      "name": "Rx symbol",
+      "kind": "event_or_term",
+      "description": "Pharmacy symbol discussed for the Online Rx title; said to derive from Latin for 'recipe'.",
+      "timestamp": "34:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Medical_prescription",
+          "label": "Wikipedia: Medical prescription",
+          "source": "wikipedia",
+          "note": "Health-care communication from a physician to a pharmacist"
+        }
+      ]
+    }
+  ]
+}

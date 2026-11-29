@@ -1,0 +1,329 @@
+{
+  "episode": 202,
+  "title": "202 - Thundercade",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e77ddc047f0f",
+  "items": [
+    {
+      "name": "Thundercade",
+      "kind": "game",
+      "description": "The episode's game: a motorcycle-based shoot-'em-up with destructible cover and sidecar power-ups.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thundercade",
+          "label": "Wikipedia: Thundercade",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Classic shmup whose power-up loss makes recovering after death hard.",
+      "timestamp": "09:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Earlier shmup with an aerial dodge as its secondary button.",
+      "timestamp": "14:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Example of shooting off individual turrets to weaken a boss.",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Cobra Triangle",
+      "kind": "game",
+      "description": "Recent motorboat game that truly made you feel like you were in a boat.",
+      "timestamp": "21:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Triangle",
+          "label": "Wikipedia: Cobra Triangle",
+          "source": "wikipedia",
+          "note": "1989 NES game"
+        }
+      ],
+      "episode_key": "198-cobra-triangle",
+      "episode_title": "Cobra Triangle"
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "The NES game recommended for anyone wanting to shoot bullets from a motorcycle.",
+      "timestamp": "27:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Street Cop",
+      "kind": "game",
+      "description": "Game joked about as a running gag after two episodes in a row.",
+      "timestamp": "27:39",
+      "links": [],
+      "episode_key": "194-street-cop",
+      "episode_title": "Street Cop"
+    },
+    {
+      "name": "Dr. Jekyll and Mr. Hyde",
+      "kind": "game",
+      "description": "Episode 174 game, argued to be better than Thundercade because it is unique.",
+      "timestamp": "29:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(video_game)",
+          "label": "Wikipedia: Dr. Jekyll and Mr. Hyde (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "174-dr-jekyll-and-mr-hyde",
+      "episode_title": "Dr. Jekyll and Mr. Hyde"
+    },
+    {
+      "name": "The Adventures of Tom Sawyer",
+      "kind": "game",
+      "description": "Next week's game, made by Winky Soft, with a reading from the book.",
+      "timestamp": "30:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Tom_Sawyer_(video_game)",
+          "label": "Wikipedia: The Adventures of Tom Sawyer (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "203-the-adventures-of-tom-sawyer",
+      "episode_title": "The Adventures of Tom Sawyer"
+    },
+    {
+      "name": "Nuts and Milk",
+      "kind": "game",
+      "description": "Famicom game for the first Nostalgia Bites episode.",
+      "timestamp": "31:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nuts_%26_Milk",
+          "label": "Wikipedia: Nuts & Milk",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre, called shmups, that Thundercade belongs to.",
+      "timestamp": "01:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty",
+      "kind": "game",
+      "description": "Killstreak airstrikes compared to the B-17 bomber power-up.",
+      "timestamp": "15:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call_of_Duty",
+          "label": "Wikipedia: Call of Duty",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Source of the Bahamut Zero summon the hosts wished for.",
+      "timestamp": "15:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Chernobyl disaster",
+      "kind": "event_or_term",
+      "description": "Cited when joking about blowing up a nuclear reactor.",
+      "timestamp": "25:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+          "label": "Wikipedia: Chernobyl disaster",
+          "source": "wikipedia",
+          "note": "1986 nuclear accident in the Soviet Union"
+        }
+      ]
+    },
+    {
+      "name": "Chernobyl (miniseries)",
+      "kind": "film_tv_music",
+      "description": "The HBO miniseries joked about regarding nuclear reactors.",
+      "timestamp": "25:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chernobyl_(miniseries)",
+          "label": "Wikipedia: Chernobyl (miniseries)",
+          "source": "wikipedia",
+          "note": "2019 historical drama television miniseries"
+        }
+      ]
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "film_tv_music",
+      "description": "TV show with the talking car, contrasted with riding a motorcycle.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+          "label": "Wikipedia: Knight Rider (1982 TV series)",
+          "source": "wikipedia",
+          "note": "American crime drama television series (1982–1986)"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "Roger Ebert",
+      "kind": "person",
+      "description": "Critic whose review style the hosts joked the tagline resembled.",
+      "timestamp": "01:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roger_Ebert",
+          "label": "Wikipedia: Roger Ebert",
+          "source": "wikipedia",
+          "note": "American film critic and author (1942–2013)"
+        }
+      ]
+    },
+    {
+      "name": "Tesla Cybertruck",
+      "kind": "other",
+      "description": "Joked answer for what is as cool as motorcycles used to be.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tesla_Cybertruck",
+          "label": "Wikipedia: Tesla Cybertruck",
+          "source": "wikipedia",
+          "note": "Electric pickup truck"
+        }
+      ]
+    },
+    {
+      "name": "OnlyFans",
+      "kind": "company",
+      "description": "Joke correction in the opening banter.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/OnlyFans",
+          "label": "Wikipedia: OnlyFans",
+          "source": "wikipedia",
+          "note": "British internet content subscription service"
+        }
+      ]
+    },
+    {
+      "name": "Synthwave",
+      "kind": "film_tv_music",
+      "description": "Music genre suggested as the modern cool aesthetic.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Synthwave",
+          "label": "Wikipedia: Synthwave",
+          "source": "wikipedia",
+          "note": "Music genre"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the show covers.",
+      "timestamp": "01:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "company",
+      "description": "Where listeners can support the show and get Nostalgia Bites.",
+      "timestamp": "30:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}

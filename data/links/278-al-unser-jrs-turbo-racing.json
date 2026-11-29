@@ -1,0 +1,597 @@
+{
+  "episode": 278,
+  "title": "278 - Al Unser Jr's Turbo Racing",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search unavailable; Wikipedia only)",
+  "transcript_hash": "4a15e39ef97c",
+  "items": [
+    {
+      "name": "Al Unser Jr.'s Turbo Racing",
+      "kind": "game",
+      "description": "The episode's game: a 1990 Data East NES Indy-car racing game with shifting, turbo, pit stops and a Grand Prix mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Unser_Jr.'s_Turbo_Racing",
+          "label": "Wikipedia: Al Unser Jr.'s Turbo Racing",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Al Unser Jr.",
+      "kind": "person",
+      "description": "The IndyCar champion whose name and likeness the game carries; won the Indy 500 and the 1990 and 1994 titles.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Unser_Jr.",
+          "label": "Wikipedia: Al Unser Jr.",
+          "source": "wikipedia",
+          "note": "American racing driver (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "IndyCar",
+      "kind": "team_or_league",
+      "description": "The American open-wheel racing series Al Unser Jr. raced in, which the hosts first confused with F1.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IndyCar_Series",
+          "label": "Wikipedia: IndyCar Series",
+          "source": "wikipedia",
+          "note": "Auto racing series held in North America"
+        }
+      ]
+    },
+    {
+      "name": "Formula One",
+      "kind": "team_or_league",
+      "description": "The European racing series the hosts initially mistook Al Unser Jr.'s racing for.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "label": "Wikipedia: Formula One",
+          "source": "wikipedia",
+          "note": "Motorsport championship held worldwide"
+        }
+      ]
+    },
+    {
+      "name": "Drive to Survive",
+      "kind": "film_tv_music",
+      "description": "The Netflix F1 docuseries one host watched to prepare, before realizing IndyCar is different.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formula_1%3A_Drive_to_Survive",
+          "label": "Wikipedia: Formula 1: Drive to Survive",
+          "source": "wikipedia",
+          "note": "Documentary television series"
+        }
+      ]
+    },
+    {
+      "name": "Indianapolis 500",
+      "kind": "event_or_term",
+      "description": "The famous race the Unser family has won nine times and in which Al Unser Jr. finished second in 1989.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indianapolis_500",
+          "label": "Wikipedia: Indianapolis 500",
+          "source": "wikipedia",
+          "note": "Annual auto race held in Speedway, Indiana, US"
+        }
+      ]
+    },
+    {
+      "name": "1989 Indianapolis 500",
+      "kind": "event_or_term",
+      "description": "The race where Al Unser Jr.'s result carried a crash note; the hosts wanted someone to look up what happened.",
+      "timestamp": "07:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1989_Indianapolis_500",
+          "label": "Wikipedia: 1989 Indianapolis 500",
+          "source": "wikipedia",
+          "note": "American motor race"
+        }
+      ]
+    },
+    {
+      "name": "Al Unser",
+      "kind": "person",
+      "description": "Al Unser Jr.'s father, a four-time Indy 500 winner.",
+      "timestamp": "05:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Unser",
+          "label": "Wikipedia: Al Unser",
+          "source": "wikipedia",
+          "note": "American racing driver (1939–2021)"
+        }
+      ]
+    },
+    {
+      "name": "Bobby Unser",
+      "kind": "person",
+      "description": "Al Unser Jr.'s uncle, another Indy 500 winner in the racing family.",
+      "timestamp": "06:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bobby_Unser",
+          "label": "Wikipedia: Bobby Unser",
+          "source": "wikipedia",
+          "note": "American racing driver (1934–2021)"
+        }
+      ]
+    },
+    {
+      "name": "Max Verstappen",
+      "kind": "person",
+      "description": "The Formula One driver mentioned as another big name in racing.",
+      "timestamp": "06:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Max_Verstappen",
+          "label": "Wikipedia: Max Verstappen",
+          "source": "wikipedia",
+          "note": "Dutch and Belgian racing driver (born 1997)"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "The developer and publisher of the game, which signed Al Unser Jr. before his 1990 championship.",
+      "timestamp": "06:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Gracie family",
+      "kind": "person",
+      "description": "The Brazilian jiu-jitsu dynasty compared with the Unsers as a family dominating a sport.",
+      "timestamp": "06:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gracie_family",
+          "label": "Wikipedia: Gracie family",
+          "source": "wikipedia",
+          "note": "Family of Brazilian jiu-jitsu practitioners"
+        }
+      ]
+    },
+    {
+      "name": "Montreal Canadiens",
+      "kind": "team_or_league",
+      "description": "The NHL team joked about as a family-run dynasty, mentioned as the Montreal Canadians.",
+      "timestamp": "06:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Montreal_Canadiens",
+          "label": "Wikipedia: Montreal Canadiens",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Montreal, Quebec"
+        }
+      ]
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "The NES isometric remote-control car racing game, the closest NES racing comparison, which is not on the Essential Games List.",
+      "timestamp": "08:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "097-r-c-pro-am",
+      "episode_title": "R.C. PRO-AM"
+    },
+    {
+      "name": "Blades of Steel",
+      "kind": "game",
+      "description": "Konami's NES hockey game, compared to how this game relates to racing fans.",
+      "timestamp": "09:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blades_of_Steel",
+          "label": "Wikipedia: Blades of Steel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "144-blades-of-steel",
+      "episode_title": "BLADES OF STEEL"
+    },
+    {
+      "name": "Gran Turismo",
+      "kind": "game",
+      "description": "The PlayStation racing simulation series the hosts compared this game to for realism and damage models.",
+      "timestamp": "10:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_(series)",
+          "label": "Wikipedia: Gran Turismo (series)",
+          "source": "wikipedia",
+          "note": "Series of racing video games"
+        }
+      ]
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "An earlier NES game with a behind-the-vehicle pseudo-3D view.",
+      "timestamp": "10:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "game",
+      "description": "The NES spy-car game the hosts recalled when discussing pseudo-3D driving.",
+      "timestamp": "10:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1988_video_game)",
+          "label": "Wikipedia: Knight Rider (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game for the NES"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "The car-combat game a host mistakenly named while recalling the spy driving game.",
+      "timestamp": "10:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Ridge Racer",
+      "kind": "game",
+      "description": "The arcade racer whose rubber-banded opponent spacing the hosts compared this game's AI to.",
+      "timestamp": "12:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ridge_Racer",
+          "label": "Wikipedia: Ridge Racer",
+          "source": "wikipedia",
+          "note": "Racing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Crash Team Racing",
+      "kind": "game",
+      "description": "The kart racer one host named as the racing game he would play.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Team_Racing",
+          "label": "Wikipedia: Crash Team Racing",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Forza",
+      "kind": "game",
+      "description": "The racing series one host enjoys.",
+      "timestamp": "15:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Forza",
+          "label": "Wikipedia: Forza",
+          "source": "wikipedia",
+          "note": "Racing video game series"
+        }
+      ]
+    },
+    {
+      "name": "NASCAR",
+      "kind": "team_or_league",
+      "description": "The stock car racing organization, far more popular in America than IndyCar.",
+      "timestamp": "05:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NASCAR",
+          "label": "Wikipedia: NASCAR",
+          "source": "wikipedia",
+          "note": "American automobile racing company"
+        }
+      ]
+    },
+    {
+      "name": "Top Players' Tennis",
+      "kind": "game",
+      "description": "The previous episode's NES tennis game with a create-a-character career mode, compared to this game's Grand Prix.",
+      "timestamp": "17:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Players'_Tennis",
+          "label": "Wikipedia: Top Players' Tennis",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "268-top-players-tennis",
+      "episode_title": "Top Players Tennis"
+    },
+    {
+      "name": "Mario Kart",
+      "kind": "game",
+      "description": "Nintendo's kart racing series used as a comparison for course knowledge and computer opponents.",
+      "timestamp": "19:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart",
+          "label": "Wikipedia: Mario Kart",
+          "source": "wikipedia",
+          "note": "Video game series by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Valvoline",
+      "kind": "company",
+      "description": "The motor oil brand whose name appears all over the game as Al Unser Jr.'s sponsor.",
+      "timestamp": "27:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Valvoline",
+          "label": "Wikipedia: Valvoline",
+          "source": "wikipedia",
+          "note": "American manufacturing company"
+        }
+      ]
+    },
+    {
+      "name": "Media Play",
+      "kind": "company",
+      "description": "The retail chain the host joked about returning games to.",
+      "timestamp": "27:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Media_Play",
+          "label": "Wikipedia: Media Play",
+          "source": "wikipedia",
+          "note": "Entertainment retail company"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Joked about as a game returned because you could not play as Mario's son's son.",
+      "timestamp": "27:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Al Unser Jr.'s Road to the Top",
+      "kind": "game",
+      "description": "The 1994 Super Nintendo spinoff by Radical Entertainment, progressing from go-karts and snowmobiles to Indy cars.",
+      "timestamp": "37:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Unser_Jr.'s_Road_to_the_Top",
+          "label": "Wikipedia: Al Unser Jr.'s Road to the Top",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gordon Ramsay",
+      "kind": "person",
+      "description": "The chef joked about for a Kitchen Nightmares video game.",
+      "timestamp": "37:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gordon_Ramsay",
+          "label": "Wikipedia: Gordon Ramsay",
+          "source": "wikipedia",
+          "note": "British celebrity chef (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Kitchen Nightmares",
+      "kind": "film_tv_music",
+      "description": "The Gordon Ramsay TV show the hosts joked would suit an Al Unser Jr. game.",
+      "timestamp": "37:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kitchen_Nightmares",
+          "label": "Wikipedia: Kitchen Nightmares",
+          "source": "wikipedia",
+          "note": "American reality television series"
+        }
+      ]
+    },
+    {
+      "name": "Chris Pratt",
+      "kind": "person",
+      "description": "The actor joked about playing Al Unser Jr. in a movie.",
+      "timestamp": "38:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chris_Pratt",
+          "label": "Wikipedia: Chris Pratt",
+          "source": "wikipedia",
+          "note": "American actor (born 1979)"
+        }
+      ]
+    },
+    {
+      "name": "International Race of Champions",
+      "kind": "event_or_term",
+      "description": "A stock-car style racing series featured in Road to the Top.",
+      "timestamp": "39:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/International_Race_of_Champions",
+          "label": "Wikipedia: International Race of Champions",
+          "source": "wikipedia",
+          "note": "Auto racing championship held in the United States"
+        }
+      ]
+    },
+    {
+      "name": "Radical Entertainment",
+      "kind": "company",
+      "description": "The developer of Al Unser Jr.'s Road to the Top.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Radical_Entertainment",
+          "label": "Wikipedia: Radical Entertainment",
+          "source": "wikipedia",
+          "note": "Canadian video game developer"
+        }
+      ]
+    },
+    {
+      "name": "The Software Toolworks",
+      "kind": "company",
+      "description": "The publisher of Al Unser Jr.'s Road to the Top.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Software_Toolworks",
+          "label": "Wikipedia: The Software Toolworks",
+          "source": "wikipedia",
+          "note": "American software developer"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "41:18",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "The publisher of next week's game.",
+      "timestamp": "47:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem Engage",
+      "kind": "game",
+      "description": "The Switch tactical RPG a host cited as having a story he finds too basic.",
+      "timestamp": "49:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem_Engage",
+          "label": "Wikipedia: Fire Emblem Engage",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem: Three Houses",
+      "kind": "game",
+      "description": "The earlier Fire Emblem game described as tolerable because of how much was going on.",
+      "timestamp": "51:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem%3A_Three_Houses",
+          "label": "Wikipedia: Fire Emblem: Three Houses",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "The series a host enjoys despite finding other stories childish.",
+      "timestamp": "51:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Modern Pokemon games were cited as offenders for unskippable, uninteresting cutscenes.",
+      "timestamp": "48:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    }
+  ]
+}

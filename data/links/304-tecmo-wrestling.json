@@ -1,0 +1,535 @@
+{
+  "episode": 304,
+  "title": "304 - Tecmo Wrestling",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search unavailable; Wikipedia only)",
+  "transcript_hash": "ccc64710e9d3",
+  "items": [
+    {
+      "name": "Tecmo World Wrestling",
+      "kind": "game",
+      "description": "This episode's game, a 1990 NES wrestling game with nine wrestlers, a grapple system and a secret final opponent.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_World_Wrestling",
+          "label": "Wikipedia: Tecmo World Wrestling",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo",
+      "kind": "company",
+      "description": "Developer and publisher of the game, and issuer of the mail-in Game Pack ID badge offer.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo",
+          "label": "Wikipedia: Tecmo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "WWE",
+      "kind": "team_or_league",
+      "description": "The wrestling promotion the hosts recall watching as kids, formerly the WWF.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE",
+          "label": "Wikipedia: WWE",
+          "source": "wikipedia",
+          "note": "American professional wrestling and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Stone Cold Steve Austin",
+      "kind": "person",
+      "description": "Wrestler Joe remembers from his childhood fandom.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stone_Cold_Steve_Austin",
+          "label": "Wikipedia: Stone Cold Steve Austin",
+          "source": "wikipedia",
+          "note": "American wrestler & actor (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "Triple H",
+      "kind": "person",
+      "description": "Former wrestler who now runs things behind the scenes in WWE.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Triple_H",
+          "label": "Wikipedia: Triple H",
+          "source": "wikipedia",
+          "note": "American business executive, professional wrestling promoter and wrestler (born 1969)"
+        }
+      ]
+    },
+    {
+      "name": "The Undertaker",
+      "kind": "person",
+      "description": "Wrestler remembered from childhood.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Undertaker",
+          "label": "Wikipedia: The Undertaker",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Kane",
+      "kind": "person",
+      "description": "Wrestler remembered from childhood, mentioned alongside the Undertaker.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kane_(wrestler)",
+          "label": "Wikipedia: Kane (wrestler)",
+          "source": "wikipedia",
+          "note": "American professional wrestler and politician (born 1967)"
+        }
+      ]
+    },
+    {
+      "name": "Gary Bettman",
+      "kind": "person",
+      "description": "NHL commissioner, used as a joke comparison for WWE's on-screen commissioners.",
+      "timestamp": "01:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gary_Bettman",
+          "label": "Wikipedia: Gary Bettman",
+          "source": "wikipedia",
+          "note": "American sports executive (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Hulk Hogan",
+      "kind": "person",
+      "description": "Famous 1980s and 90s wrestler, a name you could give your wrestler; the hosts wish for a Hogan-style American.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "RPG whose character Crono comes up in a joke about renaming characters.",
+      "timestamp": "03:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "RPG series where players can rename characters in early games.",
+      "timestamp": "03:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Final Fantasy II",
+      "kind": "game",
+      "description": "Game the hosts debate about whether it gives you preset character names.",
+      "timestamp": "03:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_II",
+          "label": "Wikipedia: Final Fantasy II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Game where Sean renamed Cloud after himself as a kid.",
+      "timestamp": "03:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "Game Mike mentions when talking about renaming characters for fun.",
+      "timestamp": "04:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Series where the player character is a blank slate you can name yourself.",
+      "timestamp": "04:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Vince McMahon",
+      "kind": "person",
+      "description": "WWE chairman, joked about in connection with steroids when the wrestlers barely gain strength.",
+      "timestamp": "06:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vince_McMahon",
+          "label": "Wikipedia: Vince McMahon",
+          "source": "wikipedia",
+          "note": "American professional wrestling promoter (born 1945)"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Fighting game known for quarter-circle motion inputs, contrasted with this game's simple grapple inputs.",
+      "timestamp": "10:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "World Championship Wrestling",
+      "kind": "team_or_league",
+      "description": "Rival promotion to the WWF in the 1990s; the next episode's game is based on it.",
+      "timestamp": "16:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Championship_Wrestling",
+          "label": "Wikipedia: World Championship Wrestling",
+          "source": "wikipedia",
+          "note": "American professional wrestling company"
+        }
+      ],
+      "episode_key": "305-wcw-world-championship-wrestling",
+      "episode_title": "WCW: World Championship Wrestling"
+    },
+    {
+      "name": "THQ",
+      "kind": "company",
+      "description": "Publisher of the mid-90s to early 2000s wrestling games the hosts compare this game's feel to.",
+      "timestamp": "17:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/THQ",
+          "label": "Wikipedia: THQ",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Intellivoice",
+      "kind": "hardware",
+      "description": "Intellivision voice-synthesis peripheral, imagined as a way to hear this game's commentator.",
+      "timestamp": "20:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivoice",
+          "label": "Wikipedia: Intellivoice",
+          "source": "wikipedia",
+          "note": "Voice synthesizer adapter for the Intellivision video game system"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "Mattel console for which the Intellivoice peripheral was made.",
+      "timestamp": "20:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Captain Tsubasa Vol. II: Super Striker",
+      "kind": "game",
+      "description": "Soccer game covered on the sister show NEStalgia Bites, cited for its dramatic sports commentary.",
+      "timestamp": "21:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Tsubasa_Vol._II%3A_Super_Striker",
+          "label": "Wikipedia: Captain Tsubasa Vol. II: Super Striker",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pro Wrestling",
+      "kind": "game",
+      "description": "Nintendo's NES wrestling game with the unplayable final boss Great Puma, which Sean ranks as the best NES wrestling game so far.",
+      "timestamp": "24:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_(NES_video_game)",
+          "label": "Wikipedia: Pro Wrestling (NES video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "038-pro-wrestling",
+      "episode_title": "PRO WRESTLING"
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Series known for silhouette reveals when unlocking new characters, compared to the Blue King tease.",
+      "timestamp": "24:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Punch-Out!! (Wii)",
+      "kind": "game",
+      "description": "Wii game with Donkey Kong as the surprise final boss instead of Mike Tyson.",
+      "timestamp": "24:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(2009_video_game)",
+          "label": "Wikipedia: Punch-Out!! (2009 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Character who is the final final boss in the Wii Punch-Out!!",
+      "timestamp": "24:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(character)",
+          "label": "Wikipedia: Donkey Kong (character)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Mike Tyson",
+      "kind": "person",
+      "description": "Boxer who was the final boss of the original Punch-Out!!",
+      "timestamp": "24:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Tyson",
+          "label": "Wikipedia: Mike Tyson",
+          "source": "wikipedia",
+          "note": "American boxer and media personality (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Warrior",
+      "kind": "person",
+      "description": "Colorful early 90s wrestler the hosts say this roster lacks.",
+      "timestamp": "26:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultimate_Warrior",
+          "label": "Wikipedia: Ultimate Warrior",
+          "source": "wikipedia",
+          "note": "American professional wrestler and bodybuilder (1959–2014)"
+        }
+      ]
+    },
+    {
+      "name": "Ricky Steamboat",
+      "kind": "person",
+      "description": "Wrestler nicknamed The Dragon; the hosts joke about his nickname and real name, Richard Blood.",
+      "timestamp": "27:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ricky_Steamboat",
+          "label": "Wikipedia: Ricky Steamboat",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1953)"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania III",
+      "kind": "event_or_term",
+      "description": "1987 event where Steamboat faced Macho Man in a celebrated match.",
+      "timestamp": "27:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_III",
+          "label": "Wikipedia: WrestleMania III",
+          "source": "wikipedia",
+          "note": "1987 World Wrestling Federation pay-per-view event"
+        }
+      ]
+    },
+    {
+      "name": "Macho Man Randy Savage",
+      "kind": "person",
+      "description": "Wrestler who faced Ricky Steamboat at WrestleMania III.",
+      "timestamp": "27:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Randy_Savage",
+          "label": "Wikipedia: Randy Savage",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1952–2011)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "31:03",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "WCW Wrestling",
+      "kind": "game",
+      "description": "Next week's NES wrestling game, featuring real wrestlers.",
+      "timestamp": "37:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WCW_Wrestling",
+          "label": "Wikipedia: WCW Wrestling",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sting",
+      "kind": "person",
+      "description": "WCW wrestler the hosts wonder was in the promotion around 1990.",
+      "timestamp": "37:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sting_(wrestler)",
+          "label": "Wikipedia: Sting (wrestler)",
+          "source": "wikipedia",
+          "note": "American retired professional wrestler (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Roddy Piper",
+      "kind": "person",
+      "description": "Wrestler Joe names as likely to be in the WCW game.",
+      "timestamp": "37:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roddy_Piper",
+          "label": "Wikipedia: Roddy Piper",
+          "source": "wikipedia",
+          "note": "Canadian professional wrestler and actor (1954–2015)"
+        }
+      ]
+    },
+    {
+      "name": "Parodius",
+      "kind": "game",
+      "description": "Konami parody shooter that is this month's Patreon pay-per-view game, not an NES release.",
+      "timestamp": "38:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parodius",
+          "label": "Wikipedia: Parodius",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Subscription service where the show releases a monthly bonus game episode.",
+      "timestamp": "38:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,404 @@
+{
+  "episode": 439,
+  "title": "439 - The Last Ninja",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript; Wikipedia only, web search budget was exhausted",
+  "transcript_hash": "efce5359d750",
+  "items": [
+    {
+      "name": "The Last Ninja (NES, Last Ninja 2)",
+      "kind": "game",
+      "description": "The episode's game: an isometric ninja puzzle-adventure in New York, actually the NES port of Last Ninja 2.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Last_Ninja_2",
+          "label": "Wikipedia: Last Ninja 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Last Ninja",
+      "kind": "game",
+      "description": "The Commodore 64 franchise the NES game comes from; three games in total.",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_Ninja",
+          "label": "Wikipedia: The Last Ninja",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "The home computer where the Last Ninja series started.",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "The game's publisher, whose manual includes a mail-in questionnaire.",
+      "timestamp": "26:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Beam Software",
+      "kind": "company",
+      "description": "The Australian studio that developed the NES game.",
+      "timestamp": "26:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beam_Software",
+          "label": "Wikipedia: Beam Software",
+          "source": "wikipedia",
+          "note": "Australian video game studio"
+        }
+      ]
+    },
+    {
+      "name": "Solstice",
+      "kind": "game",
+      "description": "Another isometric NES puzzle-exploration game the hosts compare this one to.",
+      "timestamp": "21:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solstice_(1990_video_game)",
+          "label": "Wikipedia: Solstice (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "332-solstice",
+      "episode_title": "Solstice"
+    },
+    {
+      "name": "Prince of Persia",
+      "kind": "game",
+      "description": "Compared for its deliberate, committed animations, especially the jumping.",
+      "timestamp": "21:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)",
+          "label": "Wikipedia: Prince of Persia (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Conan: The Mysteries of Time",
+      "kind": "game",
+      "description": "A recent episode's game with similarly canned animations and slow controls.",
+      "timestamp": "22:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Conan%3A_The_Mysteries_of_Time",
+          "label": "Wikipedia: Conan: The Mysteries of Time",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "433-conan-the-mysteries-of-time",
+      "episode_title": "Conan: The Mysteries of Time"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Earlier NES game whose kicks felt cool, unlike this one.",
+      "timestamp": "06:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Twin Peaks",
+      "kind": "film_tv_music",
+      "description": "The curtained first room reminded a host of David Lynch's TV series.",
+      "timestamp": "21:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twin_Peaks",
+          "label": "Wikipedia: Twin Peaks",
+          "source": "wikipedia",
+          "note": "American drama television series (1990–91, 2017)"
+        }
+      ]
+    },
+    {
+      "name": "David Lynch",
+      "kind": "person",
+      "description": "Director of Twin Peaks, joked about as having played the game.",
+      "timestamp": "21:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Lynch",
+          "label": "Wikipedia: David Lynch",
+          "source": "wikipedia",
+          "note": "American filmmaker (1946–2025)"
+        }
+      ]
+    },
+    {
+      "name": "House of the Devil",
+      "kind": "film_tv_music",
+      "description": "Satanic-babysitter horror film compared to the game's ending.",
+      "timestamp": "17:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_House_of_the_Devil_(2009_film)",
+          "label": "Wikipedia: The House of the Devil (2009 film)",
+          "source": "wikipedia",
+          "note": "2009 film by Ti West"
+        }
+      ]
+    },
+    {
+      "name": "Jaws: The Ride",
+      "kind": "event_or_term",
+      "description": "Universal theme park ride where a host saw fire on water.",
+      "timestamp": "11:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(ride)",
+          "label": "Wikipedia: Jaws (ride)",
+          "source": "wikipedia",
+          "note": "Ride at Universal Studios Hollywood and Universal Studios Japan"
+        }
+      ]
+    },
+    {
+      "name": "Central Park",
+      "kind": "other",
+      "description": "The New York park where the game opens and the hosts joke about ninjas.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Central_Park",
+          "label": "Wikipedia: Central Park",
+          "source": "wikipedia",
+          "note": "Public park in Manhattan, New York"
+        }
+      ]
+    },
+    {
+      "name": "Bert and Ernie",
+      "kind": "film_tv_music",
+      "description": "Sesame Street duo in the default high score table.",
+      "timestamp": "09:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bert_and_Ernie",
+          "label": "Wikipedia: Bert and Ernie",
+          "source": "wikipedia",
+          "note": "Sesame Street characters"
+        }
+      ]
+    },
+    {
+      "name": "The Flintstones",
+      "kind": "film_tv_music",
+      "description": "Fred and Barney appear on the high score table.",
+      "timestamp": "09:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Flintstones",
+          "label": "Wikipedia: The Flintstones",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Laurel and Hardy",
+      "kind": "person",
+      "description": "Stan and Oliver on the high score table are the old-time comedy duo.",
+      "timestamp": "09:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Laurel_and_Hardy",
+          "label": "Wikipedia: Laurel and Hardy",
+          "source": "wikipedia",
+          "note": "English-American comedy duo"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The light gun the Jaleco questionnaire asks about, which the hosts joke about.",
+      "timestamp": "27:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Power Glove",
+      "kind": "hardware",
+      "description": "Accessory listed on the Jaleco questionnaire.",
+      "timestamp": "26:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Glove",
+          "label": "Wikipedia: Power Glove",
+          "source": "wikipedia",
+          "note": "Controller accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Joke about whether a sign-in with Google tells companies you own one.",
+      "timestamp": "27:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "Cited as the kind of strategy game Jaleco's questionnaire calls war games.",
+      "timestamp": "27:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition_(video_game)",
+          "label": "Wikipedia: Nobunaga's Ambition (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "One of the earlier ninja games in the tally; Ninja Gaiden 3 is still to come.",
+      "timestamp": "31:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "game",
+      "description": "Counted among the ninja-titled NES games.",
+      "timestamp": "31:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(NES_video_game)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Shadow of the Ninja",
+      "kind": "game",
+      "description": "Another ninja-titled NES game in the hosts' tally.",
+      "timestamp": "31:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadow_of_the_Ninja",
+          "label": "Wikipedia: Shadow of the Ninja",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "414-shadow-of-the-ninja",
+      "episode_title": "Shadow of the Ninja"
+    },
+    {
+      "name": "Little Ninja Brothers",
+      "kind": "game",
+      "description": "Another ninja-titled NES game in the tally.",
+      "timestamp": "31:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Ninja_Brothers",
+          "label": "Wikipedia: Little Ninja Brothers",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "410-little-ninja-brothers",
+      "episode_title": "Little Ninja Brothers"
+    },
+    {
+      "name": "Castlevania: The Adventure",
+      "kind": "game",
+      "description": "Game Boy Castlevania games covered in a recent Bites episode.",
+      "timestamp": "34:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania%3A_The_Adventure",
+          "label": "Wikipedia: Castlevania: The Adventure",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pilotwings",
+      "kind": "game",
+      "description": "The SNES game covered in the second SNEStalgia Bites episode.",
+      "timestamp": "34:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pilotwings_(video_game)",
+          "label": "Wikipedia: Pilotwings (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    }
+  ]
+}

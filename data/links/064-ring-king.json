@@ -1,0 +1,278 @@
+{
+  "episode": 64,
+  "title": "064 - Ring King",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia-only (web search budget exhausted), links verified by script",
+  "transcript_hash": "d8175b2035b1",
+  "items": [
+    {
+      "name": "Ring King",
+      "kind": "game",
+      "description": "The episode's game: Data East's boxing title, arcade 1985, NES 1987, known as Family Boxing in Japan.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ring_King",
+          "label": "Wikipedia: Ring King",
+          "source": "wikipedia",
+          "note": "1985 boxing video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "The developer and publisher, which the hosts say wasn't known for great NES games.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The hosts joke about the four Donkey Kong episodes recorded back to back.",
+      "timestamp": "00:21",
+      "links": [],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "PlayStation 3",
+      "kind": "hardware",
+      "description": "The console Mike played a Fight Night game on when it first came out.",
+      "timestamp": "01:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3",
+          "label": "Wikipedia: PlayStation 3",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Bandai Namco",
+      "kind": "company",
+      "description": "Compared to Data East as a name that makes the hosts reluctant to play.",
+      "timestamp": "02:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment",
+          "label": "Wikipedia: Bandai Namco Entertainment",
+          "source": "wikipedia",
+          "note": "Japanese video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "Earlier NES street-brawling boxing game, compared to Ring King for strategy.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "Wayne Gretzky's 3D Hockey",
+      "kind": "game",
+      "description": "N64 game that used a password system if you had no memory card.",
+      "timestamp": "06:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey",
+          "label": "Wikipedia: Wayne Gretzky's 3D Hockey",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console of the Gretzky hockey game with a password system.",
+      "timestamp": "06:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania",
+      "kind": "event_or_term",
+      "description": "Pay-per-view wrestling event that was getting big during the boxing and wrestling era.",
+      "timestamp": "07:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania",
+          "label": "Wikipedia: WrestleMania",
+          "source": "wikipedia",
+          "note": "WWE premium live event series"
+        }
+      ]
+    },
+    {
+      "name": "Mike Tyson",
+      "kind": "person",
+      "description": "Boxing champion who was huge at the time and fronted Punch-Out!!",
+      "timestamp": "08:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Tyson",
+          "label": "Wikipedia: Mike Tyson",
+          "source": "wikipedia",
+          "note": "American boxer and media personality (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "The NES baseball game the hosts joke is haunted by a ghost on screen.",
+      "timestamp": "08:57",
+      "links": [],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "Data East wrestling game whose computer opponent the hosts say sweet-spots everything.",
+      "timestamp": "09:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Mike Tyson's Punch-Out!!",
+      "kind": "game",
+      "description": "Coming later in 1987; the hosts say it makes Ring King obsolete.",
+      "timestamp": "17:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ],
+      "episode_key": "076-mike-tysons-punch-out",
+      "episode_title": "MIKE TYSON'S PUNCH-OUT"
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Data East game whose progression system the hosts found better than Ring King's.",
+      "timestamp": "19:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "An earlier episode whose show notes are on the website.",
+      "timestamp": "19:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "An earlier episode whose show notes are on the website.",
+      "timestamp": "19:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Athletic World",
+      "kind": "game",
+      "description": "Game with a show-notes essay on athleisure games on the website.",
+      "timestamp": "19:58",
+      "links": [],
+      "episode_key": "046-athletic-world",
+      "episode_title": "ATHLETIC WORLD"
+    },
+    {
+      "name": "Twitch",
+      "kind": "website_or_article",
+      "description": "Streaming site where you can watch boxing instead of watching computers fight.",
+      "timestamp": "08:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twitch_(service)",
+          "label": "Wikipedia: Twitch (service)",
+          "source": "wikipedia",
+          "note": "American live-streaming platform"
+        }
+      ]
+    },
+    {
+      "name": "YouTube",
+      "kind": "website_or_article",
+      "description": "Where you can watch real boxing, as the hosts note.",
+      "timestamp": "08:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/YouTube",
+          "label": "Wikipedia: YouTube",
+          "source": "wikipedia",
+          "note": "Video-sharing platform"
+        }
+      ]
+    }
+  ]
+}

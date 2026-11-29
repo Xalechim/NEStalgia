@@ -1,0 +1,561 @@
+{
+  "episode": 139,
+  "title": "139 - Super Mario Bros / Duck Hunt",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (Wikipedia and site links only; web search unavailable)",
+  "transcript_hash": "65df20479076",
+  "items": [
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The 1985 platformer, half of the combo cart, which the hosts have discussed in nearly every episode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The Zapper light gun game, the other half of the combo cart.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Super Mario Bros. 2 (Japan)",
+      "kind": "game",
+      "description": "The Japanese sequel, known in America as The Lost Levels, played for this episode's Essential Games discussion.",
+      "timestamp": "13:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.%3A_The_Lost_Levels",
+          "label": "Wikipedia: Super Mario Bros.: The Lost Levels",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 2 (USA)",
+      "kind": "game",
+      "description": "The different American sequel covered a few episodes earlier.",
+      "timestamp": "13:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console this show covers, sold in 1988 with this bundle.",
+      "timestamp": "03:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The light gun used to play Duck Hunt.",
+      "timestamp": "06:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "Floor mat controller that was part of the NES's entertainment center pitch.",
+      "timestamp": "06:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Wii Sports",
+      "kind": "game",
+      "description": "Example of a gimmick-driven launch game that faded as the Wii matured.",
+      "timestamp": "06:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Sports",
+          "label": "Wikipedia: Wii Sports",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii Fit",
+      "kind": "game",
+      "description": "Later Wii oddity mentioned alongside Wii Music.",
+      "timestamp": "06:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Fit",
+          "label": "Wikipedia: Wii Fit",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii Music",
+      "kind": "game",
+      "description": "Another Wii oddity the hosts mention.",
+      "timestamp": "06:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Music",
+          "label": "Wikipedia: Wii Music",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cooking Mama",
+      "kind": "game",
+      "description": "Casual game that rode the Wii's early wave.",
+      "timestamp": "06:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cooking_Mama",
+          "label": "Wikipedia: Cooking Mama",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Galaxy",
+      "kind": "game",
+      "description": "Example of the Wii's real video games becoming the norm.",
+      "timestamp": "06:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Galaxy",
+          "label": "Wikipedia: Super Mario Galaxy",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kinect",
+      "kind": "hardware",
+      "description": "Microsoft motion sensor, example of licensing-mandated gimmick games.",
+      "timestamp": "06:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kinect",
+          "label": "Wikipedia: Kinect",
+          "source": "wikipedia",
+          "note": "Motion-sensing input device for the Xbox 360 and Xbox One"
+        }
+      ]
+    },
+    {
+      "name": "EyeToy",
+      "kind": "hardware",
+      "description": "PlayStation 2 camera accessory whose games faded quickly.",
+      "timestamp": "06:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EyeToy",
+          "label": "Wikipedia: EyeToy",
+          "source": "wikipedia",
+          "note": "Webcam for the PlayStation 2"
+        }
+      ]
+    },
+    {
+      "name": "Hey You, Pikachu!",
+      "kind": "game",
+      "description": "Nintendo 64 game where you shout commands at Pikachu.",
+      "timestamp": "02:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hey_You%2C_Pikachu!",
+          "label": "Wikipedia: Hey You, Pikachu!",
+          "source": "wikipedia",
+          "note": "Virtual pet video game for the Nintendo 64"
+        }
+      ]
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Nintendo console whose early casual hits are compared to the NES gimmicks.",
+      "timestamp": "06:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Wild Gunman",
+      "kind": "game",
+      "description": "Earlier NES light gun game the hosts compare to Duck Hunt.",
+      "timestamp": "09:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wild_Gunman",
+          "label": "Wikipedia: Wild Gunman",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "016-wild-gunman",
+      "episode_title": "WILD GUNMAN"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Zapper shooting game also compared to Duck Hunt.",
+      "timestamp": "09:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "NES street fighting game imagined as a bundle partner.",
+      "timestamp": "09:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "Zapper game where the gun makes the hero jump.",
+      "timestamp": "02:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "025-gumshoe",
+      "episode_title": "GUMSHOE"
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Mario's villain, imagined popping up like the Duck Hunt dog.",
+      "timestamp": "02:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Birdo",
+      "kind": "other",
+      "description": "Character from Super Mario Bros. 2 whom the hosts joke about.",
+      "timestamp": "12:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Birdo",
+          "label": "Wikipedia: Birdo",
+          "source": "wikipedia",
+          "note": "Fictional character in the Mario franchise"
+        }
+      ]
+    },
+    {
+      "name": "Waluigi",
+      "kind": "other",
+      "description": "Mario character with no main game, joked about alongside Birdo.",
+      "timestamp": "13:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Waluigi",
+          "label": "Wikipedia: Waluigi",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Where Birdo appears as an assist trophy.",
+      "timestamp": "13:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "The Super Mario Bros. Movie",
+      "kind": "film_tv_music",
+      "description": "Animated film where Waluigi was joked to become the villain.",
+      "timestamp": "13:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Super_Mario_Bros._Movie",
+          "label": "Wikipedia: The Super Mario Bros. Movie",
+          "source": "wikipedia",
+          "note": "2023 American animated film"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Later Mario game with improvements the hosts mention.",
+      "timestamp": "12:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Mario Maker",
+      "kind": "game",
+      "description": "Level-editor series the hosts compare the sequel's design to.",
+      "timestamp": "19:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker",
+          "label": "Wikipedia: Super Mario Maker",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "ROM hack",
+      "kind": "event_or_term",
+      "description": "Fan-modified game, the analogy used for the sequel's design.",
+      "timestamp": "19:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ROM_hacking",
+          "label": "Wikipedia: ROM hacking",
+          "source": "wikipedia",
+          "note": "Editing technique for video games"
+        }
+      ]
+    },
+    {
+      "name": "Famicom Disk System",
+      "kind": "hardware",
+      "description": "Japanese add-on on which Super Mario Bros. 2 originally ran, able to write save data.",
+      "timestamp": "30:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Game where you replay to see the true ending, compared with the eight-clear requirement.",
+      "timestamp": "29:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Howard Phillips",
+      "kind": "person",
+      "description": "Nintendo of America's game tester, quoted calling the sequel punishment.",
+      "timestamp": "35:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Howard_Phillips_(activist)",
+          "label": "Wikipedia: Howard Phillips (activist)",
+          "source": "wikipedia",
+          "note": "American political activist (1941–2013)"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Mario creator, quoted on why the sequel exists.",
+      "timestamp": "36:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Takashi Tezuka",
+      "kind": "person",
+      "description": "Co-designer who wanted a harder sequel for Japanese players.",
+      "timestamp": "37:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Takashi_Tezuka",
+          "label": "Wikipedia: Takashi Tezuka",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario All-Stars",
+      "kind": "game",
+      "description": "SNES compilation containing the Japanese sequel as The Lost Levels.",
+      "timestamp": "37:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_All-Stars",
+          "label": "Wikipedia: Super Mario All-Stars",
+          "source": "wikipedia",
+          "note": "1993 video game compilation"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. Deluxe",
+      "kind": "game",
+      "description": "Game Boy Color release that unlocks Super Mario Bros. for Super Players.",
+      "timestamp": "37:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._Deluxe",
+          "label": "Wikipedia: Super Mario Bros. Deluxe",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Vs. Super Mario Bros.",
+      "kind": "game",
+      "description": "Arcade version of Super Mario Bros. the hosts may cover later.",
+      "timestamp": "38:43",
+      "links": [],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Ocarina of Time Master Quest",
+      "kind": "game",
+      "description": "Harder remix of Zelda: Ocarina of Time, compared to the Japanese sequel.",
+      "timestamp": "40:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
+          "label": "Wikipedia: The Legend of Zelda: Ocarina of Time",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Team Games",
+      "kind": "game",
+      "description": "Next week's episode, a team-based NES game.",
+      "timestamp": "50:19",
+      "links": [],
+      "episode_key": "140-super-team-games",
+      "episode_title": "SUPER TEAM GAMES"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running vote on which NES games are essential.",
+      "timestamp": "13:52",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

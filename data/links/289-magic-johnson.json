@@ -1,0 +1,479 @@
+{
+  "episode": 289,
+  "title": "289 - Magic Johnson",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "93e3e36d1dee",
+  "items": [
+    {
+      "name": "Magic Johnson's Fast Break",
+      "kind": "game",
+      "description": "The episode's game: a bare-bones two-on-two NES basketball game with a floating Magic Johnson head.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson's_Fast_Break",
+          "label": "Wikipedia: Magic Johnson's Fast Break",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Magic Johnson",
+      "kind": "person",
+      "description": "Hall of Fame Lakers point guard whose likeness licenses the game.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson",
+          "label": "Wikipedia: Magic Johnson",
+          "source": "wikipedia",
+          "note": "American basketball player and entrepreneur (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Larry Bird",
+      "kind": "person",
+      "description": "Magic's rival, discussed in a 30 for 30 Mike watched.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Larry_Bird",
+          "label": "Wikipedia: Larry Bird",
+          "source": "wikipedia",
+          "note": "American basketball player (born 1956)"
+        }
+      ]
+    },
+    {
+      "name": "Los Angeles Lakers",
+      "kind": "team_or_league",
+      "description": "The team Magic Johnson played for.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Lakers",
+          "label": "Wikipedia: Los Angeles Lakers",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in Los Angeles, California"
+        }
+      ]
+    },
+    {
+      "name": "30 for 30",
+      "kind": "film_tv_music",
+      "description": "ESPN documentary series; Mike's main Magic and Bird knowledge comes from one.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/30_for_30",
+          "label": "Wikipedia: 30 for 30",
+          "source": "wikipedia",
+          "note": "Sports documentary film series"
+        }
+      ]
+    },
+    {
+      "name": "Michael Jordan",
+      "kind": "person",
+      "description": "The other MJ; starred in a video game with Larry Bird.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+          "label": "Wikipedia: Michael Jordan",
+          "source": "wikipedia",
+          "note": "American basketball player and businessman (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Michael Jackson",
+      "kind": "person",
+      "description": "Another MJ, and a famous Pepsi pitchman.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jackson",
+          "label": "Wikipedia: Michael Jackson",
+          "source": "wikipedia",
+          "note": "American singer and songwriter (1958–2009)"
+        }
+      ]
+    },
+    {
+      "name": "Mary Jane Watson",
+      "kind": "person",
+      "description": "Spider-Man's love interest, often called MJ.",
+      "timestamp": "01:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mary_Jane_Watson",
+          "label": "Wikipedia: Mary Jane Watson",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Comics Code Authority",
+      "kind": "event_or_term",
+      "description": "Comic industry censorship body the hosts speculate shaped Marvel's naming.",
+      "timestamp": "02:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Comics_Code_Authority",
+          "label": "Wikipedia: Comics Code Authority",
+          "source": "wikipedia",
+          "note": "Voluntary code to self-regulate the content of comic books in the United States"
+        }
+      ]
+    },
+    {
+      "name": "Stan Lee",
+      "kind": "person",
+      "description": "Marvel writer who created Mary Jane Watson.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stan_Lee",
+          "label": "Wikipedia: Stan Lee",
+          "source": "wikipedia",
+          "note": "American comic book writer (1922–2018)"
+        }
+      ]
+    },
+    {
+      "name": "Fast break",
+      "kind": "event_or_term",
+      "description": "Basketball transition play the game is named for.",
+      "timestamp": "03:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fast_break",
+          "label": "Wikipedia: Fast break",
+          "source": "wikipedia",
+          "note": "Offensive strategy in basketball and handball"
+        }
+      ]
+    },
+    {
+      "name": "Mike Piazza's Strike Zone",
+      "kind": "game",
+      "description": "N64 baseball game used as a comparison for a title naming a mechanic.",
+      "timestamp": "04:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Piazza's_StrikeZone",
+          "label": "Wikipedia: Mike Piazza's StrikeZone",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami NES basketball game with better sprites and dunk cutscenes.",
+      "timestamp": "05:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "Arcade-style two-on-two basketball series.",
+      "timestamp": "05:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Pepsi",
+      "kind": "company",
+      "description": "Soft drink brand whose sponsorship sits at midcourt in the game.",
+      "timestamp": "09:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pepsi",
+          "label": "Wikipedia: Pepsi",
+          "source": "wikipedia",
+          "note": "Soft drink by PepsiCo"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "Early NES football game compared for its bare-bones feel.",
+      "timestamp": "13:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "Early NES baseball game also compared for simplicity.",
+      "timestamp": "13:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "NES Four Score",
+      "kind": "hardware",
+      "description": "Accessory enabling four-player games, which this game supports.",
+      "timestamp": "18:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "game",
+      "description": "The Robotic Operating Buddy, joked about as the fourth player via Stack-Up and Gyromite.",
+      "timestamp": "19:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Team USA Basketball",
+      "kind": "game",
+      "description": "Sega Genesis basketball game featuring Magic Johnson.",
+      "timestamp": "21:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Team_USA_Basketball_(video_game)",
+          "label": "Wikipedia: Team USA Basketball (video game)",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA Live 2000",
+      "kind": "game",
+      "description": "EA basketball game that includes Magic as a legacy player.",
+      "timestamp": "21:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Live_2000",
+          "label": "Wikipedia: NBA Live 2000",
+          "source": "wikipedia",
+          "note": "1999 basketball video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA 2K1",
+      "kind": "game",
+      "description": "Early NBA 2K entry featuring Magic Johnson.",
+      "timestamp": "21:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_2K1",
+          "label": "Wikipedia: NBA 2K1",
+          "source": "wikipedia",
+          "note": "2000 basketball video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA 2K2",
+      "kind": "game",
+      "description": "NBA 2K entry where Magic's height looked right.",
+      "timestamp": "21:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_2K2",
+          "label": "Wikipedia: NBA 2K2",
+          "source": "wikipedia",
+          "note": "2001 basketball video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA 2K3",
+      "kind": "game",
+      "description": "NBA 2K entry where Magic looks too tall.",
+      "timestamp": "21:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_2K3",
+          "label": "Wikipedia: NBA 2K3",
+          "source": "wikipedia",
+          "note": "2002 basketball video game"
+        }
+      ]
+    },
+    {
+      "name": "ESPN NBA 2K5",
+      "kind": "game",
+      "description": "Budget-priced NBA 2K entry where Magic's face looks swollen.",
+      "timestamp": "22:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ESPN_NBA_2K5",
+          "label": "Wikipedia: ESPN NBA 2K5",
+          "source": "wikipedia",
+          "note": "2004 basketball video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA Live 2006",
+      "kind": "game",
+      "description": "EA basketball game where Magic looks more like himself.",
+      "timestamp": "22:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Live_06",
+          "label": "Wikipedia: NBA Live 06",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Football series the hosts say has weaker player likenesses.",
+      "timestamp": "23:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "NBA 2K",
+      "kind": "game",
+      "description": "Basketball series praised for realistic player likenesses.",
+      "timestamp": "23:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_2K",
+          "label": "Wikipedia: NBA 2K",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "NES Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, voted on each episode.",
+      "timestamp": "23:55",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Site whose user play counts show this game as among the least played.",
+      "timestamp": "26:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Magician",
+      "kind": "game",
+      "description": "Next week's episode: a side-scrolling action RPG.",
+      "timestamp": "26:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magician_(video_game)",
+          "label": "Wikipedia: Magician (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "440-magician",
+      "episode_title": "Magician"
+    },
+    {
+      "name": "Diablo",
+      "kind": "game",
+      "description": "Isometric action RPG the hosts think of when they hear ARPG.",
+      "timestamp": "27:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diablo_(video_game)",
+          "label": "Wikipedia: Diablo (video game)",
+          "source": "wikipedia",
+          "note": "1997 video game developed by Blizzard North"
+        }
+      ]
+    },
+    {
+      "name": "Action role-playing game",
+      "kind": "event_or_term",
+      "description": "Genre of next week's game, Magician.",
+      "timestamp": "27:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Action_role-playing_game",
+          "label": "Wikipedia: Action role-playing game",
+          "source": "wikipedia",
+          "note": "Subgenre of role-playing and action video games"
+        }
+      ]
+    }
+  ]
+}

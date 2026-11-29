@@ -1,0 +1,376 @@
+{
+  "episode": 6,
+  "title": "006 - Golf",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a258a0041c5f",
+  "items": [
+    {
+      "name": "Golf",
+      "kind": "game",
+      "description": "The episode's game, Nintendo's 1985 NES golf title with a three-click swing meter and 18 holes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golf_(1984_video_game)",
+          "label": "Wikipedia: Golf (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7316",
+          "label": "Golf at MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Golf%20%28USA%29_text.pdf",
+          "label": "Golf (USA) NES manual",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Vs._Stroke_%26_Match_Golf",
+          "label": "Golf at StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Designer of Golf, known for Super Mario Bros. and The Legend of Zelda.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Satoru Iwata",
+      "kind": "person",
+      "description": "Programmed Golf alone and later became Nintendo's president; honored with a hidden Switch tribute.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Satoru_Iwata",
+          "label": "Wikipedia: Satoru Iwata",
+          "source": "wikipedia",
+          "note": "Japanese video game executive (1959–2015)"
+        },
+        {
+          "url": "https://www.mariowiki.com/Iwata",
+          "label": "Satoru Iwata at Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Koji Kondo",
+      "kind": "person",
+      "description": "Zelda composer who did the sound design for Golf.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koji_Kondo",
+          "label": "Wikipedia: Koji Kondo",
+          "source": "wikipedia",
+          "note": "Japanese musician (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Miyamoto's famous platformer, cited as a reason for high expectations of Golf.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Another Miyamoto and Kondo series, mentioned alongside Golf's creators.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Developer and publisher of Golf, where Iwata later became president.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Early golf games on Atari systems were compared unfavorably to NES Golf.",
+      "timestamp": "01:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "Another older console whose golf games looked hideous next to NES Golf.",
+      "timestamp": "01:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "The earlier NES baseball game, compared with Golf's accuracy as a sports sim.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Earlier episode's game, where the hosts noted nobody keeps scores.",
+      "timestamp": "19:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Golf's player character, joked about as a lonely, post-Duck Hunt Mario.",
+      "timestamp": "21:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Wii Sports",
+      "kind": "game",
+      "description": "Its golf mode includes courses taken from NES Golf, with motion controls.",
+      "timestamp": "23:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Sports",
+          "label": "Wikipedia: Wii Sports",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii Remote",
+      "kind": "hardware",
+      "description": "Motion controller used to swing in Wii Sports golf.",
+      "timestamp": "23:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Remote",
+          "label": "Wikipedia: Wii Remote",
+          "source": "wikipedia",
+          "note": "Game controller for the Wii and Wii U"
+        }
+      ]
+    },
+    {
+      "name": "Golf Easter egg on Nintendo Switch",
+      "kind": "event_or_term",
+      "description": "Hidden NES Golf in Switch firmware, unlocked on July 11 as a tribute to Iwata.",
+      "timestamp": "25:22",
+      "links": [
+        {
+          "url": "https://www.engadget.com/2017/09/20/nintendo-switch-golf-iwata-tribute/",
+          "label": "Golf Easter egg on the Switch may be a tribute to Satoru Iwata",
+          "source": "other"
+        },
+        {
+          "url": "https://www.techradar.com/how-to/how-to-play-the-nintendo-switchs-secret-nes-game",
+          "label": "How to play the Switch's secret NES game",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console hiding the Golf tribute to Iwata.",
+      "timestamp": "25:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Direct",
+      "kind": "event_or_term",
+      "description": "Iwata's presentation format, whose hand gesture unlocked the Switch tribute.",
+      "timestamp": "25:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Direct",
+          "label": "Wikipedia: Nintendo Direct",
+          "source": "wikipedia",
+          "note": "Series of online presentations by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Golf instruction manual",
+      "kind": "website_or_article",
+      "description": "The manual shows clubs' yardages and depicts each hole as a real course.",
+      "timestamp": "04:26",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Golf%20%28USA%29_text.pdf",
+          "label": "Golf (USA) manual text",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Doki Doki Literature Club!",
+      "kind": "game",
+      "description": "Visual novel used as an example of a modern game in a backlog.",
+      "timestamp": "26:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doki_Doki_Literature_Club!",
+          "label": "Wikipedia: Doki Doki Literature Club!",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        },
+        {
+          "url": "https://teamsalvato.itch.io/ddlc",
+          "label": "Doki Doki Literature Club! on itch.io",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Modern console where better golf games can be played.",
+      "timestamp": "26:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "PGA Tour (video game series)",
+      "kind": "game",
+      "description": "Modern golf games (including the Tiger Woods games) the hosts say improve on NES Golf.",
+      "timestamp": "29:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PGA_Tour_(video_game_series)",
+          "label": "Wikipedia: PGA Tour (video game series)",
+          "source": "wikipedia",
+          "note": "Series of golf video games"
+        }
+      ]
+    },
+    {
+      "name": "Ten-Yard Fight",
+      "kind": "game",
+      "description": "Earlier NES football game, referenced in the history of sports sims.",
+      "timestamp": "31:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "Next episode's game.",
+      "timestamp": "33:05",
+      "links": [],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games, discussed at the end.",
+      "timestamp": "26:16",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

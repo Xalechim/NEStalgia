@@ -1,0 +1,555 @@
+{
+  "episode": 163,
+  "title": "163 - Q*Bert",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), verified by script",
+  "transcript_hash": "fac49cae2876",
+  "items": [
+    {
+      "name": "Q*bert (NES)",
+      "kind": "game",
+      "description": "This episode's game: the isometric cube-hopping arcade classic, ported to the NES by Ultra Games.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Q*bert",
+          "label": "Wikipedia: Q*bert",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Ultra Games",
+      "kind": "company",
+      "description": "The publisher of the NES Q*bert, also behind Gyruss, last episode.",
+      "timestamp": "13:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultra_Games",
+          "label": "Wikipedia: Ultra Games",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Gyruss",
+      "kind": "game",
+      "description": "The previous episode's game, from the same publisher, Ultra Games.",
+      "timestamp": "13:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gyruss",
+          "label": "Wikipedia: Gyruss",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "162-gyruss",
+      "episode_title": "GYRUSS"
+    },
+    {
+      "name": "Gottlieb",
+      "kind": "company",
+      "description": "The pinball company that made the Q*bert arcade cabinet and nearly shipped it under a string of symbols.",
+      "timestamp": "34:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gottlieb",
+          "label": "Wikipedia: Gottlieb",
+          "source": "wikipedia",
+          "note": "Pinball and arcade game manufacturer"
+        }
+      ]
+    },
+    {
+      "name": "Saturday Supercade",
+      "kind": "film_tv_music",
+      "description": "The CBS Saturday morning cartoon block that included a Q*bert cartoon.",
+      "timestamp": "02:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saturday_Supercade",
+          "label": "Wikipedia: Saturday Supercade",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Phillie Phanatic",
+      "kind": "other",
+      "description": "The Phillies mascot Mike compares Q*bert to, as a goofy silent creature.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phillie_Phanatic",
+          "label": "Wikipedia: Phillie Phanatic",
+          "source": "wikipedia",
+          "note": "Mascot of the Philadelphia Phillies"
+        }
+      ]
+    },
+    {
+      "name": "Wreck-It Ralph",
+      "kind": "film_tv_music",
+      "description": "Animated film in which Q*bert appears without speaking.",
+      "timestamp": "05:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wreck-It_Ralph",
+          "label": "Wikipedia: Wreck-It Ralph",
+          "source": "wikipedia",
+          "note": "2012 animated film by Rich Moore"
+        }
+      ]
+    },
+    {
+      "name": "Pixels (2015 film)",
+      "kind": "film_tv_music",
+      "description": "The Adam Sandler film in which Q*bert also appears silent.",
+      "timestamp": "05:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pixels_(2015_film)",
+          "label": "Wikipedia: Pixels (2015 film)",
+          "source": "wikipedia",
+          "note": "Film by Chris Columbus"
+        }
+      ]
+    },
+    {
+      "name": "Video game crash of 1983",
+      "kind": "event_or_term",
+      "description": "The industry collapse that hit the same year Q*bert launched and cut its popularity.",
+      "timestamp": "05:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Video_game_crash_of_1983",
+          "label": "Wikipedia: Video game crash of 1983",
+          "source": "wikipedia",
+          "note": "1983 US video gaming economic recession"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "The arcade game used throughout as a comparison, covered a few episodes ago.",
+      "timestamp": "06:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Arcade game whose barrels are compared to Q*bert's unpredictable bouncing balls.",
+      "timestamp": "06:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "QWERTY",
+      "kind": "event_or_term",
+      "description": "The keyboard layout Mike thinks Q*bert's name and symbol curses might echo.",
+      "timestamp": "07:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/QWERTY",
+          "label": "Wikipedia: QWERTY",
+          "source": "wikipedia",
+          "note": "Keyboard layout for Latin-script alphabets"
+        }
+      ]
+    },
+    {
+      "name": "Isometric video game graphics",
+      "kind": "event_or_term",
+      "description": "The faux-3D viewpoint that makes Q*bert's cubes and controls tricky.",
+      "timestamp": "09:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Isometric_video_game_graphics",
+          "label": "Wikipedia: Isometric video game graphics",
+          "source": "wikipedia",
+          "note": "Type of video game graphics"
+        }
+      ]
+    },
+    {
+      "name": "Frogger",
+      "kind": "game",
+      "description": "Sean describes Q*bert as 3D Frogger.",
+      "timestamp": "21:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frogger",
+          "label": "Wikipedia: Frogger",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Parallax scrolling",
+      "kind": "event_or_term",
+      "description": "The depth effect Mike says would have fixed the disorienting perspective.",
+      "timestamp": "26:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parallax_scrolling",
+          "label": "Wikipedia: Parallax scrolling",
+          "source": "wikipedia",
+          "note": "Technique in computer graphics"
+        }
+      ]
+    },
+    {
+      "name": "Crypt of the NecroDancer",
+      "kind": "game",
+      "description": "Rhythm roguelike mentioned while imagining a beat-based Q*bert.",
+      "timestamp": "31:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crypt_of_the_NecroDancer",
+          "label": "Wikipedia: Crypt of the NecroDancer",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rubik's Cube",
+      "kind": "other",
+      "description": "Compared to Q*bert's Qubes, where cubes must be rotated to the right face.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+          "label": "Wikipedia: Rubik's Cube",
+          "source": "wikipedia",
+          "note": "3D combination puzzle"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "One of the Atari consoles that received Q*bert ports.",
+      "timestamp": "40:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Atari 5200",
+      "kind": "hardware",
+      "description": "Another Atari console that got a Q*bert port.",
+      "timestamp": "40:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_5200",
+          "label": "Wikipedia: Atari 5200",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Atari 7800",
+      "kind": "hardware",
+      "description": "Another Atari console that got a Q*bert port (Sean says 7,600).",
+      "timestamp": "40:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_7800",
+          "label": "Wikipedia: Atari 7800",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Q*bert (Dreamcast)",
+      "kind": "game",
+      "description": "The 3D Dreamcast Q*bert that starts with the classic arcade game, like Donkey Kong '94.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Q*bert_(1999_video_game)",
+          "label": "Wikipedia: Q*bert (1999 video game)",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dreamcast",
+      "kind": "hardware",
+      "description": "Sega console that received a 3D Q*bert.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dreamcast",
+          "label": "Wikipedia: Dreamcast",
+          "source": "wikipedia",
+          "note": "Sega video game console"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation (console)",
+      "kind": "hardware",
+      "description": "The 3D Q*bert also came to the original PlayStation.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong (Game Boy)",
+      "kind": "game",
+      "description": "The 1994 Game Boy game that starts as the arcade original before becoming a puzzle adventure.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1994_video_game)",
+          "label": "Wikipedia: Donkey Kong (1994 video game)",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Mike says the 3D Dreamcast Q*bert looks like an N64 game.",
+      "timestamp": "45:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Turtles in Time",
+      "kind": "game",
+      "description": "Arcade classic with beautiful sprites, cited as a case of an unwanted 3D remake.",
+      "timestamp": "45:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles: Turtles in Time",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Xbox 360",
+      "kind": "hardware",
+      "description": "Console that got the Turtles in Time re-release with 3D models.",
+      "timestamp": "45:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_360",
+          "label": "Wikipedia: Xbox 360",
+          "source": "wikipedia",
+          "note": "Microsoft video game console"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VI",
+      "kind": "game",
+      "description": "Cited as another classic whose mobile remake swapped pixel art for chibi 3D.",
+      "timestamp": "45:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VI",
+          "label": "Wikipedia: Final Fantasy VI",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy II",
+      "kind": "game",
+      "description": "Japan-only NES game that mobile players only get in the chibi version.",
+      "timestamp": "46:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_II",
+          "label": "Wikipedia: Final Fantasy II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy III",
+      "kind": "game",
+      "description": "Japan-only NES game, also mobile-remade in chibi style.",
+      "timestamp": "46:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_III",
+          "label": "Wikipedia: Final Fantasy III",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Console that received Q*bert Rebooted.",
+      "timestamp": "47:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Joked about as where Nintendo would charge 60 dollars for a Q*bert reboot.",
+      "timestamp": "48:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nabisco",
+      "kind": "company",
+      "description": "The running-joke sponsor of the Essential Games List.",
+      "timestamp": "48:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nabisco",
+          "label": "Wikipedia: Nabisco",
+          "source": "wikipedia",
+          "note": "American cookies manufacturer"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "Next episode's game, the NFL football classic.",
+      "timestamp": "51:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "The hosts' team, whom they want to play as in Tecmo Bowl.",
+      "timestamp": "51:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Super Bowl",
+      "kind": "game",
+      "description": "The sequel where the Bills appear with full NFL licensing.",
+      "timestamp": "52:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Super_Bowl",
+          "label": "Wikipedia: Tecmo Super Bowl",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "National Football League",
+      "kind": "team_or_league",
+      "description": "League whose license Tecmo Bowl carries, though not all teams.",
+      "timestamp": "52:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Football_League",
+          "label": "Wikipedia: National Football League",
+          "source": "wikipedia",
+          "note": "Professional American football league"
+        }
+      ]
+    },
+    {
+      "name": "Adult Swim",
+      "kind": "film_tv_music",
+      "description": "Cartoon Network block compared to Q*bert's symbol-string original title.",
+      "timestamp": "34:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adult_Swim",
+          "label": "Wikipedia: Adult Swim",
+          "source": "wikipedia",
+          "note": "American cable network"
+        }
+      ]
+    }
+  ]
+}

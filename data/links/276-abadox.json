@@ -1,0 +1,587 @@
+{
+  "episode": 276,
+  "title": "276 - Abadox",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search unavailable; Wikipedia only)",
+  "transcript_hash": "025d16db3e1d",
+  "items": [
+    {
+      "name": "Abadox: The Deadly Inner War",
+      "kind": "game",
+      "description": "This week's game, a Natsume shmup where you fly inside a planet-sized alien parasite.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Abadox",
+          "label": "Wikipedia: Abadox",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Milton Bradley Company",
+      "kind": "company",
+      "description": "The board game company that published Abadox, which surprised the hosts given the bloody box art.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Milton_Bradley_Company",
+          "label": "Wikipedia: Milton Bradley Company",
+          "source": "wikipedia",
+          "note": "American board game company"
+        }
+      ]
+    },
+    {
+      "name": "Natsume",
+      "kind": "company",
+      "description": "The developer of Abadox and the first Natsume game on the show.",
+      "timestamp": "50:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Natsume_Inc.",
+          "label": "Wikipedia: Natsume Inc.",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "Another shmup where the final stage takes place inside a living creature, with an escape sequence at the end.",
+      "timestamp": "17:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "The shmup style Abadox is compared to, and an essential game with a safe-spot trick on a stage.",
+      "timestamp": "17:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Existenz",
+      "kind": "film_tv_music",
+      "description": "David Cronenberg's film about an organic virtual reality game, cited for its body horror.",
+      "timestamp": "18:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Existenz",
+          "label": "Wikipedia: Existenz",
+          "source": "wikipedia",
+          "note": "1999 film by David Cronenberg"
+        }
+      ]
+    },
+    {
+      "name": "David Cronenberg",
+      "kind": "person",
+      "description": "Director known for body horror, invoked for Abadox's fleshy visuals.",
+      "timestamp": "18:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Cronenberg",
+          "label": "Wikipedia: David Cronenberg",
+          "source": "wikipedia",
+          "note": "Canadian filmmaker (born 1943)"
+        }
+      ]
+    },
+    {
+      "name": "Body horror",
+      "kind": "event_or_term",
+      "description": "The genre of gruesome, flesh-based imagery the hosts say Abadox commits to.",
+      "timestamp": "17:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Body_horror",
+          "label": "Wikipedia: Body horror",
+          "source": "wikipedia",
+          "note": "Subgenre of horror fiction"
+        }
+      ]
+    },
+    {
+      "name": "Hydrox",
+      "kind": "other",
+      "description": "The cookie that came before Oreo, brought up because Abadox sounds like a product name.",
+      "timestamp": "05:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hydrox",
+          "label": "Wikipedia: Hydrox",
+          "source": "wikipedia",
+          "note": "Brand of sandwich cookies"
+        }
+      ]
+    },
+    {
+      "name": "Galactus",
+      "kind": "other",
+      "description": "The Marvel planet-devouring character compared to Parasitis.",
+      "timestamp": "09:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galactus",
+          "label": "Wikipedia: Galactus",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Titan A.E.",
+      "kind": "film_tv_music",
+      "description": "Animated sci-fi film about fleeing a destroyed Earth, compared to Abadox's plot.",
+      "timestamp": "10:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Titan_A.E.",
+          "label": "Wikipedia: Titan A.E.",
+          "source": "wikipedia",
+          "note": "2000 film by Don Bluth and Gary Goldman"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "The game the hosts agree is first, when wondering which games will be remembered.",
+      "timestamp": "05:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "No Country for Old Men",
+      "kind": "film_tv_music",
+      "description": "Used as an example of a great movie that still may not be remembered in the year 5012.",
+      "timestamp": "05:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/No_Country_for_Old_Men",
+          "label": "Wikipedia: No Country for Old Men",
+          "source": "wikipedia",
+          "note": "2007 film by Ethan and Joel Coen"
+        }
+      ]
+    },
+    {
+      "name": "Rick and Morty",
+      "kind": "film_tv_music",
+      "description": "Show referenced when trying to recall a planet-merging alien story.",
+      "timestamp": "08:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_and_Morty",
+          "label": "Wikipedia: Rick and Morty",
+          "source": "wikipedia",
+          "note": "American adult animated science fiction sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Adventure 2 Battle",
+      "kind": "game",
+      "description": "Game where Shadow the Hedgehog is tied to a character named Maria, like Abadox's princess.",
+      "timestamp": "16:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Adventure_2",
+          "label": "Wikipedia: Sonic Adventure 2",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shadow the Hedgehog",
+      "kind": "other",
+      "description": "Sonic character who wants to save Maria, like Nezal wants to save Princess Maria.",
+      "timestamp": "16:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadow_the_Hedgehog",
+          "label": "Wikipedia: Shadow the Hedgehog",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "West Side Story",
+      "kind": "film_tv_music",
+      "description": "Musical joked about as the source of the name Maria.",
+      "timestamp": "16:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/West_Side_Story",
+          "label": "Wikipedia: West Side Story",
+          "source": "wikipedia",
+          "note": "Musical by Leonard Bernstein and Stephen Sondheim"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Game with a piano with teeth that scared Joe as a kid, compared to Abadox's creepy bosses.",
+      "timestamp": "19:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Magic School Bus",
+      "kind": "film_tv_music",
+      "description": "Kids' show about going inside bodies, compared to the inside-a-body premise.",
+      "timestamp": "34:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Magic_School_Bus",
+          "label": "Wikipedia: The Magic School Bus",
+          "source": "wikipedia",
+          "note": "American edutainment media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Rugrats",
+      "kind": "film_tv_music",
+      "description": "Cartoon with an episode where the babies go inside Chuckie.",
+      "timestamp": "34:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rugrats",
+          "label": "Wikipedia: Rugrats",
+          "source": "wikipedia",
+          "note": "American animated television series (1991–2004)"
+        }
+      ]
+    },
+    {
+      "name": "Star Trek: The Borg",
+      "kind": "film_tv_music",
+      "description": "Cyborg collective compared to Abadox's mix of organic and tech.",
+      "timestamp": "36:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Borg",
+          "label": "Wikipedia: Borg",
+          "source": "wikipedia",
+          "note": "Fictional faction in Star Trek"
+        }
+      ]
+    },
+    {
+      "name": "Monster Party",
+      "kind": "game",
+      "description": "Another game Mike likes but is not sure belongs on the essential games list.",
+      "timestamp": "54:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monster_Party",
+          "label": "Wikipedia: Monster Party",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "191-monster-party",
+      "episode_title": "MONSTER PARTY"
+    },
+    {
+      "name": "Power Blade",
+      "kind": "game",
+      "description": "A Natsume game the hosts will cover in a later episode.",
+      "timestamp": "50:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Blade",
+          "label": "Wikipedia: Power Blade",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "451-power-blade",
+      "episode_title": "Power Blade"
+    },
+    {
+      "name": "Dragon Fighter",
+      "kind": "game",
+      "description": "A Natsume NES game coming up on the show, mixed up with Dragon Power.",
+      "timestamp": "50:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Fighter_(video_game)",
+          "label": "Wikipedia: Dragon Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Power",
+      "kind": "game",
+      "description": "The Dragon Ball ripoff the hosts previously played, confused with Dragon Fighter.",
+      "timestamp": "50:49",
+      "links": [],
+      "episode_key": "095-dragon-power",
+      "episode_title": "DRAGON POWER"
+    },
+    {
+      "name": "S.C.A.T.: Special Cybernetic Attack Team",
+      "kind": "game",
+      "description": "A Natsume shmup the hosts will cover later.",
+      "timestamp": "50:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/S.C.A.T.%3A_Special_Cybernetic_Attack_Team",
+          "label": "Wikipedia: S.C.A.T.: Special Cybernetic Attack Team",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shadow of the Ninja",
+      "kind": "game",
+      "description": "A Natsume NES game coming up on the show.",
+      "timestamp": "51:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadow_of_the_Ninja",
+          "label": "Wikipedia: Shadow of the Ninja",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "414-shadow-of-the-ninja",
+      "episode_title": "Shadow of the Ninja"
+    },
+    {
+      "name": "The Jetsons: Cogswell's Caper",
+      "kind": "game",
+      "description": "A Natsume-made NES game the hosts joked about.",
+      "timestamp": "51:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Jetsons%3A_Cogswell's_Caper!",
+          "label": "Wikipedia: The Jetsons: Cogswell's Caper!",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Chaos World",
+      "kind": "game",
+      "description": "A Natsume game covered in a NEStalgia Bites episode.",
+      "timestamp": "51:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chaos_World",
+          "label": "Wikipedia: Chaos World",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can subscribe to get the NEStalgia Bites episodes.",
+      "timestamp": "51:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "The Game of Life",
+      "kind": "game",
+      "description": "Milton Bradley board game contrasted with the gory Abadox.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Game_of_Life",
+          "label": "Wikipedia: The Game of Life",
+          "source": "wikipedia",
+          "note": "Board game created in 1960"
+        }
+      ]
+    },
+    {
+      "name": "Candy Land",
+      "kind": "game",
+      "description": "Children's board game the hosts imagine an Abadox version of.",
+      "timestamp": "52:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Candy_Land",
+          "label": "Wikipedia: Candy Land",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "Chutes and Ladders",
+      "kind": "game",
+      "description": "Board game imagined as an Abadox spin-off.",
+      "timestamp": "52:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snakes_and_ladders",
+          "label": "Wikipedia: Snakes and ladders",
+          "source": "wikipedia",
+          "note": "Ancient Indian board game"
+        }
+      ]
+    },
+    {
+      "name": "Trouble",
+      "kind": "game",
+      "description": "Milton Bradley game with a dice popper, joked about for an Abadox board game.",
+      "timestamp": "52:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trouble_(board_game)",
+          "label": "Wikipedia: Trouble (board game)",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "Twister",
+      "kind": "game",
+      "description": "Milton Bradley game joked about as Abadox Twister.",
+      "timestamp": "52:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twister_(game)",
+          "label": "Wikipedia: Twister (game)",
+          "source": "wikipedia",
+          "note": "Game of physical skill"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man 2",
+      "kind": "game",
+      "description": "A hard but beloved game used as the contrast to frustrating Abadox on the essential list.",
+      "timestamp": "1:00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_2",
+          "label": "Wikipedia: Mega Man 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "190-mega-man-2",
+      "episode_title": "MEGA MAN 2"
+    },
+    {
+      "name": "Adventures of Lolo 2",
+      "kind": "game",
+      "description": "Next game of the week, covered in the following episode.",
+      "timestamp": "1:01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo_2",
+          "label": "Wikipedia: Adventures of Lolo 2",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Adventures of Lolo",
+      "kind": "game",
+      "description": "The first Lolo game, already on the essential games list.",
+      "timestamp": "1:01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "172-the-adventures-of-lolo",
+      "episode_title": "The Adventures of Lolo"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "The first Mega Man, on the essential games list.",
+      "timestamp": "1:01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    }
+  ]
+}

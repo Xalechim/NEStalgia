@@ -1,0 +1,515 @@
+{
+  "episode": 258,
+  "title": "258 - Genghis Kahn",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script; web search budget was exhausted so only Wikipedia and site links",
+  "transcript_hash": "28c5b5cfe5f9",
+  "items": [
+    {
+      "name": "Genghis Khan (Koei)",
+      "kind": "game",
+      "description": "The episode's game: Koei's grand strategy title with a Mongol Conquest mode and a World Conquest mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genghis_Khan_(video_game)",
+          "label": "Wikipedia: Genghis Khan (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Koei",
+      "kind": "company",
+      "description": "The developer and publisher behind Genghis Khan, Nobunaga's Ambition and Romance of the Three Kingdoms.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koei",
+          "label": "Wikipedia: Koei",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Romance of the Three Kingdoms",
+      "kind": "game",
+      "description": "Koei's earlier NES grand strategy game, with many sequels; one host's favorite title in the series.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_(video_game)",
+          "label": "Wikipedia: Romance of the Three Kingdoms (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "229-romance-of-the-three-kingdoms",
+      "episode_title": "Romance of the Three Kingdoms"
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "Koei's grand strategy series set in feudal Japan, compared with Genghis Khan throughout.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition",
+          "label": "Wikipedia: Nobunaga's Ambition",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "Monopoly",
+      "kind": "other",
+      "description": "Used as an analogy for games that reskin the same rules to fit different themes.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+          "label": "Wikipedia: Monopoly (game)",
+          "source": "wikipedia",
+          "note": "Property-trading board game"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Compared to Koei's games because each year's release changes little from the last.",
+      "timestamp": "03:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mike Piazza",
+      "kind": "person",
+      "description": "Mentioned as the subject of a New York Mets Monopoly edition joke.",
+      "timestamp": "04:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Piazza",
+          "label": "Wikipedia: Mike Piazza",
+          "source": "wikipedia",
+          "note": "American baseball player (born 1968)"
+        }
+      ]
+    },
+    {
+      "name": "Shea Stadium",
+      "kind": "other",
+      "description": "The Mets' home ballpark, guessed as the final square in the Mets Monopoly edition.",
+      "timestamp": "04:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shea_Stadium",
+          "label": "Wikipedia: Shea Stadium",
+          "source": "wikipedia",
+          "note": "Stadium in Queens, New York (1964–2009)"
+        }
+      ]
+    },
+    {
+      "name": "Risk",
+      "kind": "other",
+      "description": "Board game of world conquest, compared for its simultaneous moves and defensible map corners.",
+      "timestamp": "09:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Risk_(game)",
+          "label": "Wikipedia: Risk (game)",
+          "source": "wikipedia",
+          "note": "1957 map-based war board game"
+        }
+      ]
+    },
+    {
+      "name": "Diplomacy",
+      "kind": "other",
+      "description": "Board game where all players secretly decide and then execute moves at once.",
+      "timestamp": "09:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diplomacy_(game)",
+          "label": "Wikipedia: Diplomacy (game)",
+          "source": "wikipedia",
+          "note": "Strategic board game"
+        }
+      ]
+    },
+    {
+      "name": "Crusader Kings",
+      "kind": "game",
+      "description": "Paradox grand strategy game cited as having hundreds of agents and a resource model easier to extrapolate.",
+      "timestamp": "11:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crusader_Kings",
+          "label": "Wikipedia: Crusader Kings",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hearts of Iron",
+      "kind": "game",
+      "description": "Paradox World War II strategy game with an option for historically accurate AI.",
+      "timestamp": "11:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hearts_of_Iron",
+          "label": "Wikipedia: Hearts of Iron",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Paradox Interactive",
+      "kind": "company",
+      "description": "Publisher of the grand strategy games the hosts compare Koei's titles against.",
+      "timestamp": "11:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paradox_Interactive",
+          "label": "Wikipedia: Paradox Interactive",
+          "source": "wikipedia",
+          "note": "Swedish video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Civilization",
+      "kind": "game",
+      "description": "The benchmark strategy series for growth feedback loops and scaling an empire.",
+      "timestamp": "16:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_(series)",
+          "label": "Wikipedia: Civilization (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Spore",
+      "kind": "game",
+      "description": "Evolution game whose growth from creature to world power resembles Mongol Conquest leading into World Conquest.",
+      "timestamp": "18:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spore_(2008_video_game)",
+          "label": "Wikipedia: Spore (2008 video game)",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Sims",
+      "kind": "game",
+      "description": "Mentioned in a childhood wish for The Sims to tie into SimCity and a nation-running game.",
+      "timestamp": "18:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Sims",
+          "label": "Wikipedia: The Sims",
+          "source": "wikipedia",
+          "note": "Series of video games"
+        }
+      ]
+    },
+    {
+      "name": "SimCity",
+      "kind": "game",
+      "description": "City-building series imagined as linking with The Sims and a nation-running game.",
+      "timestamp": "18:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimCity",
+          "label": "Wikipedia: SimCity",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog 3 and Knuckles",
+      "kind": "game",
+      "description": "Genesis game famous for its lock-on cartridge, compared to carrying a Mongol Conquest save into World Conquest.",
+      "timestamp": "19:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_%26_Knuckles",
+          "label": "Wikipedia: Sonic & Knuckles",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Genghis Khan",
+      "kind": "person",
+      "description": "The Mongol ruler who is the game's namesake and a playable leader in World Conquest.",
+      "timestamp": "20:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genghis_Khan",
+          "label": "Wikipedia: Genghis Khan",
+          "source": "wikipedia",
+          "note": "Khan of the Mongol Empire from 1206 to 1227"
+        }
+      ]
+    },
+    {
+      "name": "Alexios I Komnenos",
+      "kind": "person",
+      "description": "Byzantine emperor, one of four playable leaders in World Conquest.",
+      "timestamp": "20:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alexios_I_Komnenos",
+          "label": "Wikipedia: Alexios I Komnenos",
+          "source": "wikipedia",
+          "note": "Byzantine emperor from 1081 to 1118"
+        }
+      ]
+    },
+    {
+      "name": "Richard I of England",
+      "kind": "person",
+      "description": "Richard the Lionheart, the playable English leader in World Conquest.",
+      "timestamp": "20:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_I_of_England",
+          "label": "Wikipedia: Richard I of England",
+          "source": "wikipedia",
+          "note": "King of England from 1189 to 1199"
+        }
+      ]
+    },
+    {
+      "name": "Minamoto no Yoritomo",
+      "kind": "person",
+      "description": "Founder of the Kamakura shogunate, the playable Japanese leader in World Conquest.",
+      "timestamp": "20:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minamoto_no_Yoritomo",
+          "label": "Wikipedia: Minamoto no Yoritomo",
+          "source": "wikipedia",
+          "note": "Japanese Samurai, Daimyo and Military ruler of Japan from 1192 to 1199"
+        }
+      ]
+    },
+    {
+      "name": "Civilization IV",
+      "kind": "game",
+      "description": "Cited for letting players choose a leader with unique traits and national perks, unlike this game.",
+      "timestamp": "24:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_IV",
+          "label": "Wikipedia: Civilization IV",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mount & Blade",
+      "kind": "game",
+      "description": "Series whose makers say Genghis Khan influenced its beginnings, the only developer insight the host found.",
+      "timestamp": "27:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mount_%26_Blade",
+          "label": "Wikipedia: Mount & Blade",
+          "source": "wikipedia",
+          "note": "2008 medieval action role-playing game"
+        }
+      ]
+    },
+    {
+      "name": "Romance of the Three Kingdoms (novel)",
+      "kind": "other",
+      "description": "The classic Chinese historical novel behind Koei's game title, which a host learned about only after recording.",
+      "timestamp": "29:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms",
+          "label": "Wikipedia: Romance of the Three Kingdoms",
+          "source": "wikipedia",
+          "note": "14th-century Chinese historical novel"
+        }
+      ]
+    },
+    {
+      "name": "Genghis Khan II: Clan of the Gray Wolf",
+      "kind": "game",
+      "description": "The upcoming sequel, released in 1993 on both NES and Super Nintendo.",
+      "timestamp": "29:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genghis_Khan_II%3A_Clan_of_the_Gray_Wolf",
+          "label": "Wikipedia: Genghis Khan II: Clan of the Gray Wolf",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "PC-9800 series",
+      "kind": "hardware",
+      "description": "One of the Japanese computers the original 1985 Genghis Khan game was released on.",
+      "timestamp": "31:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PC-98",
+          "label": "Wikipedia: PC-98",
+          "source": "wikipedia",
+          "note": "Series of PCs by NEC, sold primarily in Japan"
+        }
+      ]
+    },
+    {
+      "name": "PC-8800 series",
+      "kind": "hardware",
+      "description": "Another Japanese computer that received the first Genghis Khan game.",
+      "timestamp": "31:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PC-8800_series",
+          "label": "Wikipedia: PC-8800 series",
+          "source": "wikipedia",
+          "note": "Series of computers sold in Japan by NEC"
+        }
+      ]
+    },
+    {
+      "name": "Sharp MZ-2500",
+      "kind": "hardware",
+      "description": "A third Japanese computer that received the first Genghis Khan game.",
+      "timestamp": "31:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sharp_MZ",
+          "label": "Wikipedia: Sharp MZ",
+          "source": "wikipedia",
+          "note": "Early line of personal computers"
+        }
+      ]
+    },
+    {
+      "name": "MSX",
+      "kind": "hardware",
+      "description": "The home computer standard that also got a version of the original Genghis Khan, with weaker graphics.",
+      "timestamp": "32:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MSX",
+          "label": "Wikipedia: MSX",
+          "source": "wikipedia",
+          "note": "Family of standardized home computer architectures released between 1983 and 1992"
+        }
+      ]
+    },
+    {
+      "name": "Stellaris",
+      "kind": "game",
+      "description": "Modern grand strategy game cited as offering far more than Koei's games.",
+      "timestamp": "33:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stellaris_(video_game)",
+          "label": "Wikipedia: Stellaris (video game)",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Infiltrator",
+      "kind": "game",
+      "description": "Upcoming NES episode the hosts announced.",
+      "timestamp": "35:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Infiltrator_(video_game)",
+          "label": "Wikipedia: Infiltrator (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "259-infiltrator",
+      "episode_title": "Infiltrator"
+    },
+    {
+      "name": "Kings of the Beach",
+      "kind": "game",
+      "description": "Upcoming NES beach volleyball episode the hosts announced.",
+      "timestamp": "35:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kings_of_the_Beach",
+          "label": "Wikipedia: Kings of the Beach",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "260-kings-of-the-beach",
+      "episode_title": "Kings of the Beach"
+    },
+    {
+      "name": "The Magic of Scheherazade",
+      "kind": "game",
+      "description": "Upcoming NES RPG episode, called The Magic of Shahar Azad in the transcript.",
+      "timestamp": "35:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Magic_of_Scheherazade",
+          "label": "Wikipedia: The Magic of Scheherazade",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "261-the-magic-of-scheherazade",
+      "episode_title": "The Magic of Scheherazade"
+    },
+    {
+      "name": "Bio Miracle Bokutte Upa",
+      "kind": "game",
+      "description": "Konami Famicom game the hosts plan to cover in a future Bites episode.",
+      "timestamp": "36:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bio_Miracle_Bokutte_Upa",
+          "label": "Wikipedia: Bio Miracle Bokutte Upa",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    }
+  ]
+}

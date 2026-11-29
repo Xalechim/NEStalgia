@@ -1,0 +1,427 @@
+{
+  "episode": 148,
+  "title": "148 - Platoon",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links verified by script; no web-search links (search budget exhausted)",
+  "transcript_hash": "71861ecadff0",
+  "items": [
+    {
+      "name": "Platoon",
+      "kind": "game",
+      "description": "The episode's game: a 1988 NES licensed shooter that switches genre every stage, from jungle maze to tunnels to a final top-down fight.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Platoon_(1988_video_game)",
+          "label": "Wikipedia: Platoon (1988 video game)",
+          "source": "wikipedia",
+          "note": "Action video game"
+        }
+      ]
+    },
+    {
+      "name": "Ocean Software",
+      "kind": "company",
+      "description": "The British developer of this game, their first NES title, known for licensed games.",
+      "timestamp": "51:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ocean_Software",
+          "label": "Wikipedia: Ocean Software",
+          "source": "wikipedia",
+          "note": "British software development company"
+        }
+      ]
+    },
+    {
+      "name": "Golgo 13: Top Secret Episode",
+      "kind": "game",
+      "description": "An earlier NES game that also mixed different gameplay styles, including a first-person section.",
+      "timestamp": "05:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "115-golgo-13-top-secret-episode",
+      "episode_title": "GOLGO 13: TOP SECRET EPISODE"
+    },
+    {
+      "name": "Vietnam War",
+      "kind": "event_or_term",
+      "description": "The war the game and movie depict, noted as unusual compared to the many World War II NES games.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vietnam_War",
+          "label": "Wikipedia: Vietnam War",
+          "source": "wikipedia",
+          "note": "1955–1975 war in Southeast Asia"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Top-down shooter that the final stage's gameplay was compared to.",
+      "timestamp": "04:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Rambo",
+      "kind": "game",
+      "description": "An earlier NES game with similar paths in the jungle that you push up or down to take.",
+      "timestamp": "08:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1987_video_game)",
+          "label": "Wikipedia: Rambo (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "102-rambo",
+      "episode_title": "RAMBO"
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "NES game with first-person sections and stage-to-stage variety, compared to this game.",
+      "timestamp": "05:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "WarioWare",
+      "kind": "game",
+      "description": "Franchise of rapid microgames, used to describe the constant switching between objectives.",
+      "timestamp": "07:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WarioWare",
+          "label": "Wikipedia: WarioWare",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Cited for using Up to enter doors and Up plus attack for sub-weapons.",
+      "timestamp": "23:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Mentioned as a modern game that uses Up to jump.",
+      "timestamp": "20:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Doom (SNES)",
+      "kind": "game",
+      "description": "Mentioned in a discussion of splitting the screen to save processing power on 3D rendering.",
+      "timestamp": "25:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+          "label": "Wikipedia: Doom (1993 video game)",
+          "source": "wikipedia",
+          "note": "First-person shooter game"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty",
+      "kind": "game",
+      "description": "Modern shooter whose crosshair barely moves, unlike this game's swinging crosshair.",
+      "timestamp": "27:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call_of_Duty",
+          "label": "Wikipedia: Call of Duty",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "NES game recalled for slow bullets you can dodge.",
+      "timestamp": "41:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Compared to the final stage's head-on top-down shooting.",
+      "timestamp": "38:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Top Gun",
+      "kind": "game",
+      "description": "Ocean made a 1986 Top Gun game that never came to the NES.",
+      "timestamp": "51:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun_(1986_video_game)",
+          "label": "Wikipedia: Top Gun (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "086-top-gun",
+      "episode_title": "TOP GUN"
+    },
+    {
+      "name": "Rambo (Ocean, ZX Spectrum)",
+      "kind": "game",
+      "description": "Ocean's Rambo game for ZX Spectrum and Commodore 64 that did not come to the NES.",
+      "timestamp": "51:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1985_video_game)",
+          "label": "Wikipedia: Rambo (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Batman: The Movie",
+      "kind": "game",
+      "description": "Ocean's Batman movie game, whose NES version was made by someone else.",
+      "timestamp": "52:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_(1989_video_game)",
+          "label": "Wikipedia: Batman (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tengen",
+      "kind": "company",
+      "description": "Unlicensed NES publisher joked about as making bootleg games.",
+      "timestamp": "52:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tengen_(company)",
+          "label": "Wikipedia: Tengen (company)",
+          "source": "wikipedia",
+          "note": "American video game publisher and developer"
+        }
+      ]
+    },
+    {
+      "name": "Platoon: The 1st Airborne Cavalry Division in Vietnam",
+      "kind": "game",
+      "description": "A 2002 PC real-time strategy game mentioned as another Platoon title.",
+      "timestamp": "52:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Platoon_(2002_video_game)",
+          "label": "Wikipedia: Platoon (2002 video game)",
+          "source": "wikipedia",
+          "note": "Real-time strategy video game"
+        }
+      ]
+    },
+    {
+      "name": "Splatoon",
+      "kind": "game",
+      "description": "Clarified that the episode is not about the Nintendo Switch squid shooter.",
+      "timestamp": "59:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Splatoon_(video_game)",
+          "label": "Wikipedia: Splatoon (video game)",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Chaos",
+      "kind": "game",
+      "description": "One of the bottom-50 NES games compared to Platoon in the vote.",
+      "timestamp": "57:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Chaos",
+          "label": "Wikipedia: Dr. Chaos",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "138-dr-chaos",
+      "episode_title": "DR. CHAOS"
+    },
+    {
+      "name": "Mag Max",
+      "kind": "game",
+      "description": "One of the bottom-50 NES games compared to Platoon.",
+      "timestamp": "57:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MagMax",
+          "label": "Wikipedia: MagMax",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "126-magmax",
+      "episode_title": "MAGMAX"
+    },
+    {
+      "name": "City Connection",
+      "kind": "game",
+      "description": "NES game from City Connection, listed among the weakest games played so far.",
+      "timestamp": "57:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/City_Connection",
+          "label": "Wikipedia: City Connection",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "101-city-connection",
+      "episode_title": "CITY CONNECTION"
+    },
+    {
+      "name": "Cobra Command",
+      "kind": "game",
+      "description": "One of the bottom-50 NES games compared to Platoon.",
+      "timestamp": "57:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Command_(1988_video_game)",
+          "label": "Wikipedia: Cobra Command (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "137-cobra-command",
+      "episode_title": "Cobra Command"
+    },
+    {
+      "name": "Defender II",
+      "kind": "game",
+      "description": "One of the bottom-50 NES games compared to Platoon.",
+      "timestamp": "57:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stargate_(1981_video_game)",
+          "label": "Wikipedia: Stargate (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "107-defender-ii",
+      "episode_title": "DEFENDER II"
+    },
+    {
+      "name": "Let's Make a Deal",
+      "kind": "film_tv_music",
+      "description": "Game show joked about, with host Wayne Brady, during the sealed-price bit.",
+      "timestamp": "1:00:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Let's_Make_a_Deal",
+          "label": "Wikipedia: Let's Make a Deal",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Brady",
+      "kind": "person",
+      "description": "Host of the revived Let's Make a Deal, joked about at the end.",
+      "timestamp": "1:00:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Brady",
+          "label": "Wikipedia: Wayne Brady",
+          "source": "wikipedia",
+          "note": "American TV host and actor (born 1972)"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "53:39",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

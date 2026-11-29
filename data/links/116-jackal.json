@@ -1,0 +1,418 @@
+{
+  "episode": 116,
+  "title": "116 - Jackal",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), links verified by script",
+  "transcript_hash": "15696be3d24c",
+  "items": [
+    {
+      "name": "Jackal",
+      "kind": "game",
+      "description": "The episode's game: a Konami overhead run-and-gun about a Jeep team rescuing prisoners of war.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackal_(video_game)",
+          "label": "Wikipedia: Jackal (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Top Gunner",
+      "kind": "game",
+      "description": "The 1986 arcade original of Jackal, renamed for the NES to avoid confusion with Top Gun.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackal_(video_game)",
+          "label": "Wikipedia: Jackal (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "The developer and publisher of Jackal, Top Gun and the Rebirth line.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun",
+      "kind": "game",
+      "description": "Konami's NES adaptation of the movie, which led to the rename from Top Gunner.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun_(1987_video_game)",
+          "label": "Wikipedia: Top Gun (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "086-top-gun",
+      "episode_title": "TOP GUN"
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "An earlier 1988 NES game with a prisoner-rescue theme.",
+      "timestamp": "03:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Rambo",
+      "kind": "game",
+      "description": "The NES game based on the movie, cited among 1988 games about rescuing prisoners of war.",
+      "timestamp": "03:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1985_video_game)",
+          "label": "Wikipedia: Rambo (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "102-rambo",
+      "episode_title": "RAMBO"
+    },
+    {
+      "name": "Iron Tank: The Invasion of Normandy",
+      "kind": "game",
+      "description": "A tank shooter the hosts compared to Jackal for its prisoner rescue and level design.",
+      "timestamp": "03:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Iron_Tank",
+          "label": "Wikipedia: Iron Tank",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "An earlier overhead run-and-gun the hosts mention for the same theme.",
+      "timestamp": "03:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Vietnam War",
+      "kind": "event_or_term",
+      "description": "Mike's guess for why 1980s media returned to rescue-the-prisoners stories.",
+      "timestamp": "04:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vietnam_War",
+          "label": "Wikipedia: Vietnam War",
+          "source": "wikipedia",
+          "note": "1955–1975 war in Southeast Asia"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared for its no-backtracking scrolling.",
+      "timestamp": "12:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Cited for the overscan wraparound where the bottom row shows the top row.",
+      "timestamp": "13:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Overscan",
+      "kind": "event_or_term",
+      "description": "The display effect that hides the edges of the picture on old TVs.",
+      "timestamp": "13:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Overscan",
+          "label": "Wikipedia: Overscan",
+          "source": "wikipedia",
+          "note": "Television screen behavior"
+        }
+      ]
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "A Konami game whose two-player mode got harder, unlike Jackal's.",
+      "timestamp": "23:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "A Konami game with big set-piece boss battles like Jackal's.",
+      "timestamp": "23:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "The run-and-gun lineage Jackal descends from.",
+      "timestamp": "27:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Apocalypse Now",
+      "kind": "film_tv_music",
+      "description": "The film the ending credits scene reminded the hosts of.",
+      "timestamp": "34:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apocalypse_Now",
+          "label": "Wikipedia: Apocalypse Now",
+          "source": "wikipedia",
+          "note": "1979 film by Francis Ford Coppola"
+        }
+      ]
+    },
+    {
+      "name": "The Lion King",
+      "kind": "film_tv_music",
+      "description": "Its sunrise was compared to the sunset in Jackal's ending.",
+      "timestamp": "34:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lion_King",
+          "label": "Wikipedia: The Lion King",
+          "source": "wikipedia",
+          "note": "1994 American animated film"
+        }
+      ]
+    },
+    {
+      "name": "Famicom Disk System",
+      "kind": "hardware",
+      "description": "The Japanese add-on where Jackal first appeared as Red Fortress.",
+      "timestamp": "35:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania: The Adventure ReBirth",
+      "kind": "game",
+      "description": "One of the Rebirth games on WiiWare.",
+      "timestamp": "36:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania%3A_The_Adventure_ReBirth",
+          "label": "Wikipedia: Castlevania: The Adventure ReBirth",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius ReBirth",
+      "kind": "game",
+      "description": "One of the Rebirth games on WiiWare.",
+      "timestamp": "36:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius_ReBirth",
+          "label": "Wikipedia: Gradius ReBirth",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii Shop Channel",
+      "kind": "website_or_article",
+      "description": "The Wii's digital storefront, now shut down, where the Rebirth games were sold.",
+      "timestamp": "36:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Shop_Channel",
+          "label": "Wikipedia: Wii Shop Channel",
+          "source": "wikipedia",
+          "note": "Online storefront for the Wii video game console (2006–2019)"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "38:02",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Jackal (animal)",
+      "kind": "event_or_term",
+      "description": "The audio producer's note that jackals are medium-sized omnivorous mammals.",
+      "timestamp": "41:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackal",
+          "label": "Wikipedia: Jackal",
+          "source": "wikipedia",
+          "note": "Several species of canines"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "game",
+      "description": "Next week's game, made by Rare.",
+      "timestamp": "42:21",
+      "links": [],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The developer of Jeopardy!, the next episode's game.",
+      "timestamp": "42:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Super Pitfall",
+      "kind": "game",
+      "description": "A previously covered game the hosts joked nobody liked.",
+      "timestamp": "43:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Pitfall",
+          "label": "Wikipedia: Super Pitfall",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "085-super-pitfall",
+      "episode_title": "SUPER PITFALL"
+    },
+    {
+      "name": "Lee Trevino's Fighting Golf",
+      "kind": "game",
+      "description": "The game after Jeopardy! in the episode order.",
+      "timestamp": "43:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fighting_Golf",
+          "label": "Wikipedia: Fighting Golf",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "118-lee-trevinos-fighting-golf",
+      "episode_title": "LEE TREVINO'S FIGHTING GOLF"
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "The magazine whose issue two the hosts plan to cover.",
+      "timestamp": "43:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    }
+  ]
+}

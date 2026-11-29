@@ -1,0 +1,651 @@
+{
+  "episode": 117,
+  "title": "117 - Jeopardy",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget exhausted: Wikipedia links only)",
+  "transcript_hash": "9f8cf07ba761",
+  "items": [
+    {
+      "name": "Jeopardy!",
+      "kind": "other",
+      "description": "The main game: the 1988 NES adaptation of the quiz show, which the hosts turn into a real game of Jeopardy.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!_(franchise)",
+          "label": "Wikipedia: Jeopardy! (franchise)",
+          "source": "wikipedia",
+          "note": "Media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy! (TV show)",
+      "kind": "film_tv_music",
+      "description": "The long-running TV quiz show the NES game adapts, whose rules and strategies the hosts compare.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ]
+    },
+    {
+      "name": "Alex Trebek",
+      "kind": "person",
+      "description": "Longtime Jeopardy host, mentioned as Canadian in a question about Rare's home country.",
+      "timestamp": "25:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alex_Trebek",
+          "label": "Wikipedia: Alex Trebek",
+          "source": "wikipedia",
+          "note": "Canadian-American TV personality (1940–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Art Fleming",
+      "kind": "person",
+      "description": "The original Jeopardy host before Trebek, alluded to when discussing the early Atari 2600 Jeopardy project.",
+      "timestamp": "25:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Art_Fleming",
+          "label": "Wikipedia: Art Fleming",
+          "source": "wikipedia",
+          "note": "American actor and television host (1924–1995)"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "British developer of Jeopardy and the NES games Slalom, R.C. Pro-Am and Wizards & Warriors.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy! 25th Anniversary Edition",
+      "kind": "game",
+      "description": "One of the two further Rare Jeopardy games on the NES.",
+      "timestamp": "31:10",
+      "links": [],
+      "episode_key": "321-jeopardy-25th-anniversary-edition",
+      "episode_title": "Jeopardy 25th Anniversary Edition"
+    },
+    {
+      "name": "Jeopardy! Junior Edition",
+      "kind": "game",
+      "description": "The other additional NES Jeopardy game, expected to be very easy.",
+      "timestamp": "31:10",
+      "links": [],
+      "episode_key": "228-jeopardy-junior-edition",
+      "episode_title": "Jeopardy Junior Edition"
+    },
+    {
+      "name": "Double Dare",
+      "kind": "game",
+      "description": "One of Rare's nine NES game show games, based on the Nickelodeon show.",
+      "timestamp": "33:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dare_(video_game)",
+          "label": "Wikipedia: Double Dare (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "295-double-dare",
+      "episode_title": "Double Dare"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "game",
+      "description": "Another NES game show game, mentioned as sharing an owner with Jeopardy.",
+      "timestamp": "33:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_video_games",
+          "label": "Wikipedia: Wheel of Fortune video games",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Banjo-Kazooie",
+      "kind": "game",
+      "description": "Later Rare game, noted as made by the same people who made nine NES game shows.",
+      "timestamp": "33:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
+          "label": "Wikipedia: Banjo-Kazooie",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "James Holzhauer",
+      "kind": "person",
+      "description": "Jeopardy champion whose bottom-up board strategy one host copied.",
+      "timestamp": "03:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Holzhauer",
+          "label": "Wikipedia: James Holzhauer",
+          "source": "wikipedia",
+          "note": "American game show contestant and poker player (born 1984)"
+        }
+      ]
+    },
+    {
+      "name": "Jackbox Games",
+      "kind": "company",
+      "description": "Party game maker the hosts compare multiplayer trivia to.",
+      "timestamp": "13:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackbox_Games",
+          "label": "Wikipedia: Jackbox Games",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese console whose controllers were built in, brought up while discussing controller counts.",
+      "timestamp": "15:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Family Computer Disk System",
+      "kind": "hardware",
+      "description": "Famicom add-on mentioned in the controller discussion.",
+      "timestamp": "15:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Robotic Operating Buddy",
+      "kind": "hardware",
+      "description": "The R.O.B. pack of the NES, mentioned among console bundles.",
+      "timestamp": "15:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun bundled in an NES pack.",
+      "timestamp": "15:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "First game removed from the Essential Games List.",
+      "timestamp": "20:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "Rare's first NES game, mentioned as an earlier Rare title.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "Rare's NES racing game.",
+      "timestamp": "37:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "097-r-c-pro-am",
+      "episode_title": "R.C. PRO-AM"
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "Rare's NES action-adventure, seen as their odd one out.",
+      "timestamp": "37:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "Square",
+      "kind": "company",
+      "description": "Developer cited as another company with no set genre yet.",
+      "timestamp": "38:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_(video_game_company)",
+          "label": "Wikipedia: Square (video game company)",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "Game whose paddle ship is named the Vaus, with a matching NES controller.",
+      "timestamp": "39:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "Pro Wrestling",
+      "kind": "game",
+      "description": "NES fighting game with King Slender, Starman and the Amazon.",
+      "timestamp": "43:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_(NES_video_game)",
+          "label": "Wikipedia: Pro Wrestling (NES video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "038-pro-wrestling",
+      "episode_title": "PRO WRESTLING"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Game where Sylvia is rescued; legend says beat it 50 times to play as her.",
+      "timestamp": "45:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Series whose second game, Victory Road, is the sequel on the NES.",
+      "timestamp": "46:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Victory Road",
+      "kind": "game",
+      "description": "Ikari Warriors II, the sequel with a subtitle that was the arcade title.",
+      "timestamp": "46:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Victory_Road_(video_game)",
+          "label": "Wikipedia: Victory Road (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Mistaken answer for the sequel question.",
+      "timestamp": "47:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "Gradius spin-off discussed as not a direct sequel.",
+      "timestamp": "47:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Game where you fight Dracula with a whip.",
+      "timestamp": "48:24",
+      "links": [],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Yoshio Sakamoto",
+      "kind": "person",
+      "description": "Designer of Metroid and Kid Icarus; the Final Jeopardy answer.",
+      "timestamp": "51:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshio_Sakamoto",
+          "label": "Wikipedia: Yoshio Sakamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Sakamoto's most notable game.",
+      "timestamp": "49:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Game Sakamoto's team finished after others left it.",
+      "timestamp": "49:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "Game in the Final Jeopardy clue.",
+      "timestamp": "49:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "Game in the Final Jeopardy clue.",
+      "timestamp": "49:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "025-gumshoe",
+      "episode_title": "GUMSHOE"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Game in the Final Jeopardy clue.",
+      "timestamp": "49:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Hideo Kojima",
+      "kind": "person",
+      "description": "Sean's wrong Final Jeopardy answer.",
+      "timestamp": "51:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+          "label": "Wikipedia: Hideo Kojima",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Joe's wrong Final Jeopardy answer.",
+      "timestamp": "51:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "Series noted as absent from the designer's clue list.",
+      "timestamp": "51:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Who Wants to Beat Up a Millionaire",
+      "kind": "game",
+      "description": "Dreamcast game show parody with a mini-game beating up opponents.",
+      "timestamp": "56:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Wants_to_Beat_Up_a_Millionaire",
+          "label": "Wikipedia: Who Wants to Beat Up a Millionaire",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Who Wants to Be a Millionaire",
+      "kind": "film_tv_music",
+      "description": "Game show with stakes and thrills compared to Jeopardy.",
+      "timestamp": "55:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire%3F",
+          "label": "Wikipedia: Who Wants to Be a Millionaire?",
+          "source": "wikipedia",
+          "note": "Game show franchise"
+        }
+      ]
+    },
+    {
+      "name": "Major League Baseball",
+      "kind": "game",
+      "description": "Episode 100 game.",
+      "timestamp": "42:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Baseball_(video_game)",
+          "label": "Wikipedia: Major League Baseball (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "100-major-league-baseball",
+      "episode_title": "MAJOR LEAGUE BASEBALL"
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Episode 50 game.",
+      "timestamp": "42:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Get Smart",
+      "kind": "film_tv_music",
+      "description": "Sitcom whose Agent 99 was a question one host missed.",
+      "timestamp": "26:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Get_Smart",
+          "label": "Wikipedia: Get Smart",
+          "source": "wikipedia",
+          "note": "American comedy television series (1965–1970)"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Console for which an early Jeopardy game was reportedly in development.",
+      "timestamp": "24:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

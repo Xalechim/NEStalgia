@@ -1,0 +1,502 @@
+{
+  "episode": 254,
+  "title": "254 - Chessmaster",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (no web search available; Wikipedia only)",
+  "transcript_hash": "de9575bc3512",
+  "items": [
+    {
+      "name": "The Chessmaster series",
+      "kind": "game",
+      "description": "The long-running computer chess series the NES game comes from, ending around Chessmaster 11 in 2007.",
+      "timestamp": "03:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chessmaster",
+          "label": "Wikipedia: Chessmaster",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Chess",
+      "kind": "event_or_term",
+      "description": "The tabletop game the hosts explain and debate before reviewing the NES version.",
+      "timestamp": "04:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess",
+          "label": "Wikipedia: Chess",
+          "source": "wikipedia",
+          "note": "Traditional board game for two players"
+        }
+      ]
+    },
+    {
+      "name": "Take Five",
+      "kind": "film_tv_music",
+      "description": "The Dave Brubeck jazz tune the game's title music recreates in 8-bit.",
+      "timestamp": "00:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Take_Five",
+          "label": "Wikipedia: Take Five",
+          "source": "wikipedia",
+          "note": "Jazz standard recorded by the Dave Brubeck Quartet"
+        }
+      ]
+    },
+    {
+      "name": "Dave Brubeck",
+      "kind": "person",
+      "description": "Jazz pianist who made the song Take Five.",
+      "timestamp": "00:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dave_Brubeck",
+          "label": "Wikipedia: Dave Brubeck",
+          "source": "wikipedia",
+          "note": "American jazz pianist and composer (1920–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Deep Blue",
+      "kind": "other",
+      "description": "The IBM chess computer that beat Garry Kasparov in 1997; the hosts debate when it dates from.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+          "label": "Wikipedia: Deep Blue (chess computer)",
+          "source": "wikipedia",
+          "note": "Chess-playing computer made by IBM"
+        }
+      ]
+    },
+    {
+      "name": "Stockfish",
+      "kind": "other",
+      "description": "Open-source chess engine Sean plays against, with levels from 1 up to 16.",
+      "timestamp": "06:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stockfish_(chess)",
+          "label": "Wikipedia: Stockfish (chess)",
+          "source": "wikipedia",
+          "note": "Free and open-source chess engine"
+        }
+      ]
+    },
+    {
+      "name": "Lichess",
+      "kind": "website_or_article",
+      "description": "Free online chess site where the hosts play against Stockfish.",
+      "timestamp": "08:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lichess",
+          "label": "Wikipedia: Lichess",
+          "source": "wikipedia",
+          "note": "Open-source online chess platform"
+        }
+      ]
+    },
+    {
+      "name": "Chess.com",
+      "kind": "website_or_article",
+      "description": "Another website for playing chess online.",
+      "timestamp": "28:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess.com",
+          "label": "Wikipedia: Chess.com",
+          "source": "wikipedia",
+          "note": "Internet chess server"
+        }
+      ]
+    },
+    {
+      "name": "The Queen's Gambit",
+      "kind": "film_tv_music",
+      "description": "Netflix miniseries that revived interest in chess.",
+      "timestamp": "10:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Queen's_Gambit_(miniseries)",
+          "label": "Wikipedia: The Queen's Gambit (miniseries)",
+          "source": "wikipedia",
+          "note": "2020 American television miniseries"
+        }
+      ]
+    },
+    {
+      "name": "Computer Chess",
+      "kind": "film_tv_music",
+      "description": "Offbeat 2013 film about 1980s chess programmers, which Sean has seen.",
+      "timestamp": "10:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_Chess_(film)",
+          "label": "Wikipedia: Computer Chess (film)",
+          "source": "wikipedia",
+          "note": "2013 American film"
+        }
+      ]
+    },
+    {
+      "name": "Crazyhouse",
+      "kind": "event_or_term",
+      "description": "A chess variant mentioned among alternative rule sets.",
+      "timestamp": "12:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crazyhouse",
+          "label": "Wikipedia: Crazyhouse",
+          "source": "wikipedia",
+          "note": "Chess variant"
+        }
+      ]
+    },
+    {
+      "name": "Chess960",
+      "kind": "event_or_term",
+      "description": "Fischer Random chess variant with shuffled starting pieces.",
+      "timestamp": "12:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess960",
+          "label": "Wikipedia: Chess960",
+          "source": "wikipedia",
+          "note": "Chess with a randomized starting position"
+        }
+      ]
+    },
+    {
+      "name": "Atomic chess",
+      "kind": "event_or_term",
+      "description": "Variant where captures explode and remove surrounding pieces.",
+      "timestamp": "12:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atomic_chess",
+          "label": "Wikipedia: Atomic chess",
+          "source": "wikipedia",
+          "note": "Chess variant where pieces \"explode\" upon capture, removing surrounding pieces"
+        }
+      ]
+    },
+    {
+      "name": "Bobby Fischer",
+      "kind": "person",
+      "description": "Chess champion the hosts think invented or popularized a variant with hidden opening moves.",
+      "timestamp": "12:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bobby_Fischer",
+          "label": "Wikipedia: Bobby Fischer",
+          "source": "wikipedia",
+          "note": "American chess grandmaster (1943–2008)"
+        }
+      ]
+    },
+    {
+      "name": "Blitz chess",
+      "kind": "event_or_term",
+      "description": "Fast chess played with short time limits, which the game lacks.",
+      "timestamp": "13:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fast_chess",
+          "label": "Wikipedia: Fast chess",
+          "source": "wikipedia",
+          "note": "Chess variant with little move time allowed"
+        }
+      ]
+    },
+    {
+      "name": "Chess opening",
+      "kind": "event_or_term",
+      "description": "The set opening sequences the game's built-in opening book draws on.",
+      "timestamp": "24:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess_opening",
+          "label": "Wikipedia: Chess opening",
+          "source": "wikipedia",
+          "note": "Initial moves of a chess game"
+        }
+      ]
+    },
+    {
+      "name": "Ruy Lopez",
+      "kind": "event_or_term",
+      "description": "Popular chess opening the computer plays naturally.",
+      "timestamp": "25:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ruy_Lopez",
+          "label": "Wikipedia: Ruy Lopez",
+          "source": "wikipedia",
+          "note": "Chess opening"
+        }
+      ]
+    },
+    {
+      "name": "George Lopez",
+      "kind": "person",
+      "description": "Comedian Mike jokes he prefers to the Ruy Lopez opening.",
+      "timestamp": "25:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/George_Lopez",
+          "label": "Wikipedia: George Lopez",
+          "source": "wikipedia",
+          "note": "American comedian, actor (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Bongcloud Attack",
+      "kind": "event_or_term",
+      "description": "Deliberately bad opening made famous by Magnus Carlsen.",
+      "timestamp": "25:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bongcloud_Attack",
+          "label": "Wikipedia: Bongcloud Attack",
+          "source": "wikipedia",
+          "note": "Chess opening"
+        }
+      ]
+    },
+    {
+      "name": "Magnus Carlsen",
+      "kind": "person",
+      "description": "World number one chess player linked to the Bongcloud.",
+      "timestamp": "25:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magnus_Carlsen",
+          "label": "Wikipedia: Magnus Carlsen",
+          "source": "wikipedia",
+          "note": "Norwegian chess grandmaster (born 1990)"
+        }
+      ]
+    },
+    {
+      "name": "Checkmate",
+      "kind": "event_or_term",
+      "description": "The goal of chess: trapping the opposing king.",
+      "timestamp": "04:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Checkmate",
+          "label": "Wikipedia: Checkmate",
+          "source": "wikipedia",
+          "note": "Ending goal in chess"
+        }
+      ]
+    },
+    {
+      "name": "Raiders of the Lost Ark",
+      "kind": "film_tv_music",
+      "description": "Film the hosts joked about; Steven Spielberg directed and George Lucas produced.",
+      "timestamp": "30:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+          "label": "Wikipedia: Raiders of the Lost Ark",
+          "source": "wikipedia",
+          "note": "1981 adventure film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Steven Spielberg",
+      "kind": "person",
+      "description": "Director of Raiders of the Lost Ark.",
+      "timestamp": "30:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+          "label": "Wikipedia: Steven Spielberg",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "George Lucas",
+      "kind": "person",
+      "description": "Producer of Raiders of the Lost Ark.",
+      "timestamp": "31:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/George_Lucas",
+          "label": "Wikipedia: George Lucas",
+          "source": "wikipedia",
+          "note": "American filmmaker and entrepreneur (born 1944)"
+        }
+      ]
+    },
+    {
+      "name": "AlphaZero",
+      "kind": "other",
+      "description": "Google DeepMind program that beat Stockfish at chess.",
+      "timestamp": "31:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/AlphaZero",
+          "label": "Wikipedia: AlphaZero",
+          "source": "wikipedia",
+          "note": "Game-playing artificial intelligence"
+        }
+      ]
+    },
+    {
+      "name": "Go",
+      "kind": "event_or_term",
+      "description": "The board game AlphaZero also plays.",
+      "timestamp": "31:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Go_(game)",
+          "label": "Wikipedia: Go (game)",
+          "source": "wikipedia",
+          "note": "Abstract strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "World Computer Chess Championship",
+      "kind": "event_or_term",
+      "description": "Tournament where chess engines compete.",
+      "timestamp": "31:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Computer_Chess_Championship",
+          "label": "Wikipedia: World Computer Chess Championship",
+          "source": "wikipedia",
+          "note": "Computer chess competition"
+        }
+      ]
+    },
+    {
+      "name": "Computer Gaming World",
+      "kind": "website_or_article",
+      "description": "Magazine that favored Chessmaster 2100 over Sargon IV in 1989.",
+      "timestamp": "33:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_Gaming_World",
+          "label": "Wikipedia: Computer Gaming World",
+          "source": "wikipedia",
+          "note": "American computer game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Sargon",
+      "kind": "game",
+      "description": "Rival computer chess series; Sargon IV lost to Chessmaster 2100.",
+      "timestamp": "33:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sargon_(chess)",
+          "label": "Wikipedia: Sargon (chess)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "SimCity 2000",
+      "kind": "game",
+      "description": "Compared as another game named for the coming year 2000.",
+      "timestamp": "33:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimCity_2000",
+          "label": "Wikipedia: SimCity 2000",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Elo rating system",
+      "kind": "event_or_term",
+      "description": "Rating system the hosts wish the game used for its levels.",
+      "timestamp": "23:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elo_rating_system",
+          "label": "Wikipedia: Elo rating system",
+          "source": "wikipedia",
+          "note": "System for rating game players"
+        }
+      ]
+    },
+    {
+      "name": "Fidelity Investments",
+      "kind": "company",
+      "description": "Hosts joke that Chessmaster 2100 was sponsored by the investment firm.",
+      "timestamp": "34:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fidelity_Investments",
+          "label": "Wikipedia: Fidelity Investments",
+          "source": "wikipedia",
+          "note": "American multinational financial services firm"
+        }
+      ]
+    },
+    {
+      "name": "Archon",
+      "kind": "game",
+      "description": "Chess-inspired video game with action combat, on the Essential Games List.",
+      "timestamp": "37:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Archon%3A_The_Light_and_the_Dark",
+          "label": "Wikipedia: Archon: The Light and the Dark",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "238-archon",
+      "episode_title": "Archon"
+    },
+    {
+      "name": "Checkers",
+      "kind": "event_or_term",
+      "description": "Game with capture combos, compared to chess.",
+      "timestamp": "11:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Checkers",
+          "label": "Wikipedia: Checkers",
+          "source": "wikipedia",
+          "note": "Strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console, whose limited processor shapes the game.",
+      "timestamp": "28:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

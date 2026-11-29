@@ -1,0 +1,663 @@
+{
+  "episode": 62,
+  "title": "062 - Lode Runner",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script; web search unavailable (budget exhausted) so only Wikipedia and site links",
+  "transcript_hash": "f7cdfa85cd67",
+  "items": [
+    {
+      "name": "Lode Runner (NES)",
+      "kind": "game",
+      "description": "The episode's game: dig holes to trap guards and collect gold; NES port of Doug Smith's 1983 Apple II original.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner",
+          "label": "Wikipedia: Lode Runner",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Douglas Smith",
+      "kind": "person",
+      "description": "Creator who wrote the original Lode Runner as a University of Washington student; quoted from an IGN interview.",
+      "timestamp": "02:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Douglas_E._Smith",
+          "label": "Wikipedia: Douglas E. Smith",
+          "source": "wikipedia",
+          "note": "American video game programmer (1960–2014)"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Ported Lode Runner to the Famicom and NES.",
+      "timestamp": "02:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Broderbund",
+      "kind": "company",
+      "description": "US publisher of Lode Runner, also the publisher of Deadly Towers.",
+      "timestamp": "03:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Broderbund",
+          "label": "Wikipedia: Broderbund",
+          "source": "wikipedia",
+          "note": "American software company"
+        }
+      ]
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "Earlier NES episode game, also published by Broderbund, which the hosts disliked.",
+      "timestamp": "03:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "Home computer where Lode Runner was best known, released in 1983.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese version of the NES; Lode Runner was an early third-party release there in 1984.",
+      "timestamp": "01:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Arcade-style climbing game the hosts compared to Lode Runner.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Elevator Action",
+      "kind": "game",
+      "description": "Earlier episode game whose hard-to-use stairs got a joke comparison.",
+      "timestamp": "05:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action",
+          "label": "Wikipedia: Elevator Action",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "055-elevator-action",
+      "episode_title": "ELEVATOR ACTION"
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "Earlier NES game with destructible environments and a level editor.",
+      "timestamp": "05:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Cited as an early example of enemy AI that chases the player.",
+      "timestamp": "09:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Crackdown 3",
+      "kind": "game",
+      "description": "Joked about as the game that struggled to deliver fully destructible environments.",
+      "timestamp": "13:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crackdown_3",
+          "label": "Wikipedia: Crackdown 3",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "The 8-Bit Guy",
+      "kind": "person",
+      "description": "YouTuber whose video explains how NES graphics and sprites work.",
+      "timestamp": "16:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_8-Bit_Guy",
+          "label": "Wikipedia: The 8-Bit Guy",
+          "source": "wikipedia",
+          "note": "American YouTuber"
+        }
+      ]
+    },
+    {
+      "name": "Burger Time",
+      "kind": "game",
+      "description": "The hosts joked the chef from this game is behind the fast food tax.",
+      "timestamp": "19:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "Pac-Man Championship Edition",
+      "kind": "game",
+      "description": "Mentioned as having new levels that people hadn't played.",
+      "timestamp": "19:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition",
+          "label": "Wikipedia: Pac-Man Championship Edition",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Used as an example of a game that shouldn't have a stage select.",
+      "timestamp": "24:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Solomon's Key",
+      "kind": "game",
+      "description": "Earlier episode game that sent you back to the start on game over.",
+      "timestamp": "25:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solomon's_Key",
+          "label": "Wikipedia: Solomon's Key",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "052-solomons-key",
+      "episode_title": "SOLOMON’S KEY"
+    },
+    {
+      "name": "Hitman",
+      "kind": "game",
+      "description": "Example of a game where all missions are playable from the start.",
+      "timestamp": "25:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hitman_(franchise)",
+          "label": "Wikipedia: Hitman (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Example of skipping to World 8 using a warp.",
+      "timestamp": "26:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "Developed an arcade version of Lode Runner with improved AI.",
+      "timestamp": "28:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "IGN",
+      "kind": "website_or_article",
+      "description": "Site where the Doug Smith interview about the history of Lode Runner ran.",
+      "timestamp": "29:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IGN",
+          "label": "Wikipedia: IGN",
+          "source": "wikipedia",
+          "note": "American entertainment website"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console that got Lode Runner 3D in 1999.",
+      "timestamp": "29:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "University of Washington",
+      "kind": "other",
+      "description": "Where Doug Smith was a student when he wrote the original game.",
+      "timestamp": "30:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/University_of_Washington",
+          "label": "Wikipedia: University of Washington",
+          "source": "wikipedia",
+          "note": "Public university in Seattle, Washington, US"
+        }
+      ]
+    },
+    {
+      "name": "Sierra On-Line",
+      "kind": "company",
+      "description": "One of four publishers that offered Doug Smith a deal.",
+      "timestamp": "32:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sierra_Entertainment",
+          "label": "Wikipedia: Sierra Entertainment",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Synergistic Software",
+      "kind": "company",
+      "description": "One of four publishers that offered Doug Smith a deal.",
+      "timestamp": "32:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Synergistic_Software",
+          "label": "Wikipedia: Synergistic Software",
+          "source": "wikipedia",
+          "note": "American video game developer (1978–1999)"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Referenced as 'Sakamoto' when joking about cryptic Japanese developer interviews.",
+      "timestamp": "32:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Compared to what the hosts expected Lode Runner 3D to look like.",
+      "timestamp": "33:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "First-generation PS1 3D graphics discussed.",
+      "timestamp": "33:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania: Symphony of the Night",
+      "kind": "game",
+      "description": "Praised PS1 2D game that one host would put on an essential list.",
+      "timestamp": "34:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night",
+          "label": "Wikipedia: Castlevania: Symphony of the Night",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "Example of early 3D games trying to look realistic.",
+      "timestamp": "34:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)",
+          "label": "Wikipedia: Metal Gear Solid (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "Cartoony PS1 game said to look great.",
+      "timestamp": "34:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Paperboy 64",
+      "kind": "game",
+      "description": "N64 game the hosts called hot garbage.",
+      "timestamp": "34:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Lode Runner 3D",
+      "kind": "game",
+      "description": "1999 N64 Lode Runner game with 3D graphics.",
+      "timestamp": "35:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner_3-D",
+          "label": "Wikipedia: Lode Runner 3-D",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Championship Lode Runner",
+      "kind": "game",
+      "description": "1984 sequel with 50 fan-edited levels for expert play.",
+      "timestamp": "35:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Championship_Lode_Runner",
+          "label": "Wikipedia: Championship Lode Runner",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "MSX",
+      "kind": "hardware",
+      "description": "Home computer standard that got Lode Runner II.",
+      "timestamp": "36:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MSX",
+          "label": "Wikipedia: MSX",
+          "source": "wikipedia",
+          "note": "Family of standardized home computer architectures released between 1983 and 1992"
+        }
+      ]
+    },
+    {
+      "name": "Lode Runner's Rescue",
+      "kind": "game",
+      "description": "1985 Atari and Commodore 64 sequel with 3D perspective levels.",
+      "timestamp": "36:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner's_Rescue",
+          "label": "Wikipedia: Lode Runner's Rescue",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer that got Lode Runner's Rescue and a Lode Runner port.",
+      "timestamp": "36:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Metroid: Other M",
+      "kind": "game",
+      "description": "Joked about as the European-style name for the Lode Runner sequel.",
+      "timestamp": "37:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid%3A_Other_M",
+          "label": "Wikipedia: Metroid: Other M",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hyper Lode Runner",
+      "kind": "game",
+      "description": "1989 Game Boy version of Lode Runner.",
+      "timestamp": "37:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hyper_Lode_Runner",
+          "label": "Wikipedia: Hyper Lode Runner",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Battle Lode Runner",
+      "kind": "game",
+      "description": "1993 PC Engine game with 50 stages across 11 time periods.",
+      "timestamp": "37:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_Lode_Runner",
+          "label": "Wikipedia: Battle Lode Runner",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "PC Engine",
+      "kind": "hardware",
+      "description": "NEC console that got Battle Lode Runner.",
+      "timestamp": "37:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+          "label": "Wikipedia: TurboGrafx-16",
+          "source": "wikipedia",
+          "note": "Fourth-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Computer Gaming World",
+      "kind": "website_or_article",
+      "description": "Magazine that praised the level editor and strategy.",
+      "timestamp": "39:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_Gaming_World",
+          "label": "Wikipedia: Computer Gaming World",
+          "source": "wikipedia",
+          "note": "American computer game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Ahoy!",
+      "kind": "website_or_article",
+      "description": "Magazine that called it a top-notch action game in 1984.",
+      "timestamp": "39:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ahoy!",
+          "label": "Wikipedia: Ahoy!",
+          "source": "wikipedia",
+          "note": "American computer magazine published from 1984 to 1989"
+        }
+      ]
+    },
+    {
+      "name": "Zzap!64",
+      "kind": "website_or_article",
+      "description": "Commodore 64 magazine whose review mentioned owls going to bed.",
+      "timestamp": "40:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zzap!64",
+          "label": "Wikipedia: Zzap!64",
+          "source": "wikipedia",
+          "note": "British video game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Chrome offline dinosaur game",
+      "kind": "event_or_term",
+      "description": "Google Chrome's offline Dino game, which the hosts compared to Lode Runner.",
+      "timestamp": "41:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dinosaur_Game",
+          "label": "Wikipedia: Dinosaur Game",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+{
+  "episode": 350,
+  "title": "350 - NARC",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "089269ae7101",
+  "items": [
+    {
+      "name": "NARC",
+      "kind": "game",
+      "description": "The episode's game: an ultra-violent anti-drug run-and-gun starring narcotics officer Max Force.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Narc_(video_game)",
+          "label": "Wikipedia: Narc (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "Publisher of the NES version; its manual opens with an anti-drug letter to gamers.",
+      "timestamp": "05:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "Earlier Nintendo edutainment game, joked about as a predecessor to NARC.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Sesame Street (NES games)",
+      "kind": "other",
+      "description": "Joked about as spiritual prequels to NARC.",
+      "timestamp": "00:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "A run-and-gun the hosts compare NARC to.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Bad Dudes",
+      "kind": "game",
+      "description": "Another side-scrolling action game compared to NARC.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bad_Dudes_Vs._DragonNinja",
+          "label": "Wikipedia: Bad Dudes Vs. DragonNinja",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "204-bad-dudes",
+      "episode_title": "Bad Dudes"
+    },
+    {
+      "name": "Drug Enforcement Administration",
+      "kind": "company",
+      "description": "The agency the player is told to apply to at the end of the game.",
+      "timestamp": "01:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Drug_Enforcement_Administration",
+          "label": "Wikipedia: Drug Enforcement Administration",
+          "source": "wikipedia",
+          "note": "United States federal law enforcement agency"
+        }
+      ]
+    },
+    {
+      "name": "Breaking Bad",
+      "kind": "film_tv_music",
+      "description": "TV show joked about when discussing DEA agents with Tommy guns.",
+      "timestamp": "01:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breaking_Bad",
+          "label": "Wikipedia: Breaking Bad",
+          "source": "wikipedia",
+          "note": "American crime drama TV series"
+        }
+      ]
+    },
+    {
+      "name": "Golgo 13",
+      "kind": "game",
+      "description": "Earlier edgy NES game that still does not feel like NARC.",
+      "timestamp": "02:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Undertale",
+      "kind": "game",
+      "description": "Cited for its pacifist versus violent routes, like the hosts' imagined NARC morality system.",
+      "timestamp": "04:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Undertale",
+          "label": "Wikipedia: Undertale",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dishonored",
+      "kind": "game",
+      "description": "Game with a high chaos run, mentioned alongside morality systems.",
+      "timestamp": "04:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dishonored",
+          "label": "Wikipedia: Dishonored",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Simpsons",
+      "kind": "film_tv_music",
+      "description": "Source of the Max Power joke behind the Max Force name gag.",
+      "timestamp": "05:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons",
+          "label": "Wikipedia: The Simpsons",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Hotline Miami",
+      "kind": "game",
+      "description": "Modern ultra-violent game the hosts say NARC reminds them of.",
+      "timestamp": "06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hotline_Miami",
+          "label": "Wikipedia: Hotline Miami",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Just Say No",
+      "kind": "event_or_term",
+      "description": "Anti-drug campaign; Acclaim's chairman urged gamers to join Max Force and Just Say No International.",
+      "timestamp": "07:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Just_Say_No",
+          "label": "Wikipedia: Just Say No",
+          "source": "wikipedia",
+          "note": "Anti-drug ad campaign"
+        }
+      ]
+    },
+    {
+      "name": "Unreal Tournament",
+      "kind": "game",
+      "description": "Where one host first saw gibbing, compared to NARC's dismemberment.",
+      "timestamp": "11:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Unreal_Tournament",
+          "label": "Wikipedia: Unreal Tournament",
+          "source": "wikipedia",
+          "note": "1999 first-person shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Mentioned in the half-press debate about button sensitivity.",
+      "timestamp": "12:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Example of a game using button press length for jump height.",
+      "timestamp": "13:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Beat 'em up",
+      "kind": "event_or_term",
+      "description": "Genre NARC resembles in its scrolling and straight-line level design.",
+      "timestamp": "15:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beat_'em_up",
+          "label": "Wikipedia: Beat 'em up",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "The final boss fight shifts the pace in a way the hosts liken to Castlevania.",
+      "timestamp": "24:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Rocko's Modern Life",
+      "kind": "film_tv_music",
+      "description": "Cartoon joked about for its Mr. Big Head.",
+      "timestamp": "23:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocko's_Modern_Life",
+          "label": "Wikipedia: Rocko's Modern Life",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Mr. X (Resident Evil)",
+      "kind": "person",
+      "description": "Resident Evil pursuer compared to the slow final boss Mr. Big.",
+      "timestamp": "25:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mr._X_(Resident_Evil)",
+          "label": "Wikipedia: Mr. X (Resident Evil)",
+          "source": "wikipedia",
+          "note": "Resident Evil character"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil",
+      "kind": "game",
+      "description": "Franchise the hosts mention when comparing the final boss to Mr. X.",
+      "timestamp": "25:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil",
+          "label": "Wikipedia: Resident Evil",
+          "source": "wikipedia",
+          "note": "Japanese horror game series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Lightning McQueen",
+      "kind": "film_tv_music",
+      "description": "Pixar's Cars character joked about as the Narc Mobile.",
+      "timestamp": "26:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lightning_McQueen",
+          "label": "Wikipedia: Lightning McQueen",
+          "source": "wikipedia",
+          "note": "Fictional character from Cars franchise"
+        }
+      ]
+    },
+    {
+      "name": "Porsche 911",
+      "kind": "other",
+      "description": "The real car, a 911 Turbo Carrera, the manual says the Narc Mobile is.",
+      "timestamp": "26:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Porsche_911",
+          "label": "Wikipedia: Porsche 911",
+          "source": "wikipedia",
+          "note": "Sports car produced by Porsche"
+        }
+      ]
+    },
+    {
+      "name": "Cartoon All-Stars to the Rescue",
+      "kind": "film_tv_music",
+      "description": "Animated anti-drug special with many cartoon characters that the hosts try to recall.",
+      "timestamp": "27:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cartoon_All-Stars_to_the_Rescue",
+          "label": "Wikipedia: Cartoon All-Stars to the Rescue",
+          "source": "wikipedia",
+          "note": "1990 animated TV film directed by Milton Gray"
+        }
+      ]
+    },
+    {
+      "name": "We Are the World",
+      "kind": "film_tv_music",
+      "description": "Charity song confused with the cartoon anti-drug special.",
+      "timestamp": "28:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/We_Are_the_World",
+          "label": "Wikipedia: We Are the World",
+          "source": "wikipedia",
+          "note": "1985 charity song"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "The open-city style compared to the 2005 NARC reboot.",
+      "timestamp": "28:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "Compared with NARC's length: its longplay is 1 hour 22 minutes.",
+      "timestamp": "37:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list where the hosts vote on whether NARC is essential.",
+      "timestamp": "32:17",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

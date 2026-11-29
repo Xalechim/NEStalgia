@@ -1,0 +1,494 @@
+{
+  "episode": 20,
+  "title": "020 - Donkey Kong 3",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "4ef3ce481f57",
+  "items": [
+    {
+      "name": "Donkey Kong 3",
+      "kind": "game",
+      "description": "The episode's game: a Space Invaders-style shooter where Stanley defends a greenhouse from Donkey Kong and insects.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+          "label": "Wikipedia: Donkey Kong 3",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7338/",
+          "label": "Donkey Kong 3 - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Donkey%20Kong%203",
+          "label": "Donkey Kong 3 - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Donkey_Kong_3_(NES)",
+          "label": "Donkey Kong 3 (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The first game of the trilogy, a platformer starring Jumpman Mario.",
+      "timestamp": "00:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "The second game of the trilogy, in which you play the gorilla's son.",
+      "timestamp": "01:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+      "kind": "game",
+      "description": "Mike jokes that some listeners think the episode is about Dixie's trouble, meaning this SNES game.",
+      "timestamp": "01:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_3",
+          "label": "Wikipedia: Donkey Kong Country 3",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Stanley the Bugman",
+      "kind": "other",
+      "description": "The exterminator hero of Donkey Kong 3, who sprays bugs to protect his greenhouse flowers.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://www.mariowiki.com/Stanley_the_Bugman",
+          "label": "Stanley the Bugman - Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "The fixed-shooter the hosts compare Donkey Kong 3's gameplay to.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donnie Darko",
+      "kind": "film_tv_music",
+      "description": "Used as a joke comparison: Donkey Kong 3 as the unwanted director's cut follow-up.",
+      "timestamp": "00:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donnie_Darko",
+          "label": "Wikipedia: Donnie Darko",
+          "source": "wikipedia",
+          "note": "2001 American film by Richard Kelly"
+        }
+      ]
+    },
+    {
+      "name": "S. Darko",
+      "kind": "film_tv_music",
+      "description": "The little-seen Donnie Darko sequel, compared to Donkey Kong 3.",
+      "timestamp": "01:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/S._Darko",
+          "label": "Wikipedia: S. Darko",
+          "source": "wikipedia",
+          "note": "2009 film by Chris Fisher"
+        }
+      ]
+    },
+    {
+      "name": "Holes",
+      "kind": "film_tv_music",
+      "description": "Joked about because its hero is named Stanley Yelnats, like the game's Stanley.",
+      "timestamp": "02:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Holes_(film)",
+          "label": "Wikipedia: Holes (film)",
+          "source": "wikipedia",
+          "note": "2003 film by Andrew Davis"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo designer credited on Donkey Kong 3, though his actual role is unclear.",
+      "timestamp": "06:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Melee",
+      "kind": "game",
+      "description": "Stanley appeared in it only as a trophy.",
+      "timestamp": "06:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee",
+          "label": "Wikipedia: Super Smash Bros. Melee",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Brawl",
+      "kind": "game",
+      "description": "Stanley appeared in it as a sticker.",
+      "timestamp": "06:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Brawl",
+          "label": "Wikipedia: Super Smash Bros. Brawl",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Popeye",
+      "kind": "game",
+      "description": "The hosts joke Miyamoto was busy making another Popeye game around then.",
+      "timestamp": "07:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_(video_game)",
+          "label": "Wikipedia: Popeye (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "Donkey Kong 3: Dai Gyakushu",
+      "kind": "game",
+      "description": "Japan-only 1984 semi-sequel, a Galaga-like shooter licensed to another developer, set in a wasteland.",
+      "timestamp": "10:14",
+      "links": [
+        {
+          "url": "https://www.mariowiki.com/Donkey_Kong_3:_Dai_Gyakushuu",
+          "label": "Donkey Kong 3: Dai Gyakushu - Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Galaga",
+      "kind": "game",
+      "description": "The shooter the hosts say The Great Counterattack imitates with its insect formations.",
+      "timestamp": "11:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Donkey Kong does not appear in it or its sequels for years.",
+      "timestamp": "12:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario Land",
+      "kind": "game",
+      "description": "Game Boy Mario game where Donkey Kong also does not appear.",
+      "timestamp": "12:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Land",
+          "label": "Wikipedia: Super Mario Land",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo handheld that got the 1994 Donkey Kong game.",
+      "timestamp": "12:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong (1994)",
+      "kind": "game",
+      "description": "The Game Boy game the hosts call the real Donkey Kong 2, starting with the four original levels, then 80 more.",
+      "timestamp": "12:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1994_video_game)",
+          "label": "Wikipedia: Donkey Kong (1994 video game)",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Donkey_Kong_(Game_Boy)",
+          "label": "Donkey Kong (Game Boy) - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Pauline",
+      "kind": "other",
+      "description": "The character Donkey Kong kidnaps again in the Game Boy game.",
+      "timestamp": "00:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pauline_(Nintendo)",
+          "label": "Wikipedia: Pauline (Nintendo)",
+          "source": "wikipedia",
+          "note": "Fictional character in Nintendo's Mario and Donkey Kong franchises"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Compared to Donkey Kong in how a franchise is remembered for one game.",
+      "timestamp": "13:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Pac-Man World",
+      "kind": "game",
+      "description": "Example of a Pac-Man adventure spin-off.",
+      "timestamp": "13:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_World",
+          "label": "Wikipedia: Pac-Man World",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "The SNES series that took Donkey Kong in a completely different direction, around the same time as the Game Boy game.",
+      "timestamp": "13:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "Its Donkey Kong nods are the closest modern echo of the arcade style.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Donkey Kong appears in Smash.",
+      "timestamp": "15:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "The console the hosts imagine a listener has, to set up the Essential Games list.",
+      "timestamp": "15:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Recommended over Donkey Kong 3 for a new Switch owner.",
+      "timestamp": "15:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kirby Star Allies",
+      "kind": "game",
+      "description": "Another Switch game used in the Essential Games intro joke.",
+      "timestamp": "15:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby_Star_Allies",
+          "label": "Wikipedia: Kirby Star Allies",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The NES light gun game Joe worships.",
+      "timestamp": "16:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Saturday Supercade",
+      "kind": "film_tv_music",
+      "description": "1980s Saturday morning cartoon block that had Donkey Kong segments.",
+      "timestamp": "17:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saturday_Supercade",
+          "label": "Wikipedia: Saturday Supercade",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        },
+        {
+          "url": "https://mariowiki.com/Greenhouse_Gorilla",
+          "label": "Greenhouse Gorilla - Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Gaming Historian",
+      "kind": "website_or_article",
+      "description": "YouTube channel with a Donkey Kong 3 history video Mike plans to recommend.",
+      "timestamp": "19:09",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "Next episode's game, an edutainment title for the NES.",
+      "timestamp": "20:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    }
+  ]
+}

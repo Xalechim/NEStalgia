@@ -1,0 +1,270 @@
+{
+  "episode": 396,
+  "title": "396 - Palamedes",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), verified by script",
+  "transcript_hash": "e5593c0aa987",
+  "items": [
+    {
+      "name": "Palamedes",
+      "kind": "game",
+      "description": "This episode's game: a dice-shooting puzzle where you build poker-style hands to clear a descending wall.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Palamedes_(video_game)",
+          "label": "Wikipedia: Palamedes (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Palamedes (mythology)",
+      "kind": "person",
+      "description": "Greek mythological figure credited in the manual with inventing dice, which the hosts dispute.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Palamedes_(mythology)",
+          "label": "Wikipedia: Palamedes (mythology)",
+          "source": "wikipedia",
+          "note": "Euboean prince and son of Nauplius"
+        }
+      ]
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "The falling-block puzzle game the hosts compare Palamedes to, including the NES version's NASA rocket ending.",
+      "timestamp": "03:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Dr. Mario",
+      "kind": "game",
+      "description": "Recent NES puzzle game the hosts mention alongside Tetris.",
+      "timestamp": "03:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Mario",
+          "label": "Wikipedia: Dr. Mario",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "389-dr-mario",
+      "episode_title": "Dr. Mario"
+    },
+    {
+      "name": "Puyo Puyo",
+      "kind": "game",
+      "description": "Puzzle series that popularized sending junk blocks to your opponent in competitive play.",
+      "timestamp": "09:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Puyo_Puyo",
+          "label": "Wikipedia: Puyo Puyo",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Poker",
+      "kind": "event_or_term",
+      "description": "The card game whose hands (three of a kind, full house, straight) are used to clear lines.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Poker",
+          "label": "Wikipedia: Poker",
+          "source": "wikipedia",
+          "note": "Card game"
+        }
+      ]
+    },
+    {
+      "name": "Blackjack",
+      "kind": "event_or_term",
+      "description": "Card game whose 21 total is oddly included as a dice hand.",
+      "timestamp": "12:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blackjack",
+          "label": "Wikipedia: Blackjack",
+          "source": "wikipedia",
+          "note": "Gambling card game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that received a version of Palamedes with two-shade dice.",
+      "timestamp": "40:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Evolution Championship Series",
+      "kind": "event_or_term",
+      "description": "Fighting game tournament (Evo) jokingly proposed as a stage for Palamedes.",
+      "timestamp": "35:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Evolution_Championship_Series",
+          "label": "Wikipedia: Evolution Championship Series",
+          "source": "wikipedia",
+          "note": "Annual United States fighting game tournament"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Earlier NES episode game the hosts compare to Palamedes for replayability.",
+      "timestamp": "46:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Pac-Man Championship Edition",
+      "kind": "game",
+      "description": "Modern take on Pac-Man, used as an example of why you would not return to the original.",
+      "timestamp": "51:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition",
+          "label": "Wikipedia: Pac-Man Championship Edition",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Classic arcade game compared with its modern remake.",
+      "timestamp": "51:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "The Punisher",
+      "kind": "game",
+      "description": "Next week's episode subject, a Marvel character the hosts joke about.",
+      "timestamp": "52:18",
+      "links": [],
+      "episode_key": "397-the-punisher",
+      "episode_title": "The Punisher"
+    },
+    {
+      "name": "Stanley Cup",
+      "kind": "event_or_term",
+      "description": "NHL championship trophy, mentioned in the hosts' rant about best-of-seven hockey playoffs.",
+      "timestamp": "29:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stanley_Cup",
+          "label": "Wikipedia: Stanley Cup",
+          "source": "wikipedia",
+          "note": "National Hockey League championship trophy"
+        }
+      ]
+    },
+    {
+      "name": "3DO Interactive Multiplayer",
+      "kind": "hardware",
+      "description": "One of the 1990s consoles the hosts name while joking about Hot-B making its own console.",
+      "timestamp": "45:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/3DO",
+          "label": "Wikipedia: 3DO",
+          "source": "wikipedia",
+          "note": "Video gaming format"
+        }
+      ]
+    },
+    {
+      "name": "Neo Geo",
+      "kind": "hardware",
+      "description": "Another 1990s console the hosts mention.",
+      "timestamp": "45:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+          "label": "Wikipedia: Neo Geo",
+          "source": "wikipedia",
+          "note": "Arcade system and home video game console"
+        }
+      ]
+    },
+    {
+      "name": "The 7 Habits of Highly Effective People",
+      "kind": "other",
+      "description": "Self-help book the hosts parody when asking for a Palamedes habit.",
+      "timestamp": "34:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_7_Habits_of_Highly_Effective_People",
+          "label": "Wikipedia: The 7 Habits of Highly Effective People",
+          "source": "wikipedia",
+          "note": "1989 book by Stephen R. Covey"
+        }
+      ]
+    },
+    {
+      "name": "Texas hold 'em",
+      "kind": "event_or_term",
+      "description": "Poker variant used as an analogy for how Palamedes 2 relates to the original.",
+      "timestamp": "39:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Texas_hold_'em",
+          "label": "Wikipedia: Texas hold 'em",
+          "source": "wikipedia",
+          "note": "Variation of the card game of poker"
+        }
+      ]
+    }
+  ]
+}

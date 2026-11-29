@@ -1,0 +1,627 @@
+{
+  "episode": 300,
+  "title": "300 - PinBot",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "6359ab4e631c",
+  "items": [
+    {
+      "name": "Pinbot (pinball machine)",
+      "kind": "other",
+      "description": "The 1986 Williams pinball machine the NES game is based on, where the machine itself is a talking robot.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pin-Bot",
+          "label": "Wikipedia: Pin-Bot",
+          "source": "wikipedia",
+          "note": "1986 pinball machine"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "Developer of the NES version of Pinbot.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Williams Electronics",
+      "kind": "company",
+      "description": "Pinball manufacturer behind Pinbot; Pinball FX holds an agreement with them.",
+      "timestamp": "45:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WMS_Industries",
+          "label": "Wikipedia: WMS Industries",
+          "source": "wikipedia",
+          "note": "American gaming and amusement company"
+        }
+      ]
+    },
+    {
+      "name": "Pinball Arcade",
+      "kind": "game",
+      "description": "The PS3 pinball collection Mike and Sean played, which later lost its machine licenses.",
+      "timestamp": "01:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Pinball_Arcade",
+          "label": "Wikipedia: The Pinball Arcade",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Theater of Magic",
+      "kind": "other",
+      "description": "A well-known pinball machine Mike and Sean played in Pinball Arcade.",
+      "timestamp": "00:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Theatre_of_Magic",
+          "label": "Wikipedia: Theatre of Magic",
+          "source": "wikipedia",
+          "note": "1995 pinball machine"
+        }
+      ]
+    },
+    {
+      "name": "Tales of the Arabian Nights",
+      "kind": "other",
+      "description": "A pinball machine with a big spinning lamp, played in Pinball Arcade.",
+      "timestamp": "01:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tales_of_the_Arabian_Nights_(pinball)",
+          "label": "Wikipedia: Tales of the Arabian Nights (pinball)",
+          "source": "wikipedia",
+          "note": "1996 pinball machine"
+        }
+      ]
+    },
+    {
+      "name": "The Simpsons Pinball Party",
+      "kind": "other",
+      "description": "Suggested as the pinball machine everybody knows.",
+      "timestamp": "01:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons_Pinball_Party",
+          "label": "Wikipedia: The Simpsons Pinball Party",
+          "source": "wikipedia",
+          "note": "2003 pinball machine"
+        }
+      ]
+    },
+    {
+      "name": "Bride of Pinbot",
+      "kind": "other",
+      "description": "The 1991 sequel pinball machine where you build the Bride robot piece by piece.",
+      "timestamp": "39:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Machine%3A_Bride_of_Pin-Bot",
+          "label": "Wikipedia: The Machine: Bride of Pin-Bot",
+          "source": "wikipedia",
+          "note": "1991 pinball machine"
+        }
+      ]
+    },
+    {
+      "name": "High Speed",
+      "kind": "game",
+      "description": "Another Rare NES pinball game reusing the Pinbot engine, coming up in 1991.",
+      "timestamp": "41:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/High_Speed_(video_game)",
+          "label": "Wikipedia: High Speed (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jackbot",
+      "kind": "other",
+      "description": "Pinbot-lineage 1995 Williams pinball machine with a casino theme.",
+      "timestamp": "42:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jack-Bot",
+          "label": "Wikipedia: Jack-Bot",
+          "source": "wikipedia",
+          "note": "1995 pinball machine"
+        }
+      ]
+    },
+    {
+      "name": "Rocket League",
+      "kind": "game",
+      "description": "Modern game where changing the ball shape makes a whole different game.",
+      "timestamp": "33:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocket_League",
+          "label": "Wikipedia: Rocket League",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun suggested for a two-player pinball idea.",
+      "timestamp": "37:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo robot accessory, joked about for a pinball mashup.",
+      "timestamp": "38:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "Floor mat accessory joked about for pinball and as an exercise game.",
+      "timestamp": "38:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Power Glove",
+      "kind": "hardware",
+      "description": "Glove controller joked about for launching a pinball.",
+      "timestamp": "38:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Glove",
+          "label": "Wikipedia: Power Glove",
+          "source": "wikipedia",
+          "note": "Controller accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "The X-Files",
+      "kind": "film_tv_music",
+      "description": "TV show whose themed pinball machine Joe remembers from his hometown.",
+      "timestamp": "02:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_X-Files",
+          "label": "Wikipedia: The X-Files",
+          "source": "wikipedia",
+          "note": "American television series"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "Franchise with made-up Star Wars tables in Pinball FX.",
+      "timestamp": "45:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars",
+          "label": "Wikipedia: Star Wars",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Source of the fading-picture quote in the episode 300 quiz.",
+      "timestamp": "01:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "To the Earth",
+      "kind": "game",
+      "description": "Zapper game Joe loved, from the quiz.",
+      "timestamp": "01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/To_the_Earth",
+          "label": "Wikipedia: To the Earth",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "236-to-the-earth",
+      "episode_title": "To The Earth"
+    },
+    {
+      "name": "Captain Tsubasa Vol. II: Super Striker",
+      "kind": "game",
+      "description": "Soccer game played for the NEStalgia Bites podcast, in a quiz answer.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Tsubasa_Vol._II%3A_Super_Striker",
+          "label": "Wikipedia: Captain Tsubasa Vol. II: Super Striker",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Road Blasters",
+      "kind": "game",
+      "description": "Game used as a quiz answer for teasing Captain Tsubasa 2.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoadBlasters",
+          "label": "Wikipedia: RoadBlasters",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "265-roadblasters",
+      "episode_title": "Roadblasters"
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Quiz answer about conspiracy theories that Russians spied via the cartridge.",
+      "timestamp": "01:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Who Framed Roger Rabbit",
+      "kind": "game",
+      "description": "Mentioned in the quiz as a game based on a book.",
+      "timestamp": "01:09",
+      "links": [],
+      "episode_key": "224-who-framed-roger-rabbit",
+      "episode_title": "Who Framed Roger Rabbit?"
+    },
+    {
+      "name": "Faxanadu",
+      "kind": "game",
+      "description": "Quiz quote 'do what Zelda don't' came from this episode.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Faxanadu",
+          "label": "Wikipedia: Faxanadu",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "207-faxanadu",
+      "episode_title": "Faxanadu"
+    },
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "Guessed in the quiz about game consent and choices.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "206-dragon-warrior",
+      "episode_title": "Dragon Warrior"
+    },
+    {
+      "name": "The Magic of Scheherazade",
+      "kind": "game",
+      "description": "Quiz answer for the consent quote.",
+      "timestamp": "01:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Magic_of_Scheherazade",
+          "label": "Wikipedia: The Magic of Scheherazade",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "261-the-magic-of-scheherazade",
+      "episode_title": "The Magic of Scheherazade"
+    },
+    {
+      "name": "The Adventures of Tom Sawyer",
+      "kind": "game",
+      "description": "Quiz answer about reading the book; episode 203.",
+      "timestamp": "01:19",
+      "links": [],
+      "episode_key": "203-the-adventures-of-tom-sawyer",
+      "episode_title": "The Adventures of Tom Sawyer"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "game",
+      "description": "Quiz answer for the 'always be closing' alphabet quote.",
+      "timestamp": "01:22",
+      "links": [],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Miracle Piano Teaching System",
+      "kind": "hardware",
+      "description": "Guessed in the quiz as a peripheral game.",
+      "timestamp": "01:25",
+      "links": [],
+      "episode_key": "262-the-miracle-piano-teaching-system",
+      "episode_title": "The Miracle Piano Teaching System"
+    },
+    {
+      "name": "Chessmaster",
+      "kind": "game",
+      "description": "Quiz answer for the episode where Joe's microphone did not record.",
+      "timestamp": "01:26",
+      "links": [],
+      "episode_key": "254-chessmaster",
+      "episode_title": "Chessmaster"
+    },
+    {
+      "name": "Sky Shark",
+      "kind": "game",
+      "description": "Back-of-box quiz answer.",
+      "timestamp": "01:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flying_Shark",
+          "label": "Wikipedia: Flying Shark",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "223-sky-shark",
+      "episode_title": "SKY SHARK"
+    },
+    {
+      "name": "Stealth ATF",
+      "kind": "game",
+      "description": "Back-of-box quiz answer.",
+      "timestamp": "01:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stealth_ATF",
+          "label": "Wikipedia: Stealth ATF",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "230-stealth-atf",
+      "episode_title": "Stealth ATF"
+    },
+    {
+      "name": "Archon",
+      "kind": "game",
+      "description": "Black and white chess-like game on the Essential Games list.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Archon%3A_The_Light_and_the_Dark",
+          "label": "Wikipedia: Archon: The Light and the Dark",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "238-archon",
+      "episode_title": "Archon"
+    },
+    {
+      "name": "Shadowgate",
+      "kind": "game",
+      "description": "Back-of-box quiz answer.",
+      "timestamp": "01:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadowgate",
+          "label": "Wikipedia: Shadowgate",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "246-shadowgate",
+      "episode_title": "Shadowgate"
+    },
+    {
+      "name": "Werewolf: The Last Warrior",
+      "kind": "game",
+      "description": "Episode 400's game.",
+      "timestamp": "01:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Werewolf%3A_The_Last_Warrior",
+          "label": "Wikipedia: Werewolf: The Last Warrior",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "400-werewolf-the-last-warrior",
+      "episode_title": "Werewolf: The Last Warrior"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "The only Essential among arcade-genre games so far.",
+      "timestamp": "54:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "Essential sports game.",
+      "timestamp": "54:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Joe's biggest regret not on the Essential list.",
+      "timestamp": "54:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Essential shmup.",
+      "timestamp": "55:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius_(video_game)",
+          "label": "Wikipedia: Gradius (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "Essential shmup.",
+      "timestamp": "56:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Gun.Smoke",
+      "kind": "game",
+      "description": "Added to the Essential list in Best of 89.",
+      "timestamp": "56:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+          "label": "Wikipedia: Gun.Smoke",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "093-gun-smoke",
+      "episode_title": "GUN.SMOKE"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Recorded episode, already out.",
+      "timestamp": "56:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Near-future episode the hosts look forward to.",
+      "timestamp": "57:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    }
+  ]
+}

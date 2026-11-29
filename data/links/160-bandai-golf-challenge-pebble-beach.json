@@ -1,0 +1,428 @@
+{
+  "episode": 160,
+  "title": "160 - Bandai Golf: Challenge Pebble Beach",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), links verified by script",
+  "transcript_hash": "06981f2f0bf5",
+  "items": [
+    {
+      "name": "Bandai Golf: Challenge Pebble Beach",
+      "kind": "game",
+      "description": "This episode's game, a menu-driven NES golf game set on Pebble Beach and a Japanese course.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai_Golf%3A_Challenge_Pebble_Beach",
+          "label": "Wikipedia: Bandai Golf: Challenge Pebble Beach",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pebble Beach Golf Links",
+      "kind": "event_or_term",
+      "description": "The California coastal golf course the game is named after, a bucket-list course for golfers.",
+      "timestamp": "02:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pebble_Beach_Golf_Links",
+          "label": "Wikipedia: Pebble Beach Golf Links",
+          "source": "wikipedia",
+          "note": "Public golf course in California, U.S."
+        }
+      ]
+    },
+    {
+      "name": "Lee Trevino's Fighting Golf",
+      "kind": "game",
+      "description": "The previous golf game on the show, which the hosts say outdoes this one with more characters, courses and modes.",
+      "timestamp": "03:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fighting_Golf",
+          "label": "Wikipedia: Fighting Golf",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "118-lee-trevinos-fighting-golf",
+      "episode_title": "LEE TREVINO'S FIGHTING GOLF"
+    },
+    {
+      "name": "NES Open Tournament Golf",
+      "kind": "game",
+      "description": "The Nintendo golf game starring Mario, used as the benchmark for swing meter and leeway.",
+      "timestamp": "09:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Open_Tournament_Golf",
+          "label": "Wikipedia: NES Open Tournament Golf",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the game was made for, joked about in the opening ad copy.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "The publisher of the game.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Tiger Woods PGA Tour",
+      "kind": "game",
+      "description": "Cited as a golf franchise that sells itself with a golfer's name.",
+      "timestamp": "03:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PGA_Tour_(video_game_series)",
+          "label": "Wikipedia: PGA Tour (video game series)",
+          "source": "wikipedia",
+          "note": "Series of golf video games"
+        }
+      ]
+    },
+    {
+      "name": "Rory McIlroy PGA Tour",
+      "kind": "game",
+      "description": "The modern golf game named after a pro that the hosts compare to Lee Trevino's naming.",
+      "timestamp": "03:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rory_McIlroy_PGA_Tour",
+          "label": "Wikipedia: Rory McIlroy PGA Tour",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Arnold Palmer",
+      "kind": "person",
+      "description": "Used as an example of a golfer whose name could have headlined the game instead of a course.",
+      "timestamp": "04:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnold_Palmer",
+          "label": "Wikipedia: Arnold Palmer",
+          "source": "wikipedia",
+          "note": "American professional golfer (1929–2016)"
+        }
+      ]
+    },
+    {
+      "name": "U.S. Open",
+      "kind": "event_or_term",
+      "description": "Golf major that changes venue each year, mentioned as prestigious.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/U.S._Open_(golf)",
+          "label": "Wikipedia: U.S. Open (golf)",
+          "source": "wikipedia",
+          "note": "Golf tournament held in the United States"
+        }
+      ]
+    },
+    {
+      "name": "The Masters Tournament",
+      "kind": "event_or_term",
+      "description": "Golf major whose green jacket color the manual's green recalls.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masters_Tournament",
+          "label": "Wikipedia: Masters Tournament",
+          "source": "wikipedia",
+          "note": "Golf tournament held in Augusta, Georgia, United States"
+        }
+      ]
+    },
+    {
+      "name": "Ken Griffey Jr. Presents Major League Baseball",
+      "kind": "game",
+      "description": "Example of a sports game named after a player rather than a stadium.",
+      "timestamp": "02:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ken_Griffey_Jr._Presents_Major_League_Baseball",
+          "label": "Wikipedia: Ken Griffey Jr. Presents Major League Baseball",
+          "source": "wikipedia",
+          "note": "1994 baseball video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "Compared to the game's odd title, as a name that is just word salad.",
+      "timestamp": "01:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear",
+          "label": "Wikipedia: Metal Gear",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Kirby's Dream Land",
+      "kind": "game",
+      "description": "The title screen music is said to be inspired by it.",
+      "timestamp": "18:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby's_Dream_Land",
+          "label": "Wikipedia: Kirby's Dream Land",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kirby's Dream Course",
+      "kind": "game",
+      "description": "Super Nintendo silly-golf game the hosts hope for as a more fun take on golf.",
+      "timestamp": "27:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby's_Dream_Course",
+          "label": "Wikipedia: Kirby's Dream Course",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Lunar Pool",
+      "kind": "game",
+      "description": "Quirky NES pool game held up as the kind of non-realistic sports game they want.",
+      "timestamp": "23:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_Pool",
+          "label": "Wikipedia: Lunar Pool",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "075-lunar-pool",
+      "episode_title": "LUNAR POOL"
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami basketball game described as fairly arcade-like but still a simulation.",
+      "timestamp": "26:01",
+      "links": [],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Used in an analogy about games leaving out plays that real teams run.",
+      "timestamp": "12:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Baseball",
+      "kind": "game",
+      "description": "Example of a non-simulation sports game the hosts say is not coming to the NES.",
+      "timestamp": "27:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Backyard_Baseball",
+          "label": "Wikipedia: Backyard Baseball",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Mentioned as the later hardware where realistic golf became possible.",
+      "timestamp": "24:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Gran Turismo",
+      "kind": "game",
+      "description": "Its B-Spec mode, where you direct a driver, is compared to how this golf game plays.",
+      "timestamp": "34:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_(series)",
+          "label": "Wikipedia: Gran Turismo (series)",
+          "source": "wikipedia",
+          "note": "Series of racing video games"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Championship Edition DX",
+      "kind": "game",
+      "description": "Named as a favorite game title that throws everything at it.",
+      "timestamp": "36:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition_DX",
+          "label": "Wikipedia: Pac-Man Championship Edition DX",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Used as an example of a title that means nothing.",
+      "timestamp": "36:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Driv3r",
+      "kind": "game",
+      "description": "A favorite game title for its stylized spelling.",
+      "timestamp": "36:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Driver_3",
+          "label": "Wikipedia: Driver 3",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "3-D WorldRunner",
+      "kind": "game",
+      "description": "Mentioned in the game title discussion, as a game that was technically in 3D.",
+      "timestamp": "36:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_3-D_Battles_of_WorldRunner",
+          "label": "Wikipedia: The 3-D Battles of WorldRunner",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game jam",
+      "kind": "event_or_term",
+      "description": "A timed game-making event; the show is hosting an NES-spec jam in March.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_jam",
+          "label": "Wikipedia: Game jam",
+          "source": "wikipedia",
+          "note": "Video game production contest limited in time"
+        }
+      ]
+    },
+    {
+      "name": "Godot",
+      "kind": "other",
+      "description": "Free game engine suggested for the game jam.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godot_(game_engine)",
+          "label": "Wikipedia: Godot (game engine)",
+          "source": "wikipedia",
+          "note": "Open source game engine"
+        }
+      ]
+    },
+    {
+      "name": "Unity",
+      "kind": "other",
+      "description": "Free game engine suggested for the game jam.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Unity_(game_engine)",
+          "label": "Wikipedia: Unity (game engine)",
+          "source": "wikipedia",
+          "note": "Cross-platform video game and simulation engine"
+        }
+      ]
+    },
+    {
+      "name": "itch.io",
+      "kind": "website_or_article",
+      "description": "The site hosting the NEStalgia game jam.",
+      "timestamp": "39:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Itch.io",
+          "label": "Wikipedia: Itch.io",
+          "source": "wikipedia",
+          "note": "Website for distributing games"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games, where this game got four no votes.",
+      "timestamp": "32:36",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

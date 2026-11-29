@@ -1,0 +1,447 @@
+{
+  "episode": 13,
+  "title": "013 - Stack-Up",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ac93f7a89bbd",
+  "items": [
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "The episode's game, a 1985 R.O.B. title also known as Robot Block, played by directing Professor Hector on screen.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/12135",
+          "label": "Stack-Up on MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Robot_Block",
+          "label": "Stack-Up (Robot Block) on StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Stack-Up",
+          "label": "Stack-Up on The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's Robotic Operating Buddy toy robot, sold to make the NES look like a toy to retailers.",
+      "timestamp": "00:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/R.O.B.",
+          "label": "R.O.B. on StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "The other R.O.B. game, covered in an earlier episode, which shares Stack-Up's Famicom-cartridge internals.",
+      "timestamp": "00:40",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/7323/gyromite/",
+          "label": "Gyromite on MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "Family Computer",
+      "kind": "hardware",
+      "description": "The Japanese console whose cartridges were reused inside the Stack-Up and Gyromite game paks.",
+      "timestamp": "00:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "One of the retailers that refused video game consoles, leading Nintendo to pitch R.O.B. as a toy.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "BurgerTime",
+      "kind": "game",
+      "description": "Joked about as a stacking-burgers game that Stack-Up might be a sequel to.",
+      "timestamp": "02:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "Final Fantasy VI",
+      "kind": "game",
+      "description": "Recalled as a long Super Nintendo game that cost around $70.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VI",
+          "label": "Wikipedia: Final Fantasy VI",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Mentioned when discussing how game price tracked length and quality.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "The earlier NES game that surprised the hosts with sampled voice.",
+      "timestamp": "04:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Brought up for its famous SEGA voice sample at boot, said to eat a lot of memory.",
+      "timestamp": "04:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Sega",
+      "kind": "company",
+      "description": "Its boot-up voice sample in Sonic was cited as a big chunk of the game's memory.",
+      "timestamp": "04:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega",
+          "label": "Wikipedia: Sega",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Sonic 3D Blast",
+      "kind": "game",
+      "description": "A developer's YouTube series on how the game shrank its CG intro video to about 512 kilobytes.",
+      "timestamp": "05:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_3D_Blast",
+          "label": "Wikipedia: Sonic 3D Blast",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        },
+        {
+          "url": "https://www.gamesasylum.com/?p=35123",
+          "label": "Jon Burton's GameHut coding secrets and Sonic 3D affection",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "Cited as an influence on 1980s enthusiasm for droids and robots.",
+      "timestamp": "06:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars",
+          "label": "Wikipedia: Star Wars",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Star Trek",
+      "kind": "film_tv_music",
+      "description": "Cited alongside Star Wars as feeding 1980s sci-fi and robot excitement.",
+      "timestamp": "06:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Trek",
+          "label": "Wikipedia: Star Trek",
+          "source": "wikipedia",
+          "note": "American science fiction media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Simon",
+      "kind": "game",
+      "description": "The memory-pattern electronic game compared to Stack-Up's Memory mode.",
+      "timestamp": "13:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_(game)",
+          "label": "Wikipedia: Simon (game)",
+          "source": "wikipedia",
+          "note": "Electronic game of memory skill"
+        }
+      ]
+    },
+    {
+      "name": "CNC machine",
+      "kind": "event_or_term",
+      "description": "Compared to Memory mode, where you program exact movements for a machine to carry out.",
+      "timestamp": "14:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_numerical_control",
+          "label": "Wikipedia: Computer numerical control",
+          "source": "wikipedia",
+          "note": "Computer control of machine tools"
+        }
+      ]
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "A future episode's puzzle game, contrasted with Stack-Up's lack of on-screen input.",
+      "timestamp": "15:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Bingo",
+      "kind": "event_or_term",
+      "description": "The name of Stack-Up's third mode, which is not actually bingo.",
+      "timestamp": "16:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bingo_(American_version)",
+          "label": "Wikipedia: Bingo (American version)",
+          "source": "wikipedia",
+          "note": "American game of chance"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Jokingly referenced as the model for a hypothetical faster R.O.B. racing game.",
+      "timestamp": "23:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Minecraft",
+      "kind": "game",
+      "description": "Suggested as the model for a Nintendo block-building game starring R.O.B.",
+      "timestamp": "25:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minecraft",
+          "label": "Wikipedia: Minecraft",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Roblox",
+      "kind": "game",
+      "description": "Joked about as a crossover partner for R.O.B., and a future-episode dread.",
+      "timestamp": "25:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roblox",
+          "label": "Wikipedia: Roblox",
+          "source": "wikipedia",
+          "note": "Multiplayer game creation platform"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on at the end of each episode.",
+      "timestamp": "26:22",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Named among modern systems in the Essential Games List intro.",
+      "timestamp": "26:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Named among modern systems in the Essential Games List intro.",
+      "timestamp": "26:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "VTech",
+      "kind": "company",
+      "description": "Mentioned as an educational learning system maker from the 2000s.",
+      "timestamp": "26:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/VTech",
+          "label": "Wikipedia: VTech",
+          "source": "wikipedia",
+          "note": "Hong Kongese company of children's electronic learning products"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox 64",
+      "kind": "game",
+      "description": "Joked that R.O.B. is the robot character from this game.",
+      "timestamp": "26:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_64",
+          "label": "Wikipedia: Star Fox 64",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Twister",
+      "kind": "game",
+      "description": "Compared to Stack-Up as a game with no one calling out the moves.",
+      "timestamp": "30:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twister_(game)",
+          "label": "Wikipedia: Twister (game)",
+          "source": "wikipedia",
+          "note": "Game of physical skill"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Used in a bit about pretending a block is a PlayStation.",
+      "timestamp": "30:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The next episode's game.",
+      "timestamp": "32:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    }
+  ]
+}

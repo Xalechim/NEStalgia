@@ -1,0 +1,620 @@
+{
+  "episode": 136,
+  "title": "136 - Bubble Bobble",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia only (web search budget exhausted)",
+  "transcript_hash": "bc433e02af6b",
+  "items": [
+    {
+      "name": "Bubble Bobble",
+      "kind": "game",
+      "description": "The episode's game: two dragon brothers blow bubbles to trap enemies across 100 single-screen levels.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubble_Bobble",
+          "label": "Wikipedia: Bubble Bobble",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Puzzle Bobble / Bust-A-Move",
+      "kind": "game",
+      "description": "Puzzle spinoff of Bubble Bobble, renamed Bust-A-Move in North America; Sean remembered it from childhood.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Puzzle_Bobble",
+          "label": "Wikipedia: Puzzle Bobble",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami basketball game from the previous episode, part of the running Bubble Bobble title joke.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "Brawler on the Essential Games List, said to perfect what Renegade started.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "F-Zero",
+      "kind": "game",
+      "description": "Nintendo racing game, the last piece of the Bubble Bobble, Double Dribble, Double Dragon title chain joke.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/F-Zero_(video_game)",
+          "label": "Wikipedia: F-Zero (video game)",
+          "source": "wikipedia",
+          "note": "1990 racing game"
+        }
+      ]
+    },
+    {
+      "name": "Nirvana the Band the Show",
+      "kind": "other",
+      "description": "Web series behind the YouTube video that riffs on the Bubble Bobble, Double Dribble, Double Dragon, F-Zero joke.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nirvana_the_Band_the_Show",
+          "label": "Wikipedia: Nirvana the Band the Show",
+          "source": "wikipedia",
+          "note": "Canadian web series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared for tighter controls than Bubble Bobble's floatier movement.",
+      "timestamp": "08:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Luigi",
+      "kind": "other",
+      "description": "Compared to Bub and Bob, who differ mostly by color like the original green Luigi.",
+      "timestamp": "06:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi_(character)",
+          "label": "Wikipedia: Luigi (character)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Ice Climbers",
+      "kind": "game",
+      "description": "Expected Bubble Bobble to be as frustrating as this NES platformer.",
+      "timestamp": "09:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+          "label": "Wikipedia: Ice Climber",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "009-ice-climber",
+      "episode_title": "ICE CLIMBER"
+    },
+    {
+      "name": "Joust",
+      "kind": "game",
+      "description": "Single-screen physics arcade game that Bubble Bobble reminded the hosts of.",
+      "timestamp": "09:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joust_(video_game)",
+          "label": "Wikipedia: Joust (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "125-joust",
+      "episode_title": "JOUST"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Another single-screen physics game compared to Bubble Bobble.",
+      "timestamp": "09:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "Essential Games List shooter praised for wacky enemies like microwaves, televisions and a giant saxophone.",
+      "timestamp": "20:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stinger_(1983_video_game)",
+          "label": "Wikipedia: Stinger (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Ratchet & Clank",
+      "kind": "game",
+      "description": "A Bubble Bobble enemy looked like a Proto-Pet from this series.",
+      "timestamp": "22:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_(2002_video_game)",
+          "label": "Wikipedia: Ratchet & Clank (2002 video game)",
+          "source": "wikipedia",
+          "note": "Platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Some Bubble Bobble enemies look like they belong in this series.",
+      "timestamp": "22:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Used as an example of how few arcade players ever see later levels.",
+      "timestamp": "26:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "kind": "game",
+      "description": "Compared for its big mid-game surprise when the story jumps seven years.",
+      "timestamp": "29:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
+          "label": "Wikipedia: The Legend of Zelda: Ocarina of Time",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Also makes you replay a harder loop after a fake ending before the true ending.",
+      "timestamp": "30:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Joked about as a fake-friend message after letting player two die.",
+      "timestamp": "32:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "The Fresh Prince of Bel-Air",
+      "kind": "film_tv_music",
+      "description": "Will's wedding episode with the altar twist was compared to Bubble Bobble's endings.",
+      "timestamp": "35:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air",
+          "label": "Wikipedia: The Fresh Prince of Bel-Air",
+          "source": "wikipedia",
+          "note": "American television sitcom (1990–1996)"
+        }
+      ]
+    },
+    {
+      "name": "Side Pocket",
+      "kind": "game",
+      "description": "Pool game covered earlier, said to be copied by Fresh Prince.",
+      "timestamp": "35:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Side_Pocket",
+          "label": "Wikipedia: Side Pocket",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "087-side-pocket",
+      "episode_title": "SIDE POCKET"
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Arcade developer and publisher of Bubble Bobble and many earlier NES ports.",
+      "timestamp": "38:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Kage",
+      "kind": "game",
+      "description": "Taito ninja game from an earlier episode, given a lukewarm no in the Taito quick votes.",
+      "timestamp": "39:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Kage",
+          "label": "Wikipedia: The Legend of Kage",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "056-the-legend-of-kage",
+      "episode_title": "THE LEGEND OF KAGE"
+    },
+    {
+      "name": "Renegade",
+      "kind": "game",
+      "description": "Taito brawler that came before Double Dragon.",
+      "timestamp": "39:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Renegade_(video_game)",
+          "label": "Wikipedia: Renegade (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "091-renegade",
+      "episode_title": "RENEGADE"
+    },
+    {
+      "name": "Elevator Action",
+      "kind": "game",
+      "description": "Taito game the hosts gave a perfect 10 out of 10.",
+      "timestamp": "39:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action",
+          "label": "Wikipedia: Elevator Action",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "055-elevator-action",
+      "episode_title": "ELEVATOR ACTION"
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "Taito Breakout-style game the hosts called fine.",
+      "timestamp": "39:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "Sega Genesis (Mega Drive)",
+      "kind": "hardware",
+      "description": "Console that was bigger in Europe, where Final Bubble Bobble appeared; it came out on Genesis in 1991.",
+      "timestamp": "41:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer that also got Bubble Bobble; Mike always wanted one.",
+      "timestamp": "41:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Amiga",
+      "kind": "hardware",
+      "description": "Computer popular in Europe that also had Bubble Bobble.",
+      "timestamp": "41:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiga",
+          "label": "Wikipedia: Amiga",
+          "source": "wikipedia",
+          "note": "Family of personal computers sold by Commodore"
+        }
+      ]
+    },
+    {
+      "name": "Fukio Mitsuji",
+      "kind": "person",
+      "description": "Creator of Bubble Bobble, whose interview candidly criticizes Taito's games compared with Namco's.",
+      "timestamp": "42:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fukio_Mitsuji",
+          "label": "Wikipedia: Fukio Mitsuji",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (1960–2008)"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Rival arcade company that Mitsuji said Taito lagged behind.",
+      "timestamp": "42:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Steve Jobs",
+      "kind": "person",
+      "description": "Joked about as the Steve Jobs of Bubbles.",
+      "timestamp": "45:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Jobs",
+          "label": "Wikipedia: Steve Jobs",
+          "source": "wikipedia",
+          "note": "American inventor and businessman (1955–2011)"
+        }
+      ]
+    },
+    {
+      "name": "Dark Souls",
+      "kind": "game",
+      "description": "Used in the joke list of comparisons for Mitsuji as the Dark Souls of Bubbles.",
+      "timestamp": "45:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls",
+          "label": "Wikipedia: Dark Souls",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Citizen Kane",
+      "kind": "film_tv_music",
+      "description": "Used in the joke list of comparisons for Mitsuji as the Citizen Kane of Bubbles.",
+      "timestamp": "46:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Citizen_Kane",
+          "label": "Wikipedia: Citizen Kane",
+          "source": "wikipedia",
+          "note": "1941 drama film by Orson Welles"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Discussed as a comparison for a title that says final but started a franchise.",
+      "timestamp": "48:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Square Enix",
+      "kind": "company",
+      "description": "Developer of Final Fantasy, now part of Square Enix.",
+      "timestamp": "48:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_Enix",
+          "label": "Wikipedia: Square Enix",
+          "source": "wikipedia",
+          "note": "Japanese entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow Islands",
+      "kind": "game",
+      "description": "Sequel with the human brothers shooting rainbows, subtitled The Story of Bubble Bobble 2; coming to NES in 1991.",
+      "timestamp": "49:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rainbow_Islands",
+          "label": "Wikipedia: Rainbow Islands",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bubble Symphony",
+      "kind": "game",
+      "description": "Arcade sequel also known as Bubble Bobble 2 in some countries.",
+      "timestamp": "50:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubble_Symphony",
+          "label": "Wikipedia: Bubble Symphony",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cobra Command",
+      "kind": "game",
+      "description": "Next episode's game, from Data East; hosts guessed it might tie into G.I. Joe's Cobra.",
+      "timestamp": "55:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Command_(1988_video_game)",
+          "label": "Wikipedia: Cobra Command (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "137-cobra-command",
+      "episode_title": "Cobra Command"
+    },
+    {
+      "name": "Cobra Kai",
+      "kind": "film_tv_music",
+      "description": "Joked about as the possible subject of Cobra Command.",
+      "timestamp": "55:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Kai",
+          "label": "Wikipedia: Cobra Kai",
+          "source": "wikipedia",
+          "note": "American martial arts comedy drama television series (2018–2025)"
+        }
+      ]
+    },
+    {
+      "name": "G.I. Joe",
+      "kind": "film_tv_music",
+      "description": "Franchise whose villain group Cobra the hosts wondered about.",
+      "timestamp": "56:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/G.I._Joe%3A_A_Real_American_Hero",
+          "label": "Wikipedia: G.I. Joe: A Real American Hero",
+          "source": "wikipedia",
+          "note": "Military-themed line of toys and television program"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer of Cobra Command, which the hosts groaned about.",
+      "timestamp": "56:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    }
+  ]
+}

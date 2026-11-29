@@ -1,0 +1,381 @@
+{
+  "episode": 34,
+  "title": "034 - Ghosts 'N Goblins",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript; no web searches available, Wikipedia only",
+  "transcript_hash": "65f359e303c8",
+  "items": [
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "The episode's main game, Capcom's brutally hard 1985 arcade platformer, ported to the NES in 1986.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins_(video_game)",
+          "label": "Wikipedia: Ghosts 'n Goblins (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Released on NES nine days before this game's port; compared for jump feel and checkpoints.",
+      "timestamp": "06:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "The hosts joke the Big Men goblins are mutated clones of its enemies.",
+      "timestamp": "07:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Developer known for knockback and brutal difficulty.",
+      "timestamp": "11:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Wondered whether a hit Ghosts 'n Goblins would have made him make Mario harder.",
+      "timestamp": "14:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Centipede",
+      "kind": "game",
+      "description": "Compared to the segmented dragon enemy, which does not split like Centipede.",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Centipede_(video_game)",
+          "label": "Wikipedia: Centipede (video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Millipede",
+      "kind": "game",
+      "description": "Compared to the segmented dragon enemy.",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Millipede_(video_game)",
+          "label": "Wikipedia: Millipede (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "128-millipede",
+      "episode_title": "MILLIPEDE"
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "A user there nicknamed the wraiths 'woody pigs'.",
+      "timestamp": "22:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "The Witcher",
+      "kind": "game",
+      "description": "Source of the 'Witcher style' wraith comparison.",
+      "timestamp": "22:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Witcher_(video_game)",
+          "label": "Wikipedia: The Witcher (video game)",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dark Souls",
+      "kind": "game",
+      "description": "Modern hard game the hosts compare for learnable, fair difficulty.",
+      "timestamp": "04:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls",
+          "label": "Wikipedia: Dark Souls",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Bloodborne",
+      "kind": "game",
+      "description": "Another modern hard game Sean likes.",
+      "timestamp": "04:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bloodborne",
+          "label": "Wikipedia: Bloodborne",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Breath of the Wild",
+      "kind": "game",
+      "description": "Example of a hard mode that just adds enemy damage.",
+      "timestamp": "28:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fallout",
+      "kind": "game",
+      "description": "Example of a survival mode adding real challenge.",
+      "timestamp": "30:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_(franchise)",
+          "label": "Wikipedia: Fallout (franchise)",
+          "source": "wikipedia",
+          "note": "Video game seriеs"
+        }
+      ]
+    },
+    {
+      "name": "Shovel Knight",
+      "kind": "game",
+      "description": "Modern game that takes cues from Ghosts 'n Goblins.",
+      "timestamp": "32:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shovel_Knight",
+          "label": "Wikipedia: Shovel Knight",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ice Climber",
+      "kind": "game",
+      "description": "NES game with a stiff jump compared to this one.",
+      "timestamp": "36:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+          "label": "Wikipedia: Ice Climber",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "009-ice-climber",
+      "episode_title": "ICE CLIMBER"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Earlier Capcom game by Tokuro Fujiwara, who also made this game.",
+      "timestamp": "43:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Tokuro Fujiwara",
+      "kind": "person",
+      "description": "Designer of Commando, Ghosts 'n Goblins and later Mega Man.",
+      "timestamp": "43:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokuro_Fujiwara",
+          "label": "Wikipedia: Tokuro Fujiwara",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Franchise Fujiwara went on to work on.",
+      "timestamp": "43:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Ghouls 'n Ghosts",
+      "kind": "game",
+      "description": "The sequel, which went to the Sega Genesis rather than the NES.",
+      "timestamp": "44:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghouls_'n_Ghosts",
+          "label": "Wikipedia: Ghouls 'n Ghosts",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Ghouls 'n Ghosts",
+      "kind": "game",
+      "description": "SNES follow-up the hosts watched videos of.",
+      "timestamp": "44:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Ghouls_'n_Ghosts",
+          "label": "Wikipedia: Super Ghouls 'n Ghosts",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gargoyle's Quest II",
+      "kind": "game",
+      "description": "NES spin-off in the Ghosts 'n Goblins universe, 1992.",
+      "timestamp": "45:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gargoyle's_Quest_II",
+          "label": "Wikipedia: Gargoyle's Quest II",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Demon's Crest",
+      "kind": "game",
+      "description": "Super Nintendo game in the same universe.",
+      "timestamp": "45:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Demon's_Crest",
+          "label": "Wikipedia: Demon's Crest",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "2006 PSP reimagining of the first game.",
+      "timestamp": "45:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultimate_Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ultimate Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Another Capcom game that was remade.",
+      "timestamp": "46:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Next episode's game.",
+      "timestamp": "54:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "episode": 245,
+  "title": "245 - RoboCop",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget exhausted, Wikipedia only)",
+  "transcript_hash": "7c0ba247a1e1",
+  "items": [
+    {
+      "name": "RoboCop (NES)",
+      "kind": "game",
+      "description": "The episode's game: Data East's 1989 NES side-scroller mixing fist fighting and Contra-style shooting.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop_(1988_video_game)",
+          "label": "Wikipedia: RoboCop (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "RoboCop (1987 film)",
+      "kind": "film_tv_music",
+      "description": "The violent 80s movie about a Detroit cop turned cyborg, which the game adapts.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop",
+          "label": "Wikipedia: RoboCop",
+          "source": "wikipedia",
+          "note": "1987 film by Paul Verhoeven"
+        }
+      ]
+    },
+    {
+      "name": "Alex Murphy",
+      "kind": "other",
+      "description": "The police officer whose body was reanimated as RoboCop.",
+      "timestamp": "01:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop_(character)",
+          "label": "Wikipedia: RoboCop (character)",
+          "source": "wikipedia",
+          "note": "Fictional cybernetically enhanced police officer"
+        }
+      ]
+    },
+    {
+      "name": "RoboCop (2014 film)",
+      "kind": "film_tv_music",
+      "description": "The reboot starring Samuel L. Jackson that Joe saw a trailer for.",
+      "timestamp": "02:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop_(2014_film)",
+          "label": "Wikipedia: RoboCop (2014 film)",
+          "source": "wikipedia",
+          "note": "Film by José Padilha"
+        }
+      ]
+    },
+    {
+      "name": "RoboCop: The Animated Series",
+      "kind": "film_tv_music",
+      "description": "The kids' Saturday morning cartoon that seemed a poor fit for such a violent movie.",
+      "timestamp": "02:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop_(1988_TV_series)",
+          "label": "Wikipedia: RoboCop (1988 TV series)",
+          "source": "wikipedia",
+          "note": "1988 American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Starship Troopers",
+      "kind": "film_tv_music",
+      "description": "Another violent film often misunderstood, compared to RoboCop's reputation.",
+      "timestamp": "02:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Starship_Troopers_(film)",
+          "label": "Wikipedia: Starship Troopers (film)",
+          "source": "wikipedia",
+          "note": "1997 film by Paul Verhoeven"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future (NES)",
+      "kind": "game",
+      "description": "An earlier movie game that was a safer bet than RoboCop.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_(1989_video_game)",
+          "label": "Wikipedia: Back to the Future (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Who Framed Roger Rabbit (NES)",
+      "kind": "game",
+      "description": "Another earlier movie tie-in that was family friendly.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit_(1989_video_game)",
+          "label": "Wikipedia: Who Framed Roger Rabbit (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "224-who-framed-roger-rabbit",
+      "episode_title": "Who Framed Roger Rabbit?"
+    },
+    {
+      "name": "Rambo (NES)",
+      "kind": "game",
+      "description": "A violent movie license that also made it to the NES.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1987_video_game)",
+          "label": "Wikipedia: Rambo (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man (2002 video game)",
+      "kind": "game",
+      "description": "Mike's example of a movie game that spoiled the film's Green Goblin ending.",
+      "timestamp": "04:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man_(2002_video_game)",
+          "label": "Wikipedia: Spider-Man (2002 video game)",
+          "source": "wikipedia",
+          "note": "Action-adventure game"
+        }
+      ]
+    },
+    {
+      "name": "The Terminator",
+      "kind": "film_tv_music",
+      "description": "The 80s cyborg franchise that is Joe's equivalent pop culture touchstone to RoboCop.",
+      "timestamp": "05:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Terminator",
+          "label": "Wikipedia: The Terminator",
+          "source": "wikipedia",
+          "note": "1984 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "RoboCop versus The Terminator",
+      "kind": "game",
+      "description": "A Sega Genesis and SNES crossover game; the hosts note it is not an NES game.",
+      "timestamp": "05:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop_Versus_The_Terminator",
+          "label": "Wikipedia: RoboCop Versus The Terminator",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Alien vs. Predator",
+      "kind": "film_tv_music",
+      "description": "Compared as a crossover that got made, unlike a RoboCop versus Terminator movie.",
+      "timestamp": "05:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alien_vs._Predator_(film)",
+          "label": "Wikipedia: Alien vs. Predator (film)",
+          "source": "wikipedia",
+          "note": "2004 film by Paul W. S. Anderson"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters (NES)",
+      "kind": "game",
+      "description": "An earlier movie game with a capitalism-simulator twist, contrasted with RoboCop's simplicity.",
+      "timestamp": "07:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1990_video_game)",
+          "label": "Wikipedia: Ghostbusters (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jaws (NES)",
+      "kind": "game",
+      "description": "An earlier movie game that required navigating open waters.",
+      "timestamp": "07:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Knight Rider (NES)",
+      "kind": "game",
+      "description": "Last week's game, a driving-focused license compared to RoboCop.",
+      "timestamp": "07:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1988_video_game)",
+          "label": "Wikipedia: Knight Rider (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game for the NES"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "The run-and-gun the hosts keep comparing RoboCop to.",
+      "timestamp": "08:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Beretta 93R",
+      "kind": "other",
+      "description": "The real machine pistol the Auto-9 was modified from.",
+      "timestamp": "26:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beretta_93R",
+          "label": "Wikipedia: Beretta 93R",
+          "source": "wikipedia",
+          "note": "Machine pistol"
+        }
+      ]
+    },
+    {
+      "name": "Ocean Software",
+      "kind": "company",
+      "description": "The British publisher that held RoboCop licenses for every platform but the NES.",
+      "timestamp": "34:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ocean_Software",
+          "label": "Wikipedia: Ocean Software",
+          "source": "wikipedia",
+          "note": "British software development company"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "The developer and publisher of the NES RoboCop, which took the NES license.",
+      "timestamp": "34:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "Publisher of last week's Knight Rider.",
+      "timestamp": "34:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Pack-In-Video",
+      "kind": "company",
+      "description": "Developer of last week's Knight Rider.",
+      "timestamp": "34:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pack-In-Video",
+          "label": "Wikipedia: Pack-In-Video",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo handheld that got its own separate RoboCop game.",
+      "timestamp": "36:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "RoboCop 2 (video game)",
+      "kind": "game",
+      "description": "The NES sequel the hosts will play next.",
+      "timestamp": "36:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop_2_(video_game)",
+          "label": "Wikipedia: RoboCop 2 (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "RoboCop 3 (video game)",
+      "kind": "game",
+      "description": "The third NES RoboCop game coming later in the show.",
+      "timestamp": "36:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop_3_(video_game)",
+          "label": "Wikipedia: RoboCop 3 (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Where RoboCop versus the Terminator appears, a future NEStalgia spinoff.",
+      "timestamp": "36:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Arnold Schwarzenegger",
+      "kind": "person",
+      "description": "Star of The Terminator, discussed regarding the crossover's title screen.",
+      "timestamp": "37:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+          "label": "Wikipedia: Arnold Schwarzenegger",
+          "source": "wikipedia",
+          "note": "Austrian and American bodybuilder, actor and politician (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Kindergarten Cop",
+      "kind": "film_tv_music",
+      "description": "The Schwarzenegger movie Sean was thinking of instead of Daddy Day Care.",
+      "timestamp": "37:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kindergarten_Cop",
+          "label": "Wikipedia: Kindergarten Cop",
+          "source": "wikipedia",
+          "note": "1990 action comedy film directed by Ivan Reitman"
+        }
+      ]
+    },
+    {
+      "name": "Mortal Kombat 11",
+      "kind": "game",
+      "description": "Fighting game featuring both RoboCop and the Terminator as guest characters.",
+      "timestamp": "38:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_11",
+          "label": "Wikipedia: Mortal Kombat 11",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Daddy Day Care",
+      "kind": "film_tv_music",
+      "description": "The Eddie Murphy comedy Sean mistakenly thought starred Schwarzenegger.",
+      "timestamp": "38:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daddy_Day_Care",
+          "label": "Wikipedia: Daddy Day Care",
+          "source": "wikipedia",
+          "note": "2003 film by Steve Carr"
+        }
+      ]
+    },
+    {
+      "name": "Eddie Murphy",
+      "kind": "person",
+      "description": "Actor who starred in Daddy Day Care, source of a joke about the Terminator.",
+      "timestamp": "38:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eddie_Murphy",
+          "label": "Wikipedia: Eddie Murphy",
+          "source": "wikipedia",
+          "note": "American comedian, actor, and singer (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "38:35",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Nope (film)",
+      "kind": "film_tv_music",
+      "description": "Recent movie Joe notes did not get a video game.",
+      "timestamp": "41:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nope_(film)",
+          "label": "Wikipedia: Nope (film)",
+          "source": "wikipedia",
+          "note": "2022 film by Jordan Peele"
+        }
+      ]
+    },
+    {
+      "name": "Marvel's Guardians of the Galaxy (video game)",
+      "kind": "game",
+      "description": "A game based on the comics rather than the movie.",
+      "timestamp": "41:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel's_Guardians_of_the_Galaxy",
+          "label": "Wikipedia: Marvel's Guardians of the Galaxy",
+          "source": "wikipedia",
+          "note": "2021 video game"
+        }
+      ]
+    },
+    {
+      "name": "Frozen (2013 film)",
+      "kind": "film_tv_music",
+      "description": "Disney movie that surprisingly never got its own video game.",
+      "timestamp": "41:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frozen_(2013_film)",
+          "label": "Wikipedia: Frozen (2013 film)",
+          "source": "wikipedia",
+          "note": "2013 film by Chris Buck and Jennifer Lee"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts III",
+      "kind": "game",
+      "description": "Game featuring a Frozen world, a de facto Frozen video game.",
+      "timestamp": "42:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_III",
+          "label": "Wikipedia: Kingdom Hearts III",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shadowgate",
+      "kind": "game",
+      "description": "Next week's NEStalgia game.",
+      "timestamp": "42:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadowgate",
+          "label": "Wikipedia: Shadowgate",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "246-shadowgate",
+      "episode_title": "Shadowgate"
+    },
+    {
+      "name": "Bokosuka Wars",
+      "kind": "game",
+      "description": "Famicom game coming on the Patreon-exclusive episodes.",
+      "timestamp": "43:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bokosuka_Wars",
+          "label": "Wikipedia: Bokosuka Wars",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese version of the NES, where Bokosuka Wars was released.",
+      "timestamp": "43:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

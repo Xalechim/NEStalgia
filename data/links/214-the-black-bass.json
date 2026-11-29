@@ -1,0 +1,363 @@
+{
+  "episode": 214,
+  "title": "214 - The Black Bass",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "3707d5a10267",
+  "items": [
+    {
+      "name": "The Black Bass",
+      "kind": "game",
+      "description": "The episode's game: a 1989 NES bass fishing tournament game where you work up from class C.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Black_Bass_(1988_video_game)",
+          "label": "Wikipedia: The Black Bass (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Blue Marlin",
+      "kind": "game",
+      "description": "The NES spinoff from the same company, where you catch blue marlin instead of bass.",
+      "timestamp": "57:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Blue_Marlin",
+          "label": "Wikipedia: The Blue Marlin",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gran Turismo",
+      "kind": "game",
+      "description": "Used as a comparison: people who dislike driving still enjoy racing simulations.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_(series)",
+          "label": "Wikipedia: Gran Turismo (series)",
+          "source": "wikipedia",
+          "note": "Series of racing video games"
+        }
+      ]
+    },
+    {
+      "name": "Everybody's Golf",
+      "kind": "game",
+      "description": "An arcade take on golf that anyone can enjoy, contrasted with serious fishing games.",
+      "timestamp": "06:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Everybody's_Golf",
+          "label": "Wikipedia: Everybody's Golf",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Golf",
+      "kind": "game",
+      "description": "The NES Black Box game whose manual lists club power and distance, unlike this game's manual.",
+      "timestamp": "22:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golf_(1984_video_game)",
+          "label": "Wikipedia: Golf (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "006-golf",
+      "episode_title": "GOLF"
+    },
+    {
+      "name": "Star Voyager",
+      "kind": "game",
+      "description": "An NES space game used as an example of trying to simulate sitting in a ship.",
+      "timestamp": "29:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Voyager",
+          "label": "Wikipedia: Star Voyager",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "070-star-voyager",
+      "episode_title": "STAR VOYAGER"
+    },
+    {
+      "name": "Pokemon Red and Blue",
+      "kind": "game",
+      "description": "Joked about as a comparison for owning both Black Bass and Blue Marlin and trading.",
+      "timestamp": "58:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+          "label": "Wikipedia: Pokémon Red, Blue, and Yellow",
+          "source": "wikipedia",
+          "note": "1996 video games"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld that the Playdate was said to resemble; the series also had games on it.",
+      "timestamp": "58:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console for Super Black Bass and Bassin's Black Bass.",
+      "timestamp": "58:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo DS",
+      "kind": "hardware",
+      "description": "One of the handhelds that received Black Bass games.",
+      "timestamp": "58:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+          "label": "Wikipedia: Nintendo DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that got Black Bass games and that the Playdate resembles.",
+      "timestamp": "58:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Console where Black Bass and Blue Marlin got a combined 3D release.",
+      "timestamp": "1:00:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese console where the original Black Bass came out.",
+      "timestamp": "53:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Playdate",
+      "kind": "hardware",
+      "description": "Panic's handheld with a crank on the side, suggested as a fishing-game device.",
+      "timestamp": "1:07:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Playdate_(console)",
+          "label": "Wikipedia: Playdate (console)",
+          "source": "wikipedia",
+          "note": "Video game console"
+        }
+      ]
+    },
+    {
+      "name": "Analogue Pocket",
+      "kind": "hardware",
+      "description": "The retro handheld Mike would buy instead of the Playdate.",
+      "timestamp": "1:07:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Analogue_Pocket",
+          "label": "Wikipedia: Analogue Pocket",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Panic",
+      "kind": "company",
+      "description": "The software company that makes the Playdate.",
+      "timestamp": "1:07:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Panic_Inc.",
+          "label": "Wikipedia: Panic Inc.",
+          "source": "wikipedia",
+          "note": "American software company and video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "ESPN",
+      "kind": "company",
+      "description": "Network that sometimes shows fishing tournaments, compared to televised golf.",
+      "timestamp": "05:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ESPN",
+          "label": "Wikipedia: ESPN",
+          "source": "wikipedia",
+          "note": "American broadcast sports network"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can support the show and get access to the Discord.",
+      "timestamp": "1:08:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Home Improvement",
+      "kind": "film_tv_music",
+      "description": "The sitcom whose side character looks like the guide in Bassin's Black Bass.",
+      "timestamp": "59:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Home_Improvement_(TV_series)",
+          "label": "Wikipedia: Home Improvement (TV series)",
+          "source": "wikipedia",
+          "note": "American sitcom (1991–1999)"
+        }
+      ]
+    },
+    {
+      "name": "Tiger Woods",
+      "kind": "person",
+      "description": "Joked about as the fishing equivalent of the supposed Bassin.",
+      "timestamp": "59:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger_Woods",
+          "label": "Wikipedia: Tiger Woods",
+          "source": "wikipedia",
+          "note": "American professional golfer (born 1975)"
+        }
+      ]
+    },
+    {
+      "name": "Black bass (fish)",
+      "kind": "event_or_term",
+      "description": "The fish the game's tournament is about; only bass count toward your score.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Micropterus",
+          "label": "Wikipedia: Micropterus",
+          "source": "wikipedia",
+          "note": "Genus of fishes"
+        }
+      ]
+    },
+    {
+      "name": "Blue marlin",
+      "kind": "event_or_term",
+      "description": "The big-game fish that is the target in the spinoff.",
+      "timestamp": "57:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atlantic_blue_marlin",
+          "label": "Wikipedia: Atlantic blue marlin",
+          "source": "wikipedia",
+          "note": "Species of fish"
+        }
+      ]
+    },
+    {
+      "name": "Fishing lure",
+      "kind": "event_or_term",
+      "description": "The bait whose color and weather matching the manual covers.",
+      "timestamp": "22:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fishing_lure",
+          "label": "Wikipedia: Fishing lure",
+          "source": "wikipedia",
+          "note": "Artificial fishing bait"
+        }
+      ]
+    },
+    {
+      "name": "Tuna auction",
+      "kind": "event_or_term",
+      "description": "The Japanese fish auctions joked about as a way to add an economy to the game.",
+      "timestamp": "53:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tsukiji_fish_market",
+          "label": "Wikipedia: Tsukiji fish market",
+          "source": "wikipedia",
+          "note": "Former fish market in Tokyo, Japan"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, which this game did not make.",
+      "timestamp": "1:01:57",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,701 @@
+{
+  "episode": 351,
+  "title": "351 - Punch-Out Featuring Mr Dream",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (no web search available)",
+  "transcript_hash": "7c0d1f2f907b",
+  "items": [
+    {
+      "name": "Punch-Out!!",
+      "kind": "game",
+      "description": "The episode's main game: Nintendo's 1987 NES boxing game starring Little Mac, also known as Mike Tyson's Punch-Out!!",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Mike Tyson",
+      "kind": "person",
+      "description": "Heavyweight champion the game was built around; the hosts discuss his fame and controversies.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Tyson",
+          "label": "Wikipedia: Mike Tyson",
+          "source": "wikipedia",
+          "note": "American boxer and media personality (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Punch-Out!! (arcade game)",
+      "kind": "game",
+      "description": "The 1984 arcade original with a wireframe Little Mac and a two-screen cabinet.",
+      "timestamp": "04:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1984_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1984 video game)",
+          "source": "wikipedia",
+          "note": "Boxing arcade video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Punch-Out!!",
+      "kind": "game",
+      "description": "The 1985 arcade sequel, later a 1994 Super NES game, which Glass Joe also appears in.",
+      "timestamp": "03:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Punch-Out!!_(1984_video_game)",
+          "label": "Wikipedia: Super Punch-Out!! (1984 video game)",
+          "source": "wikipedia",
+          "note": "Boxing arcade video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Punch-Out!! (Super NES)",
+      "kind": "game",
+      "description": "The 1994 Super NES sequel, played briefly by one host on a Super NES Classic.",
+      "timestamp": "03:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Punch-Out!!",
+          "label": "Wikipedia: Super Punch-Out!!",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Punch-Out!! (Wii)",
+      "kind": "game",
+      "description": "The 2009 Wii revival with a cartoon look and Wii Remote and Nunchuk punches.",
+      "timestamp": "1:09:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(2009_video_game)",
+          "label": "Wikipedia: Punch-Out!! (2009 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ]
+    },
+    {
+      "name": "Little Mac",
+      "kind": "game",
+      "description": "The 17-year-old, 107-pound boxer you play.",
+      "timestamp": "04:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Mac",
+          "label": "Wikipedia: Little Mac",
+          "source": "wikipedia",
+          "note": "Main character of the Punch-Out!! video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Where Little Mac appears as a fighter, including a wireframe and pink hoodie skin.",
+      "timestamp": "04:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Ultimate",
+      "kind": "game",
+      "description": "Sam's complaint about Little Mac's weak recovery and one-hit KO punch.",
+      "timestamp": "1:11:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Ultimate",
+          "label": "Wikipedia: Super Smash Bros. Ultimate",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Genyo Takeda",
+      "kind": "person",
+      "description": "Producer of the arcade Punch-Out!!, credited in the episode as Takata.",
+      "timestamp": "04:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genyo_Takeda",
+          "label": "Wikipedia: Genyo Takeda",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1949)"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Designed the Punch-Out!! characters and often slipped Mario into games.",
+      "timestamp": "04:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Koji Kondo",
+      "kind": "person",
+      "description": "Composer of the Punch-Out!! music, his first game as a composer.",
+      "timestamp": "05:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koji_Kondo",
+          "label": "Wikipedia: Koji Kondo",
+          "source": "wikipedia",
+          "note": "Japanese musician (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Research & Development 3",
+      "kind": "company",
+      "description": "The Nintendo hardware and technical team behind the arcade game and the battery backup.",
+      "timestamp": "06:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Integrated_Research_%26_Development",
+          "label": "Wikipedia: Nintendo Integrated Research & Development",
+          "source": "wikipedia",
+          "note": "Defunct R&D division of Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "First NES game with a save battery, which Punch-Out!! lacks.",
+      "timestamp": "06:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Compared for its long password system.",
+      "timestamp": "06:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Mentioned for having one of the longest NES passwords.",
+      "timestamp": "06:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "StarTropics",
+      "kind": "game",
+      "description": "Another Takeda game, released mainly in North America.",
+      "timestamp": "05:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/StarTropics",
+          "label": "Wikipedia: StarTropics",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "415-startropics",
+      "episode_title": "StarTropics"
+    },
+    {
+      "name": "Popeye (arcade game)",
+      "kind": "game",
+      "description": "An earlier Takeda credit.",
+      "timestamp": "05:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_(video_game)",
+          "label": "Wikipedia: Popeye (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Zapper game the hosts had covered, mentioned for its cultural recognition.",
+      "timestamp": "03:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Wild Gunman",
+      "kind": "game",
+      "description": "Light gun game seen in Back to the Future Part II, compared to Punch-Out!!.",
+      "timestamp": "03:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wild_Gunman",
+          "label": "Wikipedia: Wild Gunman",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "016-wild-gunman",
+      "episode_title": "WILD GUNMAN"
+    },
+    {
+      "name": "Back to the Future Part II",
+      "kind": "film_tv_music",
+      "description": "The movie where Wild Gunman appears.",
+      "timestamp": "03:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_II",
+          "label": "Wikipedia: Back to the Future Part II",
+          "source": "wikipedia",
+          "note": "1989 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "354-back-to-the-future-part-ii-iii",
+      "episode_title": "Back to the Future Part II & III"
+    },
+    {
+      "name": "Rocky",
+      "kind": "film_tv_music",
+      "description": "The 1976 boxing film whose training-run montage inspired Punch-Out!!'s cut scenes.",
+      "timestamp": "09:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocky",
+          "label": "Wikipedia: Rocky",
+          "source": "wikipedia",
+          "note": "1976 film by John G. Avildsen"
+        }
+      ]
+    },
+    {
+      "name": "Raging Bull",
+      "kind": "film_tv_music",
+      "description": "Boxing film that also used the Look Sharp march heard in the game.",
+      "timestamp": "1:06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raging_Bull",
+          "label": "Wikipedia: Raging Bull",
+          "source": "wikipedia",
+          "note": "1980 film directed by Martin Scorsese"
+        }
+      ]
+    },
+    {
+      "name": "Gillette Cavalcade of Sports",
+      "kind": "film_tv_music",
+      "description": "Radio and TV sports program whose Look Sharp, Be Sharp march plays in the game's cut scenes.",
+      "timestamp": "1:05:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gillette_Cavalcade_of_Sports",
+          "label": "Wikipedia: Gillette Cavalcade of Sports",
+          "source": "wikipedia",
+          "note": "American sports anthology series"
+        }
+      ]
+    },
+    {
+      "name": "Ring King",
+      "kind": "game",
+      "description": "Earlier NES boxing game the hosts found clunky compared with Punch-Out!!.",
+      "timestamp": "18:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ring_King",
+          "label": "Wikipedia: Ring King",
+          "source": "wikipedia",
+          "note": "1985 boxing video game"
+        }
+      ],
+      "episode_key": "064-ring-king",
+      "episode_title": "RING KING"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mario cameos as the referee; also an essential-list comparison.",
+      "timestamp": "16:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Mario",
+      "kind": "game",
+      "description": "The suspected referee of Punch-Out!!, also golf and tennis umpire.",
+      "timestamp": "16:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Appears in the crowd in the arcade version.",
+      "timestamp": "38:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Yoshi",
+      "kind": "game",
+      "description": "Mentioned as a crowd member in Super Punch-Out!!.",
+      "timestamp": "39:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshi",
+          "label": "Wikipedia: Yoshi",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Captain N: The Game Master",
+      "kind": "film_tv_music",
+      "description": "Cartoon in which King Hippo also appears.",
+      "timestamp": "38:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master",
+          "label": "Wikipedia: Captain N: The Game Master",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z",
+      "kind": "film_tv_music",
+      "description": "Referenced when comparing Great Tiger's teleporting to Goku's instant transmission.",
+      "timestamp": "41:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z",
+          "label": "Wikipedia: Dragon Ball Z",
+          "source": "wikipedia",
+          "note": "1989–1996 television series based on the manga of the same name"
+        }
+      ]
+    },
+    {
+      "name": "Shadow of the Colossus",
+      "kind": "game",
+      "description": "Joe compared pattern-learning in Punch-Out!! to fighting colossi.",
+      "timestamp": "52:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
+          "label": "Wikipedia: Shadow of the Colossus",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Another boss-fight comparison.",
+      "timestamp": "52:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
+          "label": "Wikipedia: Kingdom Hearts (video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dark Souls",
+      "kind": "game",
+      "description": "Compared for its dodge-and-counter boss design.",
+      "timestamp": "53:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls",
+          "label": "Wikipedia: Dark Souls",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Brought up as a hard game many consider unfair.",
+      "timestamp": "54:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Summoning Salt",
+      "kind": "person",
+      "description": "Speedrun historian whose progression videos include a blindfolded Punch-Out!! run.",
+      "timestamp": "1:04:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Summoning_Salt",
+          "label": "Wikipedia: Summoning Salt",
+          "source": "wikipedia",
+          "note": "American speedrunner and YouTuber"
+        }
+      ]
+    },
+    {
+      "name": "Awesome Games Done Quick",
+      "kind": "event_or_term",
+      "description": "Speedrunning marathon where blindfolded Punch-Out!! runs began.",
+      "timestamp": "1:05:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Games_Done_Quick",
+          "label": "Wikipedia: Games Done Quick",
+          "source": "wikipedia",
+          "note": "Semiannual video game speedrun charity marathon"
+        }
+      ]
+    },
+    {
+      "name": "Game Grumps",
+      "kind": "film_tv_music",
+      "description": "Web series whose Punch-Out!! videos were watched and joked about.",
+      "timestamp": "1:00:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Grumps",
+          "label": "Wikipedia: Game Grumps",
+          "source": "wikipedia",
+          "note": "Let's Play web series"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Red and Blue",
+      "kind": "game",
+      "description": "Comparison for original games having atmosphere that sequels lack.",
+      "timestamp": "1:21:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+          "label": "Wikipedia: Pokémon Red, Blue, and Yellow",
+          "source": "wikipedia",
+          "note": "1996 video games"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Sun and Moon",
+      "kind": "game",
+      "description": "Compared with the originals.",
+      "timestamp": "1:21:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Sun_and_Moon",
+          "label": "Wikipedia: Pokémon Sun and Moon",
+          "source": "wikipedia",
+          "note": "2016 video games"
+        }
+      ]
+    },
+    {
+      "name": "Wii Balance Board",
+      "kind": "hardware",
+      "description": "Accessory that can be used to dodge in the Wii game.",
+      "timestamp": "1:09:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Balance_Board",
+          "label": "Wikipedia: Wii Balance Board",
+          "source": "wikipedia",
+          "note": "Accessory for the Wii and Wii U"
+        }
+      ]
+    },
+    {
+      "name": "WiiWare",
+      "kind": "hardware",
+      "description": "Wii's downloadable-game service.",
+      "timestamp": "1:10:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WiiWare",
+          "label": "Wikipedia: WiiWare",
+          "source": "wikipedia",
+          "note": "Digital store and distribution service for the Wii"
+        }
+      ]
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Console that received the 2009 Punch-Out!!.",
+      "timestamp": "1:09:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "Next week's episode game.",
+      "timestamp": "1:24:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "077-rad-racer",
+      "episode_title": "RAD RACER"
+    },
+    {
+      "name": "3-D WorldRunner",
+      "kind": "game",
+      "description": "Square's earlier 3D NES game, episode 59.",
+      "timestamp": "1:24:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_3-D_Battles_of_WorldRunner",
+          "label": "Wikipedia: The 3-D Battles of WorldRunner",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Praised by one host as polished.",
+      "timestamp": "1:22:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Host's essential-list vote he still plays.",
+      "timestamp": "21:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "episode": 81,
+  "title": "081 - Jaws",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), verified by script",
+  "transcript_hash": "c2f86865ddb5",
+  "items": [
+    {
+      "name": "Jaws",
+      "kind": "game",
+      "description": "The episode's NES game from LJN, a shark-hunting game with a tiny overworld, random encounters and shell grinding.",
+      "timestamp": "00:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jaws (film)",
+      "kind": "film_tv_music",
+      "description": "The 1975 Steven Spielberg shark thriller the game is based on.",
+      "timestamp": "00:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+          "label": "Wikipedia: Jaws (film)",
+          "source": "wikipedia",
+          "note": "1975 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Steven Spielberg",
+      "kind": "person",
+      "description": "Director of Jaws, discussed along with his earlier movie Duel.",
+      "timestamp": "00:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+          "label": "Wikipedia: Steven Spielberg",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Duel",
+      "kind": "film_tv_music",
+      "description": "Spielberg's earlier TV movie about a truck chasing a car.",
+      "timestamp": "01:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duel_(1971_film)",
+          "label": "Wikipedia: Duel (1971 film)",
+          "source": "wikipedia",
+          "note": "1971 action thriller film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Jaws: The Ride",
+      "kind": "event_or_term",
+      "description": "The Universal Studios boat ride where the water catches fire and a mechanical shark attacks.",
+      "timestamp": "02:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(ride)",
+          "label": "Wikipedia: Jaws (ride)",
+          "source": "wikipedia",
+          "note": "Ride at Universal Studios Hollywood and Universal Studios Japan"
+        }
+      ]
+    },
+    {
+      "name": "Universal Studios",
+      "kind": "company",
+      "description": "The theme park where one host rode the Jaws ride.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Universal_Studios_Florida",
+          "label": "Wikipedia: Universal Studios Florida",
+          "source": "wikipedia",
+          "note": "Theme park at Universal Orlando"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future Part II",
+      "kind": "film_tv_music",
+      "description": "The film featuring the fake Jaws 19 hologram ad, a host's first Jaws memory.",
+      "timestamp": "03:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_II",
+          "label": "Wikipedia: Back to the Future Part II",
+          "source": "wikipedia",
+          "note": "1989 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "354-back-to-the-future-part-ii-iii",
+      "episode_title": "Back to the Future Part II & III"
+    },
+    {
+      "name": "Jaws (James Bond character)",
+      "kind": "other",
+      "description": "The steel-toothed Bond henchman, mentioned as a different Jaws.",
+      "timestamp": "04:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(James_Bond)",
+          "label": "Wikipedia: Jaws (James Bond)",
+          "source": "wikipedia",
+          "note": "Fictional character in James Bond films"
+        }
+      ]
+    },
+    {
+      "name": "James Bond",
+      "kind": "film_tv_music",
+      "description": "The spy franchise whose theme a host blended with the Jaws theme.",
+      "timestamp": "03:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "The toy company that published the Jaws game and many other licensed NES titles.",
+      "timestamp": "17:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies",
+      "kind": "film_tv_music",
+      "description": "Compared for its manual introduction, and its NES game covered earlier.",
+      "timestamp": "09:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies",
+          "label": "Wikipedia: The Goonies",
+          "source": "wikipedia",
+          "note": "1985 film by Richard Donner"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "The NES sequel that introduced a mermaid, mentioned when imagining Jaws guarding treasure.",
+      "timestamp": "26:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Resident Evil 2",
+      "kind": "game",
+      "description": "Compared to Jaws stalking the player like Mr. X.",
+      "timestamp": "19:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_2",
+          "label": "Wikipedia: Resident Evil 2",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Imagined as the console where a stripped-down Jaws action game would have fit.",
+      "timestamp": "17:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Mentioned as the console some of the wished-for upgrades might have waited for.",
+      "timestamp": "17:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Compared to the bonus stage where jellyfish rise and you pop them.",
+      "timestamp": "25:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Cited for secret bosses, as in a hoped-for secret Kraken.",
+      "timestamp": "29:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "A host could not beat it, unlike Jaws.",
+      "timestamp": "31:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "The grind-heavy NES RPG teased as an upcoming game.",
+      "timestamp": "37:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "206-dragon-warrior",
+      "episode_title": "Dragon Warrior"
+    },
+    {
+      "name": "Streets of Rage",
+      "kind": "game",
+      "description": "Used as an example of generic movie-tie-in beat-em-ups.",
+      "timestamp": "43:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Streets_of_Rage",
+          "label": "Wikipedia: Streets of Rage",
+          "source": "wikipedia",
+          "note": "Video game series by Sega"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Compared for letting you walk straight to the final boss at the start.",
+      "timestamp": "42:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Pearl",
+      "kind": "other",
+      "description": "Steinbeck novella joked about as the other source of Jaws' shell-hunting plot.",
+      "timestamp": "24:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Pearl_(novella)",
+          "label": "Wikipedia: The Pearl (novella)",
+          "source": "wikipedia",
+          "note": "1947 novella by John Steinbeck"
+        }
+      ]
+    },
+    {
+      "name": "Cone snail",
+      "kind": "event_or_term",
+      "description": "A venomous sea snail offered as a joke explanation for the power-up shells.",
+      "timestamp": "44:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cone_snail",
+          "label": "Wikipedia: Cone snail",
+          "source": "wikipedia",
+          "note": "Family of venomous sea snails"
+        }
+      ]
+    },
+    {
+      "name": "Pizza Hut",
+      "kind": "company",
+      "description": "Referenced for the PlayStation demo disc ads, a sample of the full game.",
+      "timestamp": "46:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pizza_Hut",
+          "label": "Wikipedia: Pizza Hut",
+          "source": "wikipedia",
+          "note": "American multinational restaurant chain"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

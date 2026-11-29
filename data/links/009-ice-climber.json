@@ -1,0 +1,550 @@
+{
+  "episode": 9,
+  "title": "009 - Ice Climber",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "85e716191831",
+  "items": [
+    {
+      "name": "Ice Climber",
+      "kind": "game",
+      "description": "The episode's game: a 1985 Nintendo launch title where Popo climbs mountains with a hammer to recover a stolen vegetable.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+          "label": "Wikipedia: Ice Climber",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8544/ice-climber/credits/nes/",
+          "label": "Ice Climber - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Ice_Climber",
+          "label": "Ice Climber - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Ice_Climber_(NES)",
+          "label": "Ice Climber (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Vs. Ice Climber",
+      "kind": "game",
+      "description": "The arcade version, which lets players pick sets of mountains and came to America before the Famicom version.",
+      "timestamp": "16:58",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Vs._Ice_Climber",
+          "label": "Vs. Ice Climber - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Melee",
+      "kind": "game",
+      "description": "Where Nana and Popo were reintroduced to most players, and a source of the Ice Climber event stage.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee",
+          "label": "Wikipedia: Super Smash Bros. Melee",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        },
+        {
+          "url": "https://www.ssbwiki.com/Ice_Climbers_(SSBM)",
+          "label": "Ice Climbers (SSBM) - SmashWiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "The Nintendo crossover series the hosts credit for making the Ice Climbers famous.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Ice Climbers (Popo and Nana)",
+      "kind": "other",
+      "description": "The parka-wearing duo from the game who became Smash fighters.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://www.ssbwiki.com/Ice_Climbers",
+          "label": "Ice Climbers - SmashWiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Another NES launch game covered earlier, which the hosts imagine as a Switch sequel.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Nintendo R&D1",
+      "kind": "company",
+      "description": "The Nintendo internal development team behind most NES launch games, including this one.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Research_%26_Development_1",
+          "label": "Wikipedia: Nintendo Research & Development 1",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Classic NES Series",
+      "kind": "game",
+      "description": "The Game Boy Advance line of NES re-releases that included Ice Climber.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Classic_NES_Series",
+          "label": "Wikipedia: Classic NES Series",
+          "source": "wikipedia",
+          "note": "Series of re-releases for the Game Boy Advance"
+        }
+      ]
+    },
+    {
+      "name": "NES Remix",
+      "kind": "game",
+      "description": "The Wii U and 3DS collection of remixed NES challenges that included Ice Climber.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Remix",
+          "label": "Wikipedia: NES Remix",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Roy",
+      "kind": "other",
+      "description": "The Fire Emblem character who debuted in Melee, as an example of a surprise newcomer.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roy_(Fire_Emblem)",
+          "label": "Wikipedia: Roy (Fire Emblem)",
+          "source": "wikipedia",
+          "note": "Fire Emblem character"
+        }
+      ]
+    },
+    {
+      "name": "Marth",
+      "kind": "other",
+      "description": "The Fire Emblem prince who appeared in Melee and was seen in Nintendo Power.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marth_(Fire_Emblem)",
+          "label": "Wikipedia: Marth (Fire Emblem)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "A Nintendo series that started on the Famicom, with early games only released in Japan.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's official magazine, where Western players first saw some Smash characters.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The other launch game compared to Ice Climber for its far better jump mechanics.",
+      "timestamp": "23:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Mario Bros.",
+      "kind": "game",
+      "description": "The 1983 arcade game whose hit-from-below platforms resemble Ice Climber's block breaking.",
+      "timestamp": "24:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Bros.",
+          "label": "Wikipedia: Mario Bros.",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Mario_Bros.",
+          "label": "Mario Bros. - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "022-mario-bros",
+      "episode_title": "MARIO BROS."
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Cited as having great jump mechanics, in contrast with Ice Climber.",
+      "timestamp": "24:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The arcade classic whose tight jump controls are compared to Mario Bros.",
+      "timestamp": "25:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Clu Clu Land",
+      "kind": "game",
+      "description": "An earlier NEStalgia game the hosts compare as a basic early NES title.",
+      "timestamp": "25:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clu_Clu_Land",
+          "label": "Wikipedia: Clu Clu Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "003-clu-clu-land",
+      "episode_title": "CLU CLU LAND"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Next episode's game, mentioned as an example of taking turns with a better sibling.",
+      "timestamp": "14:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "SteamWorld Dig",
+      "kind": "game",
+      "description": "A digging game suggested as a model for a modern Ice Climber.",
+      "timestamp": "19:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SteamWorld_Dig",
+          "label": "Wikipedia: SteamWorld Dig",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Brothers: A Tale of Two Sons",
+      "kind": "game",
+      "description": "A game where one player controls two characters, suggested as a co-op model.",
+      "timestamp": "19:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brothers%3A_A_Tale_of_Two_Sons",
+          "label": "Wikipedia: Brothers: A Tale of Two Sons",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spelunky",
+      "kind": "game",
+      "description": "A procedurally generated platformer cited for a roguelike Ice Climber idea.",
+      "timestamp": "20:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunky",
+          "label": "Wikipedia: Spelunky",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroid: Samus Returns",
+      "kind": "game",
+      "description": "A 2.5D 3DS game the hosts say shows how a small Ice Climber sequel could work.",
+      "timestamp": "21:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid%3A_Samus_Returns",
+          "label": "Wikipedia: Metroid: Samus Returns",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 3DS",
+      "kind": "hardware",
+      "description": "The handheld where the hosts imagine a modest Ice Climber sequel.",
+      "timestamp": "21:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+          "label": "Wikipedia: Nintendo 3DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "The console where the hosts imagine a modern Ice Climber or Duck Hunt sequel.",
+      "timestamp": "18:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Shadow of the Colossus",
+      "kind": "game",
+      "description": "The game the hosts joke you should play instead, since it also involves climbing.",
+      "timestamp": "22:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
+          "label": "Wikipedia: Shadow of the Colossus",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroidvania",
+      "kind": "event_or_term",
+      "description": "A genre built on power-ups unlocking new areas, proposed for an Ice Climber sequel.",
+      "timestamp": "18:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroidvania",
+          "label": "Wikipedia: Metroidvania",
+          "source": "wikipedia",
+          "note": "Video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "Roguelike",
+      "kind": "event_or_term",
+      "description": "A genre with randomized levels, suggested for a procedurally generated mountain.",
+      "timestamp": "20:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roguelike",
+          "label": "Wikipedia: Roguelike",
+          "source": "wikipedia",
+          "note": "Subgenre of role-playing video games"
+        }
+      ]
+    },
+    {
+      "name": "Procedural generation",
+      "kind": "event_or_term",
+      "description": "Creating levels algorithmically, floated as a way to vary the mountain.",
+      "timestamp": "20:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Procedural_generation",
+          "label": "Wikipedia: Procedural generation",
+          "source": "wikipedia",
+          "note": "Method in which data is created algorithmically as opposed to manually"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Joked about as the subtitle for Ice Climber 2, as with Duck Hunt 2.",
+      "timestamp": "21:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "2018 Winter Olympics",
+      "kind": "event_or_term",
+      "description": "The Winter Olympics that Joe was attending, which fit the icy theme.",
+      "timestamp": "00:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2018_Winter_Olympics",
+          "label": "Wikipedia: 2018 Winter Olympics",
+          "source": "wikipedia",
+          "note": "Multi-sport event in Pyeongchang, South Korea"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "NEStalgia's running list of games worth playing today, decided by host vote.",
+      "timestamp": "22:14",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "ROM hack",
+      "kind": "event_or_term",
+      "description": "Fan-modified game files; Sean wishes for one that fixes the jump.",
+      "timestamp": "25:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ROM_hacking",
+          "label": "Wikipedia: ROM hacking",
+          "source": "wikipedia",
+          "note": "Editing technique for video games"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Vs. System",
+      "kind": "hardware",
+      "description": "The arcade hardware based on the NES that ran Vs. Ice Climber.",
+      "timestamp": "16:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_VS._System",
+          "label": "Wikipedia: Nintendo VS. System",
+          "source": "wikipedia",
+          "note": "Arcade cabinet series"
+        }
+      ]
+    },
+    {
+      "name": "Toshihiko Nakago",
+      "kind": "person",
+      "description": "The programmer on both Super Mario Bros. and Ice Climber, as Mike notes.",
+      "timestamp": "23:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toshihiko_Nakago",
+          "label": "Wikipedia: Toshihiko Nakago",
+          "source": "wikipedia",
+          "note": "Japanese video game programmer"
+        }
+      ]
+    },
+    {
+      "name": "Condor",
+      "kind": "other",
+      "description": "The giant bird that steals your vegetables at the top of each mountain.",
+      "timestamp": "05:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andean_condor",
+          "label": "Wikipedia: Andean condor",
+          "source": "wikipedia",
+          "note": "Species of bird"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "episode": 185,
+  "title": "185 - California Games",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia titles only (web search budget exhausted), links verified by script",
+  "transcript_hash": "d1a726a93248",
+  "items": [
+    {
+      "name": "California Games",
+      "kind": "game",
+      "description": "The episode's game: Epyx's multi-event sports collection set around California pop culture.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/California_Games",
+          "label": "Wikipedia: California Games",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Epyx",
+      "kind": "company",
+      "description": "The developer and publisher behind California Games and the Games series of sports titles.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Epyx",
+          "label": "Wikipedia: Epyx",
+          "source": "wikipedia",
+          "note": "Defunct video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "Earlier Epyx sports game the hosts famously disliked in a previous episode.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "073-winter-games",
+      "episode_title": "WINTER GAMES"
+    },
+    {
+      "name": "Summer Games",
+      "kind": "game",
+      "description": "Epyx's earlier Olympic-style game, which the hosts liked.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Summer_Games_(video_game)",
+          "label": "Wikipedia: Summer Games (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "World Games",
+      "kind": "game",
+      "description": "Epyx game covering sports from around the world, which the hosts say California could have fit into.",
+      "timestamp": "03:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Games_(video_game)",
+          "label": "Wikipedia: World Games (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "171-world-games",
+      "episode_title": "World Games"
+    },
+    {
+      "name": "Skate or Die!",
+      "kind": "game",
+      "description": "Epyx skateboarding game with a half pipe and a boardwalk hub, compared to California Games.",
+      "timestamp": "05:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die!",
+          "label": "Wikipedia: Skate or Die!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "151-skate-or-die",
+      "episode_title": "Skate or Die"
+    },
+    {
+      "name": "Saved by the Bell",
+      "kind": "film_tv_music",
+      "description": "Late-80s sitcom cited as shaping the pop-culture picture of California.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saved_by_the_Bell",
+          "label": "Wikipedia: Saved by the Bell",
+          "source": "wikipedia",
+          "note": "American television sitcom (1989–1993)"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto: San Andreas",
+      "kind": "game",
+      "description": "Mentioned as a far more detailed portrayal of California than this game.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_San_Andreas",
+          "label": "Wikipedia: Grand Theft Auto: San Andreas",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk's Pro Skater",
+      "kind": "game",
+      "description": "Skateboarding series where players can do superhuman tricks, unlike here.",
+      "timestamp": "11:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk's_Pro_Skater",
+          "label": "Wikipedia: Tony Hawk's Pro Skater",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hacky Sack",
+      "kind": "event_or_term",
+      "description": "The common name for the footbag game the hosts know from casual play.",
+      "timestamp": "13:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hacky_sack",
+          "label": "Wikipedia: Hacky sack",
+          "source": "wikipedia",
+          "note": "Ball game"
+        }
+      ]
+    },
+    {
+      "name": "Lords of Dogtown",
+      "kind": "film_tv_music",
+      "description": "Film about the Los Angeles skateboarding scene, mentioned when discussing skateboarding's origins.",
+      "timestamp": "12:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lords_of_Dogtown",
+          "label": "Wikipedia: Lords of Dogtown",
+          "source": "wikipedia",
+          "note": "2005 American film"
+        }
+      ]
+    },
+    {
+      "name": "Point Break",
+      "kind": "film_tv_music",
+      "description": "Surfing film the hosts ask about when debating where surfing belongs.",
+      "timestamp": "19:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Point_Break",
+          "label": "Wikipedia: Point Break",
+          "source": "wikipedia",
+          "note": "1991 film by Kathryn Bigelow"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "NES game whose water-dwelling enemy is compared to the surfing shark.",
+      "timestamp": "24:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Shark Week",
+      "kind": "film_tv_music",
+      "description": "Discovery Channel event joked about when defending sharks.",
+      "timestamp": "24:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shark_Week",
+          "label": "Wikipedia: Shark Week",
+          "source": "wikipedia",
+          "note": "Television program on Discovery Channel"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Arcade classic the hosts ask about replaying if it used letter ranks instead of scores.",
+      "timestamp": "26:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "Rhythm game where one host was a top leaderboard player, used to discuss mastery.",
+      "timestamp": "29:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+          "label": "Wikipedia: Guitar Hero",
+          "source": "wikipedia",
+          "note": "Series of rhythm video games"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Adventure",
+      "kind": "game",
+      "description": "Example of a game that gives an end-of-level score as incentive to replay.",
+      "timestamp": "27:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Adventure",
+          "label": "Wikipedia: Sonic Adventure",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Paperboy",
+      "kind": "game",
+      "description": "Earlier NES episode game that leaned into its obstacle-course sidewalk.",
+      "timestamp": "33:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "147-paperboy",
+      "episode_title": "Paperboy"
+    },
+    {
+      "name": "Octodad",
+      "kind": "game",
+      "description": "Game about awkward controls compared to the clumsy roller skater.",
+      "timestamp": "34:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Octodad%3A_Dadliest_Catch",
+          "label": "Wikipedia: Octodad: Dadliest Catch",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Alluded to as the best Italian plumber who ever lived, when asking to play as the best skater.",
+      "timestamp": "35:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Frisbee",
+      "kind": "event_or_term",
+      "description": "The flying disc event, which the hosts call Frisbee and enjoyed.",
+      "timestamp": "36:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frisbee",
+          "label": "Wikipedia: Frisbee",
+          "source": "wikipedia",
+          "note": "Throwing toy"
+        }
+      ]
+    },
+    {
+      "name": "BMX",
+      "kind": "event_or_term",
+      "description": "The bike obstacle-course event Mike skipped playing.",
+      "timestamp": "40:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BMX",
+          "label": "Wikipedia: BMX",
+          "source": "wikipedia",
+          "note": "Cycle sport"
+        }
+      ]
+    },
+    {
+      "name": "American Ninja Warrior",
+      "kind": "film_tv_music",
+      "description": "TV obstacle course competition, joked about when discussing the BMX tires.",
+      "timestamp": "41:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/American_Ninja_Warrior",
+          "label": "Wikipedia: American Ninja Warrior",
+          "source": "wikipedia",
+          "note": "American competition television series"
+        }
+      ]
+    },
+    {
+      "name": "1001 Video Games You Must Play Before You Die",
+      "kind": "website_or_article",
+      "description": "Book listing California Games; the hosts argue against such lists, published in 2010.",
+      "timestamp": "43:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1001_Video_Games_You_Must_Play_Before_You_Die",
+          "label": "Wikipedia: 1001 Video Games You Must Play Before You Die",
+          "source": "wikipedia",
+          "note": "2010 video game reference book"
+        }
+      ]
+    },
+    {
+      "name": "1001 Albums You Must Hear Before You Die",
+      "kind": "website_or_article",
+      "description": "Sibling book in the same series, mentioned when listing the franchise.",
+      "timestamp": "47:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1001_Albums_You_Must_Hear_Before_You_Die",
+          "label": "Wikipedia: 1001 Albums You Must Hear Before You Die",
+          "source": "wikipedia",
+          "note": "2005 Robert Dimery book"
+        }
+      ]
+    },
+    {
+      "name": "1001 Movies You Must See Before You Die",
+      "kind": "website_or_article",
+      "description": "Sibling book in the series, which the hosts find equally ridiculous.",
+      "timestamp": "46:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1001_Movies_You_Must_See_Before_You_Die",
+          "label": "Wikipedia: 1001 Movies You Must See Before You Die",
+          "source": "wikipedia",
+          "note": "2003 book edited by Steven Jay Schneider"
+        }
+      ]
+    },
+    {
+      "name": "1001 Books You Must Read Before You Die",
+      "kind": "website_or_article",
+      "description": "Sibling book in the same series.",
+      "timestamp": "47:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1001_Books_You_Must_Read_Before_You_Die",
+          "label": "Wikipedia: 1001 Books You Must Read Before You Die",
+          "source": "wikipedia",
+          "note": "Literary reference book"
+        }
+      ]
+    },
+    {
+      "name": "1000 Recordings to Hear Before You Die",
+      "kind": "website_or_article",
+      "description": "Another book in the series, a list of recordings.",
+      "timestamp": "47:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1%2C000_Recordings_to_Hear_Before_You_Die",
+          "label": "Wikipedia: 1,000 Recordings to Hear Before You Die",
+          "source": "wikipedia",
+          "note": "2008 book by Tom Moon"
+        }
+      ]
+    },
+    {
+      "name": "IGN",
+      "kind": "company",
+      "description": "Games site the hosts say they wouldn't trust to make such a list.",
+      "timestamp": "45:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IGN",
+          "label": "Wikipedia: IGN",
+          "source": "wikipedia",
+          "note": "American entertainment website"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Yearly football series used to compare iterative sports games.",
+      "timestamp": "50:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "California Games II",
+      "kind": "game",
+      "description": "The sequel, released for Super Nintendo and other platforms; it sold less than the original.",
+      "timestamp": "56:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/California_Games_II",
+          "label": "Wikipedia: California Games II",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console that received California Games II in 1993.",
+      "timestamp": "56:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Jade Empire",
+      "kind": "game",
+      "description": "BioWare one-off cited as a game that will never get a sequel.",
+      "timestamp": "58:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jade_Empire",
+          "label": "Wikipedia: Jade Empire",
+          "source": "wikipedia",
+          "note": "2005 action role-playing video game"
+        }
+      ]
+    },
+    {
+      "name": "Desert Commander",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "1:02:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Desert_Commander",
+          "label": "Wikipedia: Desert Commander",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "186-desert-commander",
+      "episode_title": "Desert Commander"
+    },
+    {
+      "name": "Mega Man 2",
+      "kind": "game",
+      "description": "Episode 190, an essential game and long-awaited sequel.",
+      "timestamp": "1:03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_2",
+          "label": "Wikipedia: Mega Man 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "190-mega-man-2",
+      "episode_title": "MEGA MAN 2"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list of essential NES games, where California Games was judged not essential.",
+      "timestamp": "45:30",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "episode": 155,
+  "title": "155 - Bomberman",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia only (web search budget exhausted), links verified by script",
+  "transcript_hash": "d0f86e845e42",
+  "items": [
+    {
+      "name": "Bomberman",
+      "kind": "game",
+      "description": "The episode's NES game: a robot plants bombs to blast bricks and enemies in top-down mazes across 50 stages.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman_(1983_video_game)",
+          "label": "Wikipedia: Bomberman (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Developer and publisher of Bomberman; the hosts note it is their biggest character by far.",
+      "timestamp": "03:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Full House",
+      "kind": "film_tv_music",
+      "description": "The sitcom that began in 1989, joked about in the episode's opening.",
+      "timestamp": "00:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Full_House",
+          "label": "Wikipedia: Full House",
+          "source": "wikipedia",
+          "note": "American television sitcom (1987–1995)"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "Used in the hosts' ranking of gaming icons, with Joe a big fan.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot",
+          "label": "Wikipedia: Crash Bandicoot",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Where one host knew Bomberman, as an Assist Trophy.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Lode Runner",
+      "kind": "game",
+      "description": "Earlier episode's game whose sequels were mostly extra level packs, compared to early Bomberman sequels.",
+      "timestamp": "43:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner",
+          "label": "Wikipedia: Lode Runner",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "062-lode-runner",
+      "episode_title": "LODE RUNNER"
+    },
+    {
+      "name": "Milon's Secret Castle",
+      "kind": "game",
+      "description": "NES game used as a joke example of an obscure game becoming a huge franchise.",
+      "timestamp": "44:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Milon's_Secret_Castle",
+          "label": "Wikipedia: Milon's Secret Castle",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "119-milons-secret-castle",
+      "episode_title": "MILON'S SECRET CASTLE"
+    },
+    {
+      "name": "Saints Row IV",
+      "kind": "game",
+      "description": "Compared to Bomberman's power-up arc: you become an invincible superhero.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saints_Row_IV",
+          "label": "Wikipedia: Saints Row IV",
+          "source": "wikipedia",
+          "note": "2013 action-adventure game"
+        }
+      ]
+    },
+    {
+      "name": "Crackdown",
+      "kind": "game",
+      "description": "Another game where you grow from ordinary to superhuman, like Bomberman's power-ups.",
+      "timestamp": "36:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crackdown_(video_game)",
+          "label": "Wikipedia: Crackdown (video game)",
+          "source": "wikipedia",
+          "note": "2007 action-adventure game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Cited as a grid-based NES game, in contrast to Bomberman's loose movement.",
+      "timestamp": "37:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Crypt of the NecroDancer",
+      "kind": "game",
+      "description": "Rhythm game suggested as a model for grid-based, timing-driven movement.",
+      "timestamp": "39:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crypt_of_the_NecroDancer",
+          "label": "Wikipedia: Crypt of the NecroDancer",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cadence of Hyrule",
+      "kind": "game",
+      "description": "The Zelda spinoff based on NecroDancer, the only version one host played.",
+      "timestamp": "39:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+          "label": "Wikipedia: Cadence of Hyrule",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Robo Warrior",
+      "kind": "game",
+      "description": "Recent NES episode's game, which is also a Bomberman game and was unmemorable to the hosts.",
+      "timestamp": "48:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboWarrior",
+          "label": "Wikipedia: RoboWarrior",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "150-robowarrior",
+      "episode_title": "ROBOWARRIOR"
+    },
+    {
+      "name": "Bomberman Act Zero",
+      "kind": "game",
+      "description": "The gritty reboot of Bomberman that the hosts say to avoid.",
+      "timestamp": "48:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman%3A_Act_Zero",
+          "label": "Wikipedia: Bomberman: Act Zero",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Panic Bomber",
+      "kind": "game",
+      "description": "Bomberman spinoff described as Puyo Puyo meets Tetris.",
+      "timestamp": "48:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman%3A_Panic_Bomber",
+          "label": "Wikipedia: Bomberman: Panic Bomber",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atomic Punk",
+      "kind": "game",
+      "description": "The Western name of the Bomberman arcade game.",
+      "timestamp": "47:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman_World",
+          "label": "Wikipedia: Bomberman World",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Comparison for a simple game that keeps being remade without fans tiring of it.",
+      "timestamp": "50:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Saturn Bomberman",
+      "kind": "game",
+      "description": "Sega Saturn entry supporting ten players, showing the series' multiplayer focus.",
+      "timestamp": "51:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saturn_Bomberman",
+          "label": "Wikipedia: Saturn Bomberman",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "Console that hosted ten-player Saturn Bomberman.",
+      "timestamp": "51:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Bomberman '93",
+      "kind": "game",
+      "description": "TurboGrafx-16 Bomberman that Mike recommends as the entry point.",
+      "timestamp": "53:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman_'93",
+          "label": "Wikipedia: Bomberman '93",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "TurboGrafx-16",
+      "kind": "hardware",
+      "description": "Console of Bomberman '93 and '94.",
+      "timestamp": "53:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+          "label": "Wikipedia: TurboGrafx-16",
+          "source": "wikipedia",
+          "note": "Fourth-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Bomberman '94",
+      "kind": "game",
+      "description": "Sequel with kangaroo rides and non-brick destructibles like flowers.",
+      "timestamp": "54:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman_'94",
+          "label": "Wikipedia: Bomberman '94",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Bomberman",
+      "kind": "game",
+      "description": "The first Super Nintendo Bomberman, with four-player multi-tap support.",
+      "timestamp": "55:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bomberman",
+          "label": "Wikipedia: Super Bomberman",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Bomberman 2",
+      "kind": "game",
+      "description": "Mike's favorite, with mech boss fights, layered levels and tons of power-ups.",
+      "timestamp": "55:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bomberman_2",
+          "label": "Wikipedia: Super Bomberman 2",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Bomberman 5",
+      "kind": "game",
+      "description": "The entry Mike found disappointing, essentially Super Bomberman 1 again.",
+      "timestamp": "57:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bomberman_5",
+          "label": "Wikipedia: Super Bomberman 5",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console for the Super Bomberman series.",
+      "timestamp": "55:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon Trading Card Game",
+      "kind": "other",
+      "description": "Joke comparison: everyone mysteriously owns a Japanese Pokemon card.",
+      "timestamp": "1:03:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game",
+          "label": "Wikipedia: Pokémon Trading Card Game",
+          "source": "wikipedia",
+          "note": "Collectible card game"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street 123",
+      "kind": "game",
+      "description": "Next week's episode, developed by Rare.",
+      "timestamp": "1:04:40",
+      "links": [],
+      "episode_key": "156-sesame-street-123",
+      "episode_title": "Sesame Street 123"
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "British developer of next week's Sesame Street 123.",
+      "timestamp": "1:04:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "Joke expectation for the Rare-developed Sesame Street game.",
+      "timestamp": "1:04:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    }
+  ]
+}

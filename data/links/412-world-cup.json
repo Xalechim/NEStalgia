@@ -1,0 +1,497 @@
+{
+  "episode": 412,
+  "title": "412 - World Cup",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget exhausted; Wikipedia-only)",
+  "transcript_hash": "9a91130fac7c",
+  "items": [
+    {
+      "name": "Nintendo World Cup",
+      "kind": "game",
+      "description": "This episode's game: a five-on-five arcade soccer game with no fouls and super shots, localized from a Kunio-kun title.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_World_Cup",
+          "label": "Wikipedia: Nintendo World Cup",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "2026 FIFA World Cup",
+      "kind": "event_or_term",
+      "description": "The upcoming World Cup hosted across the United States, Canada and Mexico, which made the hosts reflect on this game.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+          "label": "Wikipedia: 2026 FIFA World Cup",
+          "source": "wikipedia",
+          "note": "Soccer tournament in Canada, Mexico, and the United States"
+        }
+      ]
+    },
+    {
+      "name": "1990 FIFA World Cup",
+      "kind": "event_or_term",
+      "description": "The real tournament held in Italy the year the game came out, famously defensive and low scoring.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+          "label": "Wikipedia: 1990 FIFA World Cup",
+          "source": "wikipedia",
+          "note": "Association football tournament in Italy"
+        }
+      ]
+    },
+    {
+      "name": "MetLife Stadium",
+      "kind": "other",
+      "description": "The New Jersey stadium Mike joked should host every 2026 World Cup game.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MetLife_Stadium",
+          "label": "Wikipedia: MetLife Stadium",
+          "source": "wikipedia",
+          "note": "Stadium in East Rutherford, New Jersey"
+        }
+      ]
+    },
+    {
+      "name": "Kunio-kun",
+      "kind": "game",
+      "description": "The Technos series this game comes from, which also includes Dodgeball and River City Ransom.",
+      "timestamp": "05:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_(video_game_series)",
+          "label": "Wikipedia: River City (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Dodge Ball",
+      "kind": "game",
+      "description": "Another Kunio-kun game whose sprites and super shots look just like those in this one.",
+      "timestamp": "05:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Dodge_Ball_(1987_video_game)",
+          "label": "Wikipedia: Super Dodge Ball (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "201-super-dodge-ball",
+      "episode_title": "Super Dodge Ball"
+    },
+    {
+      "name": "River City Ransom",
+      "kind": "game",
+      "description": "A Kunio-kun brawler covered on the show, mentioned as part of the same family of games.",
+      "timestamp": "05:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Ransom",
+          "label": "Wikipedia: River City Ransom",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "264-river-city-ransom",
+      "episode_title": "River City Ransom"
+    },
+    {
+      "name": "Technos Japan",
+      "kind": "company",
+      "description": "The Japanese developer of the original Kunio-kun soccer game that Nintendo localized.",
+      "timestamp": "28:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Techn%C5%8Ds_Japan",
+          "label": "Wikipedia: Technōs Japan",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Published and rebranded the game for North America to tie in with World Cup fever.",
+      "timestamp": "28:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console this game was released on in North America.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "NES Four Score and Satellite",
+      "kind": "hardware",
+      "description": "The four-player adapter, and its wireless Satellite version, heavily promoted in the manual and ads for this game.",
+      "timestamp": "27:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        }
+      ]
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "An earlier NES game based on a Japanese manga, redesigned with Cupid for the US release.",
+      "timestamp": "07:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "Punch-Out!!",
+      "kind": "game",
+      "description": "Compared as a sports game that adds story and flavor between circuits.",
+      "timestamp": "12:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ]
+    },
+    {
+      "name": "Captain Tsubasa",
+      "kind": "game",
+      "description": "An anime soccer game with crazy cutscenes covered in a NEStalgia Bites episode.",
+      "timestamp": "12:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Cup_Soccer_Game",
+          "label": "Wikipedia: Tecmo Cup Soccer Game",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Blitz: The League",
+      "kind": "game",
+      "description": "A football game with a story mode about a corrupt league, cited as a sports game doing something different.",
+      "timestamp": "12:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blitz%3A_The_League",
+          "label": "Wikipedia: Blitz: The League",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "NFL Blitz",
+      "kind": "game",
+      "description": "Arcade-style football series Mike imagined as a comparison for an MLS equivalent.",
+      "timestamp": "06:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NFL_Blitz",
+          "label": "Wikipedia: NFL Blitz",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "FIFA (video game series)",
+      "kind": "game",
+      "description": "The soccer series Mike plays by spamming slide tackles, used as a contrast with this arcade game.",
+      "timestamp": "06:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIFA_(video_game_series)",
+          "label": "Wikipedia: FIFA (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo World Cup '90",
+      "kind": "game",
+      "description": "One of the other 1990 World Cup games, a more realistic top-down soccer game.",
+      "timestamp": "33:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_World_Cup_'90",
+          "label": "Wikipedia: Tecmo World Cup '90",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "World Cup Italia '90",
+      "kind": "game",
+      "description": "Another 1990 World Cup game with a realistic top-down 11-on-11 view.",
+      "timestamp": "33:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Cup_Italia_'90",
+          "label": "Wikipedia: World Cup Italia '90",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kick Off 2",
+      "kind": "game",
+      "description": "A realistic top-down soccer game mentioned alongside the other World Cup games of the era.",
+      "timestamp": "33:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kick_Off_(series)",
+          "label": "Wikipedia: Kick Off (series)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Football Manager",
+      "kind": "game",
+      "description": "Mike's recommendation for a soccer game that scratches the itch, a deep club-management simulation.",
+      "timestamp": "35:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Football_Manager",
+          "label": "Wikipedia: Football Manager",
+          "source": "wikipedia",
+          "note": "Series of association football management simulation games"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "One of the platforms that got a trimmed-down version of this game.",
+      "timestamp": "31:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "PC Engine",
+      "kind": "hardware",
+      "description": "Console where the Kunio-kun soccer game also appeared with better graphics.",
+      "timestamp": "31:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+          "label": "Wikipedia: TurboGrafx-16",
+          "source": "wikipedia",
+          "note": "Fourth-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Called the Mega Drive abroad; it also got a version of the game.",
+      "timestamp": "31:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "German reunification",
+      "kind": "event_or_term",
+      "description": "Happened in late 1990, so West Germany was barely a country when the game released.",
+      "timestamp": "09:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/German_reunification",
+          "label": "Wikipedia: German reunification",
+          "source": "wikipedia",
+          "note": "1989–1991 unification process of Germany"
+        }
+      ]
+    },
+    {
+      "name": "Risk (game)",
+      "kind": "game",
+      "description": "Board game whose simplified map the hosts compared to the game's national team list.",
+      "timestamp": "09:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Risk_(game)",
+          "label": "Wikipedia: Risk (game)",
+          "source": "wikipedia",
+          "note": "1957 map-based war board game"
+        }
+      ]
+    },
+    {
+      "name": "Major League Soccer",
+      "kind": "team_or_league",
+      "description": "The US soccer league the hosts discussed in comparing soccer's popularity with other sports.",
+      "timestamp": "03:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Soccer",
+          "label": "Wikipedia: Major League Soccer",
+          "source": "wikipedia",
+          "note": "Professional soccer league in the United States and Canada"
+        }
+      ]
+    },
+    {
+      "name": "Premier League",
+      "kind": "team_or_league",
+      "description": "The English league the hosts said Americans care about more than MLS.",
+      "timestamp": "03:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Premier_League",
+          "label": "Wikipedia: Premier League",
+          "source": "wikipedia",
+          "note": "English association football league"
+        }
+      ]
+    },
+    {
+      "name": "CONCACAF",
+      "kind": "team_or_league",
+      "description": "The North and Central American soccer confederation, which Sean suggested for getting into soccer.",
+      "timestamp": "21:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CONCACAF",
+          "label": "Wikipedia: CONCACAF",
+          "source": "wikipedia",
+          "note": "International governing body for association football in North America"
+        }
+      ]
+    },
+    {
+      "name": "Deflategate",
+      "kind": "event_or_term",
+      "description": "The NFL ball-pressure scandal, joked about as football's version of low-scoring eras.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deflategate",
+          "label": "Wikipedia: Deflategate",
+          "source": "wikipedia",
+          "note": "2015 NFL scandal"
+        }
+      ]
+    },
+    {
+      "name": "Dead-ball era",
+      "kind": "event_or_term",
+      "description": "Baseball's low-scoring era, compared to the defensive 1990 World Cup.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dead-ball_era",
+          "label": "Wikipedia: Dead-ball era",
+          "source": "wikipedia",
+          "note": "Era in the history of baseball"
+        }
+      ]
+    },
+    {
+      "name": "Dead puck era",
+      "kind": "event_or_term",
+      "description": "Hockey's low-scoring era, compared to the defensive 1990 World Cup.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/History_of_the_National_Hockey_League_(1992%E2%80%932017)",
+          "label": "Wikipedia: History of the National Hockey League (1992–2017)",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "2014 FIFA World Cup",
+      "kind": "event_or_term",
+      "description": "Likely the tournament where Germany thrashed Brazil 7-1, as Sean half-remembered.",
+      "timestamp": "19:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brazil_v_Germany_(2014_FIFA_World_Cup)",
+          "label": "Wikipedia: Brazil v Germany (2014 FIFA World Cup)",
+          "source": "wikipedia",
+          "note": "Association football match between Brazil and Germany in 2014"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Airbnb",
+      "kind": "company",
+      "description": "Joked about for renting out an apartment at World Cup prices.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Airbnb",
+          "label": "Wikipedia: Airbnb",
+          "source": "wikipedia",
+          "note": "Online platform for short-term housing rentals"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "episode": 10,
+  "title": "010 - Kung Fu*",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "052e7733a5f6",
+  "items": [
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "The episode's game: Irem's 1985 NES launch title, a side-scrolling beat-'em-up with five floors.",
+      "timestamp": "01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Kung-Fu_Master",
+          "label": "Kung Fu Master - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Kung%20Fu%20%28Japan%2C%20USA%29_text.pdf",
+          "label": "Kung Fu NES manual (text)",
+          "source": "reference"
+        },
+        {
+          "url": "https://almarsguides.com/Retro/Walkthroughs/NES/Games/KungFu/",
+          "label": "Kung Fu walkthrough - Almar's Guides",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "The developer behind Kung Fu and the other launch game 10-Yard Fight.",
+      "timestamp": "01:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "Irem's other NES launch game, whose footstep sound is similar to Kung Fu's.",
+      "timestamp": "01:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Soon-to-be-reviewed game, noted for not letting you walk backwards.",
+      "timestamp": "04:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Final Fantasy VI",
+      "kind": "game",
+      "description": "Mr. X's evil laugh reminded the hosts of a famous laugh in this game.",
+      "timestamp": "05:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VI",
+          "label": "Wikipedia: Final Fantasy VI",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bloodborne",
+      "kind": "game",
+      "description": "Joked about as the origin of the doubled-up Black Magician on floor four.",
+      "timestamp": "20:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bloodborne",
+          "label": "Wikipedia: Bloodborne",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kung-Fu Master (arcade game)",
+      "kind": "game",
+      "description": "The popular Irem arcade original, with a different-looking Thomas than the NES version.",
+      "timestamp": "25:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7511",
+          "label": "Kung-Fu Master - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Kung-Fu Master (film)",
+      "kind": "film_tv_music",
+      "description": "1988 French film by Agnès Varda, shown at the Berlin festival, about a woman and a teen who loves the game.",
+      "timestamp": "25:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung_Fu_Master_(film)",
+          "label": "Wikipedia: Kung Fu Master (film)",
+          "source": "wikipedia",
+          "note": "1988 film"
+        },
+        {
+          "url": "https://www.unifrance.org/film/8360/kung-fu-master",
+          "label": "Kung Fu Master - UniFrance",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Berlin International Film Festival",
+      "kind": "event_or_term",
+      "description": "The festival where the film Kung Fu Master was entered in 1988.",
+      "timestamp": "25:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Berlin_International_Film_Festival",
+          "label": "Wikipedia: Berlin International Film Festival",
+          "source": "wikipedia",
+          "note": "Annual film festival in Germany"
+        }
+      ]
+    },
+    {
+      "name": "Wheels on Meals",
+      "kind": "film_tv_music",
+      "description": "The 1984 Jackie Chan kung fu movie, set in Barcelona, that the arcade game is based on.",
+      "timestamp": "27:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheels_on_Meals",
+          "label": "Wikipedia: Wheels on Meals",
+          "source": "wikipedia",
+          "note": "1984 Hong Kong film by Sammo Hung"
+        },
+        {
+          "url": "https://www.avclub.com/a-quirky-80s-comedy-features-one-of-jackie-chan-s-toug-1845702252",
+          "label": "A quirky 80s comedy features one of Jackie Chan's toughest fights - AV Club",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Kiefer Sutherland",
+      "kind": "person",
+      "description": "Joked as the ideal actor to play punk-looking Mr. X in a film.",
+      "timestamp": "22:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kiefer_Sutherland",
+          "label": "Wikipedia: Kiefer Sutherland",
+          "source": "wikipedia",
+          "note": "British and Canadian actor (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Compared to the false Luigi rumor, like the claim you can play as Sylvia.",
+      "timestamp": "24:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mew truck",
+      "kind": "event_or_term",
+      "description": "Pokemon myth about finding Mew under a truck, compared to the Sylvia 50-dragons rumor.",
+      "timestamp": "24:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mew_(Pok%C3%A9mon)",
+          "label": "Wikipedia: Mew (Pokémon)",
+          "source": "wikipedia",
+          "note": "Pokémon species"
+        }
+      ]
+    },
+    {
+      "name": "For Honor",
+      "kind": "game",
+      "description": "Joked about as a game people keep playing instead of Wheels on Meals.",
+      "timestamp": "29:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/For_Honor",
+          "label": "Wikipedia: For Honor",
+          "source": "wikipedia",
+          "note": "2017 MOBA video game by Ubisoft"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "One of the two games on the Essential Games List so far, voted in unanimously.",
+      "timestamp": "29:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "The other game on the Essential Games List, which some hosts now regret.",
+      "timestamp": "29:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The hosts' running vote on which NES games are truly essential.",
+      "timestamp": "29:04",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Pinball",
+      "kind": "game",
+      "description": "Next episode's game.",
+      "timestamp": "35:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinball_(1984_video_game)",
+          "label": "Wikipedia: Pinball (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "011-pinball",
+      "episode_title": "Pinball"
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Where a walkthrough claimed you can play as Sylvia after 50 dragons.",
+      "timestamp": "24:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    }
+  ]
+}

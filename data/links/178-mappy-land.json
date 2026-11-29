@@ -1,0 +1,315 @@
+{
+  "episode": 178,
+  "title": "178 - Mappy Land",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links verified by script (web search budget was exhausted, so no other links)",
+  "transcript_hash": "be526eaf57dd",
+  "items": [
+    {
+      "name": "Mappy-Land",
+      "kind": "game",
+      "description": "The episode's NES game: Mappy and girlfriend Mappico travel through themed lands collecting items and bouncing on trampolines.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mappy-Land",
+          "label": "Wikipedia: Mappy-Land",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mappy",
+      "kind": "game",
+      "description": "The 1983 Namco arcade game that Mappy-Land is a sequel to.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mappy",
+          "label": "Wikipedia: Mappy",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bandai Namco",
+      "kind": "company",
+      "description": "The company whose mascot Mappy is, joked about as a low-tier arcade mascot.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment",
+          "label": "Wikipedia: Bandai Namco Entertainment",
+          "source": "wikipedia",
+          "note": "Japanese video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Compared to Mappy-Land for its maze-like collecting and ghost-like enemies.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Mappy's Smash representation, and Pac-Man's trampoline-style up special, came up.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "City Connection",
+      "kind": "game",
+      "description": "An earlier NES arcade-style platformer the hosts compared to Mappy-Land.",
+      "timestamp": "03:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/City_Connection",
+          "label": "Wikipedia: City Connection",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "101-city-connection",
+      "episode_title": "CITY CONNECTION"
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "The vine climbing in Mappy-Land reminded a host of this game.",
+      "timestamp": "06:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Hopping Mappy",
+      "kind": "game",
+      "description": "Arcade sequel to Mappy where he bounces on a pogo stick.",
+      "timestamp": "25:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hopping_Mappy",
+          "label": "Wikipedia: Hopping Mappy",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mappy Kids",
+      "kind": "game",
+      "description": "Famicom follow-up about Mappy Jr., mostly the same as Mappy-Land but with a slot machine.",
+      "timestamp": "26:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mappy_Kids",
+          "label": "Wikipedia: Mappy Kids",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Lode Runner",
+      "kind": "game",
+      "description": "Suggested as a game to play if you like this kind of arcade puzzle platformer.",
+      "timestamp": "28:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner",
+          "label": "Wikipedia: Lode Runner",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "062-lode-runner",
+      "episode_title": "LODE RUNNER"
+    },
+    {
+      "name": "Catch Me If You Can",
+      "kind": "film_tv_music",
+      "description": "Leonardo DiCaprio movie joked about as a comparison to Mappy's cat and mouse chase.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Catch_Me_If_You_Can",
+          "label": "Wikipedia: Catch Me If You Can",
+          "source": "wikipedia",
+          "note": "2002 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Up",
+      "kind": "film_tv_music",
+      "description": "Pixar movie joked about as inspired by Mappy's balloon and life story.",
+      "timestamp": "24:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Up_(2009_film)",
+          "label": "Wikipedia: Up (2009 film)",
+          "source": "wikipedia",
+          "note": "2009 animated film directed by Pete Docter"
+        }
+      ]
+    },
+    {
+      "name": "Tom and Jerry",
+      "kind": "film_tv_music",
+      "description": "Cartoon comparison for the cat-and-mouse gags and weapons.",
+      "timestamp": "08:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_and_Jerry",
+          "label": "Wikipedia: Tom and Jerry",
+          "source": "wikipedia",
+          "note": "American cartoon series and franchise"
+        }
+      ]
+    },
+    {
+      "name": "Looney Tunes",
+      "kind": "film_tv_music",
+      "description": "Cartoon style the hosts wished the game leaned into more.",
+      "timestamp": "11:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Looney_Tunes",
+          "label": "Wikipedia: Looney Tunes",
+          "source": "wikipedia",
+          "note": "Animated short film series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Smurfs",
+      "kind": "film_tv_music",
+      "description": "Joked comparison for Mappy's wholesome life story.",
+      "timestamp": "00:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Smurfs",
+          "label": "Wikipedia: The Smurfs",
+          "source": "wikipedia",
+          "note": "Belgian comic and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Meowth",
+      "kind": "other",
+      "description": "Hosts wondered if Meowth's coin came from the coins and Meowkies in this game.",
+      "timestamp": "26:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Meowth",
+          "label": "Wikipedia: Meowth",
+          "source": "wikipedia",
+          "note": "Pokémon species"
+        }
+      ]
+    },
+    {
+      "name": "Bubsy",
+      "kind": "game",
+      "description": "Used as a joke for a bad 3D mascot platformer.",
+      "timestamp": "26:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubsy",
+          "label": "Wikipedia: Bubsy",
+          "source": "wikipedia",
+          "note": "Series of platforming video games"
+        }
+      ]
+    },
+    {
+      "name": "Dark Forces",
+      "kind": "game",
+      "description": "Star Wars game whose 3D-looking-2D graphics hosts imagined for a 3D Mappy.",
+      "timestamp": "27:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Dark_Forces",
+          "label": "Wikipedia: Star Wars: Dark Forces",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Q*bert",
+      "kind": "game",
+      "description": "Used as a B-tier arcade mascot to rank Mappy against.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Q*bert",
+          "label": "Wikipedia: Q*bert",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "163-q-bert",
+      "episode_title": "Q*Bert"
+    },
+    {
+      "name": "Mystery Quest",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "30:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mystery_Quest_(video_game)",
+          "label": "Wikipedia: Mystery Quest (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "179-mystery-quest",
+      "episode_title": "Mystery Quest"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The list the hosts vote each game onto; Mappy-Land was not voted in.",
+      "timestamp": "27:23",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

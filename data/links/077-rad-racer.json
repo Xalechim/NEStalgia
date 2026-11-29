@@ -1,0 +1,551 @@
+{
+  "episode": 77,
+  "title": "077 - Rad Racer",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget exhausted; Wikipedia only)",
+  "transcript_hash": "bf40a6f1aacb",
+  "items": [
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "This episode's game: Square's 3D rally racer in the style of OutRun, with a checkpoint timer and an optional 3D glasses mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Square",
+      "kind": "company",
+      "description": "Rad Racer's developer, soon to make Final Fantasy.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_(video_game_company)",
+          "label": "Wikipedia: Square (video game company)",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Square's RPG, released in Japan in December 1987, which the hosts joke was a last-ditch effort after these 3D games.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "3-D WorldRunner",
+      "kind": "game",
+      "description": "Square's previous pseudo-3D NES game, a Space Harrier clone covered in an earlier episode.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_3-D_Battles_of_WorldRunner",
+          "label": "Wikipedia: The 3-D Battles of WorldRunner",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Space Harrier",
+      "kind": "game",
+      "description": "The Sega arcade hit that 3-D WorldRunner copied.",
+      "timestamp": "01:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Harrier",
+          "label": "Wikipedia: Space Harrier",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "OutRun",
+      "kind": "game",
+      "description": "Sega's hugely successful arcade racer that Rad Racer imitates and whose aesthetic it shares.",
+      "timestamp": "02:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Out_Run",
+          "label": "Wikipedia: Out Run",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Master System",
+      "kind": "hardware",
+      "description": "One of the Sega systems that received a weaker OutRun port.",
+      "timestamp": "02:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_System",
+          "label": "Wikipedia: Master System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega",
+      "kind": "company",
+      "description": "The maker of OutRun and Space Harrier, Nintendo's rival.",
+      "timestamp": "01:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega",
+          "label": "Wikipedia: Sega",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Nasir Gebelli",
+      "kind": "person",
+      "description": "Iranian-American programmer Square hired to make the 3D-style games and early Final Fantasy titles.",
+      "timestamp": "03:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nasir_Gebelli",
+          "label": "Wikipedia: Nasir Gebelli",
+          "source": "wikipedia",
+          "note": "American video game designer (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Masafumi Miyamoto",
+      "kind": "person",
+      "description": "Square's president at the time, who pushed for pseudo-3D games.",
+      "timestamp": "03:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masafumi_Miyamoto",
+          "label": "Wikipedia: Masafumi Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese businessman (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Anaglyph 3D glasses",
+      "kind": "event_or_term",
+      "description": "Red and blue glasses used for the game's 3D mode.",
+      "timestamp": "04:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anaglyph_3D",
+          "label": "Wikipedia: Anaglyph 3D",
+          "source": "wikipedia",
+          "note": "Method of representing images in 3D"
+        }
+      ]
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "film_tv_music",
+      "description": "The 1980s TV show about a talking car, used as a joke ad slot for the game.",
+      "timestamp": "09:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+          "label": "Wikipedia: Knight Rider (1982 TV series)",
+          "source": "wikipedia",
+          "note": "American crime drama television series (1982–1986)"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "Herbie",
+      "kind": "film_tv_music",
+      "description": "The Disney movie series about a sentient Volkswagen Beetle, mentioned alongside Knight Rider.",
+      "timestamp": "09:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Herbie",
+          "label": "Wikipedia: Herbie",
+          "source": "wikipedia",
+          "note": "Volkswagen Beetle, a character that is featured in several Disney motion pictures"
+        }
+      ]
+    },
+    {
+      "name": "Gran Turismo",
+      "kind": "game",
+      "description": "The racing sim series one host compared Rad Racer's apex turning to.",
+      "timestamp": "11:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_(series)",
+          "label": "Wikipedia: Gran Turismo (series)",
+          "source": "wikipedia",
+          "note": "Series of racing video games"
+        }
+      ]
+    },
+    {
+      "name": "Ferrari",
+      "kind": "company",
+      "description": "The car you can choose in Rad Racer, alongside a Formula One car.",
+      "timestamp": "12:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ferrari",
+          "label": "Wikipedia: Ferrari",
+          "source": "wikipedia",
+          "note": "Italian luxury sports car manufacturer"
+        }
+      ]
+    },
+    {
+      "name": "Formula One",
+      "kind": "team_or_league",
+      "description": "The racing style of the second car choice in Rad Racer.",
+      "timestamp": "12:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "label": "Wikipedia: Formula One",
+          "source": "wikipedia",
+          "note": "Motorsport championship held worldwide"
+        }
+      ]
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Nintendo's earlier NES motorcycle racer, with a rear view mirror and gear shifting, compared repeatedly with Rad Racer.",
+      "timestamp": "15:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Corvette",
+      "kind": "other",
+      "description": "One of the real cars that appear as traffic on the Los Angeles night course.",
+      "timestamp": "21:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chevrolet_Corvette",
+          "label": "Wikipedia: Chevrolet Corvette",
+          "source": "wikipedia",
+          "note": "American sports car by the Chevrolet division of General Motors (GM)"
+        }
+      ]
+    },
+    {
+      "name": "Lamborghini",
+      "kind": "company",
+      "description": "Another real car brand seen as traffic on a later track.",
+      "timestamp": "21:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lamborghini",
+          "label": "Wikipedia: Lamborghini",
+          "source": "wikipedia",
+          "note": "Italian automobile manufacturer"
+        }
+      ]
+    },
+    {
+      "name": "Lotus Cars",
+      "kind": "company",
+      "description": "The European car brand that appears in a Rad Racer course.",
+      "timestamp": "22:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lotus_Cars",
+          "label": "Wikipedia: Lotus Cars",
+          "source": "wikipedia",
+          "note": "British multinational manufacturer of sports cars and electric lifestyle vehicles"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Mentioned as an example of an NES game that goes beyond bare-bones hardware.",
+      "timestamp": "28:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "The NES skiing game, joked about as a possible character for a Rad Racer crossover.",
+      "timestamp": "28:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Spy Kids 3-D: Game Over",
+      "kind": "film_tv_music",
+      "description": "The 3D movie one host remembers being excited about, with a Sylvester Stallone cameo.",
+      "timestamp": "33:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Kids_3-D%3A_Game_Over",
+          "label": "Wikipedia: Spy Kids 3-D: Game Over",
+          "source": "wikipedia",
+          "note": "2003 film by Robert Rodriguez"
+        }
+      ]
+    },
+    {
+      "name": "Sylvester Stallone",
+      "kind": "person",
+      "description": "Actor with a cameo in Spy Kids 3-D.",
+      "timestamp": "33:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
+          "label": "Wikipedia: Sylvester Stallone",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Rad Racer II",
+      "kind": "game",
+      "description": "The 1990 sequel, NES only, which the hosts will cover later and say disappointed fans.",
+      "timestamp": "33:27",
+      "links": [],
+      "episode_key": "328-rad-racer-ii",
+      "episode_title": "Rad Racer II"
+    },
+    {
+      "name": "OutRun Online Arcade",
+      "kind": "game",
+      "description": "The Xbox 360 and PS3 download version of OutRun, which a host dismisses as an option for playing at home.",
+      "timestamp": "37:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/OutRun_Online_Arcade",
+          "label": "Wikipedia: OutRun Online Arcade",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "Action driving game the hosts discuss as not quite a racing game.",
+      "timestamp": "38:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Burnout",
+      "kind": "game",
+      "description": "Modern arcade racing series cited as better than 2D racers.",
+      "timestamp": "40:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Burnout_(series)",
+          "label": "Wikipedia: Burnout (series)",
+          "source": "wikipedia",
+          "note": "Racing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Cruis'n USA",
+      "kind": "game",
+      "description": "1990s 3D arcade racer cited as something to play before Rad Racer.",
+      "timestamp": "40:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cruis'n_USA",
+          "label": "Wikipedia: Cruis'n USA",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Daytona USA",
+      "kind": "game",
+      "description": "Sega 3D arcade racer cited as a better choice.",
+      "timestamp": "40:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daytona_USA",
+          "label": "Wikipedia: Daytona USA",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Sega's 16-bit console that later got an OutRun port.",
+      "timestamp": "41:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "Zapper NES game a listener sent a screenshot of beating.",
+      "timestamp": "42:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "025-gumshoe",
+      "episode_title": "GUMSHOE"
+    },
+    {
+      "name": "Google Workspace",
+      "kind": "company",
+      "description": "The Google business suite service that reclaimed the show's old email domain.",
+      "timestamp": "43:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Google_Workspace",
+          "label": "Wikipedia: Google Workspace",
+          "source": "wikipedia",
+          "note": "Productivity and collaboration software"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart 64",
+      "kind": "game",
+      "description": "Post-show talk about the Kalimari Desert train shortcut.",
+      "timestamp": "46:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart_64",
+          "label": "Wikipedia: Mario Kart 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z",
+      "kind": "film_tv_music",
+      "description": "Anime referenced for its power creep and Super Saiyan.",
+      "timestamp": "48:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z",
+          "label": "Wikipedia: Dragon Ball Z",
+          "source": "wikipedia",
+          "note": "1989–1996 television series based on the manga of the same name"
+        }
+      ]
+    },
+    {
+      "name": "Crunchyroll",
+      "kind": "company",
+      "description": "Anime streaming service discussed in the post-show.",
+      "timestamp": "48:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crunchyroll",
+          "label": "Wikipedia: Crunchyroll",
+          "source": "wikipedia",
+          "note": "American video streaming service"
+        }
+      ]
+    },
+    {
+      "name": "Jumanji",
+      "kind": "film_tv_music",
+      "description": "The board game movie joked about in the post-show.",
+      "timestamp": "51:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jumanji_(film)",
+          "label": "Wikipedia: Jumanji (film)",
+          "source": "wikipedia",
+          "note": "1995 film directed by Joe Johnston"
+        }
+      ]
+    },
+    {
+      "name": "Sharknado",
+      "kind": "film_tv_music",
+      "description": "Fish and lightning joke compared to the disaster movie.",
+      "timestamp": "53:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sharknado",
+          "label": "Wikipedia: Sharknado",
+          "source": "wikipedia",
+          "note": "2013 film by Anthony C. Ferrante"
+        }
+      ]
+    }
+  ]
+}

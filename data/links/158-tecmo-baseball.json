@@ -1,0 +1,425 @@
+{
+  "episode": 158,
+  "title": "158 - Tecmo Baseball",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "f3ea393981df",
+  "items": [
+    {
+      "name": "Tecmo Baseball",
+      "kind": "game",
+      "description": "The episode's game: Tecmo's 1989 NES baseball title with a behind-the-pitcher broadcast camera.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Baseball",
+          "label": "Wikipedia: Tecmo Baseball",
+          "source": "wikipedia",
+          "note": "1989 baseball video game"
+        }
+      ]
+    },
+    {
+      "name": "Bases Loaded",
+      "kind": "game",
+      "description": "Compared for its camera controls and long, simulation-style pace.",
+      "timestamp": "04:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_(video_game)",
+          "label": "Wikipedia: Bases Loaded (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "106-bases-loaded",
+      "episode_title": "BASES LOADED"
+    },
+    {
+      "name": "RBI Baseball",
+      "kind": "game",
+      "description": "Compared as the arcade-style baseball game closest in feel to Tecmo Baseball; still the best on the system.",
+      "timestamp": "04:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.B.I._Baseball",
+          "label": "Wikipedia: R.B.I. Baseball",
+          "source": "wikipedia",
+          "note": "Baseball video game series"
+        }
+      ],
+      "episode_key": "105-r-b-i-baseball",
+      "episode_title": "R.B.I BASEBALL"
+    },
+    {
+      "name": "Baseball (NES)",
+      "kind": "game",
+      "description": "Nintendo's 1983 baseball game, where fielding was handled for you; called haunted.",
+      "timestamp": "05:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo",
+      "kind": "company",
+      "description": "Developer and publisher of this game and the less-discussed counterpart to Tecmo Bowl.",
+      "timestamp": "04:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo",
+          "label": "Wikipedia: Tecmo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "The famous Tecmo football game most listeners expected from the company.",
+      "timestamp": "04:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "Tecmo Super Bowl",
+      "kind": "game",
+      "description": "Next Tecmo football sequel on the NES; hosts wonder about the cost of the name.",
+      "timestamp": "38:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Super_Bowl",
+          "label": "Wikipedia: Tecmo Super Bowl",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo NBA Basketball",
+      "kind": "game",
+      "description": "Tecmo's NES basketball game, expected to use NBA teams.",
+      "timestamp": "38:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_NBA_Basketball",
+          "label": "Wikipedia: Tecmo NBA Basketball",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Cup: Soccer Game",
+      "kind": "game",
+      "description": "Tecmo's NES soccer game, with a joke about its subtitle.",
+      "timestamp": "39:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Cup_Soccer_Game",
+          "label": "Wikipedia: Tecmo Cup Soccer Game",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Super Baseball",
+      "kind": "game",
+      "description": "The Super Nintendo and Genesis follow-up, which Mike found unplayable.",
+      "timestamp": "39:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Super_Baseball",
+          "label": "Wikipedia: Tecmo Super Baseball",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tapper",
+      "kind": "game",
+      "description": "Arcade beer-serving game the hosts briefly confused with Tecmo Cup.",
+      "timestamp": "39:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tapper_(video_game)",
+          "label": "Wikipedia: Tapper (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rookie of the Year",
+      "kind": "film_tv_music",
+      "description": "1993 film about a kid who joins the Chicago Cubs, used for a joke about playing in the majors.",
+      "timestamp": "42:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rookie_of_the_Year_(film)",
+          "label": "Wikipedia: Rookie of the Year (film)",
+          "source": "wikipedia",
+          "note": "1993 film by Daniel Stern"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Sam's story about letting computers play 50 turns to bank stars.",
+      "timestamp": "35:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Melee",
+      "kind": "game",
+      "description": "Mentioned for charity tournaments where computer players fight each other.",
+      "timestamp": "36:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Melee",
+          "label": "Wikipedia: Super Smash Bros. Melee",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Amiibo",
+      "kind": "hardware",
+      "description": "Nintendo figures that can learn from fights, used in Twitch betting streams.",
+      "timestamp": "36:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiibo",
+          "label": "Wikipedia: Amiibo",
+          "source": "wikipedia",
+          "note": "Toy control platform by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Twitch",
+      "kind": "website_or_article",
+      "description": "Streaming site where Amiibo fights were hosted and bet on.",
+      "timestamp": "36:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twitch_(service)",
+          "label": "Wikipedia: Twitch (service)",
+          "source": "wikipedia",
+          "note": "American live-streaming platform"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Xbox-era Madden with a press box camera angle, where watching the computer play felt dull.",
+      "timestamp": "34:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Baseball",
+      "kind": "game",
+      "description": "Series whose pop-fly base running is suggested as a model solution.",
+      "timestamp": "27:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Backyard_Baseball",
+          "label": "Wikipedia: Backyard Baseball",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Major League Baseball (NES)",
+      "kind": "game",
+      "description": "NES baseball game the hosts rank near Tecmo Baseball.",
+      "timestamp": "44:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Baseball_(video_game)",
+          "label": "Wikipedia: Major League Baseball (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "WWF WrestleMania",
+      "kind": "game",
+      "description": "Next week's episode, a wrestling game.",
+      "timestamp": "45:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_WrestleMania_(1989_video_game)",
+          "label": "Wikipedia: WWF WrestleMania (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "159-wwf-wrestlemania",
+      "episode_title": "WWF Wrestlemania"
+    },
+    {
+      "name": "Muscle",
+      "kind": "game",
+      "description": "1986 NES wrestling game from earlier in the series.",
+      "timestamp": "47:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Match%3A_M.U.S.C.L.E.",
+          "label": "Wikipedia: Tag Team Match: M.U.S.C.L.E.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sting",
+      "kind": "person",
+      "description": "Wrestler Sam wants to play as, with a joke about the musician.",
+      "timestamp": "47:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sting_(wrestler)",
+          "label": "Wikipedia: Sting (wrestler)",
+          "source": "wikipedia",
+          "note": "American retired professional wrestler (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "World Championship Wrestling",
+      "kind": "company",
+      "description": "Promotion Sting wrestled for, not WWF.",
+      "timestamp": "47:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Championship_Wrestling",
+          "label": "Wikipedia: World Championship Wrestling",
+          "source": "wikipedia",
+          "note": "American professional wrestling company"
+        }
+      ],
+      "episode_key": "305-wcw-world-championship-wrestling",
+      "episode_title": "WCW: World Championship Wrestling"
+    },
+    {
+      "name": "Sting (musician)",
+      "kind": "person",
+      "description": "Musician joked about for the line 'Don't stand so close to me'.",
+      "timestamp": "47:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sting_(musician)",
+          "label": "Wikipedia: Sting (musician)",
+          "source": "wikipedia",
+          "note": "English musician and songwriter (born 1951)"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Joe's hope that WrestleMania matches the PlayStation 1 WWF games.",
+      "timestamp": "48:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Michael Phelps",
+      "kind": "person",
+      "description": "Used in a joke about Olympic medals and conspiracy theories.",
+      "timestamp": "46:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Phelps",
+          "label": "Wikipedia: Michael Phelps",
+          "source": "wikipedia",
+          "note": "American swimmer (born 1985)"
+        }
+      ]
+    },
+    {
+      "name": "Designated hitter",
+      "kind": "event_or_term",
+      "description": "Baseball rule the game asks about with 'use' or 'not use'.",
+      "timestamp": "10:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Designated_hitter",
+          "label": "Wikipedia: Designated hitter",
+          "source": "wikipedia",
+          "note": "Offensive position in baseball and softball"
+        }
+      ]
+    },
+    {
+      "name": "Hot box (running bases)",
+      "kind": "event_or_term",
+      "description": "Playground game Sam called running bases, with two bases and thrown tennis balls.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rundown",
+          "label": "Wikipedia: Rundown",
+          "source": "wikipedia",
+          "note": "Situation in baseball"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list, where Tecmo Baseball did not get a vote.",
+      "timestamp": "43:17",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "episode": 110,
+  "title": "110 - Legendary Wings",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript; web search unavailable (budget exhausted), Wikipedia links only",
+  "transcript_hash": "2b04f622cddd",
+  "items": [
+    {
+      "name": "Legendary Wings",
+      "kind": "game",
+      "description": "This episode's game: Capcom's 1986 arcade shmup ported to the NES, where power-ups double as health.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Legendary_Wings",
+          "label": "Wikipedia: Legendary Wings",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Developer and publisher of Legendary Wings, back after Gunsmoke and Mega Man.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Gunsmoke",
+      "kind": "game",
+      "description": "Previous Capcom NES game the hosts played, mentioned as a wanted-poster game.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+          "label": "Wikipedia: Gun.Smoke",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "093-gun-smoke",
+      "episode_title": "GUN.SMOKE"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Capcom's earlier NES game, directed and drawn by Akira Kitamura, covered in a prior episode.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Older Capcom title the hosts say they enjoyed.",
+      "timestamp": "00:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Older Capcom title the hosts say they enjoyed.",
+      "timestamp": "00:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "Capcom NES shooter the hosts compared Legendary Wings to, though it lets you shoot backwards.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "TwinBee",
+      "kind": "game",
+      "description": "Konami shmup named as another horizontal-shooter comparison (the hosts say \"Twin B\").",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TwinBee",
+          "label": "Wikipedia: TwinBee",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami's landmark shmup, used as the benchmark for the genre and for Konami versus Capcom.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "The Twilight Zone",
+      "kind": "film_tv_music",
+      "description": "Classic 1950s TV show whose ray-gun props the cover art's weapon reminded the hosts of.",
+      "timestamp": "02:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Twilight_Zone",
+          "label": "Wikipedia: The Twilight Zone",
+          "source": "wikipedia",
+          "note": "American TV anthology series (1959–1964)"
+        }
+      ]
+    },
+    {
+      "name": "Doctor Who",
+      "kind": "film_tv_music",
+      "description": "British sci-fi series; the villain Dark on the cover looked like a prop from the old show.",
+      "timestamp": "02:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doctor_Who",
+          "label": "Wikipedia: Doctor Who",
+          "source": "wikipedia",
+          "note": "British science fiction TV series (1963–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Legends of the Hidden Temple",
+      "kind": "film_tv_music",
+      "description": "90s kids game show with talking stone faces, compared to the computer Dark.",
+      "timestamp": "03:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Legends_of_the_Hidden_Temple",
+          "label": "Wikipedia: Legends of the Hidden Temple",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ]
+    },
+    {
+      "name": "Ares",
+      "kind": "event_or_term",
+      "description": "Greek god of war, who in the manual gives two young men wings of love and courage.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ares",
+          "label": "Wikipedia: Ares",
+          "source": "wikipedia",
+          "note": "God of war in ancient Greek religion"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The mushroom power-up and shrinking on a hit was compared to Legendary Wings' power-up health system.",
+      "timestamp": "06:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "Konami NES shmup whose enemy patterns Legendary Wings' vertical stages recalled.",
+      "timestamp": "14:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stinger_(1983_video_game)",
+          "label": "Wikipedia: Stinger (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Galaga",
+      "kind": "game",
+      "description": "Classic arcade shooter where enemies swoop in on screen first, like Legendary Wings.",
+      "timestamp": "14:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom's earlier shmup, which the hosts confirmed was Capcom's and not Irem's.",
+      "timestamp": "26:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Rival shmup maker whose games have consistently outshone Capcom's, per the hosts.",
+      "timestamp": "26:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "Developer the hosts briefly mistook for the maker of 1942.",
+      "timestamp": "27:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "Akira Kitamura",
+      "kind": "person",
+      "description": "Designer of Legendary Wings and the director and artist of Mega Man.",
+      "timestamp": "27:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Akira_Kitamura",
+          "label": "Wikipedia: Akira Kitamura",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "Marvel vs. Capcom: Clash of Super Heroes",
+      "kind": "game",
+      "description": "First Marvel vs. Capcom game, where Michelle Heart appears as an assist character.",
+      "timestamp": "29:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom%3A_Clash_of_Super_Heroes",
+          "label": "Wikipedia: Marvel vs. Capcom: Clash of Super Heroes",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Namco × Capcom",
+      "kind": "game",
+      "description": "Tactical RPG where Sylphie from Forgotten Worlds dresses up as Michelle Heart for an attack.",
+      "timestamp": "29:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco_%C3%97_Capcom",
+          "label": "Wikipedia: Namco × Capcom",
+          "source": "wikipedia",
+          "note": "2005 tactical role-playing video game"
+        }
+      ]
+    },
+    {
+      "name": "Forgotten Worlds",
+      "kind": "game",
+      "description": "Capcom arcade shooter whose shopkeeper Sylphie appears in Namco x Capcom.",
+      "timestamp": "30:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Forgotten_Worlds",
+          "label": "Wikipedia: Forgotten Worlds",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Project X Zone 2",
+      "kind": "game",
+      "description": "Crossover tactical RPG where Michelle Heart is a cameo in Captain Commando's unit.",
+      "timestamp": "30:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Project_X_Zone_2",
+          "label": "Wikipedia: Project X Zone 2",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Project X Zone",
+      "kind": "game",
+      "description": "The first Capcom, Namco and Sega crossover tactical RPG, which the host called Project Commando.",
+      "timestamp": "30:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Project_X_Zone",
+          "label": "Wikipedia: Project X Zone",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Captain Commando",
+      "kind": "game",
+      "description": "Capcom hero whose solo unit features Michelle Heart in Project X Zone 2.",
+      "timestamp": "30:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Commando_(video_game)",
+          "label": "Wikipedia: Captain Commando (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shantae",
+      "kind": "game",
+      "description": "Platformer series a host wrongly thought Michelle Heart appeared in.",
+      "timestamp": "30:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shantae_(video_game)",
+          "label": "Wikipedia: Shantae (video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cuphead",
+      "kind": "game",
+      "description": "Run-and-gun game used for a joke rating scale about two-player co-op.",
+      "timestamp": "31:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cuphead",
+          "label": "Wikipedia: Cuphead",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil",
+      "kind": "game",
+      "description": "Series whose end-of-game rank screen was compared to Legendary Wings' hidden score.",
+      "timestamp": "33:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil",
+          "label": "Wikipedia: Resident Evil",
+          "source": "wikipedia",
+          "note": "Japanese horror game series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Series that tells you how many times you died at the end, like a hidden score.",
+      "timestamp": "34:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Cooking Mama",
+      "kind": "game",
+      "description": "Cooking game series a host joked a Legendary Wings restaurant game would resemble.",
+      "timestamp": "37:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cooking_Mama",
+          "label": "Wikipedia: Cooking Mama",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo wing",
+      "kind": "event_or_term",
+      "description": "Joke about whether wings sold outside Buffalo must be called Wings a la Buffalo.",
+      "timestamp": "37:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_wing",
+          "label": "Wikipedia: Buffalo wing",
+          "source": "wikipedia",
+          "note": "Dish of spicy fried chicken wings"
+        }
+      ]
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "Next week's episode: Konami's shmup, sometimes known as Salamander.",
+      "timestamp": "38:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "Earlier NES shmup the hosts compared Legendary Wings favorably to.",
+      "timestamp": "38:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "Nintendo Research & Development 4",
+      "kind": "company",
+      "description": "Nintendo's internal team, named as the only other force likely to own the NES library.",
+      "timestamp": "39:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_Analysis_%26_Development",
+          "label": "Wikipedia: Nintendo Entertainment Analysis & Development",
+          "source": "wikipedia",
+          "note": "Former division of Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Mount Rushmore",
+      "kind": "event_or_term",
+      "description": "Joke about carving the hosts' faces into a mountain for a billboard campaign.",
+      "timestamp": "41:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mount_Rushmore",
+          "label": "Wikipedia: Mount Rushmore",
+          "source": "wikipedia",
+          "note": "Mountain with U.S. presidential sculptures"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games that Legendary Wings was voted on for.",
+      "timestamp": "34:11",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "episode": 54,
+  "title": "054 - Athena",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia-only (web search budget exhausted), links verified by script",
+  "transcript_hash": "53e04428a655",
+  "items": [
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "The episode's game: SNK's 1987 side-scrolling action game starring a princess, ported to the NES by Micronics.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Earlier NES game with Greek mythology references, repeatedly compared favorably to Athena.",
+      "timestamp": "01:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "SNK's first NES game, also ported by Micronics.",
+      "timestamp": "04:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "The arcade developer behind Athena and Ikari Warriors.",
+      "timestamp": "03:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Clu Clu Land",
+      "kind": "game",
+      "description": "Earlier NES game with a blob-like female character, raised in the debate over the first female lead.",
+      "timestamp": "01:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clu_Clu_Land",
+          "label": "Wikipedia: Clu Clu Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "003-clu-clu-land",
+      "episode_title": "CLU CLU LAND"
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "NES game with a screen showing a woman, discussed in the debate over first female characters.",
+      "timestamp": "01:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Capcom game ported by Micronics, compared for difficulty and for avoiding weapon drops.",
+      "timestamp": "05:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shooter that Micronics also ported to the NES.",
+      "timestamp": "05:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Publisher of Ghosts 'n Goblins and 1942.",
+      "timestamp": "05:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared on power-up design: it never re-offers a power-up you already have.",
+      "timestamp": "11:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "NES game the hosts say Athena most resembles, with its wings and similar scale.",
+      "timestamp": "11:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "Greek mythology",
+      "kind": "event_or_term",
+      "description": "Athena shares only a name with the goddess of wisdom; the game has no real Greek influence.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena",
+          "label": "Wikipedia: Athena",
+          "source": "wikipedia",
+          "note": "Ancient Greek goddess"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon",
+      "kind": "other",
+      "description": "The odd spiral transition in the intro was compared to Pokemon battle transitions.",
+      "timestamp": "18:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon",
+          "label": "Wikipedia: Pokémon",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Athena Asamiya",
+      "kind": "other",
+      "description": "Athena's descendant, from Psycho Soldier and a King of Fighters staple, with purple hair and a schoolgirl outfit.",
+      "timestamp": "28:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_Asamiya",
+          "label": "Wikipedia: Athena Asamiya",
+          "source": "wikipedia",
+          "note": "Fictional character from Psycho Soldier and The King of Fighters"
+        }
+      ]
+    },
+    {
+      "name": "Psycho Soldier",
+      "kind": "game",
+      "description": "SNK game starring Athena Asamiya, far more popular than the original Athena.",
+      "timestamp": "28:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Psycho_Soldier",
+          "label": "Wikipedia: Psycho Soldier",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "The King of Fighters",
+      "kind": "game",
+      "description": "SNK fighting series where Athena Asamiya is a main staple.",
+      "timestamp": "29:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_King_of_Fighters",
+          "label": "Wikipedia: The King of Fighters",
+          "source": "wikipedia",
+          "note": "Fighting video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "SNK vs. Capcom: SVC Chaos",
+      "kind": "game",
+      "description": "Crossover fighter where Athena appears as a secret boss in heaven, using her moves from the NES-era game.",
+      "timestamp": "29:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK_vs._Capcom%3A_SVC_Chaos",
+          "label": "Wikipedia: SNK vs. Capcom: SVC Chaos",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shooter whose volcano stages got a joking mention during the SVC Chaos secret boss discussion.",
+      "timestamp": "29:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Neo Geo Battle Coliseum",
+      "kind": "game",
+      "description": "SNK crossover fighter where Athena is a playable character in her red bikini.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Battle_Coliseum",
+          "label": "Wikipedia: Neo Geo Battle Coliseum",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "SNK vs. Capcom: Card Fighters' Clash",
+      "kind": "game",
+      "description": "Neo Geo Pocket card game in which Athena appears as a collectible card.",
+      "timestamp": "30:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK_vs._Capcom%3A_Card_Fighters",
+          "label": "Wikipedia: SNK vs. Capcom: Card Fighters",
+          "source": "wikipedia",
+          "note": "Digital collectible card game based on video games by Capcom and SNK"
+        }
+      ]
+    },
+    {
+      "name": "Neo Geo Pocket",
+      "kind": "hardware",
+      "description": "SNK's handheld system that hosted the card game, clarified after confusion with the Neo Geo console.",
+      "timestamp": "30:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
+          "label": "Wikipedia: Neo Geo Pocket",
+          "source": "wikipedia",
+          "note": "Line of handheld video game consoles"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Cited as the era when obscure characters appearing in crossover games became normal.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "i-mode",
+      "kind": "event_or_term",
+      "description": "NTT Docomo's mobile internet service on which Athena Full Throttle was released in Japan.",
+      "timestamp": "31:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/I-mode",
+          "label": "Wikipedia: I-mode",
+          "source": "wikipedia",
+          "note": "Japanese mobile internet service"
+        }
+      ]
+    },
+    {
+      "name": "Virtual YouTuber",
+      "kind": "event_or_term",
+      "description": "Athena Asamiya was announced as a virtual YouTube vlogger in September 2018.",
+      "timestamp": "33:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/VTuber",
+          "label": "Wikipedia: VTuber",
+          "source": "wikipedia",
+          "note": "Streamers that use virtual avatars"
+        }
+      ]
+    }
+  ]
+}

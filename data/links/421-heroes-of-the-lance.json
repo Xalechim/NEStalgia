@@ -1,0 +1,533 @@
+{
+  "episode": 421,
+  "title": "421 - Heroes of the Lance",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "9d35f0446c76",
+  "items": [
+    {
+      "name": "Advanced Dungeons & Dragons: Heroes of the Lance",
+      "kind": "game",
+      "description": "The episode's game, an action dungeon crawler set in the Dragonlance world with eight preset heroes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Advanced_Dungeons_%26_Dragons%3A_Heroes_of_the_Lance",
+          "label": "Wikipedia: Advanced Dungeons & Dragons: Heroes of the Lance",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dungeons & Dragons",
+      "kind": "other",
+      "description": "The tabletop role-playing game the hosts compare the video game against.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+          "label": "Wikipedia: Dungeons & Dragons",
+          "source": "wikipedia",
+          "note": "Fantasy role-playing game"
+        }
+      ]
+    },
+    {
+      "name": "Dragonlance",
+      "kind": "other",
+      "description": "The D&D campaign setting and book series this game is based on.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragonlance",
+          "label": "Wikipedia: Dragonlance",
+          "source": "wikipedia",
+          "note": "Dungeons & Dragons fictional campaign setting"
+        }
+      ]
+    },
+    {
+      "name": "Goldmoon",
+      "kind": "other",
+      "description": "One of the eight heroes and the only one who can cast the staff's spells.",
+      "timestamp": "25:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goldmoon",
+          "label": "Wikipedia: Goldmoon",
+          "source": "wikipedia",
+          "note": "Fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry",
+      "kind": "game",
+      "description": "Dungeon-crawler RPG series the hosts expected this game to resemble.",
+      "timestamp": "06:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_(video_game_series)",
+          "label": "Wikipedia: Wizardry (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest",
+      "kind": "game",
+      "description": "Early console RPG whose menu commands the hosts compare to this game's menus.",
+      "timestamp": "09:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest",
+          "label": "Wikipedia: Dragon Quest",
+          "source": "wikipedia",
+          "note": "Japanese video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as an analogy for picking up a coin through menus.",
+      "timestamp": "09:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Cited because Cloud already holds his Buster Sword, unlike here.",
+      "timestamp": "23:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "NES RPG where you must buy weapons in town before fighting.",
+      "timestamp": "23:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Morrowind",
+      "kind": "game",
+      "description": "The hosts compare this game's hidden to-hit rolls to the combat in The Elder Scrolls III: Morrowind.",
+      "timestamp": "16:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_III%3A_Morrowind",
+          "label": "Wikipedia: The Elder Scrolls III: Morrowind",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ultima IV: Quest of the Avatar",
+      "kind": "game",
+      "description": "Famous for its richly written 64-page manual, contrasted with this game's dry manual.",
+      "timestamp": "25:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_IV%3A_Quest_of_the_Avatar",
+          "label": "Wikipedia: Ultima IV: Quest of the Avatar",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "420-ultima-quest-of-the-avatar",
+      "episode_title": "Ultima: Quest of the Avatar"
+    },
+    {
+      "name": "Shadowgate",
+      "kind": "game",
+      "description": "Point-and-click adventure the hosts say this game's dungeon logic fails to match.",
+      "timestamp": "34:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadowgate",
+          "label": "Wikipedia: Shadowgate",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "246-shadowgate",
+      "episode_title": "Shadowgate"
+    },
+    {
+      "name": "Maniac Mansion",
+      "kind": "game",
+      "description": "Point-and-click adventure Sean guesses while trying to recall Shadowgate.",
+      "timestamp": "34:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Maniac_Mansion",
+          "label": "Wikipedia: Maniac Mansion",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "367-maniac-mansion",
+      "episode_title": "Maniac Mansion"
+    },
+    {
+      "name": "Gauntlet",
+      "kind": "game",
+      "description": "Arcade dungeon brawler, cited as what D&D is not.",
+      "timestamp": "36:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)",
+          "label": "Wikipedia: Gauntlet (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "108-gauntlet",
+      "episode_title": "GAUNTLET"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Used to argue that being a character on screen does not make a game role-playing.",
+      "timestamp": "53:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Joe's childhood game that he could spend years playing and mastering.",
+      "timestamp": "39:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "kind": "game",
+      "description": "Modern D&D RPG the hosts hold up as the best video game take on D&D.",
+      "timestamp": "41:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldur's_Gate_3",
+          "label": "Wikipedia: Baldur's Gate 3",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Baldur's Gate",
+      "kind": "game",
+      "description": "Forgotten Realms CRPG series, the hosts' example of competent D&D games.",
+      "timestamp": "41:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldur's_Gate_(video_game)",
+          "label": "Wikipedia: Baldur's Gate (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Neverwinter Nights",
+      "kind": "game",
+      "description": "Forgotten Realms CRPG praised for its modding community.",
+      "timestamp": "41:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neverwinter_Nights_(2002_video_game)",
+          "label": "Wikipedia: Neverwinter Nights (2002 video game)",
+          "source": "wikipedia",
+          "note": "Dungeons & Dragons video game"
+        }
+      ]
+    },
+    {
+      "name": "Icewind Dale",
+      "kind": "game",
+      "description": "Forgotten Realms CRPG listed among competent D&D games.",
+      "timestamp": "41:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Icewind_Dale",
+          "label": "Wikipedia: Icewind Dale",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Forgotten Realms",
+      "kind": "other",
+      "description": "The other major D&D setting, home of Baldur's Gate and Pool of Radiance.",
+      "timestamp": "41:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Forgotten_Realms",
+          "label": "Wikipedia: Forgotten Realms",
+          "source": "wikipedia",
+          "note": "Dungeons & Dragons fictional campaign setting"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls",
+      "kind": "game",
+      "description": "Series the hosts say took cues from D&D and gets closest to \"be whatever you want\".",
+      "timestamp": "43:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls",
+          "label": "Wikipedia: The Elder Scrolls",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Dragons of Flame",
+      "kind": "game",
+      "description": "The sequel to Heroes of the Lance that the hosts will cover later.",
+      "timestamp": "46:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragons_of_Flame_(video_game)",
+          "label": "Wikipedia: Dragons of Flame (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "DragonStrike",
+      "kind": "game",
+      "description": "NES dragon-riding flight sim set in D&D that the hosts are curious about.",
+      "timestamp": "49:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DragonStrike_(video_game)",
+          "label": "Wikipedia: DragonStrike (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pool of Radiance",
+      "kind": "game",
+      "description": "Forgotten Realms RPG, the first game in that setting, coming to the NES.",
+      "timestamp": "49:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pool_of_Radiance",
+          "label": "Wikipedia: Pool of Radiance",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Dungeons & Dragons: Hillsfar",
+      "kind": "game",
+      "description": "Another Forgotten Realms D&D game coming to the NES.",
+      "timestamp": "50:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hillsfar",
+          "label": "Wikipedia: Hillsfar",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Warhammer",
+      "kind": "other",
+      "description": "Games Workshop franchise cited as an example of a license anyone can use, leading to uneven games.",
+      "timestamp": "48:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Warhammer_Fantasy_(setting)",
+          "label": "Wikipedia: Warhammer Fantasy (setting)",
+          "source": "wikipedia",
+          "note": "High-fantasy setting, created by Games Workshop"
+        }
+      ]
+    },
+    {
+      "name": "Games Workshop",
+      "kind": "company",
+      "description": "Warhammer rights holder that licenses the property widely.",
+      "timestamp": "48:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Games_Workshop",
+          "label": "Wikipedia: Games Workshop",
+          "source": "wikipedia",
+          "note": "British maker of miniature wargames"
+        }
+      ]
+    },
+    {
+      "name": "U.S. Gold",
+      "kind": "company",
+      "description": "The developer/publisher the hosts jokingly blame for making a game to hate players.",
+      "timestamp": "53:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/U.S._Gold",
+          "label": "Wikipedia: U.S. Gold",
+          "source": "wikipedia",
+          "note": "British video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "The hosts joke that they are a month from the Bills losing their first Super Bowl.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "Super Bowl XXV",
+      "kind": "event_or_term",
+      "description": "The 1991 Super Bowl, the Bills' first of four straight losses.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl_XXV",
+          "label": "Wikipedia: Super Bowl XXV",
+          "source": "wikipedia",
+          "note": "1991 edition of the Super Bowl"
+        }
+      ]
+    },
+    {
+      "name": "Dissolution of the Soviet Union",
+      "kind": "event_or_term",
+      "description": "The event Mike jokes is 11 months away from 1991's start.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union",
+          "label": "Wikipedia: Dissolution of the Soviet Union",
+          "source": "wikipedia",
+          "note": "1988–1991 breakup of the sovereign state"
+        }
+      ]
+    },
+    {
+      "name": "Macarena",
+      "kind": "film_tv_music",
+      "description": "The 1990s dance song the hosts joke about in place of the Disks of Mishakal.",
+      "timestamp": "13:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Macarena",
+          "label": "Wikipedia: Macarena",
+          "source": "wikipedia",
+          "note": "1993 single by Los del Río"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch 2",
+      "kind": "hardware",
+      "description": "Console the hosts jokingly say they are playing in \"Switch 2 Stalgia\".",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+          "label": "Wikipedia: Nintendo Switch 2",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Computer role-playing game",
+      "kind": "event_or_term",
+      "description": "The CRPG genre the hosts say comes closest to having a game master.",
+      "timestamp": "02:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Role-playing_video_game",
+          "label": "Wikipedia: Role-playing video game",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Dungeon Master",
+      "kind": "event_or_term",
+      "description": "The game master role in D&D that video games struggle to replace.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeon_Master",
+          "label": "Wikipedia: Dungeon Master",
+          "source": "wikipedia",
+          "note": "Game referee in Dungeons & Dragons"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

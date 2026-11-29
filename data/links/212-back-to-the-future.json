@@ -1,0 +1,597 @@
+{
+  "episode": 212,
+  "title": "212 - Back to the Future",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget exhausted; Wikipedia only)",
+  "transcript_hash": "952a102a3965",
+  "items": [
+    {
+      "name": "Back to the Future (NES)",
+      "kind": "game",
+      "description": "This episode's game: LJN's 1989 side-scrolling take on the movie, with clock collecting and bonus stages.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_(1989_video_game)",
+          "label": "Wikipedia: Back to the Future (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "The 1985 movie the game is based on; the hosts debate how well the game follows it.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future Part III",
+      "kind": "film_tv_music",
+      "description": "The trilogy's finale, which Sean thinks doesn't get enough praise.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III",
+          "label": "Wikipedia: Back to the Future Part III",
+          "source": "wikipedia",
+          "note": "1990 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "354-back-to-the-future-part-ii-iii",
+      "episode_title": "Back to the Future Part II & III"
+    },
+    {
+      "name": "Back to the Future Part II",
+      "kind": "film_tv_music",
+      "description": "The sequel where Marty plays Wild Gunman and Biff gets the sports almanac.",
+      "timestamp": "16:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_II",
+          "label": "Wikipedia: Back to the Future Part II",
+          "source": "wikipedia",
+          "note": "1989 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "354-back-to-the-future-part-ii-iii",
+      "episode_title": "Back to the Future Part II & III"
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "The toy company that published this game and many other licensed NES games.",
+      "timestamp": "41:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Michael J. Fox",
+      "kind": "person",
+      "description": "Star of the movies, whose likeness in the manual art looks inconsistent.",
+      "timestamp": "02:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_J._Fox",
+          "label": "Wikipedia: Michael J. Fox",
+          "source": "wikipedia",
+          "note": "Canadian-American actor and activist (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "DeLorean time machine",
+      "kind": "other",
+      "description": "The car/time machine from the movies, which you drive in the final stage.",
+      "timestamp": "02:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DeLorean_time_machine",
+          "label": "Wikipedia: DeLorean time machine",
+          "source": "wikipedia",
+          "note": "Back to the Future time travel vehicle"
+        }
+      ]
+    },
+    {
+      "name": "Biff Tannen",
+      "kind": "other",
+      "description": "The bully villain of the movies, whose gang you fend off in the diner stage.",
+      "timestamp": "17:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Biff_Tannen",
+          "label": "Wikipedia: Biff Tannen",
+          "source": "wikipedia",
+          "note": "Back to the Future character"
+        }
+      ]
+    },
+    {
+      "name": "The Time Machine",
+      "kind": "film_tv_music",
+      "description": "H.G. Wells novel; Sean wished the trilogy ended in its far future with the Eloi and Morlocks.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Time_Machine",
+          "label": "Wikipedia: The Time Machine",
+          "source": "wikipedia",
+          "note": "1895 dystopian science fiction novella by H. G. Wells"
+        }
+      ]
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "Game whose End of Time level Sean wanted Marty to visit.",
+      "timestamp": "04:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Paperboy",
+      "kind": "game",
+      "description": "The game the street obstacle-course levels are compared to.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "147-paperboy",
+      "episode_title": "Paperboy"
+    },
+    {
+      "name": "Air Fortress",
+      "kind": "game",
+      "description": "Earlier NES episode with a similar race against the clock.",
+      "timestamp": "10:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Air_Fortress",
+          "label": "Wikipedia: Air Fortress",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "211-air-fortress",
+      "episode_title": "Air Fortress"
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "PlayStation series used to compare the game's level structure and map screens.",
+      "timestamp": "13:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Flintstones",
+      "kind": "film_tv_music",
+      "description": "Cartoon cited for the 1950s bowling joke.",
+      "timestamp": "15:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Flintstones",
+          "label": "Wikipedia: The Flintstones",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "The Honeymooners",
+      "kind": "film_tv_music",
+      "description": "1950s sitcom Fred Flintstone parodied.",
+      "timestamp": "15:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Honeymooners",
+          "label": "Wikipedia: The Honeymooners",
+          "source": "wikipedia",
+          "note": "American television sitcom (1955–1956)"
+        }
+      ]
+    },
+    {
+      "name": "Wild Gunman",
+      "kind": "game",
+      "description": "Shooting game Marty plays in Part II, suggested as a weapon idea.",
+      "timestamp": "16:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wild_Gunman",
+          "label": "Wikipedia: Wild Gunman",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "016-wild-gunman",
+      "episode_title": "WILD GUNMAN"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The NES light gun the hosts joked could be Marty's weapon.",
+      "timestamp": "16:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Johnny B. Goode",
+      "kind": "film_tv_music",
+      "description": "Chuck Berry song Marty plays in the movie and one of two songs in the game.",
+      "timestamp": "39:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Johnny_B._Goode",
+          "label": "Wikipedia: Johnny B. Goode",
+          "source": "wikipedia",
+          "note": "1958 single by Chuck Berry"
+        }
+      ]
+    },
+    {
+      "name": "The Power of Love (Huey Lewis and the News song)",
+      "kind": "film_tv_music",
+      "description": "Huey Lewis hit from the movie; the game uses a sped-up riff.",
+      "timestamp": "39:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Power_of_Love_(Huey_Lewis_and_the_News_song)",
+          "label": "Wikipedia: The Power of Love (Huey Lewis and the News song)",
+          "source": "wikipedia",
+          "note": "1985 single by Huey Lewis and the News"
+        }
+      ]
+    },
+    {
+      "name": "Huey Lewis and the News",
+      "kind": "person",
+      "description": "Band behind The Power of Love and Back in Time.",
+      "timestamp": "39:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Huey_Lewis_and_the_News",
+          "label": "Wikipedia: Huey Lewis and the News",
+          "source": "wikipedia",
+          "note": "American rock band"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters (NES)",
+      "kind": "game",
+      "description": "Another LJN movie game, compared favorably to this one.",
+      "timestamp": "41:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+          "label": "Wikipedia: Ghostbusters (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jaws (NES)",
+      "kind": "game",
+      "description": "LJN's Jaws game, which Sean forgot was LJN's.",
+      "timestamp": "41:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future (MSX)",
+      "kind": "game",
+      "description": "One of the earlier computer Back to the Future games, where Marty is tiny.",
+      "timestamp": "43:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_(1985_video_game)",
+          "label": "Wikipedia: Back to the Future (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future Part II & III (NES)",
+      "kind": "game",
+      "description": "The upcoming NES game combining both sequels.",
+      "timestamp": "46:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_II_%26_III",
+          "label": "Wikipedia: Back to the Future Part II & III",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "354-back-to-the-future-part-ii-iii",
+      "episode_title": "Back to the Future Part II & III"
+    },
+    {
+      "name": "Universal Studios Theme Parks Adventure",
+      "kind": "game",
+      "description": "GameCube launch title Mike owns, where you ride the Back to the Future attraction.",
+      "timestamp": "47:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Universal_Studios_Theme_Parks_Adventure",
+          "label": "Wikipedia: Universal Studios Theme Parks Adventure",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future: The Ride",
+      "kind": "event_or_term",
+      "description": "Universal Studios theme park ride where you chase Biff's DeLorean.",
+      "timestamp": "47:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future%3A_The_Ride",
+          "label": "Wikipedia: Back to the Future: The Ride",
+          "source": "wikipedia",
+          "note": "Theme park ride"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future: The Game",
+      "kind": "game",
+      "description": "Telltale's episodic adventure game, which Mike and Joe have mixed expectations about.",
+      "timestamp": "48:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future%3A_The_Game",
+          "label": "Wikipedia: Back to the Future: The Game",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Telltale Games",
+      "kind": "company",
+      "description": "Developer of the episodic Back to the Future game.",
+      "timestamp": "48:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Telltale_Games",
+          "label": "Wikipedia: Telltale Games",
+          "source": "wikipedia",
+          "note": "American video game developer (2004–2018)"
+        }
+      ]
+    },
+    {
+      "name": "Exerion",
+      "kind": "game",
+      "description": "Famicom game in the next Nostalgia Bites double feature.",
+      "timestamp": "51:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Exerion",
+          "label": "Wikipedia: Exerion",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Formation Z",
+      "kind": "game",
+      "description": "Famicom game in the next Nostalgia Bites double feature.",
+      "timestamp": "51:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formation_Z",
+          "label": "Wikipedia: Formation Z",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bad Street Brawler",
+      "kind": "game",
+      "description": "Next week's regular NES episode.",
+      "timestamp": "52:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bad_Street_Brawler",
+          "label": "Wikipedia: Bad Street Brawler",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "213-bad-street-brawler",
+      "episode_title": "Bad Street Brawler"
+    },
+    {
+      "name": "Top Gun (NES)",
+      "kind": "game",
+      "description": "Earlier episode where the hosts struggled with carrier landings.",
+      "timestamp": "34:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun_(1987_video_game)",
+          "label": "Wikipedia: Top Gun (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Home Alone (NES)",
+      "kind": "game",
+      "description": "Movie-based platformer the hosts used as an example of making a game fit a license.",
+      "timestamp": "45:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Home_Alone_(video_game)",
+          "label": "Wikipedia: Home Alone (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Simpsons",
+      "kind": "film_tv_music",
+      "description": "Show the hosts say would parody a game like this, with Bart at the arcade.",
+      "timestamp": "26:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons",
+          "label": "Wikipedia: The Simpsons",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Futurama",
+      "kind": "film_tv_music",
+      "description": "Show where a game like the kiss-dodging level might be parodied.",
+      "timestamp": "26:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Futurama",
+          "label": "Wikipedia: Futurama",
+          "source": "wikipedia",
+          "note": "American animated sci-fi sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Classic arcade shooter compared to the incoming kisses.",
+      "timestamp": "26:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Robert Zemeckis",
+      "kind": "person",
+      "description": "Director of the trilogy who would approve the theme park ride.",
+      "timestamp": "57:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_Zemeckis",
+          "label": "Wikipedia: Robert Zemeckis",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1951)"
+        }
+      ]
+    },
+    {
+      "name": "Harry Potter and the Prisoner of Azkaban",
+      "kind": "film_tv_music",
+      "description": "Used as an example of closed-loop time travel.",
+      "timestamp": "55:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Prisoner_of_Azkaban_(film)",
+          "label": "Wikipedia: Harry Potter and the Prisoner of Azkaban (film)",
+          "source": "wikipedia",
+          "note": "2004 epic fantasy film by Alfonso Cuarón"
+        }
+      ]
+    },
+    {
+      "name": "Dark",
+      "kind": "film_tv_music",
+      "description": "Netflix time travel series Joe recommends.",
+      "timestamp": "55:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_(TV_series)",
+          "label": "Wikipedia: Dark (TV series)",
+          "source": "wikipedia",
+          "note": "2017 German science-fiction television series"
+        }
+      ]
+    },
+    {
+      "name": "Primer",
+      "kind": "film_tv_music",
+      "description": "Time travel film Joe recommends.",
+      "timestamp": "55:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Primer_(film)",
+          "label": "Wikipedia: Primer (film)",
+          "source": "wikipedia",
+          "note": "2004 film by Shane Carruth"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games; this game did not make it.",
+      "timestamp": "49:42",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

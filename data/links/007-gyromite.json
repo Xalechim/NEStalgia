@@ -1,0 +1,335 @@
+{
+  "episode": 7,
+  "title": "007 - Gyromite",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "301ea59ce965",
+  "items": [
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "The episode's game: a 1985 NES puzzle game played with R.O.B. or a second controller; the hosts find it boring.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/7323/gyromite/",
+          "label": "Gyromite - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Robot_Gyro",
+          "label": "Robot Gyro - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Gyromite%20%28World%29_text.pdf",
+          "label": "Gyromite manual (archive.org)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's Robotic Operating Buddy, the toy robot accessory that pushes the buttons for Gyromite.",
+      "timestamp": "00:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Accessories/R_O_B",
+          "label": "R.O.B. - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Nintendo marketed the NES as a toy rather than a computer system, partly through R.O.B.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared to Gyromite: a full Mario level would never give you a thousand seconds.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Star Fox 64",
+      "kind": "game",
+      "description": "One of the later games where R.O.B. makes a cameo.",
+      "timestamp": "05:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_64",
+          "label": "Wikipedia: Star Fox 64",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "R.O.B. appears as a fighter in Smash Bros., which the hosts call pretty cool.",
+      "timestamp": "05:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Another NES-era Nintendo property that came back in Smash.",
+      "timestamp": "05:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Clu Clu Land",
+      "kind": "game",
+      "description": "Earlier NES game; its Bubbles character is joked about as a Smash candidate, and it has 299 levels.",
+      "timestamp": "05:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clu_Clu_Land",
+          "label": "Wikipedia: Clu Clu Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10182/clu-clu-land/releases/",
+          "label": "Clu Clu Land - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "003-clu-clu-land",
+      "episode_title": "CLU CLU LAND"
+    },
+    {
+      "name": "Moon Shoes",
+      "kind": "other",
+      "description": "Bouncy toy shoes Joe bought as a kid that disappointed him, compared to R.O.B.",
+      "timestamp": "06:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moon_shoes",
+          "label": "Wikipedia: Moon shoes",
+          "source": "wikipedia",
+          "note": "Footwear with trampoline-like springs"
+        }
+      ]
+    },
+    {
+      "name": "Toys \"R\" Us",
+      "kind": "company",
+      "description": "The toy store where the host saw and bought Moon Shoes.",
+      "timestamp": "06:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Twitch",
+      "kind": "website_or_article",
+      "description": "The hosts promise a Twitch stream playing Gyromite with R.O.B. if the episode gets enough listens.",
+      "timestamp": "08:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twitch_(service)",
+          "label": "Wikipedia: Twitch (service)",
+          "source": "wikipedia",
+          "note": "American live-streaming platform"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "Example of Nintendo building a gimmick (Cappy) first and then a game around it.",
+      "timestamp": "12:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Another example of Nintendo designing around a core gimmick.",
+      "timestamp": "12:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dark Souls III",
+      "kind": "game",
+      "description": "Used in the hosts' joke about choosing between it and Gyromite with R.O.B.",
+      "timestamp": "14:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls_III",
+          "label": "Wikipedia: Dark Souls III",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Humble Bundle",
+      "kind": "company",
+      "description": "The monthly game bundle mentioned in the Dark Souls 3 pre-order joke.",
+      "timestamp": "14:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Humble_Bundle",
+          "label": "Wikipedia: Humble Bundle",
+          "source": "wikipedia",
+          "note": "Digital storefront company selling video games and e-books"
+        }
+      ]
+    },
+    {
+      "name": "eBay",
+      "kind": "company",
+      "description": "Where the hosts joke you could buy R.O.B. and a copy of Gyromite.",
+      "timestamp": "14:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EBay",
+          "label": "Wikipedia: EBay",
+          "source": "wikipedia",
+          "note": "American multinational e-commerce corporation"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list and verdicts (Essential, Play It, Skip It) on every game; Gyromite does not make it.",
+      "timestamp": "14:04",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "Earlier episode game rated Skip It as a primitive version of its sport.",
+      "timestamp": "16:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "Earlier NES launch game also rated Skip It on the site.",
+      "timestamp": "16:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "The next episode's game, teased at the end.",
+      "timestamp": "18:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "The only other game made for R.O.B.; the hosts say there are two games for him.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/12135",
+          "label": "Stack-Up - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    }
+  ]
+}

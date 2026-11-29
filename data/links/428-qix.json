@@ -1,0 +1,429 @@
+{
+  "episode": 428,
+  "title": "428 - Qix",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "8edd413dc0d4",
+  "items": [
+    {
+      "name": "Qix",
+      "kind": "game",
+      "description": "The episode's main game: Taito's 1981 arcade title where you draw lines to claim territory while avoiding the Qix.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Qix",
+          "label": "Wikipedia: Qix",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Japanese company that released the original Qix arcade game.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Frogger",
+      "kind": "game",
+      "description": "Classic arcade game named among the early arcade hits.",
+      "timestamp": "00:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frogger",
+          "label": "Wikipedia: Frogger",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Q*bert",
+      "kind": "game",
+      "description": "Early arcade classic mentioned alongside Frogger and Pac-Man.",
+      "timestamp": "00:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Q*bert",
+          "label": "Wikipedia: Q*bert",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "163-q-bert",
+      "episode_title": "Q*Bert"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Arcade classic; the hosts contrast its predictable ghosts with the random Qix.",
+      "timestamp": "00:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Early arcade classic named among games found in any arcade.",
+      "timestamp": "00:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tron",
+      "kind": "film_tv_music",
+      "description": "Film the hosts compare to driving across an infinite space.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tron",
+          "label": "Wikipedia: Tron",
+          "source": "wikipedia",
+          "note": "1982 film by Steven Lisberger"
+        }
+      ]
+    },
+    {
+      "name": "Life",
+      "kind": "film_tv_music",
+      "description": "2017 sci-fi film whose chaotic alien monster reminds the hosts of the Qix.",
+      "timestamp": "06:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Life_(2017_film)",
+          "label": "Wikipedia: Life (2017 film)",
+          "source": "wikipedia",
+          "note": "2017 film by Daniel Espinosa"
+        }
+      ]
+    },
+    {
+      "name": "Jake Gyllenhaal",
+      "kind": "person",
+      "description": "Actor starring in the movie Life.",
+      "timestamp": "06:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jake_Gyllenhaal",
+          "label": "Wikipedia: Jake Gyllenhaal",
+          "source": "wikipedia",
+          "note": "American actor (born 1980)"
+        }
+      ]
+    },
+    {
+      "name": "Etch A Sketch",
+      "kind": "other",
+      "description": "Drawing toy the hosts compare Qix's line drawing to.",
+      "timestamp": "12:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Etch_A_Sketch",
+          "label": "Wikipedia: Etch A Sketch",
+          "source": "wikipedia",
+          "note": "Mechanical drawing toy"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Series whose backgrounds resemble the wallpapers that fill in Qix.",
+      "timestamp": "14:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Volfied",
+      "kind": "game",
+      "description": "Successor to Qix that adds capturable power-up blocks; also released as Ultimate Qix and Qix Neo.",
+      "timestamp": "33:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volfied",
+          "label": "Wikipedia: Volfied",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gals Panic",
+      "kind": "game",
+      "description": "Qix clone credited with starting the adult-themed uncover-the-image genre.",
+      "timestamp": "34:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gals_Panic",
+          "label": "Wikipedia: Gals Panic",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Bubble Bath Babes",
+      "kind": "game",
+      "description": "NES game the hosts covered on their Bites episode.",
+      "timestamp": "34:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubble_Bath_Babes",
+          "label": "Wikipedia: Bubble Bath Babes",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Qix++",
+      "kind": "game",
+      "description": "Modern Qix update released on Xbox Live Arcade and PSP.",
+      "timestamp": "36:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Qix%2B%2B",
+          "label": "Wikipedia: Qix++",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Championship Edition",
+      "kind": "game",
+      "description": "Modernized arcade classic like Qix++.",
+      "timestamp": "36:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition",
+          "label": "Wikipedia: Pac-Man Championship Edition",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders Extreme",
+      "kind": "game",
+      "description": "Another updated arcade classic compared to Qix++.",
+      "timestamp": "36:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders_Extreme",
+          "label": "Wikipedia: Space Invaders Extreme",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man World",
+      "kind": "game",
+      "description": "Platformer reimagining of Pac-Man, contrasted with Qix++.",
+      "timestamp": "36:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_World",
+          "label": "Wikipedia: Pac-Man World",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "Game whose costume matches Mario's outfit in the Qix Game Boy cutscene.",
+      "timestamp": "29:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario",
+      "kind": "game",
+      "description": "Mario and Luigi appear in the Game Boy version of Qix.",
+      "timestamp": "28:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that got a Nintendo-published Qix.",
+      "timestamp": "27:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Xbox Live Arcade",
+      "kind": "hardware",
+      "description": "Download service where Qix++ was released.",
+      "timestamp": "36:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_Live_Arcade",
+          "label": "Wikipedia: Xbox Live Arcade",
+          "source": "wikipedia",
+          "note": "Digital video game download service"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation Portable",
+      "kind": "hardware",
+      "description": "Handheld that got a Japan-only Qix++.",
+      "timestamp": "36:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+          "label": "Wikipedia: PlayStation Portable",
+          "source": "wikipedia",
+          "note": "Handheld video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Gyruss",
+      "kind": "game",
+      "description": "Arcade-style game the host repeatedly tried to get on the Essential Games List.",
+      "timestamp": "40:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gyruss",
+          "label": "Wikipedia: Gyruss",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "162-gyruss",
+      "episode_title": "GYRUSS"
+    },
+    {
+      "name": "Shadowgate",
+      "kind": "game",
+      "description": "Game cited as an Essential Games List pick that is not the best version.",
+      "timestamp": "41:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadowgate",
+          "label": "Wikipedia: Shadowgate",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "246-shadowgate",
+      "episode_title": "Shadowgate"
+    },
+    {
+      "name": "To the Earth",
+      "kind": "game",
+      "description": "Game the host brought up in the Best of 90 episode as an itch-scratching favorite.",
+      "timestamp": "38:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/To_the_Earth",
+          "label": "Wikipedia: To the Earth",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "236-to-the-earth",
+      "episode_title": "To The Earth"
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Used as an example of games needing complex special-move inputs.",
+      "timestamp": "40:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Untouchables",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "42:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Untouchables_(video_game)",
+          "label": "Wikipedia: The Untouchables (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "429-the-untouchables",
+      "episode_title": "The Untouchables"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games; Qix got one vote but not enough.",
+      "timestamp": "37:42",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

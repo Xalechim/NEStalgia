@@ -1,0 +1,477 @@
+{
+  "episode": 21,
+  "title": "021 - Donkey Kong Jr. Math",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "05e33832ad61",
+  "items": [
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "This episode's game: an edutainment NES title where two players race to build target numbers on vines.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8152/",
+          "label": "Donkey Kong Jr. Math - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Donkey%20Kong%20Jr.%20Math%20%28USA%2C%20Europe%29_text.pdf",
+          "label": "Donkey Kong Jr. Math manual (archive.org)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Arcade Archives Donkey Kong",
+      "kind": "game",
+      "description": "Nintendo Switch release of the arcade Donkey Kong announced at E3, with original, Japanese and international versions.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arcade_Archives",
+          "label": "Wikipedia: Arcade Archives",
+          "source": "wikipedia",
+          "note": "Video game series"
+        },
+        {
+          "url": "https://nintendolife.com/news/2018/06/arcade_archives_donkey_kong_available_now_on_switch_eshop_in_north_america_and_japan",
+          "label": "Arcade Archives Donkey Kong available now - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The 1981 arcade original, including its kill screen and the Mario and Pauline naming stories.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        },
+        {
+          "url": "https://www.guinnessworldrecords.com:443/world-records/620433-first-gamer-to-reach-the-kill-screen-on-donkey-kong",
+          "label": "First gamer to reach the kill screen on Donkey Kong - Guinness",
+          "source": "other"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "The console receiving the Donkey Kong arcade release.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "E3 2018",
+      "kind": "event_or_term",
+      "description": "The gaming expo where Nintendo announced Donkey Kong Arcade Archives and held the Treehouse presentation.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E3_2018",
+          "label": "Wikipedia: E3 2018",
+          "source": "wikipedia",
+          "note": "24th annual Electronic Entertainment Expo"
+        },
+        {
+          "url": "https://gameinformer.com/e3-2018/2018/06/14/original-donkey-kong-and-a-never-released-nintendo-arcade-game-come-to-switch",
+          "label": "Original Donkey Kong comes to Switch - Game Informer",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "The hosts mention being excited about Smash during the E3 announcements.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Ultimate",
+          "label": "Wikipedia: Super Smash Bros. Ultimate",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Billy Mitchell",
+      "kind": "person",
+      "description": "Famed Donkey Kong player associated with the kill screen.",
+      "timestamp": "01:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Billy_Mitchell_(gamer)",
+          "label": "Wikipedia: Billy Mitchell (gamer)",
+          "source": "wikipedia",
+          "note": "American video game player (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "The character named after Nintendo of America's landlord, according to the E3 story.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        },
+        {
+          "url": "https://games.slashdot.org/story/10/04/26/1627254/How-Nintendos-Mario-Got-His-Name",
+          "label": "How Nintendo's Mario Got His Name",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Mario Segale",
+      "kind": "person",
+      "description": "The landlord of Nintendo of America's warehouse, said to have inspired Mario's name.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Segale",
+          "label": "Wikipedia: Mario Segale",
+          "source": "wikipedia",
+          "note": "American businessman (1934–2018)"
+        }
+      ]
+    },
+    {
+      "name": "Pauline",
+      "kind": "other",
+      "description": "The Donkey Kong damsel, named after the NOA employee's girlfriend per the E3 Treehouse story.",
+      "timestamp": "03:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pauline_(Nintendo)",
+          "label": "Wikipedia: Pauline (Nintendo)",
+          "source": "wikipedia",
+          "note": "Fictional character in Nintendo's Mario and Donkey Kong franchises"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/primordial-pauline-how-did-marios-first-girlfriend-get-her-name/",
+          "label": "Primordial Pauline - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Don James",
+      "kind": "person",
+      "description": "The long-time Nintendo of America employee who told the Mario and Pauline naming stories at E3.",
+      "timestamp": "03:34",
+      "links": [
+        {
+          "url": "https://gamesbeat.com/a-lifetime-achievement-award-for-don-james-nintendos-behind-the-scenes-man-interview/",
+          "label": "Don James interview - GamesBeat",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "The R.O.B. block-stacking NES game the hosts compare to Math as an honor-system game.",
+      "timestamp": "05:01",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/12135",
+          "label": "Stack-Up - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "The arcade game whose assets and engine Math reuses.",
+      "timestamp": "06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Casio",
+      "kind": "company",
+      "description": "Calculator maker the hosts cite as proof calculators were already available in the 1980s.",
+      "timestamp": "07:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Casio",
+          "label": "Wikipedia: Casio",
+          "source": "wikipedia",
+          "note": "Japanese electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "A Zapper black box game mentioned as part of the Zapper category.",
+      "timestamp": "10:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://blog.ha.com/collectors-guide-to-nes-black-box-games-part-1",
+          "label": "Why Are NES Black Box Games So Collectible?",
+          "source": "other"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Wild Gunman",
+      "kind": "game",
+      "description": "Another Zapper black box game.",
+      "timestamp": "10:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wild_Gunman",
+          "label": "Wikipedia: Wild Gunman",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "016-wild-gunman",
+      "episode_title": "WILD GUNMAN"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Another Zapper black box game.",
+      "timestamp": "10:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Nintendo Entertainment System Zapper",
+      "kind": "hardware",
+      "description": "The light gun whose logo marks the Zapper category of black box games.",
+      "timestamp": "10:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Console where Math was sold on Virtual Console for $5.",
+      "timestamp": "11:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Wii U",
+      "kind": "hardware",
+      "description": "Console where Math was sold on Virtual Console for $5.",
+      "timestamp": "11:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_U",
+          "label": "Wikipedia: Wii U",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Console",
+      "kind": "event_or_term",
+      "description": "Nintendo's digital re-release service that sold Math for $5.",
+      "timestamp": "11:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtual_Console",
+          "label": "Wikipedia: Virtual Console",
+          "source": "wikipedia",
+          "note": "Line of downloadable video games for several Nintendo platforms"
+        },
+        {
+          "url": "https://www.nintendolife.com/reviews/wiiu-eshop/donkey_kong_jr_math_nes",
+          "label": "Donkey Kong Jr. Math Wii U review - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Carmen Sandiego",
+      "kind": "game",
+      "description": "Cited as a good educational game series.",
+      "timestamp": "12:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carmen_Sandiego_(video_game_series)",
+          "label": "Wikipedia: Carmen Sandiego (video game series)",
+          "source": "wikipedia",
+          "note": "American educational mystery video game series"
+        }
+      ]
+    },
+    {
+      "name": "The Oregon Trail",
+      "kind": "game",
+      "description": "Held up as the pinnacle of educational games, from 1971, with money-management and dysentery.",
+      "timestamp": "12:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Oregon_Trail_(1971_video_game)",
+          "label": "Wikipedia: The Oregon Trail (1971 video game)",
+          "source": "wikipedia",
+          "note": "Text-based strategy game"
+        }
+      ]
+    },
+    {
+      "name": "Funky Kong",
+      "kind": "other",
+      "description": "A Donkey Kong Country character joked about for the 'funky' essential games list.",
+      "timestamp": "14:17",
+      "links": [
+        {
+          "url": "https://www.smithsonianmag.com/history/forgotten-history-oregon-trail-how-it-was-made-180959851/",
+          "label": "Forgotten History of The Oregon Trail - Smithsonian",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "The SNES game where Funky Kong debuted.",
+      "timestamp": "14:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country (TV series)",
+      "kind": "film_tv_music",
+      "description": "The 1990s animated show the hosts joke about when mentioning Donkey Kong TV shows.",
+      "timestamp": "14:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country_(TV_series)",
+          "label": "Wikipedia: Donkey Kong Country (TV series)",
+          "source": "wikipedia",
+          "note": "Animated television series"
+        }
+      ]
+    },
+    {
+      "name": "TI-84",
+      "kind": "hardware",
+      "description": "Graphing calculator Mike says is more fun than this game.",
+      "timestamp": "24:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TI-84_Plus_series",
+          "label": "Wikipedia: TI-84 Plus series",
+          "source": "wikipedia",
+          "note": "Line of graphing calculators produced by Texas Instruments"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Joked about as something you can play on a TI-84.",
+      "timestamp": "24:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mario Bros.",
+      "kind": "game",
+      "description": "The next episode's game.",
+      "timestamp": "24:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Bros.",
+          "label": "Wikipedia: Mario Bros.",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "022-mario-bros",
+      "episode_title": "MARIO BROS."
+    }
+  ]
+}

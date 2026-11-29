@@ -1,0 +1,560 @@
+{
+  "episode": 5,
+  "title": "005 - Excitebike",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "7aff3c5b2965",
+  "items": [
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "The episode's game: a 1984 Nintendo motocross racer with time trials and a track designer.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://StrategyWiki.org/wiki/Excitebike",
+          "label": "StrategyWiki: Excitebike",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7469/",
+          "label": "MobyGames: Excitebike",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Excitebike%20%28Japan%2C%20USA%29_text.pdf",
+          "label": "Excitebike NES manual (archive.org)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Excitebike speedruns",
+      "kind": "event_or_term",
+      "description": "World record runs the hosts watched, where players throttle flat out and bounce over hills.",
+      "timestamp": "08:02",
+      "links": [
+        {
+          "url": "https://speedrun.com/excitebike_nes/news",
+          "label": "speedrun.com: Excitebike (NES)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Trials Fusion",
+      "kind": "game",
+      "description": "Modern physics-based stunt racer the hosts compared Excitebike's time trial mode to.",
+      "timestamp": "05:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trials_Fusion",
+          "label": "Wikipedia: Trials Fusion",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo",
+      "kind": "hardware",
+      "description": "Console a hypothetical Excitebike sequel could have used for more course pieces.",
+      "timestamp": "06:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo e-Reader",
+      "kind": "hardware",
+      "description": "Game Boy Advance add-on that scanned cards, including an Excitebike version that could save courses.",
+      "timestamp": "21:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_e-Reader",
+          "label": "Wikipedia: Nintendo e-Reader",
+          "source": "wikipedia",
+          "note": "Add-on for the Game Boy Advance"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Concepts/e_Reader",
+          "label": "Giant Bomb: e-Reader",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld that ran the e-Reader version of Excitebike.",
+      "timestamp": "21:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "3D Classics: Excitebike",
+      "kind": "game",
+      "description": "The 3DS remake of Excitebike with faux 3D visuals.",
+      "timestamp": "21:57",
+      "links": [
+        {
+          "url": "https://nintendo.co.uk/Games/Nintendo-3DS-download-software/3D-Classics-Excitebike--298065.html",
+          "label": "3D Classics Excitebike (Nintendo)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "NES Remix",
+      "kind": "game",
+      "description": "Wii U collection of short challenges built from NES games, including Excitebike.",
+      "timestamp": "22:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Remix",
+          "label": "Wikipedia: NES Remix",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Maker",
+      "kind": "game",
+      "description": "Course-making game compared to Excitebike's design mode.",
+      "timestamp": "19:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker",
+          "label": "Wikipedia: Super Mario Maker",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the podcast covers.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun that, with two controllers, showed off the NES at launch.",
+      "timestamp": "15:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Console whose racing games start rivals in evenly spaced lines.",
+      "timestamp": "11:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Modern console named when asking if NES games are still essential.",
+      "timestamp": "23:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Modern console named when asking if NES games are still essential.",
+      "timestamp": "23:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Xbox One",
+      "kind": "hardware",
+      "description": "Modern console named in the Essential Games List intro.",
+      "timestamp": "23:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_One",
+          "label": "Wikipedia: Xbox One",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Neo Geo",
+      "kind": "hardware",
+      "description": "Classic SNK system mentioned in the Essential Games List intro.",
+      "timestamp": "23:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+          "label": "Wikipedia: Neo Geo",
+          "source": "wikipedia",
+          "note": "Arcade system and home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Tamagotchi",
+      "kind": "other",
+      "description": "Virtual pet toy joked about as one of the great systems.",
+      "timestamp": "23:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+          "label": "Wikipedia: Tamagotchi",
+          "source": "wikipedia",
+          "note": "Digital pet toy brand"
+        }
+      ]
+    },
+    {
+      "name": "Bloodborne",
+      "kind": "game",
+      "description": "Modern PS4 game offered as competition for a player's limited time.",
+      "timestamp": "24:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bloodborne",
+          "label": "Wikipedia: Bloodborne",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Franchise cited as a game needing a big time commitment.",
+      "timestamp": "26:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Franchise cited as a game needing a big time commitment.",
+      "timestamp": "26:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's hall of fame segment, where each game gets a vote.",
+      "timestamp": "23:32",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Twitch",
+      "kind": "website_or_article",
+      "description": "Streaming site where the hosts plan to play custom Excitebike courses.",
+      "timestamp": "17:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twitch_(service)",
+          "label": "Wikipedia: Twitch (service)",
+          "source": "wikipedia",
+          "note": "American live-streaming platform"
+        }
+      ]
+    },
+    {
+      "name": "Hot Wheels",
+      "kind": "other",
+      "description": "Mattel toy cars and track sets, the post-show topic.",
+      "timestamp": "30:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hot_Wheels",
+          "label": "Wikipedia: Hot Wheels",
+          "source": "wikipedia",
+          "note": "Brand of scale model cars by Mattel"
+        }
+      ]
+    },
+    {
+      "name": "Hot Wheels Volcano Blowout set",
+      "kind": "other",
+      "description": "A Hot Wheels playset one host owned as a kid.",
+      "timestamp": "32:02",
+      "links": [
+        {
+          "url": "https://wheeljackslab.com/toys/pricing-guide/161128-volcano-blowout-set-hot-wheels-1997",
+          "label": "Volcano Blowout Set (1997) collector listing",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon",
+      "kind": "game",
+      "description": "A cereal box Pokemon game with a creative track, mentioned in the post show.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Satellaview",
+      "kind": "hardware",
+      "description": "Japanese Super Famicom add-on for downloading games over satellite.",
+      "timestamp": "34:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Satellaview",
+          "label": "Wikipedia: Satellaview",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "BS Excitebike: Bun Bun Mario Battle Stadium",
+      "kind": "game",
+      "description": "Satellaview-only Excitebike remake with Mario, Luigi, Peach and Toad.",
+      "timestamp": "34:06",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/snes/excitebike-bunbun-mario-battle-stadium",
+          "label": "MobyGames: Excitebike Bun Bun Mario Battle Stadium",
+          "source": "reference"
+        },
+        {
+          "url": "https://satellaview.fandom.com/wiki/Excitebike_BunBun_Mario_Battle_Stadium",
+          "label": "English Satellaview Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Golf",
+      "kind": "game",
+      "description": "Next episode's NES game, which has Mario on the box art.",
+      "timestamp": "29:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golf_(1984_video_game)",
+          "label": "Wikipedia: Golf (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "006-golf",
+      "episode_title": "GOLF"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Arcade game that began Mario's history, in the order of Mario's releases.",
+      "timestamp": "35:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Mario Bros.",
+      "kind": "game",
+      "description": "1983 arcade game, discussed in the Mario timeline.",
+      "timestamp": "35:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Bros.",
+          "label": "Wikipedia: Mario Bros.",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "022-mario-bros",
+      "episode_title": "MARIO BROS."
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "NES game released around the same time as Golf.",
+      "timestamp": "35:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario Bros. (film)",
+      "kind": "film_tv_music",
+      "description": "1993 live action movie the hosts thought the Golf box art resembled.",
+      "timestamp": "36:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._(film)",
+          "label": "Wikipedia: Super Mario Bros. (film)",
+          "source": "wikipedia",
+          "note": "1993 film by Rocky Morton and Annabel Jankel"
+        }
+      ]
+    },
+    {
+      "name": "The Super Mario Bros. Movie",
+      "kind": "film_tv_music",
+      "description": "Animated Mario film the hosts discuss as upcoming.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Super_Mario_Bros._Movie",
+          "label": "Wikipedia: The Super Mario Bros. Movie",
+          "source": "wikipedia",
+          "note": "2023 American animated film"
+        }
+      ]
+    },
+    {
+      "name": "Alone in the Dark",
+      "kind": "film_tv_music",
+      "description": "Uwe Boll film offered as a bad video game movie.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(2005_film)",
+          "label": "Wikipedia: Alone in the Dark (2005 film)",
+          "source": "wikipedia",
+          "note": "2005 film by Uwe Boll"
+        }
+      ]
+    },
+    {
+      "name": "Tomb Raider (2018 film)",
+      "kind": "film_tv_music",
+      "description": "Then-upcoming film adaptation the hosts say looks awful.",
+      "timestamp": "37:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tomb_Raider_(film)",
+          "label": "Wikipedia: Tomb Raider (film)",
+          "source": "wikipedia",
+          "note": "2018 film by Roar Uthaug"
+        }
+      ]
+    },
+    {
+      "name": "Tomb Raider",
+      "kind": "game",
+      "description": "Video game the film follows shot for shot.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tomb_Raider_(1996_video_game)",
+          "label": "Wikipedia: Tomb Raider (1996 video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "DreamWorks",
+      "kind": "company",
+      "description": "Studio the host jokingly named for the Mario movie.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DreamWorks_Animation",
+          "label": "Wikipedia: DreamWorks Animation",
+          "source": "wikipedia",
+          "note": "American animation studio"
+        }
+      ]
+    }
+  ]
+}

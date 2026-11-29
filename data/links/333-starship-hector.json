@@ -1,0 +1,331 @@
+{
+  "episode": 333,
+  "title": "333 - Starship Hector",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search unavailable; Wikipedia and Essential list only)",
+  "transcript_hash": "0224bac31fde",
+  "items": [
+    {
+      "name": "Starship Hector",
+      "kind": "game",
+      "description": "This episode's game, a Hudson Soft shmup mixing vertical and side-scrolling stages, with no power-ups.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Starship_Hector",
+          "label": "Wikipedia: Starship Hector",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "The developer of Starship Hector, released in 1987.",
+      "timestamp": "25:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Star Soldier",
+      "kind": "game",
+      "description": "Hudson's shmup that Starship Hector is said to be a spinoff of; it had power-ups and was faster.",
+      "timestamp": "26:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Soldier",
+          "label": "Wikipedia: Star Soldier",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "157-star-soldier",
+      "episode_title": "STAR SOLDIER"
+    },
+    {
+      "name": "Star Force",
+      "kind": "game",
+      "description": "The earlier shooter that Star Soldier was a sequel to, covered on an earlier episode.",
+      "timestamp": "26:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Force",
+          "label": "Wikipedia: Star Force",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "084-star-force",
+      "episode_title": "STAR FORCE"
+    },
+    {
+      "name": "Formation Z",
+      "kind": "game",
+      "description": "A Famicom game with a transforming ship, played on NEStalgia Bites, which Mike first misremembered as Xerion.",
+      "timestamp": "17:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formation_Z",
+          "label": "Wikipedia: Formation Z",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Capcom shooter that the vertical stages of Starship Hector resemble.",
+      "timestamp": "10:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Battlestar Galactica",
+      "kind": "film_tv_music",
+      "description": "Sci-fi series Sean said the game rips off, down to the titling convention.",
+      "timestamp": "04:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battlestar_Galactica_(1978_TV_series)",
+          "label": "Wikipedia: Battlestar Galactica (1978 TV series)",
+          "source": "wikipedia",
+          "note": "Sci-fi television series (1978–1979)"
+        }
+      ]
+    },
+    {
+      "name": "Star Trek",
+      "kind": "film_tv_music",
+      "description": "Franchise with the standardized stardate system, compared to the game's star year.",
+      "timestamp": "02:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Trek",
+          "label": "Wikipedia: Star Trek",
+          "source": "wikipedia",
+          "note": "American science fiction media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Planet of the Apes",
+      "kind": "film_tv_music",
+      "description": "Joe guessed a similar returning-to-Earth twist happens in this film series.",
+      "timestamp": "02:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Planet_of_the_Apes",
+          "label": "Wikipedia: Planet of the Apes",
+          "source": "wikipedia",
+          "note": "American science fiction media franchise"
+        }
+      ]
+    },
+    {
+      "name": "War of the Worlds (2005 film)",
+      "kind": "film_tv_music",
+      "description": "Tom Cruise film they joked the story resembled.",
+      "timestamp": "03:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/War_of_the_Worlds_(2005_film)",
+          "label": "Wikipedia: War of the Worlds (2005 film)",
+          "source": "wikipedia",
+          "note": "2005 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "USS Enterprise",
+      "kind": "film_tv_music",
+      "description": "Star Trek starship Hector is said to resemble.",
+      "timestamp": "04:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/USS_Enterprise_(NCC-1701)",
+          "label": "Wikipedia: USS Enterprise (NCC-1701)",
+          "source": "wikipedia",
+          "note": "Fictional starship in Star Trek with registry number NCC-1701"
+        }
+      ]
+    },
+    {
+      "name": "Gundam",
+      "kind": "film_tv_music",
+      "description": "Giant humanoid robot style Mike wished the ship transformed into after spelling Hector.",
+      "timestamp": "17:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gundam",
+          "label": "Wikipedia: Gundam",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre of Starship Hector, shortened by the hosts to shmup.",
+      "timestamp": "06:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Film compared to the game's plot of fixing the future by acting in the past.",
+      "timestamp": "03:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Moai",
+      "kind": "event_or_term",
+      "description": "Easter Island statues, one of many historical-period staples in games.",
+      "timestamp": "05:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moai",
+          "label": "Wikipedia: Moai",
+          "source": "wikipedia",
+          "note": "Monolithic statues on Easter Island"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used in a comparison: Zelda is not a spinoff of Mario just because the same people made it.",
+      "timestamp": "27:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Used in a comparison about whether shared creators make a spinoff.",
+      "timestamp": "27:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Pez",
+      "kind": "other",
+      "description": "Candy dispensers that in the game act as health dispensers.",
+      "timestamp": "12:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pez",
+          "label": "Wikipedia: Pez",
+          "source": "wikipedia",
+          "note": "Austrian brand of candy and dispensers"
+        }
+      ]
+    },
+    {
+      "name": "Don Draper",
+      "kind": "film_tv_music",
+      "description": "Joe's Don Draper joke: not thinking about the game at all.",
+      "timestamp": "29:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Don_Draper",
+          "label": "Wikipedia: Don Draper",
+          "source": "wikipedia",
+          "note": "Fictional character on American TV show \"Mad Men\""
+        }
+      ]
+    },
+    {
+      "name": "Gilligan's Island",
+      "kind": "film_tv_music",
+      "description": "TV show joked about as a shmup at the end of the episode.",
+      "timestamp": "30:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gilligan's_Island",
+          "label": "Wikipedia: Gilligan's Island",
+          "source": "wikipedia",
+          "note": "American television series (1964–1967)"
+        }
+      ]
+    },
+    {
+      "name": "Wall Street Kid",
+      "kind": "game",
+      "description": "Next week's game, jokingly called a shmup.",
+      "timestamp": "30:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wall_Street_Kid",
+          "label": "Wikipedia: Wall Street Kid",
+          "source": "wikipedia",
+          "note": "Video game for the Nintendo Entertainment System"
+        }
+      ],
+      "episode_key": "334-wall-street-kid",
+      "episode_title": "Wall Street Kid"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list the hosts vote on at the end of every episode.",
+      "timestamp": "27:44",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

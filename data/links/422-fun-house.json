@@ -1,0 +1,463 @@
+{
+  "episode": 422,
+  "title": "422 - Fun House",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e9a8926e4d73",
+  "items": [
+    {
+      "name": "Fun House",
+      "kind": "game",
+      "description": "The episode's NES game: a top-down skating maze game where a kid throws tomatoes at numbered targets.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fun_House_(video_game)",
+          "label": "Wikipedia: Fun House (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fun House (game show)",
+      "kind": "film_tv_music",
+      "description": "The children's TV game show the NES game is based on, with a final obstacle-course maze.",
+      "timestamp": "00:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fun_House_(American_game_show)",
+          "label": "Wikipedia: Fun House (American game show)",
+          "source": "wikipedia",
+          "note": "Children's television game show, 1988–1991"
+        }
+      ]
+    },
+    {
+      "name": "Double Dare",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon obstacle-and-trivia game show the hosts compare Fun House to.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dare_(franchise)",
+          "label": "Wikipedia: Double Dare (franchise)",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ],
+      "episode_key": "295-double-dare",
+      "episode_title": "Double Dare"
+    },
+    {
+      "name": "Legends of the Hidden Temple",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon game show with an elaborate temple finale, compared to Fun House's final maze.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Legends_of_the_Hidden_Temple",
+          "label": "Wikipedia: Legends of the Hidden Temple",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ]
+    },
+    {
+      "name": "J.D. Roth",
+      "kind": "person",
+      "description": "Host of the Fun House game show, who also appears in the NES game.",
+      "timestamp": "02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/J._D._Roth",
+          "label": "Wikipedia: J. D. Roth",
+          "source": "wikipedia",
+          "note": "American actor, producer, and presenter (born 1968)"
+        }
+      ]
+    },
+    {
+      "name": "Endurance",
+      "kind": "film_tv_music",
+      "description": "Survivor-style show hosted by J.D. Roth that Joe remembers making fun of.",
+      "timestamp": "02:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Endurance_(TV_series)",
+          "label": "Wikipedia: Endurance (TV series)",
+          "source": "wikipedia",
+          "note": "American reality TV series"
+        }
+      ]
+    },
+    {
+      "name": "Alex Trebek",
+      "kind": "person",
+      "description": "Jeopardy! host, used as a comparison for a game show host appearing in a video game.",
+      "timestamp": "03:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alex_Trebek",
+          "label": "Wikipedia: Alex Trebek",
+          "source": "wikipedia",
+          "note": "Canadian-American TV personality (1940–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "Game show whose host Alex Trebek appears in its own video games.",
+      "timestamp": "03:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Sarah Gilbert",
+      "kind": "person",
+      "description": "Roseanne actress who appeared as a child contestant in an early Fun House episode.",
+      "timestamp": "05:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sara_Gilbert",
+          "label": "Wikipedia: Sara Gilbert",
+          "source": "wikipedia",
+          "note": "American actress (born 1975)"
+        }
+      ]
+    },
+    {
+      "name": "Roseanne",
+      "kind": "film_tv_music",
+      "description": "Sitcom in which Sara Gilbert played the daughter.",
+      "timestamp": "05:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roseanne",
+          "label": "Wikipedia: Roseanne",
+          "source": "wikipedia",
+          "note": "American television sitcom (1988–1997, 2018)"
+        }
+      ]
+    },
+    {
+      "name": "Aaron Paul",
+      "kind": "person",
+      "description": "Actor who was a contestant on The Price Is Right before Breaking Bad.",
+      "timestamp": "06:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aaron_Paul",
+          "label": "Wikipedia: Aaron Paul",
+          "source": "wikipedia",
+          "note": "American actor (born 1979)"
+        }
+      ]
+    },
+    {
+      "name": "The Price Is Right",
+      "kind": "film_tv_music",
+      "description": "Long-running game show with the big wheel, which the hosts would love to appear on.",
+      "timestamp": "06:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Price_Is_Right",
+          "label": "Wikipedia: The Price Is Right",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Breaking Bad",
+      "kind": "film_tv_music",
+      "description": "The TV series that made Aaron Paul famous.",
+      "timestamp": "06:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breaking_Bad",
+          "label": "Wikipedia: Breaking Bad",
+          "source": "wikipedia",
+          "note": "American crime drama TV series"
+        }
+      ]
+    },
+    {
+      "name": "Fox",
+      "kind": "company",
+      "description": "The network that aired the Fun House game show in the U.S.",
+      "timestamp": "09:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fox_Broadcasting_Company",
+          "label": "Wikipedia: Fox Broadcasting Company",
+          "source": "wikipedia",
+          "note": "American commercial broadcast television network"
+        }
+      ]
+    },
+    {
+      "name": "Fun House (British game show)",
+      "kind": "film_tv_music",
+      "description": "The longer-running British version of the show, with its famously big-haired host.",
+      "timestamp": "10:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fun_House_(British_game_show)",
+          "label": "Wikipedia: Fun House (British game show)",
+          "source": "wikipedia",
+          "note": "British children's TV game show (1989–1999)"
+        }
+      ]
+    },
+    {
+      "name": "Advanced Dungeons & Dragons: Heroes of the Lance",
+      "kind": "game",
+      "description": "An earlier NES release the hosts mention as part of the big hits of the time; the exact game is uncertain.",
+      "timestamp": "11:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Advanced_Dungeons_%26_Dragons%3A_Heroes_of_the_Lance",
+          "label": "Wikipedia: Advanced Dungeons & Dragons: Heroes of the Lance",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "421-advanced-dungeons-and-dragons-heroes-of-the-lance",
+      "episode_title": "Advanced Dungeons and Dragons: Heroes of the Lance"
+    },
+    {
+      "name": "Realtime Associates",
+      "kind": "company",
+      "description": "The little-known developer of the Fun House NES game.",
+      "timestamp": "13:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Realtime_Associates",
+          "label": "Wikipedia: Realtime Associates",
+          "source": "wikipedia",
+          "note": "American video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Major NES publisher, mentioned as a contrast to the corporate-sounding Real Time Associates.",
+      "timestamp": "13:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Major NES publisher, mentioned alongside Konami and Rare.",
+      "timestamp": "13:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "British NES developer, mentioned alongside Konami and Capcom.",
+      "timestamp": "13:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Rambo",
+      "kind": "film_tv_music",
+      "description": "Famous action franchise used as an example of a popular license.",
+      "timestamp": "12:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(franchise)",
+          "label": "Wikipedia: Rambo (franchise)",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "102-rambo",
+      "episode_title": "RAMBO"
+    },
+    {
+      "name": "Disney Channel Original Movie Brink!",
+      "kind": "film_tv_music",
+      "description": "1998 Disney Channel movie about skaters, suggested as a reskin theme for the game.",
+      "timestamp": "27:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brink!",
+          "label": "Wikipedia: Brink!",
+          "source": "wikipedia",
+          "note": "1998 American TV series or program"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk",
+      "kind": "person",
+      "description": "Skateboarder, suggested as a theme for a reskin of the game.",
+      "timestamp": "27:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk",
+          "label": "Wikipedia: Tony Hawk",
+          "source": "wikipedia",
+          "note": "American professional skateboarder (born 1968)"
+        }
+      ]
+    },
+    {
+      "name": "Roller Games",
+      "kind": "game",
+      "description": "NES game based on a fake roller sport, which the hosts compare to Fun House.",
+      "timestamp": "27:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RollerGames_(video_game)",
+          "label": "Wikipedia: RollerGames (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "372-rollergames",
+      "episode_title": "Rollergames"
+    },
+    {
+      "name": "Marble Madness",
+      "kind": "game",
+      "description": "Isometric marble-rolling game that Fun House's feel resembles.",
+      "timestamp": "28:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marble_Madness",
+          "label": "Wikipedia: Marble Madness",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "169-marble-madness",
+      "episode_title": "Marble Madness"
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console, mentioned in the manual's advice to turn it off before inserting the cartridge.",
+      "timestamp": "29:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games voted on each episode.",
+      "timestamp": "31:15",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Willow",
+      "kind": "game",
+      "description": "1989 NES game and the last episode of 1989, one of Joe's favorites.",
+      "timestamp": "33:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Willow_(NES_video_game)",
+          "label": "Wikipedia: Willow (NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "250-willow",
+      "episode_title": "Willow"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "NES game joked about as a possible condition for the essential list deal.",
+      "timestamp": "33:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "G.I. Joe: A Real American Hero",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "37:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/G.I._Joe%3A_A_Real_American_Hero_(video_game)",
+          "label": "Wikipedia: G.I. Joe: A Real American Hero (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "423-g-i-joe-a-real-american-hero",
+      "episode_title": "G.I. Joe: A Real American Hero"
+    },
+    {
+      "name": "The Hunt for Red October",
+      "kind": "game",
+      "description": "Following NES game, joked about as a scary pick for October.",
+      "timestamp": "38:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(1987_video_game)",
+          "label": "Wikipedia: The Hunt for Red October (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "424-the-hunt-for-red-october",
+      "episode_title": "The Hunt for Red October"
+    }
+  ]
+}

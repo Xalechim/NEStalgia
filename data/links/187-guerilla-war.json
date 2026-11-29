@@ -1,0 +1,388 @@
+{
+  "episode": 187,
+  "title": "187 - Guerilla War",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "67fae4d72357",
+  "items": [
+    {
+      "name": "Guerrilla War",
+      "kind": "game",
+      "description": "The episode's main game: SNK's 1989 NES port of the overhead run-and-gun arcade game about revolutionaries liberating an island.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guerrilla_War_(video_game)",
+          "label": "Wikipedia: Guerrilla War (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "SNK's earlier overhead shooter, which the hosts compare against Guerrilla War and replayed.",
+      "timestamp": "02:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Capcom's arcade shooter ported to the NES; the hosts' baseline for this genre and a running joke.",
+      "timestamp": "02:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Ikari Warriors II: Victory Road",
+      "kind": "game",
+      "description": "The sequel that went to space, which the hosts did not review kindly.",
+      "timestamp": "02:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Victory_Road_(video_game)",
+          "label": "Wikipedia: Victory Road (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "099-ikari-warriors-ii-victory-road",
+      "episode_title": "IKARI WARRIORS II: VICTORY ROAD"
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "Developer of Guerrilla War and Ikari Warriors, known for arcade games.",
+      "timestamp": "10:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Developer of the arcade game Commando.",
+      "timestamp": "10:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese version of the NES, where the original Guerrilla War was named Guevara.",
+      "timestamp": "05:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Che Guevara",
+      "kind": "person",
+      "description": "Argentine revolutionary whose image appears in the game's art, as the hosts note.",
+      "timestamp": "06:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Che_Guevara",
+          "label": "Wikipedia: Che Guevara",
+          "source": "wikipedia",
+          "note": "Argentine revolutionary (1928–1967)"
+        }
+      ]
+    },
+    {
+      "name": "Cuban Revolution",
+      "kind": "event_or_term",
+      "description": "The historical setting the game's island liberation story echoes.",
+      "timestamp": "09:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cuban_Revolution",
+          "label": "Wikipedia: Cuban Revolution",
+          "source": "wikipedia",
+          "note": "1955–1958 sociopolitical change in Cuba"
+        }
+      ]
+    },
+    {
+      "name": "Cold War",
+      "kind": "event_or_term",
+      "description": "The late-1980s geopolitical backdrop that makes the game's communist heroes notable.",
+      "timestamp": "06:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cold_War",
+          "label": "Wikipedia: Cold War",
+          "source": "wikipedia",
+          "note": "1947–1991 geopolitical rivalry between US and USSR"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty",
+      "kind": "game",
+      "description": "Mentioned as a modern war-game franchise that makes huge money.",
+      "timestamp": "01:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call_of_Duty",
+          "label": "Wikipedia: Call of Duty",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Counter-Strike",
+      "kind": "game",
+      "description": "Mentioned alongside Call of Duty as a modern war-game franchise.",
+      "timestamp": "01:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Counter-Strike",
+          "label": "Wikipedia: Counter-Strike",
+          "source": "wikipedia",
+          "note": "Video game series by Valve"
+        }
+      ]
+    },
+    {
+      "name": "Uncharted",
+      "kind": "game",
+      "description": "Modern series compared for its checkpoint system after dying.",
+      "timestamp": "22:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uncharted",
+          "label": "Wikipedia: Uncharted",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Luftrausers",
+      "kind": "game",
+      "description": "Modern retro-style game cited for its chunky action feel.",
+      "timestamp": "30:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luftrausers",
+          "label": "Wikipedia: Luftrausers",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest XI",
+      "kind": "game",
+      "description": "A 100-hour game Joe never finished, used in the skip-to-the-ending debate.",
+      "timestamp": "33:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_XI",
+          "label": "Wikipedia: Dragon Quest XI",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "God of War (2018)",
+      "kind": "game",
+      "description": "Used as an example of a modern game where skipping to the end makes no sense.",
+      "timestamp": "36:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)",
+          "label": "Wikipedia: God of War (2018 video game)",
+          "source": "wikipedia",
+          "note": "Action-adventure game"
+        }
+      ]
+    },
+    {
+      "name": "Kratos",
+      "kind": "other",
+      "description": "God of War protagonist mentioned in the skill tree comparison.",
+      "timestamp": "36:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kratos_(God_of_War)",
+          "label": "Wikipedia: Kratos (God of War)",
+          "source": "wikipedia",
+          "note": "Protagonist of the God of War series"
+        }
+      ]
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "The hosts' running disagreement over whether it belongs on the Essential Games List.",
+      "timestamp": "43:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Named alongside Zelda and Mega Man as timeless essential NES games.",
+      "timestamp": "52:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Named as a timeless essential NES game.",
+      "timestamp": "52:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Named as a timeless essential NES game.",
+      "timestamp": "52:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Taboo: The Sixth Sense",
+      "kind": "game",
+      "description": "The NES tarot game joked about as the host's voting method.",
+      "timestamp": "55:32",
+      "links": [],
+      "episode_key": "181-taboo-the-sixth-sense",
+      "episode_title": "Taboo: The Sixth Sense"
+    },
+    {
+      "name": "Babbage's",
+      "kind": "company",
+      "description": "Video game retailer where kids once bought games and read the manual on the way home.",
+      "timestamp": "32:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameStop",
+          "label": "Wikipedia: GameStop",
+          "source": "wikipedia",
+          "note": "American video game retailer"
+        }
+      ]
+    },
+    {
+      "name": "Funcoland",
+      "kind": "company",
+      "description": "Video game retailer mentioned as a place people bought games.",
+      "timestamp": "32:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FuncoLand",
+          "label": "Wikipedia: FuncoLand",
+          "source": "wikipedia",
+          "note": "American video game retailer"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Where listeners can follow NEStalgiaCast.",
+      "timestamp": "55:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "NBC News",
+      "kind": "company",
+      "description": "Hosts imagine it covering the game's communist storyline as a video game panic story.",
+      "timestamp": "07:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBC_News",
+          "label": "Wikipedia: NBC News",
+          "source": "wikipedia",
+          "note": "News division of NBCUniversal"
+        }
+      ]
+    }
+  ]
+}

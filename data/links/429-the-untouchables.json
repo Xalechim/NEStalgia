@@ -1,0 +1,509 @@
+{
+  "episode": 429,
+  "title": "429 - The Untouchables",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript; web search unavailable, Wikipedia links only",
+  "transcript_hash": "d8e6a273df59",
+  "items": [
+    {
+      "name": "The Untouchables",
+      "kind": "game",
+      "description": "The episode's game: a 1991 NES adaptation of the film, switching genres every scene.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Untouchables_(video_game)",
+          "label": "Wikipedia: The Untouchables (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Untouchables (1987 film)",
+      "kind": "film_tv_music",
+      "description": "The 1987 Brian De Palma film the game is based on.",
+      "timestamp": "00:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Untouchables_(film)",
+          "label": "Wikipedia: The Untouchables (film)",
+          "source": "wikipedia",
+          "note": "1987 American film by Brian De Palma"
+        }
+      ]
+    },
+    {
+      "name": "The Untouchables (1959 TV series)",
+      "kind": "film_tv_music",
+      "description": "The 1959 TV show that the film was based on.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Untouchables_(1959_TV_series)",
+          "label": "Wikipedia: The Untouchables (1959 TV series)",
+          "source": "wikipedia",
+          "note": "American crime drama television series (1959–1963)"
+        }
+      ]
+    },
+    {
+      "name": "Brian De Palma",
+      "kind": "person",
+      "description": "Director of the film, mentioned as the reason Mike watched it.",
+      "timestamp": "00:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brian_De_Palma",
+          "label": "Wikipedia: Brian De Palma",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1940)"
+        }
+      ]
+    },
+    {
+      "name": "Eliot Ness",
+      "kind": "person",
+      "description": "Treasury agent the player controls; the hosts spell it Elliot Ness.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eliot_Ness",
+          "label": "Wikipedia: Eliot Ness",
+          "source": "wikipedia",
+          "note": "American Prohibition agent (1903–1957)"
+        }
+      ]
+    },
+    {
+      "name": "Kevin Costner",
+      "kind": "person",
+      "description": "Plays Eliot Ness in the film.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kevin_Costner",
+          "label": "Wikipedia: Kevin Costner",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1955)"
+        }
+      ]
+    },
+    {
+      "name": "Al Capone",
+      "kind": "person",
+      "description": "Chicago gangster, played by Robert De Niro in the film.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Capone",
+          "label": "Wikipedia: Al Capone",
+          "source": "wikipedia",
+          "note": "American gangster and businessman (1899–1947)"
+        }
+      ]
+    },
+    {
+      "name": "Robert De Niro",
+      "kind": "person",
+      "description": "Plays Al Capone in the film.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_De_Niro",
+          "label": "Wikipedia: Robert De Niro",
+          "source": "wikipedia",
+          "note": "American actor (born 1943)"
+        }
+      ]
+    },
+    {
+      "name": "Sean Connery",
+      "kind": "person",
+      "description": "Plays the Irish cop Malone in the film.",
+      "timestamp": "10:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sean_Connery",
+          "label": "Wikipedia: Sean Connery",
+          "source": "wikipedia",
+          "note": "Scottish actor and producer (1930–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Battleship Potemkin",
+      "kind": "film_tv_music",
+      "description": "1925 film whose stroller scene the movie's train station shootout homages.",
+      "timestamp": "01:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battleship_Potemkin",
+          "label": "Wikipedia: Battleship Potemkin",
+          "source": "wikipedia",
+          "note": "1925 film by Sergei Eisenstein"
+        }
+      ]
+    },
+    {
+      "name": "Prohibition",
+      "kind": "event_or_term",
+      "description": "Era of banned alcohol in the US that the story is set in.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prohibition_in_the_United_States",
+          "label": "Wikipedia: Prohibition in the United States",
+          "source": "wikipedia",
+          "note": "Ban on alcohol from 1920 to 1933"
+        }
+      ]
+    },
+    {
+      "name": "Ocean Software",
+      "kind": "company",
+      "description": "Published the game and struck a deal with Special FX.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ocean_Software",
+          "label": "Wikipedia: Ocean Software",
+          "source": "wikipedia",
+          "note": "British software development company"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The 16-bit console that got its own Untouchables version in 1993.",
+      "timestamp": "03:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Jaws",
+      "kind": "game",
+      "description": "Earlier NES movie game used as an example of an iconic license.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "081-jaws",
+      "episode_title": "JAWS"
+    },
+    {
+      "name": "Indiana Jones",
+      "kind": "film_tv_music",
+      "description": "Franchise cited as deserving of a game license.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones",
+          "label": "Wikipedia: Indiana Jones",
+          "source": "wikipedia",
+          "note": "American film franchise"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "film_tv_music",
+      "description": "Movie-game philosophy comparison for genre-hopping adaptations.",
+      "timestamp": "05:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters",
+          "label": "Wikipedia: Ghostbusters",
+          "source": "wikipedia",
+          "note": "1984 American film"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Movie-game philosophy comparison for genre-hopping adaptations.",
+      "timestamp": "05:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Doom",
+      "kind": "game",
+      "description": "Shooter the host says he is bad at.",
+      "timestamp": "07:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+          "label": "Wikipedia: Doom (1993 video game)",
+          "source": "wikipedia",
+          "note": "First-person shooter game"
+        }
+      ]
+    },
+    {
+      "name": "Unreal",
+      "kind": "game",
+      "description": "Shooter the host says he is bad at.",
+      "timestamp": "07:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Unreal_(video_game_series)",
+          "label": "Wikipedia: Unreal (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher",
+      "kind": "game",
+      "description": "Earlier NES game that handled moving and aiming with the D-pad better.",
+      "timestamp": "13:50",
+      "links": [],
+      "episode_key": "397-the-punisher",
+      "episode_title": "The Punisher"
+    },
+    {
+      "name": "Peter Pan and the Pirates",
+      "kind": "game",
+      "description": "Previous episode's game, where every pirate had to be killed.",
+      "timestamp": "16:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_and_the_Pirates_(video_game)",
+          "label": "Wikipedia: Peter Pan and the Pirates (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dick Tracy",
+      "kind": "game",
+      "description": "Another Prohibition-era crime film turned NES game.",
+      "timestamp": "34:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dick_Tracy_(video_game)",
+          "label": "Wikipedia: Dick Tracy (video game)",
+          "source": "wikipedia",
+          "note": "Video game"
+        }
+      ],
+      "episode_key": "349-dick-tracy",
+      "episode_title": "Dick Tracy"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "NES light gun game the hosts mention as a loosely related genre.",
+      "timestamp": "34:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Who Framed Roger Rabbit",
+      "kind": "film_tv_music",
+      "description": "Live-action cartoon film with noir influences mentioned as a comparison.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+          "label": "Wikipedia: Who Framed Roger Rabbit",
+          "source": "wikipedia",
+          "note": "1988 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "224-who-framed-roger-rabbit",
+      "episode_title": "Who Framed Roger Rabbit?"
+    },
+    {
+      "name": "The Hunt for Red October",
+      "kind": "film_tv_music",
+      "description": "Another Sean Connery film joked about.",
+      "timestamp": "35:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+          "label": "Wikipedia: The Hunt for Red October (film)",
+          "source": "wikipedia",
+          "note": "1990 film directed by John McTiernan"
+        }
+      ],
+      "episode_key": "424-the-hunt-for-red-october",
+      "episode_title": "The Hunt for Red October"
+    },
+    {
+      "name": "James Bond",
+      "kind": "film_tv_music",
+      "description": "Franchise Connery starred in through the eighties.",
+      "timestamp": "10:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "Giorgio Armani",
+      "kind": "person",
+      "description": "Designed the film's wardrobe.",
+      "timestamp": "32:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giorgio_Armani",
+          "label": "Wikipedia: Giorgio Armani",
+          "source": "wikipedia",
+          "note": "Italian fashion designer (1934–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Boardwalk Empire",
+      "kind": "film_tv_music",
+      "description": "HBO Prohibition-era show the host would rather root for.",
+      "timestamp": "25:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boardwalk_Empire",
+          "label": "Wikipedia: Boardwalk Empire",
+          "source": "wikipedia",
+          "note": "American period crime drama television series"
+        }
+      ]
+    },
+    {
+      "name": "Steve Buscemi",
+      "kind": "person",
+      "description": "Plays Nucky Thompson in Boardwalk Empire.",
+      "timestamp": "25:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Buscemi",
+          "label": "Wikipedia: Steve Buscemi",
+          "source": "wikipedia",
+          "note": "American actor (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Frank Nitti",
+      "kind": "person",
+      "description": "Capone's enforcer, fought on the rooftop in the game.",
+      "timestamp": "27:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frank_Nitti",
+          "label": "Wikipedia: Frank Nitti",
+          "source": "wikipedia",
+          "note": "Italian-American mob boss (1886–1943)"
+        }
+      ]
+    },
+    {
+      "name": "Inglourious Basterds",
+      "kind": "film_tv_music",
+      "description": "Film cited as acceptable wish-fulfillment rewriting of history.",
+      "timestamp": "28:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Inglourious_Basterds",
+          "label": "Wikipedia: Inglourious Basterds",
+          "source": "wikipedia",
+          "note": "2009 film by Quentin Tarantino"
+        }
+      ]
+    },
+    {
+      "name": "ZX Spectrum",
+      "kind": "hardware",
+      "description": "Home computer that got the first Untouchables version.",
+      "timestamp": "32:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ZX_Spectrum",
+          "label": "Wikipedia: ZX Spectrum",
+          "source": "wikipedia",
+          "note": "1982 home computer"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer that got the first Untouchables version.",
+      "timestamp": "32:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Gretzky",
+      "kind": "person",
+      "description": "Hockey star whose NES game is next week's episode.",
+      "timestamp": "38:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+          "label": "Wikipedia: Wayne Gretzky",
+          "source": "wikipedia",
+          "note": "Canadian ice hockey player and coach (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Light gun",
+      "kind": "hardware",
+      "description": "Peripheral the hosts say would have suited the shooting stages.",
+      "timestamp": "06:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Light_gun",
+          "label": "Wikipedia: Light gun",
+          "source": "wikipedia",
+          "note": "Video game pointing device"
+        }
+      ]
+    }
+  ]
+}

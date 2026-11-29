@@ -1,0 +1,453 @@
+{
+  "episode": 137,
+  "title": "137 - Cobra Command",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "da071c60b804",
+  "items": [
+    {
+      "name": "Cobra Command",
+      "kind": "game",
+      "description": "This episode's game: a Data East helicopter hostage-rescue action game with upgrades.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Command_(1988_video_game)",
+          "label": "Wikipedia: Cobra Command (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "The developer and publisher whose track record the hosts joke about.",
+      "timestamp": "01:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "An earlier NES helicopter shooter with a vertical-scrolling style, compared to Cobra Command.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "Choplifter",
+      "kind": "game",
+      "description": "The arcade hostage-rescue helicopter game many fans say Cobra Command copied.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Choplifter",
+          "label": "Wikipedia: Choplifter",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bungeling Bay",
+      "kind": "game",
+      "description": "A technical helicopter game on NES that one host counts as a favorite.",
+      "timestamp": "04:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto: Vice City",
+      "kind": "game",
+      "description": "Mentioned as a place where the helicopter is fun to fly.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_Vice_City",
+          "label": "Wikipedia: Grand Theft Auto: Vice City",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto: San Andreas",
+      "kind": "game",
+      "description": "Also named for its fun helicopter flying.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_San_Andreas",
+          "label": "Wikipedia: Grand Theft Auto: San Andreas",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Blaster Master",
+      "kind": "game",
+      "description": "Recently played NES game whose on-foot sections the hosts wish Cobra Command had.",
+      "timestamp": "25:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blaster_Master_(video_game)",
+          "label": "Wikipedia: Blaster Master (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "135-blaster-master",
+      "episode_title": "BLASTER MASTER"
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "The on-foot run-and-gun style the hosts imagine for Cobra Command's hostage sections.",
+      "timestamp": "25:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Dr. Chaos",
+      "kind": "game",
+      "description": "Next week's NES game, described as like Goonies II.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Chaos",
+          "label": "Wikipedia: Dr. Chaos",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "138-dr-chaos",
+      "episode_title": "DR. CHAOS"
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "Used as a comparison for Dr. Chaos.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Resident Evil",
+      "kind": "game",
+      "description": "Cited for ranking players at the end of a level instead of showing score during play.",
+      "timestamp": "22:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil",
+          "label": "Wikipedia: Resident Evil",
+          "source": "wikipedia",
+          "note": "Japanese horror game series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Mentioned alongside Resident Evil for end-of-level grading.",
+      "timestamp": "22:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's magazine and tips hotline, joked about for help with the stuck level.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Steppenwolf (DC Comics)",
+      "kind": "other",
+      "description": "The DC villain referenced via the Stiffenwolf joke and Zack Snyder's Justice League.",
+      "timestamp": "29:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steppenwolf_(character)",
+          "label": "Wikipedia: Steppenwolf (character)",
+          "source": "wikipedia",
+          "note": "DC Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Zack Snyder's Justice League",
+      "kind": "film_tv_music",
+      "description": "The Snyder Cut, joked to feature a Stiffenwolf Easter egg.",
+      "timestamp": "30:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zack_Snyder's_Justice_League",
+          "label": "Wikipedia: Zack Snyder's Justice League",
+          "source": "wikipedia",
+          "note": "2021 film by Zack Snyder"
+        }
+      ]
+    },
+    {
+      "name": "Steppenwolf (band)",
+      "kind": "film_tv_music",
+      "description": "The rock band the hosts say the name Stiffenwolf reminds them of.",
+      "timestamp": "29:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steppenwolf_(band)",
+          "label": "Wikipedia: Steppenwolf (band)",
+          "source": "wikipedia",
+          "note": "Canadian–American rock group"
+        }
+      ]
+    },
+    {
+      "name": "Crazy Quilt",
+      "kind": "other",
+      "description": "A comic book villain one host names as a favorite.",
+      "timestamp": "30:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crazy_Quilt",
+          "label": "Wikipedia: Crazy Quilt",
+          "source": "wikipedia",
+          "note": "Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Max Power (The Simpsons)",
+      "kind": "film_tv_music",
+      "description": "Homer's alias, which the hosts say is a better pun than General Steven Power.",
+      "timestamp": "08:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Homer_to_the_Max",
+          "label": "Wikipedia: Homer to the Max",
+          "source": "wikipedia",
+          "note": "13th episode of the 10th season of The Simpsons"
+        }
+      ]
+    },
+    {
+      "name": "Sega Master System",
+      "kind": "hardware",
+      "description": "Choplifter's ports included the Sega Master System, named on the show.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_System",
+          "label": "Wikipedia: Master System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "One of the systems that received Choplifter.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Another computer that received Choplifter.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Cobra Kai",
+      "kind": "film_tv_music",
+      "description": "Part of the joke about a game called Cobra Commander.",
+      "timestamp": "34:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Kai",
+          "label": "Wikipedia: Cobra Kai",
+          "source": "wikipedia",
+          "note": "American martial arts comedy drama television series (2018–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Cobra Commander",
+      "kind": "film_tv_music",
+      "description": "The G.I. Joe villain in the hosts' joke about a game called Cobra Commander.",
+      "timestamp": "34:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Commander",
+          "label": "Wikipedia: Cobra Commander",
+          "source": "wikipedia",
+          "note": "Fictional character/title from the G.I. Joe franchise"
+        }
+      ]
+    },
+    {
+      "name": "Megadeth",
+      "kind": "film_tv_music",
+      "description": "Band whose mascot the hosts picture for Dr. Chaos.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Megadeth",
+          "label": "Wikipedia: Megadeth",
+          "source": "wikipedia",
+          "note": "American heavy metal band"
+        }
+      ]
+    },
+    {
+      "name": "Ween",
+      "kind": "film_tv_music",
+      "description": "Band a host imagines a Dr. Chaos album sounding like.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ween",
+          "label": "Wikipedia: Ween",
+          "source": "wikipedia",
+          "note": "American rock band"
+        }
+      ]
+    },
+    {
+      "name": "Mogwai",
+      "kind": "film_tv_music",
+      "description": "Scottish band the hosts joke about at the end.",
+      "timestamp": "38:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mogwai",
+          "label": "Wikipedia: Mogwai",
+          "source": "wikipedia",
+          "note": "Scottish post-rock band"
+        }
+      ]
+    },
+    {
+      "name": "Mr Beast (album)",
+      "kind": "film_tv_music",
+      "description": "Mogwai album named in the closing joke.",
+      "timestamp": "38:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mr_Beast_(album)",
+          "label": "Wikipedia: Mr Beast (album)",
+          "source": "wikipedia",
+          "note": "2006 studio album by Mogwai"
+        }
+      ]
+    },
+    {
+      "name": "Indonesia",
+      "kind": "other",
+      "description": "The Sumatra and Java setting that surprised the hosts.",
+      "timestamp": "07:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indonesia",
+          "label": "Wikipedia: Indonesia",
+          "source": "wikipedia",
+          "note": "Country in Southeast Asia and Oceania"
+        }
+      ]
+    },
+    {
+      "name": "Thailand",
+      "kind": "other",
+      "description": "Another real-world setting of the game.",
+      "timestamp": "07:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thailand",
+          "label": "Wikipedia: Thailand",
+          "source": "wikipedia",
+          "note": "Country in Southeast Asia"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list where hosts vote on whether a game is essential.",
+      "timestamp": "31:13",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

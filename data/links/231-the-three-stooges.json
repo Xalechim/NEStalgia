@@ -1,0 +1,517 @@
+{
+  "episode": 231,
+  "title": "231 - The Three Stooges",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ae6e782992c2",
+  "items": [
+    {
+      "name": "The Three Stooges",
+      "kind": "game",
+      "description": "The episode's game: a 1989 NES port of Cinemaware's Stooges minigame board game about saving an orphanage.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Three_Stooges_(video_game)",
+          "label": "Wikipedia: The Three Stooges (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "The Three Stooges",
+      "kind": "other",
+      "description": "The classic comedy trio of Moe, Larry and Curly, whose shorts ran in syndication into the 1980s.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Three_Stooges",
+          "label": "Wikipedia: The Three Stooges",
+          "source": "wikipedia",
+          "note": "American slapstick comedy trio (1922–1970)"
+        }
+      ]
+    },
+    {
+      "name": "Moe Howard",
+      "kind": "person",
+      "description": "The Stooge the hosts struggle to name, one of the three leads.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moe_Howard",
+          "label": "Wikipedia: Moe Howard",
+          "source": "wikipedia",
+          "note": "American comedian and actor (1897–1975)"
+        }
+      ]
+    },
+    {
+      "name": "Curly Howard",
+      "kind": "person",
+      "description": "The Stooge who shrieks in the soup-and-clams minigame.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Curly_Howard",
+          "label": "Wikipedia: Curly Howard",
+          "source": "wikipedia",
+          "note": "American comedian and actor (1903–1952)"
+        }
+      ]
+    },
+    {
+      "name": "Larry Fine",
+      "kind": "person",
+      "description": "The third Stooge, controlled in the boxing obstacle minigame.",
+      "timestamp": "01:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Larry_Fine",
+          "label": "Wikipedia: Larry Fine",
+          "source": "wikipedia",
+          "note": "American comedian and actor (1902–1975)"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters II",
+      "kind": "film_tv_music",
+      "description": "The game's opening fourth-wall joke pretends to be this unreleased 1989 sequel.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_II",
+          "label": "Wikipedia: Ghostbusters II",
+          "source": "wikipedia",
+          "note": "1989 film by Ivan Reitman"
+        }
+      ],
+      "episode_key": "297-ghostbusters-ii",
+      "episode_title": "Ghostbusters II"
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "game",
+      "description": "Mentioned as an older game the opening joke could have referenced.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+          "label": "Wikipedia: Ghostbusters (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Defender of the Crown",
+      "kind": "game",
+      "description": "Cinemaware's earlier game, also on the NES, which the Stooges' intro mentions.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Defender_of_the_Crown",
+          "label": "Wikipedia: Defender of the Crown",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "199-defender-of-the-crown",
+      "episode_title": "Defender of the Crown"
+    },
+    {
+      "name": "Impractical Jokers",
+      "kind": "film_tv_music",
+      "description": "Compared to the Stooges as prank comedians, minus the reality format.",
+      "timestamp": "02:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Impractical_Jokers",
+          "label": "Wikipedia: Impractical Jokers",
+          "source": "wikipedia",
+          "note": "American comedy television show"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Compared to the Stooges game's board-and-minigame structure.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party_(video_game)",
+          "label": "Wikipedia: Mario Party (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "WarioWare",
+      "kind": "game",
+      "description": "Compared for its rapid-fire short minigames.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WarioWare%2C_Inc.%3A_Mega_Microgames!",
+          "label": "Wikipedia: WarioWare, Inc.: Mega Microgames!",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "One of the computers guessed as the origin of the original game.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Amiga",
+      "kind": "hardware",
+      "description": "The computer of the original Three Stooges game that the NES version ported.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiga",
+          "label": "Wikipedia: Amiga",
+          "source": "wikipedia",
+          "note": "Family of personal computers sold by Commodore"
+        }
+      ]
+    },
+    {
+      "name": "Simpsons",
+      "kind": "film_tv_music",
+      "description": "Used as an example of trivia the host could answer as a super fan.",
+      "timestamp": "12:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons",
+          "label": "Wikipedia: The Simpsons",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Tim and Eric",
+      "kind": "film_tv_music",
+      "description": "The Stooges' pixelated boxing art is compared to their comedy style.",
+      "timestamp": "10:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tim_and_Eric_Awesome_Show%2C_Great_Job!",
+          "label": "Wikipedia: Tim and Eric Awesome Show, Great Job!",
+          "source": "wikipedia",
+          "note": "American sketch comedy series (2007–2010)"
+        }
+      ]
+    },
+    {
+      "name": "Pop Goes the Weasel",
+      "kind": "film_tv_music",
+      "description": "The song Curly needs to hear in the boxing minigame.",
+      "timestamp": "21:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pop_Goes_the_Weasel",
+          "label": "Wikipedia: Pop Goes the Weasel",
+          "source": "wikipedia",
+          "note": "Traditional English nursery rhyme"
+        }
+      ]
+    },
+    {
+      "name": "Punch-Out!!",
+      "kind": "game",
+      "description": "The boxing minigame should have been a Punch-Out-style dodging game.",
+      "timestamp": "22:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Bowser's rude taunt in the castle compared to the banker's insult.",
+      "timestamp": "22:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "The Mario villain who taunts the player in Super Mario 64.",
+      "timestamp": "22:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "film_tv_music",
+      "description": "Compared to the Bankrupt space and mousetrap tile on the wheel.",
+      "timestamp": "17:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+          "label": "Wikipedia: Wheel of Fortune (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "The Price Is Right",
+      "kind": "film_tv_music",
+      "description": "Joked about when asking whether beating up the Stooges slows the wheel.",
+      "timestamp": "24:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Price_Is_Right",
+          "label": "Wikipedia: The Price Is Right",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Great Depression",
+      "kind": "event_or_term",
+      "description": "Explains why the Stooges take odd jobs like surgeon.",
+      "timestamp": "20:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Great_Depression",
+          "label": "Wikipedia: Great Depression",
+          "source": "wikipedia",
+          "note": "Worldwide economic depression (1929–1939)"
+        }
+      ]
+    },
+    {
+      "name": "Luigi's Mansion",
+      "kind": "game",
+      "description": "Its money-based endings are compared to the orphanage purchase.",
+      "timestamp": "28:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi's_Mansion",
+          "label": "Wikipedia: Luigi's Mansion",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "GameCube",
+      "kind": "hardware",
+      "description": "The console of Luigi's Mansion.",
+      "timestamp": "28:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameCube",
+          "label": "Wikipedia: GameCube",
+          "source": "wikipedia",
+          "note": "Video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Romance of the Three Kingdoms",
+      "kind": "game",
+      "description": "An earlier NES episode game the hosts compare to Defender of the Crown.",
+      "timestamp": "30:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_(video_game)",
+          "label": "Wikipedia: Romance of the Three Kingdoms (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "229-romance-of-the-three-kingdoms",
+      "episode_title": "Romance of the Three Kingdoms"
+    },
+    {
+      "name": "Cinemaware",
+      "kind": "company",
+      "description": "The developer of the original Three Stooges game, Defender of the Crown and a Ghostbusters II game.",
+      "timestamp": "30:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cinemaware",
+          "label": "Wikipedia: Cinemaware",
+          "source": "wikipedia",
+          "note": "Video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Received a 2002 port of the same Three Stooges game.",
+      "timestamp": "31:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Received a 2002 port with 3D visuals.",
+      "timestamp": "31:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario RPG",
+      "kind": "game",
+      "description": "The PS1 version's pre-rendered look is compared to its fake 2D CG.",
+      "timestamp": "32:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_RPG",
+          "label": "Wikipedia: Super Mario RPG",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Color",
+      "kind": "hardware",
+      "description": "A port was canceled in 2000; only beta footage exists.",
+      "timestamp": "32:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+          "label": "Wikipedia: Game Boy Color",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "E3",
+      "kind": "event_or_term",
+      "description": "Joked about its return in 2023 with a Stooges announcement.",
+      "timestamp": "33:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E3",
+          "label": "Wikipedia: E3",
+          "source": "wikipedia",
+          "note": "American video game industry event (1995–2021)"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company",
+      "description": "Joked about acquiring the Three Stooges IP.",
+      "timestamp": "33:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft",
+          "label": "Wikipedia: Microsoft",
+          "source": "wikipedia",
+          "note": "American multinational technology conglomerate"
+        }
+      ]
+    },
+    {
+      "name": "Bethesda Softworks",
+      "kind": "company",
+      "description": "Joked as the studio that might make a new Stooges game.",
+      "timestamp": "33:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bethesda_Softworks",
+          "label": "Wikipedia: Bethesda Softworks",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Rick and Morty VR",
+      "kind": "game",
+      "description": "An example of a reference-based game.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_and_Morty%3A_Virtual_Rick-ality",
+          "label": "Wikipedia: Rick and Morty: Virtual Rick-ality",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Twin Eagle",
+      "kind": "game",
+      "description": "Next week's game, a vertical helicopter shmup.",
+      "timestamp": "35:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twin_Eagle",
+          "label": "Wikipedia: Twin Eagle",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "232-twin-eagle",
+      "episode_title": "Twin Eagle"
+    }
+  ]
+}

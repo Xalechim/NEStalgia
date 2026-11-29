@@ -1,0 +1,679 @@
+{
+  "episode": 293,
+  "title": "293 - Wheel of Fortune",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "c9a58e504ba1",
+  "items": [
+    {
+      "name": "Wheel of Fortune: Family Edition",
+      "kind": "game",
+      "description": "The episode's game: the third NES Wheel of Fortune, with new family-oriented puzzles.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_video_games",
+          "label": "Wikipedia: Wheel of Fortune video games",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "film_tv_music",
+      "description": "The long-running TV game show the game is based on.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+          "label": "Wikipedia: Wheel of Fortune (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "The other game show NES adaptation the hosts say plays much the same way.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The studio that made the NES Wheel of Fortune games.",
+      "timestamp": "01:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "GameTek",
+      "kind": "company",
+      "description": "The publisher that released the Wheel of Fortune NES games.",
+      "timestamp": "01:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameTek",
+          "label": "Wikipedia: GameTek",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can support the show for $1 or $5 a month.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Pat Sajak",
+      "kind": "person",
+      "description": "Longtime host of Wheel of Fortune.",
+      "timestamp": "03:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pat_Sajak",
+          "label": "Wikipedia: Pat Sajak",
+          "source": "wikipedia",
+          "note": "American television host (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Vanna White",
+      "kind": "person",
+      "description": "Longtime letter-turner on Wheel of Fortune.",
+      "timestamp": "03:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vanna_White",
+          "label": "Wikipedia: Vanna White",
+          "source": "wikipedia",
+          "note": "American game show personality (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Jumanji",
+      "kind": "film_tv_music",
+      "description": "Film about a board game where bad things happen to players.",
+      "timestamp": "04:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jumanji_(film)",
+          "label": "Wikipedia: Jumanji (film)",
+          "source": "wikipedia",
+          "note": "1995 film directed by Joe Johnston"
+        }
+      ]
+    },
+    {
+      "name": "Game Show Network",
+      "kind": "company",
+      "description": "TV channel that airs classic game show reruns.",
+      "timestamp": "06:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Show_Network",
+          "label": "Wikipedia: Game Show Network",
+          "source": "wikipedia",
+          "note": "American pay television channel"
+        }
+      ]
+    },
+    {
+      "name": "Twitch",
+      "kind": "website_or_article",
+      "description": "Live-streaming site compared with game show television.",
+      "timestamp": "06:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twitch_(service)",
+          "label": "Wikipedia: Twitch (service)",
+          "source": "wikipedia",
+          "note": "American live-streaming platform"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil 2",
+      "kind": "game",
+      "description": "Game whose speedruns Mike watched during the pandemic.",
+      "timestamp": "07:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_2_(2019_video_game)",
+          "label": "Wikipedia: Resident Evil 2 (2019 video game)",
+          "source": "wikipedia",
+          "note": "Video game remake"
+        }
+      ]
+    },
+    {
+      "name": "Marvel Snap",
+      "kind": "game",
+      "description": "Card game one host plays often.",
+      "timestamp": "07:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_Snap",
+          "label": "Wikipedia: Marvel Snap",
+          "source": "wikipedia",
+          "note": "Digital collectible card game"
+        }
+      ]
+    },
+    {
+      "name": "Twisted: The Game Show",
+      "kind": "game",
+      "description": "A 3DO game that pretended to be a game show.",
+      "timestamp": "08:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twisted%3A_The_Game_Show",
+          "label": "Wikipedia: Twisted: The Game Show",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "3DO Interactive Multiplayer",
+      "kind": "hardware",
+      "description": "The console that Twisted appeared on.",
+      "timestamp": "08:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/3DO",
+          "label": "Wikipedia: 3DO",
+          "source": "wikipedia",
+          "note": "Video gaming format"
+        }
+      ]
+    },
+    {
+      "name": "Lemmings",
+      "kind": "game",
+      "description": "Reminded Sean of his god-game show pitch with little creatures.",
+      "timestamp": "09:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lemmings_(video_game)",
+          "label": "Wikipedia: Lemmings (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Survivor",
+      "kind": "film_tv_music",
+      "description": "Reality competition show compared to Sean's pitch.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+          "label": "Wikipedia: Survivor (American TV series)",
+          "source": "wikipedia",
+          "note": "American reality television series"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Minigame series Mike says should be a TV game show.",
+      "timestamp": "11:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Harry Potter and the Philosopher's Stone",
+      "kind": "film_tv_music",
+      "description": "First Harry Potter film, with the life-size wizard chess scene.",
+      "timestamp": "11:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+          "label": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "source": "wikipedia",
+          "note": "2001 film by Chris Columbus"
+        }
+      ]
+    },
+    {
+      "name": "Deal or No Deal",
+      "kind": "film_tv_music",
+      "description": "Briefcase game show Mike would play for the first offer.",
+      "timestamp": "12:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deal_or_No_Deal",
+          "label": "Wikipedia: Deal or No Deal",
+          "source": "wikipedia",
+          "note": "International game show franchise"
+        }
+      ]
+    },
+    {
+      "name": "Family Feud",
+      "kind": "film_tv_music",
+      "description": "Classic game show named among Game Show Network staples.",
+      "timestamp": "12:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Family_Feud",
+          "label": "Wikipedia: Family Feud",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Lingo",
+      "kind": "film_tv_music",
+      "description": "Classic word game show named among Game Show Network staples.",
+      "timestamp": "12:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lingo_(American_game_show)",
+          "label": "Wikipedia: Lingo (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Press Your Luck",
+      "kind": "film_tv_music",
+      "description": "Likely the game show meant by Whammy, a risky-spin game.",
+      "timestamp": "12:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Press_Your_Luck",
+          "label": "Wikipedia: Press Your Luck",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ]
+    },
+    {
+      "name": "American Ninja Warrior",
+      "kind": "film_tv_music",
+      "description": "Obstacle course show the hosts compare to a similar water-fall show.",
+      "timestamp": "13:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/American_Ninja_Warrior",
+          "label": "Wikipedia: American Ninja Warrior",
+          "source": "wikipedia",
+          "note": "American competition television series"
+        }
+      ]
+    },
+    {
+      "name": "Nickelodeon GUTS",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon sports game show ending on the Aggro Crag.",
+      "timestamp": "14:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nickelodeon_Guts",
+          "label": "Wikipedia: Nickelodeon Guts",
+          "source": "wikipedia",
+          "note": "American children's game show"
+        }
+      ]
+    },
+    {
+      "name": "Legends of the Hidden Temple",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon game show with a temple course and smoke effects.",
+      "timestamp": "14:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Legends_of_the_Hidden_Temple",
+          "label": "Wikipedia: Legends of the Hidden Temple",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ]
+    },
+    {
+      "name": "Nickelodeon",
+      "kind": "company",
+      "description": "Kids network that aired Guts, Double Dare and Hidden Temple.",
+      "timestamp": "14:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nickelodeon",
+          "label": "Wikipedia: Nickelodeon",
+          "source": "wikipedia",
+          "note": "American children's pay television channel"
+        }
+      ]
+    },
+    {
+      "name": "GAS",
+      "kind": "company",
+      "description": "Nickelodeon's Games and Sports spinoff channel.",
+      "timestamp": "15:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nickelodeon_Games_and_Sports_for_Kids",
+          "label": "Wikipedia: Nickelodeon Games and Sports for Kids",
+          "source": "wikipedia",
+          "note": "Defunct American television channel"
+        }
+      ]
+    },
+    {
+      "name": "Double Dare",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon messy game show, and the next-next episode's game.",
+      "timestamp": "15:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dare_(franchise)",
+          "label": "Wikipedia: Double Dare (franchise)",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ],
+      "episode_key": "295-double-dare",
+      "episode_title": "Double Dare"
+    },
+    {
+      "name": "Dog Eat Dog",
+      "kind": "film_tv_music",
+      "description": "Early-2000s physical challenge and trivia game show.",
+      "timestamp": "17:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dog_Eat_Dog_(American_game_show)",
+          "label": "Wikipedia: Dog Eat Dog (American game show)",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ]
+    },
+    {
+      "name": "Fear Factor",
+      "kind": "film_tv_music",
+      "description": "Stunt and gross-out challenge show.",
+      "timestamp": "18:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fear_Factor",
+          "label": "Wikipedia: Fear Factor",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ]
+    },
+    {
+      "name": "Joe Rogan",
+      "kind": "person",
+      "description": "Hosted Fear Factor, joked about as the bull testicle show host.",
+      "timestamp": "18:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Rogan",
+          "label": "Wikipedia: Joe Rogan",
+          "source": "wikipedia",
+          "note": "American podcaster (born 1967)"
+        }
+      ]
+    },
+    {
+      "name": "The Price Is Right",
+      "kind": "film_tv_music",
+      "description": "Game show whose big wheel the hosts prefer to Wheel of Fortune's.",
+      "timestamp": "19:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Price_Is_Right",
+          "label": "Wikipedia: The Price Is Right",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Red and Blue",
+      "kind": "game",
+      "description": "Same-game-different-roster comparison for the Wheel of Fortune editions.",
+      "timestamp": "22:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+          "label": "Wikipedia: Pokémon Red, Blue, and Yellow",
+          "source": "wikipedia",
+          "note": "1996 video games"
+        }
+      ]
+    },
+    {
+      "name": "Fallout: New Vegas",
+      "kind": "game",
+      "description": "Game with a collector's edition that included a card deck.",
+      "timestamp": "23:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout%3A_New_Vegas",
+          "label": "Wikipedia: Fallout: New Vegas",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 3D World",
+      "kind": "game",
+      "description": "Wii U game re-released on Switch with Bowser's Fury.",
+      "timestamp": "23:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_3D_World",
+          "label": "Wikipedia: Super Mario 3D World",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bowser's Fury",
+      "kind": "game",
+      "description": "New mode added to the Switch version of Super Mario 3D World.",
+      "timestamp": "23:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_3D_World",
+          "label": "Wikipedia: Super Mario 3D World",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii U",
+      "kind": "hardware",
+      "description": "Console where Super Mario 3D World first released.",
+      "timestamp": "23:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_U",
+          "label": "Wikipedia: Wii U",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid Delta: Snake Eater",
+      "kind": "game",
+      "description": "The remake of Metal Gear Solid 3 that counts as a true remake.",
+      "timestamp": "25:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_Delta%3A_Snake_Eater",
+          "label": "Wikipedia: Metal Gear Solid Delta: Snake Eater",
+          "source": "wikipedia",
+          "note": "2025 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts II",
+      "kind": "game",
+      "description": "Mike has bought it many times through Final Mix and HD releases.",
+      "timestamp": "25:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_II",
+          "label": "Wikipedia: Kingdom Hearts II",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Persona 5",
+      "kind": "game",
+      "description": "Its expanded Royal edition adds enough to feel like a different game.",
+      "timestamp": "25:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Persona_5",
+          "label": "Wikipedia: Persona 5",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Toy store where a kid might beg for Family Edition.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Win, Lose or Draw",
+      "kind": "game",
+      "description": "Next week's NES game show episode.",
+      "timestamp": "28:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Win%2C_Lose_or_Draw",
+          "label": "Wikipedia: Win, Lose or Draw",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "294-win-lose-or-draw",
+      "episode_title": "Win, Lose, or Draw"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list the hosts vote each game on.",
+      "timestamp": "27:00",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Used as an example of a sequel that needs no prior game.",
+      "timestamp": "32:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Snake's Revenge",
+      "kind": "game",
+      "description": "Upcoming NES Metal Gear sequel the hosts want to compare for lore.",
+      "timestamp": "32:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snake's_Revenge",
+          "label": "Wikipedia: Snake's Revenge",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "301-snakes-revenge",
+      "episode_title": "Snake's Revenge"
+    },
+    {
+      "name": "Fire Emblem: Shadow Dragon and the Blade of Light",
+      "kind": "game",
+      "description": "The first Fire Emblem, covered in the 20th NEStalgia Bites episode.",
+      "timestamp": "30:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem%3A_Shadow_Dragon_and_the_Blade_of_Light",
+          "label": "Wikipedia: Fire Emblem: Shadow Dragon and the Blade of Light",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    }
+  ]
+}

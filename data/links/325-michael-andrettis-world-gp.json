@@ -1,0 +1,366 @@
+{
+  "episode": 325,
+  "title": "325 - Michael Andretti's World GP",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia matches only (web search budget exhausted), links verified by script",
+  "transcript_hash": "6908d2b2817e",
+  "items": [
+    {
+      "name": "Michael Andretti's World GP",
+      "kind": "game",
+      "description": "This week's game, a simulation-style NES racing game with tire wear, manual shifting and a 16-race 1990 schedule.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nakajima_Satoru_F-1_Hero",
+          "label": "Wikipedia: Nakajima Satoru F-1 Hero",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Michael Andretti",
+      "kind": "person",
+      "description": "The IndyCar driver whose name is on the game; he raced one F1 season in 1993.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Andretti",
+          "label": "Wikipedia: Michael Andretti",
+          "source": "wikipedia",
+          "note": "American racing driver (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Mario Andretti",
+      "kind": "person",
+      "description": "Michael's father, a champion Indy car driver.",
+      "timestamp": "02:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Andretti",
+          "label": "Wikipedia: Mario Andretti",
+          "source": "wikipedia",
+          "note": "American racing driver (born 1940)"
+        }
+      ]
+    },
+    {
+      "name": "Marco Andretti",
+      "kind": "person",
+      "description": "Michael's son, a racer whose last race was the 2024 General Tire 150.",
+      "timestamp": "02:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marco_Andretti",
+          "label": "Wikipedia: Marco Andretti",
+          "source": "wikipedia",
+          "note": "American racing driver (born 1987)"
+        }
+      ]
+    },
+    {
+      "name": "General Tire 150",
+      "kind": "event_or_term",
+      "description": "The 2024 race that Marco Andretti finished 17th in, described as sounding made up.",
+      "timestamp": "02:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/General_Tire_150_(Kentucky)",
+          "label": "Wikipedia: General Tire 150 (Kentucky)",
+          "source": "wikipedia",
+          "note": "ARCA auto race at Kentucky Speedway"
+        }
+      ]
+    },
+    {
+      "name": "Formula One",
+      "kind": "event_or_term",
+      "description": "The racing format the game imitates, though Andretti was an IndyCar driver.",
+      "timestamp": "03:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "label": "Wikipedia: Formula One",
+          "source": "wikipedia",
+          "note": "Motorsport championship held worldwide"
+        }
+      ]
+    },
+    {
+      "name": "IndyCar",
+      "kind": "event_or_term",
+      "description": "The racing series Michael Andretti actually competed in, distinct from F1.",
+      "timestamp": "03:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IndyCar_Series",
+          "label": "Wikipedia: IndyCar Series",
+          "source": "wikipedia",
+          "note": "Auto racing series held in North America"
+        }
+      ]
+    },
+    {
+      "name": "Max Verstappen",
+      "kind": "person",
+      "description": "Used as the example of a dominant driver who wins constantly.",
+      "timestamp": "04:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Max_Verstappen",
+          "label": "Wikipedia: Max Verstappen",
+          "source": "wikipedia",
+          "note": "Dutch and Belgian racing driver (born 1997)"
+        }
+      ]
+    },
+    {
+      "name": "NASCAR",
+      "kind": "event_or_term",
+      "description": "Named with F1 and Indy as three different kinds of racing.",
+      "timestamp": "04:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NASCAR",
+          "label": "Wikipedia: NASCAR",
+          "source": "wikipedia",
+          "note": "American automobile racing company"
+        }
+      ]
+    },
+    {
+      "name": "Josh Allen",
+      "kind": "person",
+      "description": "Used in a joke about a baseball game starring a football player.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Josh_Allen",
+          "label": "Wikipedia: Josh Allen",
+          "source": "wikipedia",
+          "note": "American football player (born 1996)"
+        }
+      ]
+    },
+    {
+      "name": "Caleb Williams",
+      "kind": "person",
+      "description": "Used in an analogy about a star from a different league on an NFL-style game.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caleb_Williams",
+          "label": "Wikipedia: Caleb Williams",
+          "source": "wikipedia",
+          "note": "American football player (born 2001)"
+        }
+      ]
+    },
+    {
+      "name": "Satoru Nakajima",
+      "kind": "person",
+      "description": "Japanese F1 driver whose Famicom game this one was adapted from.",
+      "timestamp": "06:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Satoru_Nakajima",
+          "label": "Wikipedia: Satoru Nakajima",
+          "source": "wikipedia",
+          "note": "Japanese racing driver (born 1953)"
+        }
+      ]
+    },
+    {
+      "name": "Gran Turismo",
+      "kind": "game",
+      "description": "The simulation racing series this NES game is compared to.",
+      "timestamp": "09:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_(series)",
+          "label": "Wikipedia: Gran Turismo (series)",
+          "source": "wikipedia",
+          "note": "Series of racing video games"
+        }
+      ]
+    },
+    {
+      "name": "Forza",
+      "kind": "game",
+      "description": "Racing sim series mentioned, including Motorsport and Horizon.",
+      "timestamp": "09:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Forza",
+          "label": "Wikipedia: Forza",
+          "source": "wikipedia",
+          "note": "Racing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Assetto Corsa",
+      "kind": "game",
+      "description": "A racing simulation game for full rigs.",
+      "timestamp": "09:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Assetto_Corsa",
+          "label": "Wikipedia: Assetto Corsa",
+          "source": "wikipedia",
+          "note": "Racing video game by Kunos Simulazioni"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Flight Simulator",
+      "kind": "game",
+      "description": "Early simulation example, from the first version to the 2020 release.",
+      "timestamp": "12:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft_Flight_Simulator_(2020_video_game)",
+          "label": "Wikipedia: Microsoft Flight Simulator (2020 video game)",
+          "source": "wikipedia",
+          "note": "Flight simulation video game"
+        }
+      ]
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "Earlier NES racer whose habits do not carry over to this game.",
+      "timestamp": "08:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "097-r-c-pro-am",
+      "episode_title": "R.C. PRO-AM"
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Joked about as a source of driving etiquette.",
+      "timestamp": "14:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart",
+      "kind": "game",
+      "description": "Compared for its Grand Prix cups, 150cc and easier progression.",
+      "timestamp": "30:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart",
+          "label": "Wikipedia: Mario Kart",
+          "source": "wikipedia",
+          "note": "Video game series by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Home",
+      "kind": "game",
+      "description": "Capcom's Famicom horror RPG, Joe's favorite Nostalgia Bites game.",
+      "timestamp": "37:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sweet_Home_(video_game)",
+          "label": "Wikipedia: Sweet Home (video game)",
+          "source": "wikipedia",
+          "note": "1989 role-playing video game"
+        }
+      ],
+      "episode_key": "nb-022-sweet-home",
+      "episode_title": "Sweet Home"
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese console whose games the bonus show covers.",
+      "timestamp": "36:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "The first-ever Fire Emblem was covered on a bonus episode.",
+      "timestamp": "42:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem%3A_Shadow_Dragon_and_the_Blade_of_Light",
+          "label": "Wikipedia: Fire Emblem: Shadow Dragon and the Blade of Light",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Konami Wai Wai World",
+      "kind": "game",
+      "description": "Konami crossover game covered on a bonus episode.",
+      "timestamp": "42:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami_Wai_Wai_World",
+          "label": "Wikipedia: Konami Wai Wai World",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pinball Quest",
+      "kind": "game",
+      "description": "Next week's game.",
+      "timestamp": "42:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinball_Quest",
+          "label": "Wikipedia: Pinball Quest",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "326-pinball-quest",
+      "episode_title": "Pinball Quest"
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where to join for the Discord and Nostalgia Bites bonus episodes.",
+      "timestamp": "36:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}

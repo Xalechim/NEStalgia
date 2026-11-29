@@ -1,0 +1,420 @@
+{
+  "episode": 248,
+  "title": "248 - Silent Service",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "7b9b2d63c220",
+  "items": [
+    {
+      "name": "Silent Service",
+      "kind": "game",
+      "description": "The episode's game: Sid Meier's 1985 submarine simulator, ported to the NES by Rare for Konami.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Service_(video_game)",
+          "label": "Wikipedia: Silent Service (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sid Meier",
+      "kind": "person",
+      "description": "Designer of Silent Service, Pirates and Civilization; the hosts discuss his career.",
+      "timestamp": "04:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier",
+          "label": "Wikipedia: Sid Meier",
+          "source": "wikipedia",
+          "note": "American game programmer and designer (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Publisher of the NES version of Silent Service.",
+      "timestamp": "12:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "Developer of the NES version of Silent Service.",
+      "timestamp": "12:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Pirates!",
+      "kind": "game",
+      "description": "Sid Meier's pirate simulation, which the hosts compare to Silent Service.",
+      "timestamp": "05:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier's_Pirates!",
+          "label": "Wikipedia: Sid Meier's Pirates!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Civilization",
+      "kind": "game",
+      "description": "Sid Meier's strategy series; Sean's first strategy game was the Super NES version.",
+      "timestamp": "05:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_(video_game)",
+          "label": "Wikipedia: Civilization (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "NATO Commander",
+      "kind": "game",
+      "description": "Sid Meier's first strategy game, from 1983.",
+      "timestamp": "10:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NATO_Commander",
+          "label": "Wikipedia: NATO Commander",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Silent Service II",
+      "kind": "game",
+      "description": "1990 computer sequel made without Sid Meier.",
+      "timestamp": "57:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Service_II",
+          "label": "Wikipedia: Silent Service II",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Voyager",
+      "kind": "game",
+      "description": "Earlier NES space sim with a similarly large scale.",
+      "timestamp": "15:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Voyager",
+          "label": "Wikipedia: Star Voyager",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "070-star-voyager",
+      "episode_title": "STAR VOYAGER"
+    },
+    {
+      "name": "Sim City",
+      "kind": "game",
+      "description": "Will Wright's city builder, mentioned when discussing designer branding.",
+      "timestamp": "11:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimCity",
+          "label": "Wikipedia: SimCity",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Sid Meier's Pirates! (2004)",
+      "kind": "game",
+      "description": "The 2000s remake the hosts recall having Sid Meier's name on the box.",
+      "timestamp": "11:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier's_Pirates!_(2004_video_game)",
+          "label": "Wikipedia: Sid Meier's Pirates! (2004 video game)",
+          "source": "wikipedia",
+          "note": "2004 adventure video game"
+        }
+      ]
+    },
+    {
+      "name": "Hideo Kojima",
+      "kind": "person",
+      "description": "Game designer cited as an auteur.",
+      "timestamp": "07:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+          "label": "Wikipedia: Hideo Kojima",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo designer, contrasted with auteurs.",
+      "timestamp": "07:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Quentin Tarantino",
+      "kind": "person",
+      "description": "Film director used as an auteur comparison.",
+      "timestamp": "09:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
+          "label": "Wikipedia: Quentin Tarantino",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "The Hunt for Red October",
+      "kind": "film_tv_music",
+      "description": "Submarine film Sean saw when young.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+          "label": "Wikipedia: The Hunt for Red October (film)",
+          "source": "wikipedia",
+          "note": "1990 film directed by John McTiernan"
+        }
+      ],
+      "episode_key": "424-the-hunt-for-red-october",
+      "episode_title": "The Hunt for Red October"
+    },
+    {
+      "name": "Namor",
+      "kind": "other",
+      "description": "Marvel's Sub-Mariner, joked about as the host's submarine knowledge.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namor",
+          "label": "Wikipedia: Namor",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Flight Simulator",
+      "kind": "game",
+      "description": "Compared to submarine simulators and their enthusiasts.",
+      "timestamp": "02:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft_Flight_Simulator_(2020_video_game)",
+          "label": "Wikipedia: Microsoft Flight Simulator (2020 video game)",
+          "source": "wikipedia",
+          "note": "Flight simulation video game"
+        }
+      ]
+    },
+    {
+      "name": "No Man's Sky",
+      "kind": "game",
+      "description": "Used as an analogy for systems producing emergent play.",
+      "timestamp": "51:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/No_Man's_Sky",
+          "label": "Wikipedia: No Man's Sky",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Crusader Kings",
+      "kind": "game",
+      "description": "Grand strategy series compared for emergent stories.",
+      "timestamp": "53:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crusader_Kings",
+          "label": "Wikipedia: Crusader Kings",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Joe jokes it is his favorite submarine simulator.",
+      "timestamp": "1:01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Overcooked",
+      "kind": "game",
+      "description": "Cooking game Mike jokes is a sub simulator.",
+      "timestamp": "1:01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Overcooked",
+          "label": "Wikipedia: Overcooked",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cold Waters",
+      "kind": "game",
+      "description": "Modern submarine simulator mentioned.",
+      "timestamp": "59:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cold_Waters_(video_game)",
+          "label": "Wikipedia: Cold Waters (video game)",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Battleship",
+      "kind": "other",
+      "description": "Tabletop guessing game compared to firing torpedoes.",
+      "timestamp": "43:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battleship_(game)",
+          "label": "Wikipedia: Battleship (game)",
+          "source": "wikipedia",
+          "note": "Strategy type guessing game for two players"
+        }
+      ]
+    },
+    {
+      "name": "SimAnt",
+      "kind": "game",
+      "description": "Joke example of a simulator with no sequel.",
+      "timestamp": "57:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimAnt",
+          "label": "Wikipedia: SimAnt",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rick and Morty",
+      "kind": "film_tv_music",
+      "description": "Source of the sea king joke.",
+      "timestamp": "1:08:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_and_Morty",
+          "label": "Wikipedia: Rick and Morty",
+          "source": "wikipedia",
+          "note": "American adult animated science fiction sitcom"
+        }
+      ]
+    },
+    {
+      "name": "X-Men (Uncanny X-Men NES)",
+      "kind": "game",
+      "description": "Next week's episode.",
+      "timestamp": "1:08:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Uncanny_X-Men_(video_game)",
+          "label": "Wikipedia: The Uncanny X-Men (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gabe Newell",
+      "kind": "person",
+      "description": "Compared to Sid Meier as a past game maker.",
+      "timestamp": "09:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gabe_Newell",
+          "label": "Wikipedia: Gabe Newell",
+          "source": "wikipedia",
+          "note": "American businessman (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Tic-tac-toe",
+      "kind": "event_or_term",
+      "description": "Sid Meier's first program.",
+      "timestamp": "10:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tic-tac-toe",
+          "label": "Wikipedia: Tic-tac-toe",
+          "source": "wikipedia",
+          "note": "Paper-and-pencil game for two players"
+        }
+      ]
+    },
+    {
+      "name": "TIE Fighter",
+      "kind": "game",
+      "description": "Cited for its between-missions menu.",
+      "timestamp": "31:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_TIE_Fighter",
+          "label": "Wikipedia: Star Wars: TIE Fighter",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    }
+  ]
+}

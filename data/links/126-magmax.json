@@ -1,0 +1,605 @@
+{
+  "episode": 126,
+  "title": "126 - Magmax",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget exhausted; Wikipedia only)",
+  "transcript_hash": "bec8e4b00d23",
+  "items": [
+    {
+      "name": "Mag Max",
+      "kind": "game",
+      "description": "The episode's game: a 1988 shmup where you assemble a transforming robot, with a very misleading box art.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MagMax",
+          "label": "Wikipedia: MagMax",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max",
+      "kind": "film_tv_music",
+      "description": "The film franchise whose name is one letter off from Mag Max; three films existed by 1988.",
+      "timestamp": "00:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max",
+          "label": "Wikipedia: Mad Max",
+          "source": "wikipedia",
+          "note": "Australian media franchise"
+        }
+      ],
+      "episode_key": "343-mad-max",
+      "episode_title": "Mad Max"
+    },
+    {
+      "name": "Rambo",
+      "kind": "film_tv_music",
+      "description": "Action film franchise the hosts joke Japanese audiences liked more than Mad Max.",
+      "timestamp": "01:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(franchise)",
+          "label": "Wikipedia: Rambo (franchise)",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "102-rambo",
+      "episode_title": "RAMBO"
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "One of the influences the hosts see in the box art, for the lightsaber.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars",
+          "label": "Wikipedia: Star Wars",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Tron",
+      "kind": "film_tv_music",
+      "description": "Film the hosts say the box art resembles.",
+      "timestamp": "02:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tron",
+          "label": "Wikipedia: Tron",
+          "source": "wikipedia",
+          "note": "1982 film by Steven Lisberger"
+        }
+      ]
+    },
+    {
+      "name": "Transformers",
+      "kind": "film_tv_music",
+      "description": "Robot franchise compared to the box art and the transforming ship.",
+      "timestamp": "02:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Transformers",
+          "label": "Wikipedia: Transformers",
+          "source": "wikipedia",
+          "note": "Japanese–American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Gundam",
+      "kind": "film_tv_music",
+      "description": "Giant robot anime franchise compared to the box art.",
+      "timestamp": "02:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gundam",
+          "label": "Wikipedia: Gundam",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla",
+      "kind": "film_tv_music",
+      "description": "Kaiju franchise the hosts reference for the robot dragon and in the fantasy of a Godzilla shmup.",
+      "timestamp": "02:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla",
+          "label": "Wikipedia: Godzilla",
+          "source": "wikipedia",
+          "note": "Fictional monster, or kaiju"
+        }
+      ]
+    },
+    {
+      "name": "Gravity",
+      "kind": "film_tv_music",
+      "description": "2013 space film starring Anne Hathaway, as the hosts joke; the box art space reminds them of it.",
+      "timestamp": "02:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gravity_(2013_film)",
+          "label": "Wikipedia: Gravity (2013 film)",
+          "source": "wikipedia",
+          "note": "Science fiction thriller by Alfonso Cuarón"
+        }
+      ]
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Toy store where a kid might have bought the game based on its box art.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre of MagMax, which the hosts have been covering a lot.",
+      "timestamp": "03:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "1943: The Battle of Midway",
+      "kind": "game",
+      "description": "Recent Capcom shmup with a fuel gauge and health power, compared to MagMax's HP-like power-ups.",
+      "timestamp": "09:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1943%3A_The_Battle_of_Midway",
+          "label": "Wikipedia: 1943: The Battle of Midway",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "122-1943-the-battle-of-midway",
+      "episode_title": "1943: The Battle of Midway"
+    },
+    {
+      "name": "Zone of the Enders",
+      "kind": "game",
+      "description": "Mech game where the pilot sits in the robot's torso, compared to MagMax.",
+      "timestamp": "10:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zone_of_the_Enders",
+          "label": "Wikipedia: Zone of the Enders",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Power Rangers",
+      "kind": "film_tv_music",
+      "description": "TV franchise where pilots usually sit in the robot's head.",
+      "timestamp": "10:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Rangers",
+          "label": "Wikipedia: Power Rangers",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Pacific Rim",
+      "kind": "film_tv_music",
+      "description": "Film with giant mechs the hosts tried to recall while comparing where the pilot sits.",
+      "timestamp": "10:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pacific_Rim_(film)",
+          "label": "Wikipedia: Pacific Rim (film)",
+          "source": "wikipedia",
+          "note": "2013 film by Guillermo del Toro"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Suggested as a model for mix-and-match parts and for a Mega Man shmup.",
+      "timestamp": "07:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "Konami shmup where being a ship makes sense; one of the three essential shmups.",
+      "timestamp": "25:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shmup rated essential on the show.",
+      "timestamp": "26:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "Konami shmup rated essential on the show.",
+      "timestamp": "26:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TwinBee",
+          "label": "Wikipedia: TwinBee",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Made all three essential shmups; praised for good games across genres.",
+      "timestamp": "27:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "One of the main shmup makers on the NES, along with Konami.",
+      "timestamp": "27:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "FCI",
+      "kind": "company",
+      "description": "MagMax's North American publisher, which also published Zanac and Lunar Pool.",
+      "timestamp": "28:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pony_Canyon",
+          "label": "Wikipedia: Pony Canyon",
+          "source": "wikipedia",
+          "note": "Japanese publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Zanac",
+      "kind": "game",
+      "description": "NES shmup published by FCI that the hosts played earlier.",
+      "timestamp": "28:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanac",
+          "label": "Wikipedia: Zanac",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "078-zanac",
+      "episode_title": "ZANAC"
+    },
+    {
+      "name": "Lunar Pool",
+      "kind": "game",
+      "description": "Space-themed billiards game from FCI that the hosts played earlier.",
+      "timestamp": "28:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_Pool",
+          "label": "Wikipedia: Lunar Pool",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "075-lunar-pool",
+      "episode_title": "LUNAR POOL"
+    },
+    {
+      "name": "Nihon Bussan",
+      "kind": "company",
+      "description": "MagMax's developer, a company with no other NES games the hosts have played.",
+      "timestamp": "28:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nichibutsu",
+          "label": "Wikipedia: Nichibutsu",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Luftrausers",
+      "kind": "game",
+      "description": "Customizable 8-bit style game suggested for fans of building your own vehicle.",
+      "timestamp": "29:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luftrausers",
+          "label": "Wikipedia: Luftrausers",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console where MagMax was recently re-released.",
+      "timestamp": "30:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Hamster Corporation",
+      "kind": "company",
+      "description": "Publisher of the Arcade Archives line that brought MagMax to Switch.",
+      "timestamp": "30:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hamster_Corporation",
+          "label": "Wikipedia: Hamster Corporation",
+          "source": "wikipedia",
+          "note": "Japanese video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Arcade Archives",
+      "kind": "other",
+      "description": "Hamster's label releasing arcade games on modern consoles, including MagMax for about $7.",
+      "timestamp": "30:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arcade_Archives",
+          "label": "Wikipedia: Arcade Archives",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Tales of Berseria",
+      "kind": "game",
+      "description": "A 60-hour JRPG compared to MagMax's $7 price.",
+      "timestamp": "31:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tales_of_Berseria",
+          "label": "Wikipedia: Tales of Berseria",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tales of Vesperia",
+      "kind": "game",
+      "description": "Another Tales JRPG mentioned in the price joke.",
+      "timestamp": "31:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tales_of_Vesperia",
+          "label": "Wikipedia: Tales of Vesperia",
+          "source": "wikipedia",
+          "note": "2008 roleplaying video game"
+        }
+      ]
+    },
+    {
+      "name": "Iron Tank: The Invasion of Normandy",
+      "kind": "game",
+      "description": "NES game filed in the same bucket of cool ideas with lackluster execution.",
+      "timestamp": "33:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Iron_Tank",
+          "label": "Wikipedia: Iron Tank",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Golgo 13: Top Secret Episode",
+      "kind": "game",
+      "description": "NES game also filed under cool ideas with lackluster execution.",
+      "timestamp": "33:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "115-golgo-13-top-secret-episode",
+      "episode_title": "GOLGO 13: TOP SECRET EPISODE"
+    },
+    {
+      "name": "eBay",
+      "kind": "website_or_article",
+      "description": "Where the hosts looked up MagMax prices and found a sealed graded copy.",
+      "timestamp": "35:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EBay",
+          "label": "Wikipedia: EBay",
+          "source": "wikipedia",
+          "note": "American multinational e-commerce corporation"
+        }
+      ]
+    },
+    {
+      "name": "Keurig",
+      "kind": "company",
+      "description": "Coffee machine brand in the cockroach-in-K-cup tangent.",
+      "timestamp": "37:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Keurig",
+          "label": "Wikipedia: Keurig",
+          "source": "wikipedia",
+          "note": "Beverage brewing system"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max (2015 video game)",
+      "kind": "game",
+      "description": "Steam and console game based on Fury Road aesthetics with a new story.",
+      "timestamp": "37:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_(2015_video_game)",
+          "label": "Wikipedia: Mad Max (2015 video game)",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max: Fury Road",
+      "kind": "film_tv_music",
+      "description": "The 2015 film whose look inspired the Steam game.",
+      "timestamp": "37:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max%3A_Fury_Road",
+          "label": "Wikipedia: Mad Max: Fury Road",
+          "source": "wikipedia",
+          "note": "2015 film by George Miller"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max (NES)",
+      "kind": "game",
+      "description": "Upcoming NES game based on Mad Max 2, named after the first film.",
+      "timestamp": "37:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_(1990_video_game)",
+          "label": "Wikipedia: Mad Max (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mickey Mousecapade",
+      "kind": "game",
+      "description": "Next week's episode: Mickey Mouse tours Disney worlds like Alice in Wonderland and Neverland.",
+      "timestamp": "38:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Mousecapade",
+          "label": "Wikipedia: Mickey Mousecapade",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "127-mickey-mousecapade",
+      "episode_title": "MICKEY MOUSECAPADE"
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Disney-crossover series the hosts compare Mickey Mousecapade to.",
+      "timestamp": "38:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on which NES games are essential; MagMax did not make it.",
+      "timestamp": "30:45",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

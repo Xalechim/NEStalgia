@@ -1,0 +1,667 @@
+{
+  "episode": 200,
+  "title": "200 - Strider",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "451f1c8cf69b",
+  "items": [
+    {
+      "name": "Strider (NES)",
+      "kind": "game",
+      "description": "The episode's game: Capcom's 1989 Metroidvania-style NES Strider, developed alongside the arcade game.",
+      "timestamp": "14:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Strider_(1989_NES_video_game)",
+          "label": "Wikipedia: Strider (1989 NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Strider (arcade)",
+      "kind": "game",
+      "description": "The separate, more famous arcade Strider released at the same time as the NES game.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Strider_(1989_arcade_game)",
+          "label": "Wikipedia: Strider (1989 arcade game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Strider 2 (1999)",
+      "kind": "game",
+      "description": "Capcom's 1999 arcade and PlayStation sequel, set 2,000 years after the original.",
+      "timestamp": "01:23:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Strider_2_(1999_video_game)",
+          "label": "Wikipedia: Strider 2 (1999 video game)",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Strider (2014)",
+      "kind": "game",
+      "description": "The 2014 reboot for PS3 and Xbox 360, a 2.5D take on the NES game.",
+      "timestamp": "01:24:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Strider_(2014_video_game)",
+          "label": "Wikipedia: Strider (2014 video game)",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Osman",
+      "kind": "game",
+      "description": "1996 arcade game by ex-Capcom Strider developers, called an unofficial sequel.",
+      "timestamp": "01:24:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Osman_(video_game)",
+          "label": "Wikipedia: Osman (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Developer and publisher of Strider and Mega Man.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Compared to Strider as an early mix of action and exploration.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Constant comparison point for Strider's backtracking and power-ups.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Bionic Commando",
+      "kind": "game",
+      "description": "Another NES game someone compared Strider to.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bionic_Commando_(1988_video_game)",
+          "label": "Wikipedia: Bionic Commando (1988 video game)",
+          "source": "wikipedia",
+          "note": "Platform game"
+        }
+      ],
+      "episode_key": "141-bionic-commando",
+      "episode_title": "Bionic Commando"
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "Compared for its home base and story clues.",
+      "timestamp": "15:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Another game where you learn where to go from NPCs.",
+      "timestamp": "17:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Cobra Triangle",
+      "kind": "game",
+      "description": "The boat game the hosts had just played, also with fake level-ups.",
+      "timestamp": "19:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Triangle",
+          "label": "Wikipedia: Cobra Triangle",
+          "source": "wikipedia",
+          "note": "1989 NES game"
+        }
+      ],
+      "episode_key": "198-cobra-triangle",
+      "episode_title": "Cobra Triangle"
+    },
+    {
+      "name": "Rambo (NES)",
+      "kind": "game",
+      "description": "Example of an action-adventure where killing enemies earns XP.",
+      "timestamp": "20:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1987_video_game)",
+          "label": "Wikipedia: Rambo (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Kill enemies to grow stronger; Joe's Strider feel-good comparison.",
+      "timestamp": "21:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Skyrim",
+      "kind": "game",
+      "description": "Joe's joking comparison for returning to familiar places.",
+      "timestamp": "37:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario World",
+      "kind": "game",
+      "description": "Where slopes were finally figured out in Mario platformers.",
+      "timestamp": "39:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_World",
+          "label": "Wikipedia: Super Mario World",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Another Capcom game; Strider has a slide before Mega Man.",
+      "timestamp": "48:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Joe's favorite series, used to illustrate exploiting a game's quirks.",
+      "timestamp": "01:00:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Cloud Strife",
+      "kind": "other",
+      "description": "Final Fantasy VII hero, joked about in a who-would-win fight with Strider.",
+      "timestamp": "01:03:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cloud_Strife",
+          "label": "Wikipedia: Cloud Strife",
+          "source": "wikipedia",
+          "note": "Protagonist in Final Fantasy VII"
+        }
+      ]
+    },
+    {
+      "name": "Death Battle",
+      "kind": "film_tv_music",
+      "description": "YouTube show of fictional fights, joked about for the Strider versus Cloud matchup.",
+      "timestamp": "01:03:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Death_Battle",
+          "label": "Wikipedia: Death Battle",
+          "source": "wikipedia",
+          "note": "American web series"
+        }
+      ]
+    },
+    {
+      "name": "Ratchet & Clank",
+      "kind": "game",
+      "description": "3D platformer that uses similar shortcut design to Strider's tubes.",
+      "timestamp": "46:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_(2002_video_game)",
+          "label": "Wikipedia: Ratchet & Clank (2002 video game)",
+          "source": "wikipedia",
+          "note": "Platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Golgo 13: Top Secret Episode",
+      "kind": "game",
+      "description": "NES game whose story skips around more than Strider's.",
+      "timestamp": "01:14:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "115-golgo-13-top-secret-episode",
+      "episode_title": "GOLGO 13: TOP SECRET EPISODE"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Another NES game with a simple story told through bosses and environments.",
+      "timestamp": "01:17:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Mother Brain",
+      "kind": "other",
+      "description": "Metroid's final boss, compared with Strider's Mother Zane.",
+      "timestamp": "01:18:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mother_Brain",
+          "label": "Wikipedia: Mother Brain",
+          "source": "wikipedia",
+          "note": "Video game villain"
+        }
+      ]
+    },
+    {
+      "name": "Tengen Tetris",
+      "kind": "game",
+      "description": "Same box artist as Strider; Soviet iconography on the cover.",
+      "timestamp": "01:20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_(Atari_Games)",
+          "label": "Wikipedia: Tetris (Atari Games)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Marvel vs. Capcom",
+      "kind": "game",
+      "description": "Fighting game series in which Strider Hiryu appears.",
+      "timestamp": "01:25:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom",
+          "label": "Wikipedia: Marvel vs. Capcom",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Namco × Capcom",
+      "kind": "game",
+      "description": "Japan-only tactical RPG featuring Strider.",
+      "timestamp": "01:26:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco_%C3%97_Capcom",
+          "label": "Wikipedia: Namco × Capcom",
+          "source": "wikipedia",
+          "note": "2005 tactical role-playing video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console whose port is considered a reference arcade conversion.",
+      "timestamp": "01:27:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Another arcade game cited for good console ports.",
+      "timestamp": "01:28:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese NES; the focus of the new Nostalgia Bites show.",
+      "timestamp": "08:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "One of the first episodes recorded; the trivia opener.",
+      "timestamp": "02:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "The very first NEStalgia episode recorded.",
+      "timestamp": "02:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Dragon Power",
+      "kind": "game",
+      "description": "Dragon Ball game Joe invented fake sagas for in trivia.",
+      "timestamp": "01:46:55",
+      "links": [],
+      "episode_key": "095-dragon-power",
+      "episode_title": "DRAGON POWER"
+    },
+    {
+      "name": "Mike Tyson's Punch-Out!!",
+      "kind": "game",
+      "description": "Called a rhythm game during the trivia.",
+      "timestamp": "01:40:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ],
+      "episode_key": "076-mike-tysons-punch-out",
+      "episode_title": "MIKE TYSON'S PUNCH-OUT"
+    },
+    {
+      "name": "Dance Aerobics",
+      "kind": "game",
+      "description": "Power Pad game discussed in the trivia.",
+      "timestamp": "01:40:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Aerobics",
+          "label": "Wikipedia: Dance Aerobics",
+          "source": "wikipedia",
+          "note": "1987 music video game"
+        }
+      ],
+      "episode_key": "166-dance-aerobics",
+      "episode_title": "DANCE AEROBICS"
+    },
+    {
+      "name": "Dance Dance Revolution",
+      "kind": "game",
+      "description": "Rhythm series mentioned in the trivia quote.",
+      "timestamp": "01:40:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
+          "label": "Wikipedia: Dance Dance Revolution",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "Guessed in the trivia round on racing quotes.",
+      "timestamp": "01:42:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "077-rad-racer",
+      "episode_title": "RAD RACER"
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "Guessed in the trivia round.",
+      "timestamp": "01:43:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Anticipation",
+      "kind": "game",
+      "description": "Rare's trivia-style board game, answer to a trivia question.",
+      "timestamp": "01:53:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anticipation_(video_game)",
+          "label": "Wikipedia: Anticipation (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "134-anticipation",
+      "episode_title": "ANTICIPATION"
+    },
+    {
+      "name": "Ultima: Exodus",
+      "kind": "game",
+      "description": "Answer to a trivia question about the Power Pad joke.",
+      "timestamp": "01:56:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_III%3A_Exodus",
+          "label": "Wikipedia: Ultima III: Exodus",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "165-ultima-exodus",
+      "episode_title": "Ultima Exodus"
+    },
+    {
+      "name": "Mousetrap",
+      "kind": "game",
+      "description": "Board game the hosts always set up but never play.",
+      "timestamp": "02:02:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mouse_Trap_(board_game)",
+          "label": "Wikipedia: Mouse Trap (board game)",
+          "source": "wikipedia",
+          "note": "1963 board game"
+        }
+      ]
+    },
+    {
+      "name": "Paper Boy",
+      "kind": "game",
+      "description": "Episode where Mousetrap was not mentioned.",
+      "timestamp": "02:04:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "147-paperboy",
+      "episode_title": "Paperboy"
+    },
+    {
+      "name": "Sesame Street 1-2-3",
+      "kind": "game",
+      "description": "Elmo and menu trivia questions came from this episode.",
+      "timestamp": "01:44:19",
+      "links": [],
+      "episode_key": "156-sesame-street-123",
+      "episode_title": "Sesame Street 123"
+    },
+    {
+      "name": "Frog Fractions",
+      "kind": "game",
+      "description": "Joke from the trivia about Fresh Prince on HBO Max.",
+      "timestamp": "02:00:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frog_Fractions",
+          "label": "Wikipedia: Frog Fractions",
+          "source": "wikipedia",
+          "note": "Browser game developed by Twinbeard Studios"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The hosts' running list of essential NES games, voted on each episode.",
+      "timestamp": "01:28:50",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "episode": 18,
+  "title": "018 - Donkey Kong",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1fe8c8e08906",
+  "items": [
+    {
+      "name": "Donkey Kong (NES)",
+      "kind": "game",
+      "description": "The episode's game: the 1986 NES port of Nintendo's 1981 arcade hit, with only three of the four levels.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/574/",
+          "label": "Donkey Kong - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Donkey_Kong",
+          "label": "Donkey Kong - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Donkey%20Kong%20%28World%29_text.pdf",
+          "label": "Donkey Kong NES manual (text)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Released alongside Donkey Kong in the same era; the hosts use it as a yardstick for jumping.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Creator of Donkey Kong, whose Popeye idea and NES Classic interview come up.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        },
+        {
+          "url": "https://www.nintendo.co.uk/News/2016/November/Nintendo-Classic-Mini-NES-special-interview-Volume-1-Donkey-Kong-1152552.html",
+          "label": "Nintendo Classic Mini NES interview, Vol. 1: Donkey Kong",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Popeye",
+      "kind": "film_tv_music",
+      "description": "Donkey Kong was originally meant to be a Popeye game before Nintendo lost the license.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye",
+          "label": "Wikipedia: Popeye",
+          "source": "wikipedia",
+          "note": "Comic and cartoon character"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Already out in Japan by 1986, before reaching North America.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros.: The Lost Levels",
+      "kind": "game",
+      "description": "Japan's Super Mario Bros. 2, released the same month as Donkey Kong's NES port.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.%3A_The_Lost_Levels",
+          "label": "Wikipedia: Super Mario Bros.: The Lost Levels",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Games",
+      "kind": "website_or_article",
+      "description": "Early video game magazine that ran a cover story on the NES.",
+      "timestamp": "03:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Games",
+          "label": "Wikipedia: Electronic Games",
+          "source": "wikipedia",
+          "note": "US video game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Gaming Monthly",
+      "kind": "website_or_article",
+      "description": "Later magazine the hosts distinguish from Electronic Games.",
+      "timestamp": "03:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly",
+          "label": "Wikipedia: Electronic Gaming Monthly",
+          "source": "wikipedia",
+          "note": "American video game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Pauline",
+      "kind": "other",
+      "description": "The damsel Mario rescues from Donkey Kong.",
+      "timestamp": "03:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pauline_(Nintendo)",
+          "label": "Wikipedia: Pauline (Nintendo)",
+          "source": "wikipedia",
+          "note": "Fictional character in Nintendo's Mario and Donkey Kong franchises"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Cited as an earlier game with small story cutscenes, and as an arcade franchise.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Ice Climber",
+      "kind": "game",
+      "description": "Used as the low end of the hosts' jumping-feel scale.",
+      "timestamp": "07:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+          "label": "Wikipedia: Ice Climber",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "009-ice-climber",
+      "episode_title": "ICE CLIMBER"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "NES game where jumping is possible but rarely needed.",
+      "timestamp": "07:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "The King of Kong: A Fistful of Quarters",
+      "kind": "film_tv_music",
+      "description": "Documentary about Donkey Kong high-score chasing, mentioned several times.",
+      "timestamp": "06:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_King_of_Kong",
+          "label": "Wikipedia: The King of Kong",
+          "source": "wikipedia",
+          "note": "2007 documentary by Seth Gordon"
+        }
+      ]
+    },
+    {
+      "name": "Billy Mitchell",
+      "kind": "person",
+      "description": "Donkey Kong champion from The King of Kong, later stripped of scores for allegedly using an emulator.",
+      "timestamp": "45:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Billy_Mitchell_(gamer)",
+          "label": "Wikipedia: Billy Mitchell (gamer)",
+          "source": "wikipedia",
+          "note": "American video game player (born 1965)"
+        },
+        {
+          "url": "https://www.npr.org/sections/thetwo-way/2018/04/12/601867538/game-of-thrown-barrels-in-shocking-twist-scandal-fells-donkey-kong-royalty",
+          "label": "Game Of Thrown Barrels (NPR)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Steve Wiebe",
+      "kind": "person",
+      "description": "The challenger in The King of Kong whose boards were examined.",
+      "timestamp": "45:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Wiebe",
+          "label": "Wikipedia: Steve Wiebe",
+          "source": "wikipedia",
+          "note": "American video game player (born 1969)"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "Later series whose theme the hosts hear hinted at in this game's music.",
+      "timestamp": "11:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "Next episode's game, and a sequel to this one.",
+      "timestamp": "12:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Baby Pac-Man",
+      "kind": "game",
+      "description": "Arcade hybrid of video game and physical pinball the hosts looked up mid-episode.",
+      "timestamp": "23:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baby_Pac-Man",
+          "label": "Wikipedia: Baby Pac-Man",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/66510",
+          "label": "Baby Pac-Man - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Universal City Studios, Inc. v. Nintendo Co., Ltd.",
+      "kind": "event_or_term",
+      "description": "The lawsuit Universal brought claiming Donkey Kong copied King Kong; Nintendo won.",
+      "timestamp": "31:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Universal_City_Studios%2C_Inc._v._Nintendo_Co.%2C_Ltd.",
+          "label": "Wikipedia: Universal City Studios, Inc. v. Nintendo Co., Ltd.",
+          "source": "wikipedia",
+          "note": "1983 legal case"
+        },
+        {
+          "url": "https://foleyhoag.com/news-and-insights/blogs/making-your-mark-blog/2021/march/a-tale-of-two-gorillas-an-underdog-(under-ape-)-story/",
+          "label": "A Tale of Two Gorillas",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "King Kong",
+      "kind": "film_tv_music",
+      "description": "The film monster that inspired Donkey Kong and prompted the lawsuit.",
+      "timestamp": "28:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_Kong",
+          "label": "Wikipedia: King Kong",
+          "source": "wikipedia",
+          "note": "Fictional monster"
+        }
+      ]
+    },
+    {
+      "name": "John Kirby",
+      "kind": "person",
+      "description": "Nintendo's lawyer in the Universal case, thanked with a sailboat named Donkey Kong.",
+      "timestamp": "32:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Kirby_(attorney)",
+          "label": "Wikipedia: John Kirby (attorney)",
+          "source": "wikipedia",
+          "note": "American attorney (1939–2019)"
+        }
+      ]
+    },
+    {
+      "name": "Crazy Kong",
+      "kind": "game",
+      "description": "Falcon's palette-swapped Donkey Kong clone that Nintendo allowed outside the US.",
+      "timestamp": "36:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crazy_Kong",
+          "label": "Wikipedia: Crazy Kong",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/crazy-kong_",
+          "label": "Crazy Kong - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2020/11/feature_how_a_donkey_kong_clone_almost_scuppered_nintendos_ambitions_in_the_west",
+          "label": "How a Donkey Kong clone almost scuppered Nintendo's ambitions in the west",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Saturday Supercade",
+      "kind": "film_tv_music",
+      "description": "1980s CBS cartoon block with a Donkey Kong segment, where Mario chases a pet ape.",
+      "timestamp": "38:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saturday_Supercade",
+          "label": "Wikipedia: Saturday Supercade",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        },
+        {
+          "url": "https://gameinformer.com/b/features/archive/2011/11/25/a-look-back-a-the-80s-donkey-kong-cartoon.aspx",
+          "label": "A Look Back At The '80s Donkey Kong Cartoon",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Super Mario Bros. Super Show!",
+      "kind": "film_tv_music",
+      "description": "Mario cartoon the hosts like but call not great.",
+      "timestamp": "41:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Super_Mario_Bros._Super_Show!",
+          "label": "Wikipedia: The Super Mario Bros. Super Show!",
+          "source": "wikipedia",
+          "note": "1989 American TV series"
+        }
+      ]
+    },
+    {
+      "name": "The Super Mario Bros. Movie",
+      "kind": "film_tv_music",
+      "description": "Animated Mario film announced with Illumination, the makers of Minions.",
+      "timestamp": "41:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Super_Mario_Bros._Movie",
+          "label": "Wikipedia: The Super Mario Bros. Movie",
+          "source": "wikipedia",
+          "note": "2023 American animated film"
+        },
+        {
+          "url": "https://nintendo.co.jp/corporate/release/en/2018/180201.html",
+          "label": "Nintendo and Illumination announce Mario movie",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Illumination",
+      "kind": "company",
+      "description": "Animation studio behind Minions, making the Mario movie.",
+      "timestamp": "41:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Illumination_(company)",
+          "label": "Wikipedia: Illumination (company)",
+          "source": "wikipedia",
+          "note": "American computer animation studio"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "One of the many consoles that got a weaker Donkey Kong port.",
+      "timestamp": "35:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "ColecoVision",
+      "kind": "hardware",
+      "description": "Console with an arcade-faithful Donkey Kong port.",
+      "timestamp": "35:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ColecoVision",
+          "label": "Wikipedia: ColecoVision",
+          "source": "wikipedia",
+          "note": "Second-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "Console that received a Donkey Kong port of varying quality.",
+      "timestamp": "35:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Hanafuda",
+      "kind": "other",
+      "description": "The playing cards Nintendo originally made before moving into video games.",
+      "timestamp": "31:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hanafuda",
+          "label": "Wikipedia: Hanafuda",
+          "source": "wikipedia",
+          "note": "Japanese playing cards"
+        }
+      ]
+    },
+    {
+      "name": "Empire State Building",
+      "kind": "other",
+      "description": "The building Donkey Kong's tower resembles, echoing King Kong.",
+      "timestamp": "28:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Empire_State_Building",
+          "label": "Wikipedia: Empire State Building",
+          "source": "wikipedia",
+          "note": "Office skyscraper in Manhattan, New York"
+        }
+      ]
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "NES launch-era alternative the hosts compare Donkey Kong against.",
+      "timestamp": "17:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Another launch-era NES game the hosts mention.",
+      "timestamp": "17:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's running list of essential NES games, where this episode votes no.",
+      "timestamp": "42:27",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

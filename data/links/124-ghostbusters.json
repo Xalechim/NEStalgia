@@ -1,0 +1,528 @@
+{
+  "episode": 124,
+  "title": "124 - Ghostbusters",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search unavailable; Wikipedia only)",
+  "transcript_hash": "c6330acad34c",
+  "items": [
+    {
+      "name": "Ghostbusters (NES)",
+      "kind": "game",
+      "description": "This episode's game: a Ghostbusters business simulator with a driving hub, ghost catching, and a brutal Zul stair climb.",
+      "timestamp": "02:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+          "label": "Wikipedia: Ghostbusters (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters (1984 film)",
+      "kind": "film_tv_music",
+      "description": "The classic movie the game is based on; Joe admits he has never seen it.",
+      "timestamp": "02:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters",
+          "label": "Wikipedia: Ghostbusters",
+          "source": "wikipedia",
+          "note": "1984 American film"
+        }
+      ]
+    },
+    {
+      "name": "Dan Aykroyd",
+      "kind": "person",
+      "description": "Co-creator and star of Ghostbusters, described as intensely attached to the franchise.",
+      "timestamp": "03:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dan_Aykroyd",
+          "label": "Wikipedia: Dan Aykroyd",
+          "source": "wikipedia",
+          "note": "Canadian and American actor and musician (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters theme song",
+      "kind": "film_tv_music",
+      "description": "The catchy theme, with controversy over its origins, loops throughout the NES game.",
+      "timestamp": "03:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(song)",
+          "label": "Wikipedia: Ghostbusters (song)",
+          "source": "wikipedia",
+          "note": "1984 single by Ray Parker Jr."
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "Compared to Ghostbusters as a late-80s brand with huge merchandising popularity.",
+      "timestamp": "04:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Another blockbuster movie compared with Ghostbusters in terms of merchandise and franchise reach.",
+      "timestamp": "04:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Indiana Jones",
+      "kind": "film_tv_music",
+      "description": "A franchise brought up as a comparison for movies that spawned TV series and merchandise.",
+      "timestamp": "05:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones",
+          "label": "Wikipedia: Indiana Jones",
+          "source": "wikipedia",
+          "note": "American film franchise"
+        }
+      ]
+    },
+    {
+      "name": "Stay Puft Marshmallow Man",
+      "kind": "other",
+      "description": "The giant marshmallow villain from the movie, who appears in the game as a game-over threat and a boss-fight scene.",
+      "timestamp": "02:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stay_Puft_Marshmallow_Man",
+          "label": "Wikipedia: Stay Puft Marshmallow Man",
+          "source": "wikipedia",
+          "note": "Fictional character from Ghostbusters"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Cited as the kind of simple platformer a Ghostbusters game could have been.",
+      "timestamp": "07:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Imagined as a run-and-gun alternative approach to a Ghostbusters game.",
+      "timestamp": "07:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Magnavox Odyssey",
+      "kind": "hardware",
+      "description": "The early console with screen overlays that Joe's first impression of the overworld map reminded him of.",
+      "timestamp": "12:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+          "label": "Wikipedia: Magnavox Odyssey",
+          "source": "wikipedia",
+          "note": "First commercial home video game console"
+        }
+      ]
+    },
+    {
+      "name": "SimCity",
+      "kind": "game",
+      "description": "The game the square-grid city map reminded the hosts of.",
+      "timestamp": "13:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimCity",
+          "label": "Wikipedia: SimCity",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Gozer",
+      "kind": "other",
+      "description": "The movie's destructive deity, the final boss of the game.",
+      "timestamp": "26:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Ghostbusters_characters",
+          "label": "Wikipedia: List of Ghostbusters characters",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Luigi's Mansion",
+      "kind": "game",
+      "description": "Mentioned as the best fit for what a Ghostbusters video game should feel like.",
+      "timestamp": "27:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi's_Mansion",
+          "label": "Wikipedia: Luigi's Mansion",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Turbo controller",
+      "kind": "hardware",
+      "description": "Needed to mash the A button through the 22 floors of the Zul stairs.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Turbo_button",
+          "label": "Wikipedia: Turbo button",
+          "source": "wikipedia",
+          "note": "Computer button"
+        }
+      ]
+    },
+    {
+      "name": "Track & Field",
+      "kind": "game",
+      "description": "Compared as a game where alternating A and B buttons make running work better.",
+      "timestamp": "31:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+          "label": "Wikipedia: Track & Field (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "042-track-field",
+      "episode_title": "TRACK & FIELD"
+    },
+    {
+      "name": "Activision",
+      "kind": "company",
+      "description": "Publisher of the original Ghostbusters computer game, whose NES port Mike says may have introduced the ending misspellings.",
+      "timestamp": "42:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Activision",
+          "label": "Wikipedia: Activision",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "Its theme was used as an analogy for the Ghostbusters theme looping endlessly.",
+      "timestamp": "45:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars",
+          "label": "Wikipedia: Star Wars",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters II",
+      "kind": "film_tv_music",
+      "description": "The sequel film, whose NES game the hosts will cover later.",
+      "timestamp": "48:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_II",
+          "label": "Wikipedia: Ghostbusters II",
+          "source": "wikipedia",
+          "note": "1989 film by Ivan Reitman"
+        }
+      ],
+      "episode_key": "297-ghostbusters-ii",
+      "episode_title": "Ghostbusters II"
+    },
+    {
+      "name": "Ghostbusters (2016 film)",
+      "kind": "film_tv_music",
+      "description": "The all-female reboot, mentioned as having a mixed reception.",
+      "timestamp": "48:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(2016_film)",
+          "label": "Wikipedia: Ghostbusters (2016 film)",
+          "source": "wikipedia",
+          "note": "Film by Paul Feig"
+        }
+      ]
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Where kids bought games based on box art alone before the internet.",
+      "timestamp": "49:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "E.T. the Extra-Terrestrial (Atari 2600)",
+      "kind": "game",
+      "description": "Infamous movie tie-in game blamed for helping crash the video game market.",
+      "timestamp": "49:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(video_game)",
+          "label": "Wikipedia: E.T. the Extra-Terrestrial (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Uncharted",
+      "kind": "game",
+      "description": "Sony first-party franchise whose movie was long in development.",
+      "timestamp": "52:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uncharted",
+          "label": "Wikipedia: Uncharted",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us",
+      "kind": "game",
+      "description": "Cited as a game with Hollywood-quality cutscenes that doesn't need a movie.",
+      "timestamp": "52:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us",
+          "label": "Wikipedia: The Last of Us",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Silent Hill (film)",
+      "kind": "film_tv_music",
+      "description": "The one video game movie Sean enjoyed, mostly as fan service.",
+      "timestamp": "53:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Hill_(film)",
+          "label": "Wikipedia: Silent Hill (film)",
+          "source": "wikipedia",
+          "note": "2006 film by Christophe Gans"
+        }
+      ]
+    },
+    {
+      "name": "The Real Ghostbusters",
+      "kind": "film_tv_music",
+      "description": "The animated TV series that ran from 1986 to 1991.",
+      "timestamp": "55:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters",
+          "label": "Wikipedia: The Real Ghostbusters",
+          "source": "wikipedia",
+          "note": "American animated television series (1986–1991)"
+        }
+      ]
+    },
+    {
+      "name": "Extreme Ghostbusters",
+      "kind": "film_tv_music",
+      "description": "A 1997 animated series that spawned several games.",
+      "timestamp": "55:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Extreme_Ghostbusters",
+          "label": "Wikipedia: Extreme Ghostbusters",
+          "source": "wikipedia",
+          "note": "1997 American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters: The Video Game",
+      "kind": "game",
+      "description": "The well-regarded 2009 game with the original cast, featuring a nod to the NES ending.",
+      "timestamp": "55:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters%3A_The_Video_Game",
+          "label": "Wikipedia: Ghostbusters: The Video Game",
+          "source": "wikipedia",
+          "note": "2009 action-adventure video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters (2016 video game)",
+      "kind": "game",
+      "description": "The poorly received 2016 game of the same title.",
+      "timestamp": "56:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(2016_video_game)",
+          "label": "Wikipedia: Ghostbusters (2016 video game)",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bill Murray",
+      "kind": "person",
+      "description": "Ghostbusters star, nominated for a Spike VGA for the 2009 game.",
+      "timestamp": "58:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Murray",
+          "label": "Wikipedia: Bill Murray",
+          "source": "wikipedia",
+          "note": "American actor and comedian (born 1950)"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Used as the model for an action-platformer Ghostbusters game.",
+      "timestamp": "59:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "One of the two NES games Mike never understood the reason for.",
+      "timestamp": "1:01:05",
+      "links": [],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "The other NES game Mike finds puzzling, since Nintendo still celebrates it.",
+      "timestamp": "1:01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "Joust",
+      "kind": "game",
+      "description": "Next week's game.",
+      "timestamp": "1:01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joust_(video_game)",
+          "label": "Wikipedia: Joust (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "125-joust",
+      "episode_title": "JOUST"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Compared to Joust as a similar game.",
+      "timestamp": "1:01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "NES Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on which NES games are essential.",
+      "timestamp": "57:38",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

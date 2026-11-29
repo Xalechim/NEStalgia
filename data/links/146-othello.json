@@ -1,0 +1,619 @@
+{
+  "episode": 146,
+  "title": "146 - Othello",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted)",
+  "transcript_hash": "4a8f6b46dd39",
+  "items": [
+    {
+      "name": "Othello",
+      "kind": "event_or_term",
+      "description": "The two-player board game of flipping black and white discs, patented in Japan in 1971.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Reversi",
+          "label": "Wikipedia: Reversi",
+          "source": "wikipedia",
+          "note": "Strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "Reversi",
+      "kind": "event_or_term",
+      "description": "The older 1883 European game Othello descends from; it ends when a player cannot move.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Reversi",
+          "label": "Wikipedia: Reversi",
+          "source": "wikipedia",
+          "note": "Strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "Go",
+      "kind": "game",
+      "description": "Sean first mistook Othello for Go; ranked as the second most common tabletop game.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Go_(game)",
+          "label": "Wikipedia: Go (game)",
+          "source": "wikipedia",
+          "note": "Abstract strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "Chess",
+      "kind": "game",
+      "description": "Named as the most widely known tabletop game, and compared to Othello's computer opponents.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess",
+          "label": "Wikipedia: Chess",
+          "source": "wikipedia",
+          "note": "Traditional board game for two players"
+        }
+      ]
+    },
+    {
+      "name": "Checkers",
+      "kind": "game",
+      "description": "Third most common tabletop game; noted as a solved game, unlike Othello.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Checkers",
+          "label": "Wikipedia: Checkers",
+          "source": "wikipedia",
+          "note": "Strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "Mouse Trap",
+      "kind": "game",
+      "description": "Joked about as a game everyone knows but nobody knows how to play.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mouse_Trap_(board_game)",
+          "label": "Wikipedia: Mouse Trap (board game)",
+          "source": "wikipedia",
+          "note": "1963 board game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Founded six years after Reversi appeared, noted as making this game a big deal for the company.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese version of the NES, where Othello likely appeared first.",
+      "timestamp": "06:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Monopoly",
+      "kind": "game",
+      "description": "Used as an example of a board game that suits a video version better; expected on the NES.",
+      "timestamp": "09:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+          "label": "Wikipedia: Monopoly (game)",
+          "source": "wikipedia",
+          "note": "Property-trading board game"
+        }
+      ]
+    },
+    {
+      "name": "Catan",
+      "kind": "game",
+      "description": "Cited as a mainstream modern board game that is far above Monopoly in the hosts' view.",
+      "timestamp": "09:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Catan",
+          "label": "Wikipedia: Catan",
+          "source": "wikipedia",
+          "note": "Multi-player competitive board game"
+        }
+      ]
+    },
+    {
+      "name": "Tic-tac-toe",
+      "kind": "game",
+      "description": "Pencil-and-paper game brought up as an early computer experiment.",
+      "timestamp": "11:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tic-tac-toe",
+          "label": "Wikipedia: Tic-tac-toe",
+          "source": "wikipedia",
+          "note": "Paper-and-pencil game for two players"
+        }
+      ]
+    },
+    {
+      "name": "Computer chess",
+      "kind": "event_or_term",
+      "description": "History of programs that search move trees to beat humans, compared to the Othello AI.",
+      "timestamp": "15:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_chess",
+          "label": "Wikipedia: Computer chess",
+          "source": "wikipedia",
+          "note": "Computer hardware and software capable of playing chess"
+        }
+      ]
+    },
+    {
+      "name": "Solved game",
+      "kind": "event_or_term",
+      "description": "Explains the point that Othello has not been solved while checkers has.",
+      "timestamp": "18:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solved_game",
+          "label": "Wikipedia: Solved game",
+          "source": "wikipedia",
+          "note": "Game whose outcome can be correctly predicted"
+        }
+      ]
+    },
+    {
+      "name": "Lichess",
+      "kind": "website_or_article",
+      "description": "Free chess site whose daily puzzles Mike suggested as a model for built-in lessons.",
+      "timestamp": "26:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lichess",
+          "label": "Wikipedia: Lichess",
+          "source": "wikipedia",
+          "note": "Open-source online chess platform"
+        }
+      ]
+    },
+    {
+      "name": "Anticipation",
+      "kind": "game",
+      "description": "Earlier NES board game with a timer the hosts wanted shorter.",
+      "timestamp": "28:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anticipation_(video_game)",
+          "label": "Wikipedia: Anticipation (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "134-anticipation",
+      "episode_title": "ANTICIPATION"
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "game",
+      "description": "NES game suspected of giving too little time, like Othello's timers.",
+      "timestamp": "28:53",
+      "links": [],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "game",
+      "description": "Another NES game show title the hosts tried to recall for its timer.",
+      "timestamp": "28:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_video_games",
+          "label": "Wikipedia: Wheel of Fortune video games",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Series with a famously strong soundtrack, contrasted with Othello's menu music.",
+      "timestamp": "30:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Series with a famously strong soundtrack, contrasted with Othello's menu music.",
+      "timestamp": "30:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania",
+          "label": "Wikipedia: Castlevania",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Source of the white-gloved hand cursor compared to Othello's hand.",
+      "timestamp": "34:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "SimEarth",
+      "kind": "game",
+      "description": "Cited as a game that needs a cursor, unlike Othello on NES.",
+      "timestamp": "34:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimEarth",
+          "label": "Wikipedia: SimEarth",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Battle Chess",
+      "kind": "game",
+      "description": "Expected to be the first chess game the show covers on the NES.",
+      "timestamp": "35:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_Chess",
+          "label": "Wikipedia: Battle Chess",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "336-battle-chess",
+      "episode_title": "Battle Chess"
+    },
+    {
+      "name": "Sega CD",
+      "kind": "hardware",
+      "description": "Console that had a chess game, mentioned while recalling Star Wars Chess.",
+      "timestamp": "35:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_CD",
+          "label": "Wikipedia: Sega CD",
+          "source": "wikipedia",
+          "note": "Video game console add-on"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars Chess",
+      "kind": "game",
+      "description": "Sega CD chess game with animations of the Emperor attacking Luke, Leia and Chewbacca.",
+      "timestamp": "35:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_Chess",
+          "label": "Wikipedia: Star Wars Chess",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sorry!",
+      "kind": "game",
+      "description": "Family board game the hosts wondered why it is not on the NES.",
+      "timestamp": "36:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sorry!_(game)",
+          "label": "Wikipedia: Sorry! (game)",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "Yahtzee",
+      "kind": "game",
+      "description": "Family dice game the hosts wondered why it is not on the NES.",
+      "timestamp": "36:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yahtzee",
+          "label": "Wikipedia: Yahtzee",
+          "source": "wikipedia",
+          "note": "Dice game by Milton Bradley"
+        }
+      ]
+    },
+    {
+      "name": "Mattel",
+      "kind": "company",
+      "description": "Owns the North American Othello license and also Uno, Phase 10 and Apples to Apples.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattel",
+          "label": "Wikipedia: Mattel",
+          "source": "wikipedia",
+          "note": "American multinational toy manufacturing and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Uno",
+      "kind": "game",
+      "description": "Mattel card game; Sean's pick of the three, though hard to adapt.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uno_(card_game)",
+          "label": "Wikipedia: Uno (card game)",
+          "source": "wikipedia",
+          "note": "Card game produced by Mattel"
+        }
+      ]
+    },
+    {
+      "name": "Phase 10",
+      "kind": "game",
+      "description": "Mattel card game with no NES port.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phase_10",
+          "label": "Wikipedia: Phase 10",
+          "source": "wikipedia",
+          "note": "Card game"
+        }
+      ]
+    },
+    {
+      "name": "Apples to Apples",
+      "kind": "game",
+      "description": "Mattel party card game, described as a gentler Cards Against Humanity.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apples_to_Apples",
+          "label": "Wikipedia: Apples to Apples",
+          "source": "wikipedia",
+          "note": "Party game"
+        }
+      ]
+    },
+    {
+      "name": "Texas hold 'em",
+      "kind": "game",
+      "description": "Poker variant Joe said he would happily play on the NES.",
+      "timestamp": "37:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Texas_hold_'em",
+          "label": "Wikipedia: Texas hold 'em",
+          "source": "wikipedia",
+          "note": "Variation of the card game of poker"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary",
+      "kind": "game",
+      "description": "Upcoming NES game the hosts say has one of the best soundtracks.",
+      "timestamp": "38:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+          "label": "Wikipedia: Pictionary (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Used in a joke about everyone knowing the twist that Samus is a woman.",
+      "timestamp": "38:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Mentioned among well-known games whose plots the show recaps.",
+      "timestamp": "38:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned among well-known games whose plots the show recaps.",
+      "timestamp": "38:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Sean won a recent game after trash-talking from behind, citing the bonus stars.",
+      "timestamp": "42:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Joked that the NES controller detects sweat, making this hard game harder.",
+      "timestamp": "43:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Its dramatic box art oversold its graphics, unlike Othello's plain box.",
+      "timestamp": "48:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Bubble Bobble",
+      "kind": "game",
+      "description": "Earlier episode where the hosts explained an Easter egg referenced here.",
+      "timestamp": "49:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubble_Bobble",
+          "label": "Wikipedia: Bubble Bobble",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "136-bubble-bobble",
+      "episode_title": "BUBBLE BOBBLE"
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Tactical RPG series that shows possible moves, used to debate showing legal moves in Othello.",
+      "timestamp": "51:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Paperboy",
+      "kind": "game",
+      "description": "Next episode's game, with a better-known Sega Genesis version.",
+      "timestamp": "54:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "147-paperboy",
+      "episode_title": "Paperboy"
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console with a version of Paperboy the hosts say is better.",
+      "timestamp": "54:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

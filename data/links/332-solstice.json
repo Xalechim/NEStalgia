@@ -1,0 +1,365 @@
+{
+  "episode": 332,
+  "title": "332 - Solstice",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget was exhausted, so Wikipedia and Essential list links only)",
+  "transcript_hash": "54cfd0d41045",
+  "items": [
+    {
+      "name": "Solstice",
+      "kind": "game",
+      "description": "This episode's game: an isometric puzzle-platformer where a wizard hunts six pieces of the Staff of Demnos across 250 rooms.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solstice_(1990_video_game)",
+          "label": "Wikipedia: Solstice (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "MobyGames",
+      "kind": "website_or_article",
+      "description": "The video game database where Solstice ranks as the number 33 rated NES game.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MobyGames",
+          "label": "Wikipedia: MobyGames",
+          "source": "wikipedia",
+          "note": "Video game database"
+        }
+      ]
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "A much-disliked earlier NES game with a similar isometric view and a famously confusing map, compared to Solstice.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Adventures of Lolo",
+      "kind": "game",
+      "description": "NES puzzle series used as a comparison for Solstice's small, self-contained puzzles.",
+      "timestamp": "11:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Talos Principle",
+      "kind": "game",
+      "description": "Puzzle game mentioned (as Kalos Principle) for puzzles that are quick to solve once you know the trick.",
+      "timestamp": "11:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Talos_Principle",
+          "label": "Wikipedia: The Talos Principle",
+          "source": "wikipedia",
+          "note": "2014 puzzle video game"
+        }
+      ]
+    },
+    {
+      "name": "Portal",
+      "kind": "game",
+      "description": "Used as a point of comparison for thinking outside the box with puzzles.",
+      "timestamp": "14:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Portal_(video_game)",
+          "label": "Wikipedia: Portal (video game)",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroidvania",
+      "kind": "event_or_term",
+      "description": "Genre term for games where new abilities unlock new areas, contrasted with Solstice's always-usable abilities.",
+      "timestamp": "17:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroidvania",
+          "label": "Wikipedia: Metroidvania",
+          "source": "wikipedia",
+          "note": "Video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "Tim Follin",
+      "kind": "person",
+      "description": "Composer of Solstice's soundtrack, praised by the hosts.",
+      "timestamp": "22:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tim_Follin",
+          "label": "Wikipedia: Tim Follin",
+          "source": "wikipedia",
+          "note": "English video game music composer"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary",
+      "kind": "game",
+      "description": "Another NES game with music by Tim Follin, which the hosts confused with one they had played.",
+      "timestamp": "23:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+          "label": "Wikipedia: Pictionary (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Silver Surfer",
+      "kind": "game",
+      "description": "NES game also scored by Tim Follin.",
+      "timestamp": "23:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silver_Surfer_(video_game)",
+          "label": "Wikipedia: Silver Surfer (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Target: Renegade",
+      "kind": "game",
+      "description": "Beat-em-up the hosts already played, with music by Tim Follin.",
+      "timestamp": "23:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Target%3A_Renegade",
+          "label": "Wikipedia: Target: Renegade",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "290-target-renegade",
+      "episode_title": "Target: Renegade"
+    },
+    {
+      "name": "Magic Johnson's Fast Break",
+      "kind": "game",
+      "description": "NES basketball game with Follin music, remembered for Magic Johnson's head appearing as a jump scare.",
+      "timestamp": "23:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson's_Fast_Break",
+          "label": "Wikipedia: Magic Johnson's Fast Break",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "289-magic-johnsons-fast-break",
+      "episode_title": "Magic Johnson's Fast Break"
+    },
+    {
+      "name": "Major League Baseball",
+      "kind": "team_or_league",
+      "description": "Joke about its three-strikes rule while tallying strikes against Mark Wilson.",
+      "timestamp": "23:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Baseball",
+          "label": "Wikipedia: Major League Baseball",
+          "source": "wikipedia",
+          "note": "North American professional baseball league"
+        }
+      ],
+      "episode_key": "100-major-league-baseball",
+      "episode_title": "MAJOR LEAGUE BASEBALL"
+    },
+    {
+      "name": "MicroProse",
+      "kind": "company",
+      "description": "Studio where Web worked after Solstice, when an interviewer wrongly credited him as the sole designer.",
+      "timestamp": "27:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MicroProse",
+          "label": "Wikipedia: MicroProse",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Office Space",
+      "kind": "film_tv_music",
+      "description": "1999 film whose pushover character Milton the hosts compare to Web.",
+      "timestamp": "28:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Office_Space",
+          "label": "Wikipedia: Office Space",
+          "source": "wikipedia",
+          "note": "1999 film by Mike Judge"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's magazine, recalled in a discussion of promotional VHS tapes.",
+      "timestamp": "29:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Banjo-Kazooie",
+      "kind": "game",
+      "description": "Game for which one host recalls getting a promotional VHS tape.",
+      "timestamp": "29:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
+          "label": "Wikipedia: Banjo-Kazooie",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Published Solstice in Europe and gave it the Seal of Quality.",
+      "timestamp": "29:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Solomon's Key",
+      "kind": "game",
+      "description": "Another grid-based NES puzzler the hosts mention when discussing Solstice's free roaming.",
+      "timestamp": "33:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solomon's_Key",
+          "label": "Wikipedia: Solomon's Key",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "052-solomons-key",
+      "episode_title": "SOLOMON’S KEY"
+    },
+    {
+      "name": "Equinox",
+      "kind": "game",
+      "description": "The 1993 Super Nintendo sequel to Solstice, with 450 rooms split across eight dungeons.",
+      "timestamp": "36:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Equinox_(1993_video_game)",
+          "label": "Wikipedia: Equinox (1993 video game)",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console that received Equinox, with Mode 7 effects.",
+      "timestamp": "36:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Tactics Ogre",
+      "kind": "game",
+      "description": "Super Nintendo tactics game said to be inspired by Equinox's isometric look.",
+      "timestamp": "37:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tactics_Ogre",
+          "label": "Wikipedia: Tactics Ogre",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy Tactics",
+      "kind": "game",
+      "description": "Tactical RPG that later drew on Tactics Ogre.",
+      "timestamp": "37:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_Tactics",
+          "label": "Wikipedia: Final Fantasy Tactics",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Starship Hector",
+      "kind": "game",
+      "description": "Next week's game on the show.",
+      "timestamp": "38:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Starship_Hector",
+          "label": "Wikipedia: Starship Hector",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "333-starship-hector",
+      "episode_title": "Starship Hector"
+    }
+  ]
+}

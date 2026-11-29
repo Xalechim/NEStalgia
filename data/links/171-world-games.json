@@ -1,0 +1,521 @@
+{
+  "episode": 171,
+  "title": "171 - World Games",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "989c51151501",
+  "items": [
+    {
+      "name": "World Games",
+      "kind": "game",
+      "description": "The episode's game: Epyx's multi-event sports collection with eight events from different countries.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Games_(video_game)",
+          "label": "Wikipedia: World Games (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Epyx",
+      "kind": "company",
+      "description": "Developer of World Games, Winter Games, Summer Games and California Games.",
+      "timestamp": "01:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Epyx",
+          "label": "Wikipedia: Epyx",
+          "source": "wikipedia",
+          "note": "Defunct video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "Earlier Epyx title the hosts disliked, especially its confusing figure skating.",
+      "timestamp": "01:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "073-winter-games",
+      "episode_title": "WINTER GAMES"
+    },
+    {
+      "name": "Summer Games",
+      "kind": "game",
+      "description": "The first Epyx Olympic-style game, followed by Winter Games.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Summer_Games_(video_game)",
+          "label": "Wikipedia: Summer Games (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "Published the NES version of World Games, though Epyx made it.",
+      "timestamp": "14:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Caber toss",
+      "kind": "event_or_term",
+      "description": "Scottish Highland games event of tossing a long pole, and the Scotland event in the game.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Caber_toss",
+          "label": "Wikipedia: Caber toss",
+          "source": "wikipedia",
+          "note": "Traditional Scottish athletic event"
+        }
+      ]
+    },
+    {
+      "name": "Weightlifting",
+      "kind": "event_or_term",
+      "description": "The Russian event in World Games, played with timed up and down presses.",
+      "timestamp": "10:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Weightlifting",
+          "label": "Wikipedia: Weightlifting",
+          "source": "wikipedia",
+          "note": "Sport or exercise"
+        }
+      ]
+    },
+    {
+      "name": "Slalom skiing",
+      "kind": "event_or_term",
+      "description": "The slalom event from France in the game, which Sam disliked.",
+      "timestamp": "14:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_skiing",
+          "label": "Wikipedia: Slalom skiing",
+          "source": "wikipedia",
+          "note": "Alpine skiing discipline"
+        }
+      ]
+    },
+    {
+      "name": "Log rolling",
+      "kind": "event_or_term",
+      "description": "The Canadian event: balancing on a floating log against an opponent.",
+      "timestamp": "18:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Logrolling_(sport)",
+          "label": "Wikipedia: Logrolling (sport)",
+          "source": "wikipedia",
+          "note": "Water sport"
+        }
+      ]
+    },
+    {
+      "name": "Cliff diving",
+      "kind": "event_or_term",
+      "description": "The Mexican event, where you dive from cliffs and are scored on form.",
+      "timestamp": "23:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cliff_jumping",
+          "label": "Wikipedia: Cliff jumping",
+          "source": "wikipedia",
+          "note": "Plunging from a height for recreation"
+        }
+      ]
+    },
+    {
+      "name": "Bull riding",
+      "kind": "event_or_term",
+      "description": "The United States event; the hosts found it nearly impossible to stay on.",
+      "timestamp": "33:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bull_riding",
+          "label": "Wikipedia: Bull riding",
+          "source": "wikipedia",
+          "note": "Rodeo sport"
+        }
+      ]
+    },
+    {
+      "name": "Barrel jumping",
+      "kind": "event_or_term",
+      "description": "The German speed-skating event and the hosts' favorite, jumping over barrels.",
+      "timestamp": "37:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barrel_jumping",
+          "label": "Wikipedia: Barrel jumping",
+          "source": "wikipedia",
+          "note": "Discipline of speed skating"
+        }
+      ]
+    },
+    {
+      "name": "Sumo",
+      "kind": "event_or_term",
+      "description": "The Japanese event, which the hosts beat by just pushing toward the opponent.",
+      "timestamp": "40:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sumo",
+          "label": "Wikipedia: Sumo",
+          "source": "wikipedia",
+          "note": "Japanese form of full-contact wrestling"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Compared to World Games for having many mini games that need explaining.",
+      "timestamp": "07:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Skiing: SkiFree",
+      "kind": "game",
+      "description": "Sam said he prefers SkiFree to the game's slalom.",
+      "timestamp": "15:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SkiFree",
+          "label": "Wikipedia: SkiFree",
+          "source": "wikipedia",
+          "note": "1991 skiing video game"
+        }
+      ]
+    },
+    {
+      "name": "Dance Dance Revolution",
+      "kind": "game",
+      "description": "Compared to the games' rhythm-based inputs without on-screen prompts.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
+          "label": "Wikipedia: Dance Dance Revolution",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "Compared to rhythm inputs with no visible button prompts.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+          "label": "Wikipedia: Guitar Hero",
+          "source": "wikipedia",
+          "note": "Series of rhythm video games"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "The game's graphics reminded the hosts of Apple II computer games.",
+      "timestamp": "04:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Pitfall!",
+      "kind": "game",
+      "description": "Mentioned as a look the game's presentation resembles.",
+      "timestamp": "04:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pitfall!",
+          "label": "Wikipedia: Pitfall!",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Oregon Trail",
+      "kind": "game",
+      "description": "Sam wished for an Oregon Trail style computer game port on the NES.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Oregon_Trail_(1971_video_game)",
+          "label": "Wikipedia: The Oregon Trail (1971 video game)",
+          "source": "wikipedia",
+          "note": "Text-based strategy game"
+        }
+      ]
+    },
+    {
+      "name": "Number Munchers",
+      "kind": "game",
+      "description": "Educational computer game the hosts wished had an NES version.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Number_Munchers",
+          "label": "Wikipedia: Number Munchers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Survivor",
+      "kind": "film_tv_music",
+      "description": "TV show the host remembers having log rolling challenges.",
+      "timestamp": "19:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+          "label": "Wikipedia: Survivor (American TV series)",
+          "source": "wikipedia",
+          "note": "American reality television series"
+        }
+      ]
+    },
+    {
+      "name": "Bugs Bunny",
+      "kind": "film_tv_music",
+      "description": "Cartoon character recalled doing log rolling.",
+      "timestamp": "19:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bugs_Bunny",
+          "label": "Wikipedia: Bugs Bunny",
+          "source": "wikipedia",
+          "note": "Cartoon character; mascot of Warner Bros."
+        }
+      ]
+    },
+    {
+      "name": "Super Bowl",
+      "kind": "event_or_term",
+      "description": "Joked comparison about watching with friends and sound.",
+      "timestamp": "23:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl",
+          "label": "Wikipedia: Super Bowl",
+          "source": "wikipedia",
+          "note": "National Football League championship game"
+        }
+      ]
+    },
+    {
+      "name": "Javelin throw",
+      "kind": "event_or_term",
+      "description": "Compared to caber toss as a more impressive throwing event.",
+      "timestamp": "31:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Javelin_throw",
+          "label": "Wikipedia: Javelin throw",
+          "source": "wikipedia",
+          "note": "Track and field athletics event"
+        }
+      ]
+    },
+    {
+      "name": "300",
+      "kind": "film_tv_music",
+      "description": "Movie referenced when describing the drama of javelin throwing.",
+      "timestamp": "31:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/300_(film)",
+          "label": "Wikipedia: 300 (film)",
+          "source": "wikipedia",
+          "note": "2006 film by Zack Snyder"
+        }
+      ]
+    },
+    {
+      "name": "Westminster Kennel Club Dog Show",
+      "kind": "event_or_term",
+      "description": "Joked about animal sports and the Westminster dog show.",
+      "timestamp": "36:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Westminster_Kennel_Club_Dog_Show",
+          "label": "Wikipedia: Westminster Kennel Club Dog Show",
+          "source": "wikipedia",
+          "note": "Annual conformation show in New York City"
+        }
+      ]
+    },
+    {
+      "name": "Cheese rolling",
+      "kind": "event_or_term",
+      "description": "Gloucestershire event the hosts suggested as a World Games event.",
+      "timestamp": "42:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cooper's_Hill_Cheese-Rolling_and_Wake",
+          "label": "Wikipedia: Cooper's Hill Cheese-Rolling and Wake",
+          "source": "wikipedia",
+          "note": "Annual event held in Gloucestershire, England"
+        }
+      ]
+    },
+    {
+      "name": "Flugtag",
+      "kind": "event_or_term",
+      "description": "Red Bull event where teams build homemade flying machines to jump into water.",
+      "timestamp": "43:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Bull_Flugtag",
+          "label": "Wikipedia: Red Bull Flugtag",
+          "source": "wikipedia",
+          "note": "Event organized by Red Bull"
+        }
+      ]
+    },
+    {
+      "name": "Red Bull",
+      "kind": "company",
+      "description": "Sponsor of Flugtag, joked about as a country.",
+      "timestamp": "43:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Bull",
+          "label": "Wikipedia: Red Bull",
+          "source": "wikipedia",
+          "note": "Brand of energy drinks"
+        }
+      ]
+    },
+    {
+      "name": "California Games",
+      "kind": "game",
+      "description": "Next Epyx game on NES, coming later in the series.",
+      "timestamp": "45:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/California_Games",
+          "label": "Wikipedia: California Games",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "185-california-games",
+      "episode_title": "California Games"
+    },
+    {
+      "name": "The Adventures of Lolo",
+      "kind": "game",
+      "description": "Puzzle game covered in next week's episode.",
+      "timestamp": "51:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "172-the-adventures-of-lolo",
+      "episode_title": "The Adventures of Lolo"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Joked that its pipes lead to the earth's core.",
+      "timestamp": "51:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Store where kids might have bought the game based on box art.",
+      "timestamp": "50:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Blockbuster",
+      "kind": "company",
+      "description": "Video rental store where kids might have rented the game.",
+      "timestamp": "50:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+          "label": "Wikipedia: Blockbuster (retailer)",
+          "source": "wikipedia",
+          "note": "American video rental corporation (1985–2020)"
+        }
+      ]
+    },
+    {
+      "name": "NES Essential Games List",
+      "kind": "other",
+      "description": "NEStalgia's running list of essential games, voted on each episode.",
+      "timestamp": "46:43",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

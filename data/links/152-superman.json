@@ -1,0 +1,543 @@
+{
+  "episode": 152,
+  "title": "152 - Superman",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget exhausted)",
+  "transcript_hash": "4d0b082c635c",
+  "items": [
+    {
+      "name": "Superman (NES video game)",
+      "kind": "game",
+      "description": "The episode's game: a 1988 Kemco NES Superman adventure with chibi sprites, odd jumping and clue-hunting through Metropolis.",
+      "timestamp": "00:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman_(1988_video_game)",
+          "label": "Wikipedia: Superman (1988 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Superman",
+      "kind": "other",
+      "description": "The comic book hero the game is based on, first in comics in 1938.",
+      "timestamp": "00:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman",
+          "label": "Wikipedia: Superman",
+          "source": "wikipedia",
+          "note": "DC Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Batman",
+      "kind": "other",
+      "description": "Superhero one host prefers to Superman; also a comparison point for superhero games.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman",
+          "label": "Wikipedia: Batman",
+          "source": "wikipedia",
+          "note": "DC Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "other",
+      "description": "Superhero a host prefers; movement in Spider-Man games is praised as fun.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man",
+          "label": "Wikipedia: Spider-Man",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "All-Star Superman",
+      "kind": "other",
+      "description": "The one Superman comic a host has enjoyed.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/All-Star_Superman",
+          "label": "Wikipedia: All-Star Superman",
+          "source": "wikipedia",
+          "note": "2005–2008 DC Comics miniseries featuring Superman"
+        }
+      ]
+    },
+    {
+      "name": "Lex Luthor",
+      "kind": "person",
+      "description": "Superman's arch-villain and a main antagonist in the NES game.",
+      "timestamp": "09:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lex_Luthor",
+          "label": "Wikipedia: Lex Luthor",
+          "source": "wikipedia",
+          "note": "DC Comics supervillain"
+        }
+      ]
+    },
+    {
+      "name": "Krypton",
+      "kind": "event_or_term",
+      "description": "Superman's home planet, source of the exiled criminals in the game.",
+      "timestamp": "09:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Krypton_(comics)",
+          "label": "Wikipedia: Krypton (comics)",
+          "source": "wikipedia",
+          "note": "Fictional planet, native world of Superman"
+        }
+      ]
+    },
+    {
+      "name": "Jimmy Olsen",
+      "kind": "person",
+      "description": "Daily Planet photographer who opens the game.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jimmy_Olsen",
+          "label": "Wikipedia: Jimmy Olsen",
+          "source": "wikipedia",
+          "note": "DC comic book universe character"
+        }
+      ]
+    },
+    {
+      "name": "Lois Lane",
+      "kind": "person",
+      "description": "Reporter who sends you to Metropolis Park at the start.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lois_Lane",
+          "label": "Wikipedia: Lois Lane",
+          "source": "wikipedia",
+          "note": "Fictional character in the Superman series"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "NES game compared to for its obtuse clue-gathering.",
+      "timestamp": "10:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Metropolis (DC Comics)",
+      "kind": "event_or_term",
+      "description": "Superman's home city, saved in the game and compared to Manhattan.",
+      "timestamp": "09:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metropolis_(comics)",
+          "label": "Wikipedia: Metropolis (comics)",
+          "source": "wikipedia",
+          "note": "City in the DC Universe"
+        }
+      ]
+    },
+    {
+      "name": "General Zod",
+      "kind": "person",
+      "description": "Kryptonian villain and final boss of the game.",
+      "timestamp": "31:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/General_Zod",
+          "label": "Wikipedia: General Zod",
+          "source": "wikipedia",
+          "note": "DC Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Phantom Zone",
+      "kind": "event_or_term",
+      "description": "Prison dimension where Zod ends up at the game's ending.",
+      "timestamp": "39:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phantom_Zone",
+          "label": "Wikipedia: Phantom Zone",
+          "source": "wikipedia",
+          "note": "Fictional dimension in the DC Universe"
+        }
+      ]
+    },
+    {
+      "name": "Statue of Liberty",
+      "kind": "event_or_term",
+      "description": "Appears in the game as the Statue of Freedom, giving instructions.",
+      "timestamp": "28:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+          "label": "Wikipedia: Statue of Liberty",
+          "source": "wikipedia",
+          "note": "Colossal sculpture in New York Harbor"
+        }
+      ]
+    },
+    {
+      "name": "Superman: The Movie",
+      "kind": "film_tv_music",
+      "description": "Source of the Superman theme song missing from the game.",
+      "timestamp": "28:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman_(1978_film)",
+          "label": "Wikipedia: Superman (1978 film)",
+          "source": "wikipedia",
+          "note": "1978 superhero film by Richard Donner"
+        }
+      ]
+    },
+    {
+      "name": "Batman (1989 film)",
+      "kind": "film_tv_music",
+      "description": "Mentioned for its recognizable theme music.",
+      "timestamp": "28:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_(1989_film)",
+          "label": "Wikipedia: Batman (1989 film)",
+          "source": "wikipedia",
+          "note": "1989 superhero film by Tim Burton"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Joked about as the default thing hummed when forgetting a tune.",
+      "timestamp": "29:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Man of Steel (film)",
+      "kind": "film_tv_music",
+      "description": "Recent Superman movie in which Zod's neck is snapped.",
+      "timestamp": "37:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Man_of_Steel_(film)",
+          "label": "Wikipedia: Man of Steel (film)",
+          "source": "wikipedia",
+          "note": "2013 film by Zack Snyder"
+        }
+      ]
+    },
+    {
+      "name": "Superman (Atari 2600 video game)",
+      "kind": "game",
+      "description": "Earlier 1979 Superman game on the Atari 2600.",
+      "timestamp": "42:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman_(1979_video_game)",
+          "label": "Wikipedia: Superman (1979 video game)",
+          "source": "wikipedia",
+          "note": "1979 video game"
+        }
+      ]
+    },
+    {
+      "name": "Superman: The Game",
+      "kind": "game",
+      "description": "1985 computer Superman game, three years before the NES one.",
+      "timestamp": "43:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman%3A_The_Game",
+          "label": "Wikipedia: Superman: The Game",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Superman 64",
+      "kind": "game",
+      "description": "Infamous worst-of-all-time game, officially titled The New Adventures of Superman.",
+      "timestamp": "44:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman_64",
+          "label": "Wikipedia: Superman 64",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Superman Returns (video game)",
+      "kind": "game",
+      "description": "2006 game for the movie, the last Superman-starring game.",
+      "timestamp": "45:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman_Returns_(video_game)",
+          "label": "Wikipedia: Superman Returns (video game)",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Catherine (video game)",
+      "kind": "game",
+      "description": "Atlus puzzle-dating game suggested as a model for a Superman game.",
+      "timestamp": "46:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Catherine_(video_game)",
+          "label": "Wikipedia: Catherine (video game)",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man (2000 video game)",
+      "kind": "game",
+      "description": "Spider-Man on N64, a first superhero game one host played.",
+      "timestamp": "07:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man_(2000_video_game)",
+          "label": "Wikipedia: Spider-Man (2000 video game)",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "X-Men (1992 video game)",
+      "kind": "game",
+      "description": "Arcade beat-'em-up, ideal 2D superhero game.",
+      "timestamp": "08:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X-Men_(1992_video_game)",
+          "label": "Wikipedia: X-Men (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Marvel vs. Capcom",
+      "kind": "game",
+      "description": "Fighting game line that grew from the X-Men games.",
+      "timestamp": "08:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom",
+          "label": "Wikipedia: Marvel vs. Capcom",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Marvel's Spider-Man (2018 video game)",
+      "kind": "game",
+      "description": "Insomniac's Spider-Man, a modern superhero game.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_(video_game)",
+          "label": "Wikipedia: Marvel's Spider-Man (video game)",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Batman: Arkham Asylum",
+      "kind": "game",
+      "description": "Game said to have perfected superhero fighting and traversal.",
+      "timestamp": "06:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_Asylum",
+          "label": "Wikipedia: Batman: Arkham Asylum",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Injustice: Gods Among Us",
+      "kind": "game",
+      "description": "Fighting game cited as a modern superhero game.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Injustice%3A_Gods_Among_Us",
+          "label": "Wikipedia: Injustice: Gods Among Us",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Infamous (video game)",
+      "kind": "game",
+      "description": "Superhero created for video games.",
+      "timestamp": "05:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Infamous_(video_game)",
+          "label": "Wikipedia: Infamous (video game)",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball Z",
+      "kind": "film_tv_music",
+      "description": "Used to describe escalating-power storytelling.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Z",
+          "label": "Wikipedia: Dragon Ball Z",
+          "source": "wikipedia",
+          "note": "1989–1996 television series based on the manga of the same name"
+        }
+      ]
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Compared to Superman because he attacks by jumping on heads.",
+      "timestamp": "16:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Kirby",
+      "kind": "other",
+      "description": "Statue of Freedom's face compared to a kawaii Kirby.",
+      "timestamp": "28:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby_(series)",
+          "label": "Wikipedia: Kirby (series)",
+          "source": "wikipedia",
+          "note": "Multimedia franchise owned by HAL Laboratory"
+        }
+      ]
+    },
+    {
+      "name": "Xenophobe (video game)",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "51:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xenophobe_(video_game)",
+          "label": "Wikipedia: Xenophobe (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Yu-Gi-Oh!",
+      "kind": "film_tv_music",
+      "description": "Used to explain the Phantom Zone joke.",
+      "timestamp": "40:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yu-Gi-Oh!",
+          "label": "Wikipedia: Yu-Gi-Oh!",
+          "source": "wikipedia",
+          "note": "Manga series by Kazuki Takahashi and its franchise"
+        }
+      ]
+    },
+    {
+      "name": "Cabbage Patch Kids",
+      "kind": "other",
+      "description": "Comparison for the big-head, small-body Superman sprite.",
+      "timestamp": "11:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cabbage_Patch_Kids",
+          "label": "Wikipedia: Cabbage Patch Kids",
+          "source": "wikipedia",
+          "note": "American doll brand"
+        }
+      ]
+    },
+    {
+      "name": "Funko Pop",
+      "kind": "other",
+      "description": "Compared to the NES Superman's look.",
+      "timestamp": "11:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Funko",
+          "label": "Wikipedia: Funko",
+          "source": "wikipedia",
+          "note": "American toy company"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list voted on at the end of each episode.",
+      "timestamp": "48:10",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

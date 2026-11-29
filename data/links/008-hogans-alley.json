@@ -1,0 +1,410 @@
+{
+  "episode": 8,
+  "title": "008 - Hogan'S Alley",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "41507aece10f",
+  "items": [
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "The NES Zapper light gun game the episode covers, with its police lineup, town, and tin can modes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Vs._Hogan%27s_Alley",
+          "label": "Hogan's Alley - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Hogans_Alley",
+          "label": "Hogan's Alley - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Hogan%27s%20Alley%20%28World%29_text.pdf",
+          "label": "Hogan's Alley manual (text) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The other Zapper game the hosts keep comparing Hogan's Alley to, and a unanimous essential.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://StrategyWiki.org/wiki/Duck_Hunt",
+          "label": "Duck Hunt - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The light gun controller needed to play Hogan's Alley.",
+      "timestamp": "02:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        },
+        {
+          "url": "https://nesdev.org/wiki/Zapper",
+          "label": "Zapper - NESdev Wiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the show covers; the Zapper plugs into it.",
+      "timestamp": "02:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Hogan's Alley (FBI training facility)",
+      "kind": "event_or_term",
+      "description": "The real FBI Academy mock town that the game is named after.",
+      "timestamp": "15:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(FBI)",
+          "label": "Wikipedia: Hogan's Alley (FBI)",
+          "source": "wikipedia",
+          "note": "FBI training facility"
+        },
+        {
+          "url": "https://www.fbi.gov/news/stories/hogans-alley-turns-30",
+          "label": "Hogan's Alley Turns 30 - FBI",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Federal Bureau of Investigation",
+      "kind": "company",
+      "description": "The agency the game's police training theme is tied to, and whose academy runs the real Hogan's Alley.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation",
+          "label": "Wikipedia: Federal Bureau of Investigation",
+          "source": "wikipedia",
+          "note": "U.S. federal law enforcement agency"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "The series where one host first saw the tin can target.",
+      "timestamp": "10:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Hogan's Heroes",
+      "kind": "film_tv_music",
+      "description": "The TV sitcom the hosts joked the game's name might have been borrowed from.",
+      "timestamp": "13:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Heroes",
+          "label": "Wikipedia: Hogan's Heroes",
+          "source": "wikipedia",
+          "note": "American television sitcom (1965–1971)"
+        }
+      ]
+    },
+    {
+      "name": "Shin Megami Tensei IV",
+      "kind": "game",
+      "description": "Used as the modern 3DS game comparison in the Essential Games List intro.",
+      "timestamp": "16:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shin_Megami_Tensei_IV",
+          "label": "Wikipedia: Shin Megami Tensei IV",
+          "source": "wikipedia",
+          "note": "2013 role-playing video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Shin_Megami_Tensei_IV",
+          "label": "Shin Megami Tensei IV - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 3DS",
+      "kind": "hardware",
+      "description": "The handheld Shin Megami Tensei IV runs on.",
+      "timestamp": "16:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+          "label": "Wikipedia: Nintendo 3DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Cathode-ray tube",
+      "kind": "hardware",
+      "description": "The old-style TV the hosts say you need for the Zapper to work.",
+      "timestamp": "16:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cathode_ray_tube",
+          "label": "Wikipedia: Cathode ray tube",
+          "source": "wikipedia",
+          "note": "Vacuum tube used to display images"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running vote on which NES games are worth playing today.",
+      "timestamp": "16:12",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Willy Wonka & the Chocolate Factory",
+      "kind": "film_tv_music",
+      "description": "Source of the Mike TV character, who one host jokes would love this game.",
+      "timestamp": "19:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Willy_Wonka_%26_the_Chocolate_Factory",
+          "label": "Wikipedia: Willy Wonka & the Chocolate Factory",
+          "source": "wikipedia",
+          "note": "1971 film by Mel Stuart"
+        }
+      ]
+    },
+    {
+      "name": "Mike Teavee",
+      "kind": "other",
+      "description": "The Western-loving TV-obsessed Willy Wonka character the hosts give a shout-out to.",
+      "timestamp": "19:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Charlie_and_the_Chocolate_Factory_characters",
+          "label": "Wikipedia: List of Charlie and the Chocolate Factory characters",
+          "source": "wikipedia",
+          "note": "Cast of franchise inspired by Roald Dahl"
+        }
+      ]
+    },
+    {
+      "name": "Goodfellas",
+      "kind": "film_tv_music",
+      "description": "Gangster film one host thought of while playing.",
+      "timestamp": "22:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goodfellas",
+          "label": "Wikipedia: Goodfellas",
+          "source": "wikipedia",
+          "note": "1990 film by Martin Scorsese"
+        }
+      ]
+    },
+    {
+      "name": "The Godfather",
+      "kind": "film_tv_music",
+      "description": "Gangster film a host says he likes.",
+      "timestamp": "22:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Godfather",
+          "label": "Wikipedia: The Godfather",
+          "source": "wikipedia",
+          "note": "1972 film by Francis Ford Coppola"
+        }
+      ]
+    },
+    {
+      "name": "Home Alone 2: Lost in New York",
+      "kind": "film_tv_music",
+      "description": "A host said the game's bad guys gave him a Home Alone 2 vibe.",
+      "timestamp": "22:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Home_Alone_2%3A_Lost_in_New_York",
+          "label": "Wikipedia: Home Alone 2: Lost in New York",
+          "source": "wikipedia",
+          "note": "1992 film by Chris Columbus"
+        }
+      ]
+    },
+    {
+      "name": "Joe Pesci",
+      "kind": "person",
+      "description": "The actor a host compares the red-haired gangster to, as one of the Home Alone burglars.",
+      "timestamp": "22:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Pesci",
+          "label": "Wikipedia: Joe Pesci",
+          "source": "wikipedia",
+          "note": "American actor (born 1943)"
+        }
+      ]
+    },
+    {
+      "name": "Martin Scorsese",
+      "kind": "person",
+      "description": "Director the hosts recommend for gangster films.",
+      "timestamp": "26:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Martin_Scorsese",
+          "label": "Wikipedia: Martin Scorsese",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1942)"
+        }
+      ]
+    },
+    {
+      "name": "After Hours (film)",
+      "kind": "film_tv_music",
+      "description": "Scorsese film mentioned as not a gangster film.",
+      "timestamp": "26:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/After_Hours_(film)",
+          "label": "Wikipedia: After Hours (film)",
+          "source": "wikipedia",
+          "note": "1985 film by Martin Scorsese"
+        }
+      ]
+    },
+    {
+      "name": "Network (film)",
+      "kind": "film_tv_music",
+      "description": "Sidney Lumet film the hosts toss out as a recommendation.",
+      "timestamp": "26:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Network_(1976_film)",
+          "label": "Wikipedia: Network (1976 film)",
+          "source": "wikipedia",
+          "note": "1976 film directed by Sidney Lumet"
+        }
+      ]
+    },
+    {
+      "name": "The Dark Knight",
+      "kind": "film_tv_music",
+      "description": "Film the hosts call a sort of gangster film, discussing the two-boats scene.",
+      "timestamp": "26:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+          "label": "Wikipedia: The Dark Knight",
+          "source": "wikipedia",
+          "note": "2008 film by Christopher Nolan"
+        }
+      ]
+    },
+    {
+      "name": "Super Hot",
+      "kind": "game",
+      "description": "Game where time moves only when you move, used in the cardboard game pitch.",
+      "timestamp": "24:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superhot",
+          "label": "Wikipedia: Superhot",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Used as the model for a modern open-world Hogan's Alley.",
+      "timestamp": "24:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "The Fugitive (1993 film)",
+      "kind": "film_tv_music",
+      "description": "The hosts compare their invented Hogan's Alley 2 movie plot to it.",
+      "timestamp": "25:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Fugitive_(1993_film)",
+          "label": "Wikipedia: The Fugitive (1993 film)",
+          "source": "wikipedia",
+          "note": "1993 film by Andrew Davis"
+        }
+      ]
+    },
+    {
+      "name": "Mutually assured destruction",
+      "kind": "event_or_term",
+      "description": "Phrase Mike stumbles over while discussing the Dark Knight boat scene.",
+      "timestamp": "27:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mutually_assured_destruction",
+          "label": "Wikipedia: Mutually assured destruction",
+          "source": "wikipedia",
+          "note": "Doctrine of military strategy"
+        }
+      ]
+    }
+  ]
+}

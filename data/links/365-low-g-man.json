@@ -1,0 +1,416 @@
+{
+  "episode": 365,
+  "title": "365 - Low G Man",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search unavailable; Wikipedia only)",
+  "transcript_hash": "4af4ddc3b5cd",
+  "items": [
+    {
+      "name": "Low G-Man: The Low Gravity Man",
+      "kind": "game",
+      "description": "This episode's game: a low-gravity action platformer with a freeze gun and a spear.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Low_G_Man%3A_The_Low_Gravity_Man",
+          "label": "Wikipedia: Low G Man: The Low Gravity Man",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Taxan",
+      "kind": "company",
+      "description": "The publisher of Low G-Man, suggested as possibly the wrong developer for the idea.",
+      "timestamp": "31:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taxan",
+          "label": "Wikipedia: Taxan",
+          "source": "wikipedia",
+          "note": "Japanese video game brand"
+        }
+      ]
+    },
+    {
+      "name": "G.I. Joe: A Real American Hero",
+      "kind": "game",
+      "description": "The next NES game from the developer, teased at the end of Low G-Man.",
+      "timestamp": "35:18",
+      "links": [],
+      "episode_key": "423-g-i-joe-a-real-american-hero",
+      "episode_title": "G.I. Joe: A Real American Hero"
+    },
+    {
+      "name": "Little Nemo: The Dream Master",
+      "kind": "game",
+      "description": "A recent episode with a similar enemy-freezing mechanic.",
+      "timestamp": "10:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Nemo%3A_The_Dream_Master",
+          "label": "Wikipedia: Little Nemo: The Dream Master",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "364-little-nemo-the-dream-master",
+      "episode_title": "Little Nemo: The Dream Master"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Compared for Link's downward sword thrust, like the spear attack.",
+      "timestamp": "10:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Cited for more precise movement than Low G-Man's floaty jumps.",
+      "timestamp": "13:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "An earlier NES game Low G-Man's dated look reminded a host of.",
+      "timestamp": "13:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Mentioned for how its screen scrolling loads in on both sides.",
+      "timestamp": "15:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Noted as a more vertical platformer than Low G-Man.",
+      "timestamp": "19:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Cited as a game built around speed, as a model for one built around jumping.",
+      "timestamp": "19:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "James Bond 007: Nightfire",
+      "kind": "game",
+      "description": "A 007 game where you could turn the gravity way down.",
+      "timestamp": "04:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond_007%3A_Nightfire",
+          "label": "Wikipedia: James Bond 007: Nightfire",
+          "source": "wikipedia",
+          "note": "2002 first-person shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Halo",
+      "kind": "game",
+      "description": "Compared to hopping into enemy vehicles after destroying them.",
+      "timestamp": "16:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo_(franchise)",
+          "label": "Wikipedia: Halo (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Shadow of the Colossus",
+      "kind": "game",
+      "description": "Joked that Low G-Man needs a fight where you climb an enemy to its head.",
+      "timestamp": "19:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
+          "label": "Wikipedia: Shadow of the Colossus",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us",
+      "kind": "game",
+      "description": "Discussed as a game whose sequel was unexpected but worthwhile.",
+      "timestamp": "26:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us",
+          "label": "Wikipedia: The Last of Us",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us Part II",
+      "kind": "game",
+      "description": "The sequel, whose big story twist the hosts debate spoiling.",
+      "timestamp": "27:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_II",
+          "label": "Wikipedia: The Last of Us Part II",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us (TV series)",
+      "kind": "film_tv_music",
+      "description": "The TV adaptation, whose second season they expect to reignite the discourse.",
+      "timestamp": "27:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)",
+          "label": "Wikipedia: The Last of Us (TV series)",
+          "source": "wikipedia",
+          "note": "2023 American television series"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts Birth by Sleep",
+      "kind": "game",
+      "description": "Compared for its secret ending teasing a future game.",
+      "timestamp": "35:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_Birth_by_Sleep",
+          "label": "Wikipedia: Kingdom Hearts Birth by Sleep",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pirates of the Caribbean: Dead Man's Chest",
+      "kind": "film_tv_music",
+      "description": "Joked as a sequel subtitle for Low G-Man.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean%3A_Dead_Man's_Chest",
+          "label": "Wikipedia: Pirates of the Caribbean: Dead Man's Chest",
+          "source": "wikipedia",
+          "note": "2006 film by Gore Verbinski"
+        }
+      ]
+    },
+    {
+      "name": "Breakin' 2: Electric Boogaloo",
+      "kind": "film_tv_music",
+      "description": "The origin of 'Electric Boogaloo' as a joke sequel subtitle.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breakin'_2%3A_Electric_Boogaloo",
+          "label": "Wikipedia: Breakin' 2: Electric Boogaloo",
+          "source": "wikipedia",
+          "note": "1984 film by Sam Firstenberg"
+        }
+      ]
+    },
+    {
+      "name": "Saving Private Ryan",
+      "kind": "film_tv_music",
+      "description": "Example of a story so complete it needs no sequel.",
+      "timestamp": "26:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saving_Private_Ryan",
+          "label": "Wikipedia: Saving Private Ryan",
+          "source": "wikipedia",
+          "note": "1998 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Cast Away",
+      "kind": "film_tv_music",
+      "description": "Another example of a story that needs no sequel.",
+      "timestamp": "26:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cast_Away",
+          "label": "Wikipedia: Cast Away",
+          "source": "wikipedia",
+          "note": "2000 film by Robert Zemeckis"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "Used in the spoiler debate and a story about watching in prequel order.",
+      "timestamp": "29:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars",
+          "label": "Wikipedia: Star Wars",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Darth Vader",
+      "kind": "other",
+      "description": "Used as the example of a spoiler everyone supposedly already knows.",
+      "timestamp": "29:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Darth_Vader",
+          "label": "Wikipedia: Darth Vader",
+          "source": "wikipedia",
+          "note": "Fictional character from Star Wars"
+        }
+      ]
+    },
+    {
+      "name": "Solo: A Star Wars Story",
+      "kind": "film_tv_music",
+      "description": "Joked as the model for a Low G-Man origin prequel.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solo%3A_A_Star_Wars_Story",
+          "label": "Wikipedia: Solo: A Star Wars Story",
+          "source": "wikipedia",
+          "note": "2018 film by Ron Howard"
+        }
+      ]
+    },
+    {
+      "name": "WALL-E",
+      "kind": "film_tv_music",
+      "description": "Example of a Pixar film referenced in an earlier Pixar movie.",
+      "timestamp": "35:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WALL-E",
+          "label": "Wikipedia: WALL-E",
+          "source": "wikipedia",
+          "note": "2008 film by Andrew Stanton"
+        }
+      ]
+    },
+    {
+      "name": "Toy Story",
+      "kind": "film_tv_music",
+      "description": "Where Pixar hid a WALL-E reference years early.",
+      "timestamp": "35:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toy_Story",
+          "label": "Wikipedia: Toy Story",
+          "source": "wikipedia",
+          "note": "1995 film by John Lasseter"
+        }
+      ]
+    },
+    {
+      "name": "Deadpool",
+      "kind": "other",
+      "description": "Joked that Low G-Man is the original fourth-wall-breaking Deadpool.",
+      "timestamp": "36:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadpool",
+          "label": "Wikipedia: Deadpool",
+          "source": "wikipedia",
+          "note": "Character appearing in Marvel Comics"
+        }
+      ]
+    },
+    {
+      "name": "Disney+",
+      "kind": "company",
+      "description": "Joked as home of a six-episode Low G-Man prequel series.",
+      "timestamp": "30:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Disney%2B",
+          "label": "Wikipedia: Disney+",
+          "source": "wikipedia",
+          "note": "American video streaming service"
+        }
+      ]
+    }
+  ]
+}

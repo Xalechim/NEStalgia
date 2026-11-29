@@ -1,0 +1,596 @@
+{
+  "episode": 235,
+  "title": "235 - Tetris",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget was exhausted, so Wikipedia-only)",
+  "transcript_hash": "3dd62647e362",
+  "items": [
+    {
+      "name": "Tetris (Nintendo NES version)",
+      "kind": "game",
+      "description": "The episode's game: Nintendo's licensed 1989 NES version of the Soviet puzzle game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_(NES_video_game)",
+          "label": "Wikipedia: Tetris (NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "The original 1984 Soviet puzzle game and franchise, discussed for its history and spy rumors.",
+      "timestamp": "03:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ]
+    },
+    {
+      "name": "Tengen Tetris",
+      "kind": "game",
+      "description": "Atari's unlicensed NES Tetris, with versus and co-op modes and different music.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_(Atari_Games)",
+          "label": "Wikipedia: Tetris (Atari Games)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tengen",
+      "kind": "company",
+      "description": "Atari Games' unlicensed NES publishing arm that made its own Tetris.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tengen_(company)",
+          "label": "Wikipedia: Tengen (company)",
+          "source": "wikipedia",
+          "note": "American video game publisher and developer"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Licensed Tetris and enforced the seal of quality on NES games.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Bullet-Proof Software",
+      "kind": "company",
+      "description": "Japanese company that made the Famicom-only version of Tetris.",
+      "timestamp": "48:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blue_Planet_Software",
+          "label": "Wikipedia: Blue Planet Software",
+          "source": "wikipedia",
+          "note": "American video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Tetris 2",
+      "kind": "game",
+      "description": "The NES sequel teased for a future episode.",
+      "timestamp": "51:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_2_(1993_video_game)",
+          "label": "Wikipedia: Tetris 2 (1993 video game)",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Candy Crush Saga",
+      "kind": "game",
+      "description": "Mobile puzzle game compared to Tetris for its satisfying feel.",
+      "timestamp": "04:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Candy_Crush_Saga",
+          "label": "Wikipedia: Candy Crush Saga",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "game",
+      "description": "An earlier NES episode Joe says he returned for.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_video_games",
+          "label": "Wikipedia: Wheel of Fortune video games",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Nutcracker (Dance of the Sugar Plum Fairy)",
+      "kind": "film_tv_music",
+      "description": "Tchaikovsky piece whose arrangement is the NES Tetris's most famous tune.",
+      "timestamp": "28:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Nutcracker",
+          "label": "Wikipedia: The Nutcracker",
+          "source": "wikipedia",
+          "note": "1892 ballet by Pyotr Ilyich Tchaikovsky"
+        }
+      ]
+    },
+    {
+      "name": "Saint Basil's Cathedral",
+      "kind": "other",
+      "description": "The Russian church shown on the ending screen, which the hosts first guessed was the Kremlin.",
+      "timestamp": "33:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saint_Basil's_Cathedral",
+          "label": "Wikipedia: Saint Basil's Cathedral",
+          "source": "wikipedia",
+          "note": "1561 Orthodox church in Moscow, Russia"
+        }
+      ]
+    },
+    {
+      "name": "Kremlin",
+      "kind": "other",
+      "description": "Moscow fortress complex the hosts mistook the ending's cathedral for.",
+      "timestamp": "33:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kremlin",
+          "label": "Wikipedia: Kremlin",
+          "source": "wikipedia",
+          "note": "Fortified complex in Moscow, Russia"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mario franchise whose characters appear, oddly drawn, in the Tetris ending.",
+      "timestamp": "31:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Mario villain shown playing an instrument in the ending; hosts joke about his later friendlier roles.",
+      "timestamp": "32:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Samus Aran",
+      "kind": "other",
+      "description": "Metroid heroine, the best-looking Nintendo character in the Tetris ending.",
+      "timestamp": "31:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Samus_Aran",
+          "label": "Wikipedia: Samus Aran",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Link (The Legend of Zelda)",
+      "kind": "other",
+      "description": "Zelda hero whose Tetris ending sprite doesn't match Zelda II.",
+      "timestamp": "31:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Link_(The_Legend_of_Zelda)",
+          "label": "Wikipedia: Link (The Legend of Zelda)",
+          "source": "wikipedia",
+          "note": "Protagonist of The Legend of Zelda"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart",
+      "kind": "game",
+      "description": "Racing series where you can play as Bowser.",
+      "timestamp": "32:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart",
+          "label": "Wikipedia: Mario Kart",
+          "source": "wikipedia",
+          "note": "Video game series by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Party series where Bowser plays along as a goofy participant.",
+      "timestamp": "32:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario RPG",
+      "kind": "game",
+      "description": "RPG where Bowser joins the party.",
+      "timestamp": "32:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_RPG",
+          "label": "Wikipedia: Super Mario RPG",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Arcade game set in New York that never showed the Empire State Building.",
+      "timestamp": "33:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Empire State Building",
+      "kind": "other",
+      "description": "Landmark the hosts note Nintendo avoided because it is copyright protected.",
+      "timestamp": "33:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Empire_State_Building",
+          "label": "Wikipedia: Empire State Building",
+          "source": "wikipedia",
+          "note": "Office skyscraper in Manhattan, New York"
+        }
+      ]
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "Cheat device that can reportedly force a two-player mode in Nintendo's Tetris.",
+      "timestamp": "43:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "NES game with a two-player mode where you can pop your partner's balloons.",
+      "timestamp": "47:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "Football game already on the Essential Games List as a distinctive sports experience.",
+      "timestamp": "57:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Early game compared to Tetris as a foundational classic worth respecting.",
+      "timestamp": "56:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Arcade game the hosts compare to mowing the lawn.",
+      "timestamp": "06:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Tetris: The Grand Master",
+      "kind": "game",
+      "description": "Arcade Tetris spinoff cited as a clever evolution of the formula.",
+      "timestamp": "58:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris%3A_The_Grand_Master",
+          "label": "Wikipedia: Tetris: The Grand Master",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Tetris Effect: Connected",
+      "kind": "game",
+      "description": "Music-driven Tetris from the creator of Rez, praised as the trippy one.",
+      "timestamp": "58:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_Effect",
+          "label": "Wikipedia: Tetris Effect",
+          "source": "wikipedia",
+          "note": "2018 puzzle video game"
+        }
+      ]
+    },
+    {
+      "name": "Tetris with Friends",
+      "kind": "game",
+      "description": "Mobile multiplayer Tetris cited as a spinoff example.",
+      "timestamp": "58:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_Friends",
+          "label": "Wikipedia: Tetris Friends",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tetris 99",
+      "kind": "game",
+      "description": "Battle royale Tetris on Switch cited as a spinoff example.",
+      "timestamp": "58:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_99",
+          "label": "Wikipedia: Tetris 99",
+          "source": "wikipedia",
+          "note": "2019 battle royale video game"
+        }
+      ]
+    },
+    {
+      "name": "Rez",
+      "kind": "game",
+      "description": "Music-based shooter by the creator of Tetris Effect.",
+      "timestamp": "58:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rez_(video_game)",
+          "label": "Wikipedia: Rez (video game)",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tetsuya Mizuguchi",
+      "kind": "person",
+      "description": "Designer of Rez and Tetris Effect.",
+      "timestamp": "58:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetsuya_Mizuguchi",
+          "label": "Wikipedia: Tetsuya Mizuguchi",
+          "source": "wikipedia",
+          "note": "Japanese video game designer, producer and businessman (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "To the Moon",
+      "kind": "game",
+      "description": "Narrative indie game the hosts joke about while guessing at next week's title.",
+      "timestamp": "59:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/To_the_Moon_(video_game)",
+          "label": "Wikipedia: To the Moon (video game)",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "EarthBound",
+      "kind": "game",
+      "description": "Quirky suburban-America RPG the hosts compare to next week's game.",
+      "timestamp": "59:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EarthBound",
+          "label": "Wikipedia: EarthBound",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Peter Molyneux",
+      "kind": "person",
+      "description": "Game designer the hosts joke next week's title sounds like one of his.",
+      "timestamp": "1:00:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Molyneux",
+          "label": "Wikipedia: Peter Molyneux",
+          "source": "wikipedia",
+          "note": "English video game designer and game programmer"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Land",
+      "kind": "game",
+      "description": "The next NEStalgia Bites episode for Patreon supporters.",
+      "timestamp": "1:00:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Land",
+          "label": "Wikipedia: Pac-Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sputnik",
+      "kind": "other",
+      "description": "Soviet satellite joked about as picking up Tetris's spy signal.",
+      "timestamp": "06:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sputnik_1",
+          "label": "Wikipedia: Sputnik 1",
+          "source": "wikipedia",
+          "note": "First artificial Earth satellite"
+        }
+      ]
+    },
+    {
+      "name": "Soviet Union",
+      "kind": "other",
+      "description": "The country where Tetris originated, a selling point and curiosity on the box.",
+      "timestamp": "03:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soviet_Union",
+          "label": "Wikipedia: Soviet Union",
+          "source": "wikipedia",
+          "note": "Country in Eurasia from 1922 to 1991"
+        }
+      ]
+    },
+    {
+      "name": "Tetromino",
+      "kind": "event_or_term",
+      "description": "The four-square shapes that make up Tetris pieces.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetromino",
+          "label": "Wikipedia: Tetromino",
+          "source": "wikipedia",
+          "note": "Four squares connected edge-to-edge"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese NES, which got versions and content the North American console didn't.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Platform where the show offers bonus content and NEStalgia Bites.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}

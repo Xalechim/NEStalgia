@@ -1,0 +1,384 @@
+{
+  "episode": 32,
+  "title": "032 - 1942",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "41bc9b9e19ca",
+  "items": [
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom's vertical shooter and this episode's game: fly a P-38 to Tokyo across 32 stages.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Developer of 1942; the hosts debate whether its name comes from Captain Commando or capsule computers.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Capcom's next game in the series, covered in the following episode.",
+      "timestamp": "00:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Williams Electronics",
+      "kind": "company",
+      "description": "Pinball maker that published 1942 on the NES in North America.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WMS_Industries",
+          "label": "Wikipedia: WMS Industries",
+          "source": "wikipedia",
+          "note": "American gaming and amusement company"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Capcom's later big arcade franchise, mentioned as coming soon.",
+      "timestamp": "03:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "1943: The Battle of Midway",
+      "kind": "game",
+      "description": "The immediate sequel to 1942, which also came to the NES.",
+      "timestamp": "04:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1943%3A_The_Battle_of_Midway",
+          "label": "Wikipedia: 1943: The Battle of Midway",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "122-1943-the-battle-of-midway",
+      "episode_title": "1943: The Battle of Midway"
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre of 1942; the hosts call them shmups.",
+      "timestamp": "05:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Early space arcade game cited as a predecessor to games like 1942.",
+      "timestamp": "06:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Asteroids",
+      "kind": "game",
+      "description": "Early arcade shooter cited as a predecessor to 1942.",
+      "timestamp": "06:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Asteroids_(video_game)",
+          "label": "Wikipedia: Asteroids (video game)",
+          "source": "wikipedia",
+          "note": "1979 video game"
+        }
+      ]
+    },
+    {
+      "name": "Galaga",
+      "kind": "game",
+      "description": "Arcade shooter compared to Spy Fox's minigame; also coming later in December 1986.",
+      "timestamp": "08:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spy Fox in \"Dry Cereal\"",
+      "kind": "game",
+      "description": "Humongous Entertainment point-and-click game with a Galaga-style shooter minigame.",
+      "timestamp": "08:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Fox_in_%22Dry_Cereal%22",
+          "label": "Wikipedia: Spy Fox in \"Dry Cereal\"",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Humongous Entertainment",
+      "kind": "company",
+      "description": "Maker of the Spy Fox kids' adventure games.",
+      "timestamp": "08:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Humongous_Entertainment",
+          "label": "Wikipedia: Humongous Entertainment",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Centipede",
+      "kind": "game",
+      "description": "Arcade game the hosts compare to the enemy plane formations.",
+      "timestamp": "15:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Centipede_(video_game)",
+          "label": "Wikipedia: Centipede (video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Used as an analogy for knowing a better sequel exists.",
+      "timestamp": "18:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Role-playing video game",
+      "kind": "event_or_term",
+      "description": "The next new genre the hosts expect on the NES, around 1989.",
+      "timestamp": "18:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Role-playing_video_game",
+          "label": "Wikipedia: Role-playing video game",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Lockheed P-38 Lightning",
+      "kind": "other",
+      "description": "The real plane the player's Super Ace is based on.",
+      "timestamp": "19:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lockheed_P-38_Lightning",
+          "label": "Wikipedia: Lockheed P-38 Lightning",
+          "source": "wikipedia",
+          "note": "American twin-engined fighter of WWII"
+        }
+      ]
+    },
+    {
+      "name": "Kawasaki Ki-61",
+      "kind": "other",
+      "description": "Real Japanese fighter modeled by an enemy plane.",
+      "timestamp": "19:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kawasaki_Ki-61",
+          "label": "Wikipedia: Kawasaki Ki-61",
+          "source": "wikipedia",
+          "note": "WWII Japanese fighter aircraft"
+        }
+      ]
+    },
+    {
+      "name": "Mitsubishi A6M Zero",
+      "kind": "other",
+      "description": "Real Japanese fighter modeled by an enemy plane.",
+      "timestamp": "19:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mitsubishi_A6M_Zero",
+          "label": "Wikipedia: Mitsubishi A6M Zero",
+          "source": "wikipedia",
+          "note": "Japanese carrier-based fighter aircraft"
+        }
+      ]
+    },
+    {
+      "name": "Kawasaki Ki-48",
+      "kind": "other",
+      "description": "Real Japanese bomber modeled by an enemy plane.",
+      "timestamp": "19:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kawasaki_Ki-48",
+          "label": "Wikipedia: Kawasaki Ki-48",
+          "source": "wikipedia",
+          "note": "Japanese light bomber"
+        }
+      ]
+    },
+    {
+      "name": "Nakajima G8N",
+      "kind": "other",
+      "description": "Real bomber the big boss plane is based on.",
+      "timestamp": "19:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nakajima_G8N_Renzan",
+          "label": "Wikipedia: Nakajima G8N Renzan",
+          "source": "wikipedia",
+          "note": "1944 bomber aircraft family by Nakajima"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Computer whose port of 1942 reportedly has better music.",
+      "timestamp": "21:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "Earlier NES game whose sound the hosts are reminded of.",
+      "timestamp": "21:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "NES Advantage",
+      "kind": "hardware",
+      "description": "Controller with turbo buttons that the hosts say would help in 1942.",
+      "timestamp": "23:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Advantage",
+          "label": "Wikipedia: NES Advantage",
+          "source": "wikipedia",
+          "note": "Accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Mentioned in connection with the half-A-press glitch discussion.",
+      "timestamp": "25:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Kid",
+      "kind": "game",
+      "description": "Previous episode's game, whose ending screen they compare.",
+      "timestamp": "26:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Kid",
+          "label": "Wikipedia: Ninja Kid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "031-ninja-kid",
+      "episode_title": "NINJA KID"
+    },
+    {
+      "name": "Emulator",
+      "kind": "event_or_term",
+      "description": "Used by hosts with frame skip to reduce lag in 1942.",
+      "timestamp": "11:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Video_game_console_emulator",
+          "label": "Wikipedia: Video game console emulator",
+          "source": "wikipedia",
+          "note": "Program that reproduces video game console's behavior"
+        }
+      ]
+    }
+  ]
+}

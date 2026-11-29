@@ -1,0 +1,411 @@
+{
+  "episode": 12,
+  "title": "012 - Soccer",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "3b53dd34bdc7",
+  "items": [
+    {
+      "name": "Soccer",
+      "kind": "game",
+      "description": "The episode's game: Intelligent Systems' 1985 Nintendo soccer game with seven national teams.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soccer_(1985_video_game)",
+          "label": "Wikipedia: Soccer (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Soccer_(NES)",
+          "label": "Soccer (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Soccer_(NES)",
+          "label": "Soccer (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Soccer%20%28World%29_text.pdf",
+          "label": "Soccer NES instruction manual",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Intelligent Systems",
+      "kind": "company",
+      "description": "Nintendo second-party developer credited with making Soccer, also behind Fire Emblem and Advance Wars.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intelligent_Systems",
+          "label": "Wikipedia: Intelligent Systems",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Intelligent Systems franchise cited as part of the developer's pedigree.",
+      "timestamp": "01:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Advance Wars",
+      "kind": "game",
+      "description": "Intelligent Systems turn-based strategy series Mike wishes would return.",
+      "timestamp": "01:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Advance_Wars",
+          "label": "Wikipedia: Advance Wars",
+          "source": "wikipedia",
+          "note": "2001 turn-based Nintendo video game"
+        }
+      ]
+    },
+    {
+      "name": "Paper Mario",
+      "kind": "game",
+      "description": "Intelligent Systems RPG series that Mike says hasn't been great lately.",
+      "timestamp": "01:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paper_Mario",
+          "label": "Wikipedia: Paper Mario",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Carmen Sandiego",
+      "kind": "game",
+      "description": "Joe is joked with about running into Carmen Sandiego while traveling.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carmen_Sandiego_(video_game_series)",
+          "label": "Wikipedia: Carmen Sandiego (video game series)",
+          "source": "wikipedia",
+          "note": "American educational mystery video game series"
+        }
+      ]
+    },
+    {
+      "name": "Tel Aviv",
+      "kind": "other",
+      "description": "City where Joe was recording from.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tel_Aviv",
+          "label": "Wikipedia: Tel Aviv",
+          "source": "wikipedia",
+          "note": "City in Central Israel"
+        }
+      ]
+    },
+    {
+      "name": "West Germany",
+      "kind": "other",
+      "description": "Country included as a team in the game, reflecting the 1980s world.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/West_Germany",
+          "label": "Wikipedia: West Germany",
+          "source": "wikipedia",
+          "note": "Federal Republic of Germany (1949–1990)"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "Earlier Irem football launch game compared with Soccer's depth and tiny sprites.",
+      "timestamp": "02:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "Nintendo's NES baseball game, compared with Soccer for realism and tie endings.",
+      "timestamp": "02:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "Golf",
+      "kind": "game",
+      "description": "NES golf game, whose power meter is compared to Soccer's shooting.",
+      "timestamp": "03:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golf_(1984_video_game)",
+          "label": "Wikipedia: Golf (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "006-golf",
+      "episode_title": "GOLF"
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "Japanese developer of 10-Yard Fight and Kung Fu.",
+      "timestamp": "18:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Irem launch game the hosts mention alongside 10-Yard Fight.",
+      "timestamp": "18:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Maker and publisher of many NES launch games, including Soccer.",
+      "timestamp": "18:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "FIFA",
+      "kind": "game",
+      "description": "Soccer video game series the hosts use as a modern comparison for passing and realism.",
+      "timestamp": "12:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIFA_(video_game_series)",
+          "label": "Wikipedia: FIFA (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "FIFA 18",
+      "kind": "game",
+      "description": "Current FIFA game in 2018, mentioned when deciding who should play NES Soccer.",
+      "timestamp": "22:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIFA_18",
+          "label": "Wikipedia: FIFA 18",
+          "source": "wikipedia",
+          "note": "FIFA series football simulation video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "Later basketball arcade game that lets you steal the ball, unlike Soccer.",
+      "timestamp": "14:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "E.T. the Extra-Terrestrial",
+      "kind": "film_tv_music",
+      "description": "Film scene where E.T. is dressed in a wig, compared to the cheerleader sprites.",
+      "timestamp": "10:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial",
+          "label": "Wikipedia: E.T. the Extra-Terrestrial",
+          "source": "wikipedia",
+          "note": "1982 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Football Manager",
+      "kind": "game",
+      "description": "Endless PC soccer management series used as a Steam-catalog example.",
+      "timestamp": "21:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Football_Manager",
+          "label": "Wikipedia: Football Manager",
+          "source": "wikipedia",
+          "note": "Series of association football management simulation games"
+        }
+      ]
+    },
+    {
+      "name": "Steam",
+      "kind": "website_or_article",
+      "description": "PC game store used to frame the 2018 Essential Games question.",
+      "timestamp": "21:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steam_(service)",
+          "label": "Wikipedia: Steam (service)",
+          "source": "wikipedia",
+          "note": "Video game distribution platform"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "NES Zapper game the hosts call still worth playing in 2018.",
+      "timestamp": "21:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun used with Duck Hunt, praised for still working well.",
+      "timestamp": "25:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Soccer",
+      "kind": "game",
+      "description": "PC kids' game the hosts say does throw-ins and corner kicks better than NES Soccer.",
+      "timestamp": "23:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Backyard_Soccer",
+          "label": "Wikipedia: Backyard Soccer",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pablo Sanchez",
+      "kind": "person",
+      "description": "Backyard Sports mascot character, praised as the best player in Backyard Soccer.",
+      "timestamp": "23:46",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Characters/Pablo_Sanchez",
+          "label": "Pablo Sanchez - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Offside",
+      "kind": "event_or_term",
+      "description": "Soccer rule that surprised the hosts by being programmed into the game.",
+      "timestamp": "17:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Offside_(association_football)",
+          "label": "Wikipedia: Offside (association football)",
+          "source": "wikipedia",
+          "note": "Law in association football"
+        }
+      ]
+    },
+    {
+      "name": "Penalty kick",
+      "kind": "event_or_term",
+      "description": "Soccer tiebreaker shootout the game includes when matches end tied.",
+      "timestamp": "16:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
+          "label": "Wikipedia: Penalty kick (association football)",
+          "source": "wikipedia",
+          "note": "Type of direct free kick in association football"
+        }
+      ]
+    },
+    {
+      "name": "NES Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's running vote on whether each game is still worth playing today.",
+      "timestamp": "21:05",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "episode": 346,
+  "title": "346 - Wizardry",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript; web search budget exhausted, Wikipedia links only",
+  "transcript_hash": "86a04e36a814",
+  "items": [
+    {
+      "name": "Wizardry: Proving Grounds of the Mad Overlord",
+      "kind": "game",
+      "description": "The episode's game: a 1981 first-person dungeon crawler, here in its NES port.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry%3A_Proving_Grounds_of_the_Mad_Overlord",
+          "label": "Wikipedia: Wizardry: Proving Grounds of the Mad Overlord",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry",
+      "kind": "game",
+      "description": "The long-running RPG series; the hosts run through its eight main entries and spinoffs.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_(video_game_series)",
+          "label": "Wikipedia: Wizardry (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "The computer where Wizardry first appeared in 1981.",
+      "timestamp": "01:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Dungeons & Dragons",
+      "kind": "other",
+      "description": "The tabletop RPG the hosts say Wizardry automates.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+          "label": "Wikipedia: Dungeons & Dragons",
+          "source": "wikipedia",
+          "note": "Fantasy role-playing game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Recently covered NES RPG, compared for party creation and freedom.",
+      "timestamp": "05:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Dragon Quest",
+      "kind": "game",
+      "description": "Dragon Warrior series, cited as a JRPG where you talk to townspeople.",
+      "timestamp": "09:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest",
+          "label": "Wikipedia: Dragon Quest",
+          "source": "wikipedia",
+          "note": "Japanese video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary",
+      "kind": "game",
+      "description": "An earlier episode's game, joked about as automating a tabletop experience.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+          "label": "Wikipedia: Pictionary (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "NES game where drawing a map on a grid was more fun than mapping Wizardry.",
+      "timestamp": "23:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Doom",
+      "kind": "game",
+      "description": "1993 shooter cited for mazes that felt like maze-for-maze's-sake levels.",
+      "timestamp": "24:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+          "label": "Wikipedia: Doom (1993 video game)",
+          "source": "wikipedia",
+          "note": "First-person shooter game"
+        }
+      ]
+    },
+    {
+      "name": "Darkest Dungeon",
+      "kind": "game",
+      "description": "Modern game the hosts compare to Wizardry's expendable parties.",
+      "timestamp": "29:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Darkest_Dungeon",
+          "label": "Wikipedia: Darkest Dungeon",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "XCOM",
+      "kind": "game",
+      "description": "Strategy series compared for permanent character death.",
+      "timestamp": "15:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/XCOM",
+          "label": "Wikipedia: XCOM",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Ultima",
+      "kind": "game",
+      "description": "RPG series whose combat uses a tactical map, unlike Wizardry's.",
+      "timestamp": "32:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_(series)",
+          "label": "Wikipedia: Ultima (series)",
+          "source": "wikipedia",
+          "note": "Role-playing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "Strategy series with random stat rolls and opaque systems.",
+      "timestamp": "46:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition",
+          "label": "Wikipedia: Nobunaga's Ambition",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "Romance of the Three Kingdoms",
+      "kind": "game",
+      "description": "Grand strategy series, called opaque like Nobunaga.",
+      "timestamp": "56:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_(video_game_series)",
+          "label": "Wikipedia: Romance of the Three Kingdoms (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "229-romance-of-the-three-kingdoms",
+      "episode_title": "Romance of the Three Kingdoms"
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "Cheat cartridge for the NES, mentioned for invincibility cheats.",
+      "timestamp": "50:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "NES game the hosts beat only with an emulator no-knockback cheat.",
+      "timestamp": "50:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Avignon",
+      "kind": "other",
+      "description": "Walled French city one host visited, brought up by 'edge of town'.",
+      "timestamp": "53:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Avignon",
+          "label": "Wikipedia: Avignon",
+          "source": "wikipedia",
+          "note": "Prefecture of Vaucluse, Provence-Alpes-Côte d'Azur, France"
+        }
+      ]
+    },
+    {
+      "name": "Digital Eclipse",
+      "kind": "company",
+      "description": "Studio behind the 2024 Wizardry remake and Atari 50.",
+      "timestamp": "1:01:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Digital_Eclipse",
+          "label": "Wikipedia: Digital Eclipse",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Atari 50: The Anniversary Celebration",
+      "kind": "game",
+      "description": "Digital Eclipse's Atari compilation praised for its presentation.",
+      "timestamp": "1:01:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_50",
+          "label": "Wikipedia: Atari 50",
+          "source": "wikipedia",
+          "note": "2022 video game compilation"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry II: The Knight of Diamonds",
+      "kind": "game",
+      "description": "Direct 1982 sequel, released on Famicom in 1992 and requiring a save from the first game.",
+      "timestamp": "1:02:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_II%3A_The_Knight_of_Diamonds",
+          "label": "Wikipedia: Wizardry II: The Knight of Diamonds",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry III: Legacy of Llylgamyn",
+      "kind": "game",
+      "description": "Third game, starring descendants of the earlier parties.",
+      "timestamp": "1:03:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_III%3A_Legacy_of_Llylgamyn",
+          "label": "Wikipedia: Wizardry III: Legacy of Llylgamyn",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry IV: The Return of Werdna",
+      "kind": "game",
+      "description": "Fourth game, where you play as the villain escaping the dungeon.",
+      "timestamp": "1:04:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_IV%3A_The_Return_of_Werdna",
+          "label": "Wikipedia: Wizardry IV: The Return of Werdna",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry V: Heart of the Maelstrom",
+      "kind": "game",
+      "description": "1988 fifth entry with a bigger dungeon and expanded magic.",
+      "timestamp": "1:05:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_V%3A_Heart_of_the_Maelstrom",
+          "label": "Wikipedia: Wizardry V: Heart of the Maelstrom",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry VI: Bane of the Cosmic Forge",
+      "kind": "game",
+      "description": "1990 first game of the Dark Savant trilogy, with multiple endings.",
+      "timestamp": "1:06:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_VI%3A_Bane_of_the_Cosmic_Forge",
+          "label": "Wikipedia: Wizardry VI: Bane of the Cosmic Forge",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry 7: Crusaders of the Dark Savant",
+      "kind": "game",
+      "description": "Adds factions and multiple paths to victory, on DOS.",
+      "timestamp": "1:07:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_VII%3A_Crusaders_of_the_Dark_Savant",
+          "label": "Wikipedia: Wizardry VII: Crusaders of the Dark Savant",
+          "source": "wikipedia",
+          "note": "1992 role-playing video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry 8",
+      "kind": "game",
+      "description": "2001 conclusion of the trilogy, in full 3D with hybrid combat.",
+      "timestamp": "1:08:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_8",
+          "label": "Wikipedia: Wizardry 8",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry Online",
+      "kind": "game",
+      "description": "Free-to-play MMORPG that ran only 2013 to 2014.",
+      "timestamp": "1:10:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_Online",
+          "label": "Wikipedia: Wizardry Online",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry: Tales of the Forsaken Land",
+      "kind": "game",
+      "description": "PlayStation 2 Wizardry spinoff.",
+      "timestamp": "1:10:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry%3A_Tale_of_the_Forsaken_Land",
+          "label": "Wikipedia: Wizardry: Tale of the Forsaken Land",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry: Labyrinth of Lost Souls",
+      "kind": "game",
+      "description": "PlayStation 3 Wizardry game.",
+      "timestamp": "1:10:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry%3A_Labyrinth_of_Lost_Souls",
+          "label": "Wikipedia: Wizardry: Labyrinth of Lost Souls",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nemesis: The Wizardry Adventure",
+      "kind": "game",
+      "description": "Sega Saturn Wizardry spinoff, joked about for its five CDs.",
+      "timestamp": "1:10:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nemesis%3A_The_Wizardry_Adventure",
+          "label": "Wikipedia: Nemesis: The Wizardry Adventure",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Joked about as needing 148 N64 cartridges.",
+      "timestamp": "1:11:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII Rebirth",
+      "kind": "game",
+      "description": "Cited for a sequel that expects you to own the first game.",
+      "timestamp": "1:02:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth",
+          "label": "Wikipedia: Final Fantasy VII Rebirth",
+          "source": "wikipedia",
+          "note": "2024 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us Part II",
+      "kind": "game",
+      "description": "Used as a game that could have required a save from the first.",
+      "timestamp": "1:02:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_II",
+          "label": "Wikipedia: The Last of Us Part II",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect",
+      "kind": "game",
+      "description": "Series known for carrying save files between games.",
+      "timestamp": "1:07:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_(video_game)",
+          "label": "Wikipedia: Mass Effect (video game)",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Knights of the Old Republic",
+      "kind": "game",
+      "description": "Compared for real-time combat with pausing and queued attacks.",
+      "timestamp": "1:09:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Knights_of_the_Old_Republic",
+          "label": "Wikipedia: Star Wars: Knights of the Old Republic",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Star Voyager",
+      "kind": "game",
+      "description": "Earlier NES episode game, described as undecipherable.",
+      "timestamp": "1:13:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Voyager",
+          "label": "Wikipedia: Star Voyager",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "070-star-voyager",
+      "episode_title": "STAR VOYAGER"
+    },
+    {
+      "name": "Dungeon Magic: Sword of the Elements",
+      "kind": "game",
+      "description": "Recent NES episode, a first-person dungeon RPG the hosts disliked.",
+      "timestamp": "1:16:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeon_Magic%3A_Sword_of_the_Elements",
+          "label": "Wikipedia: Dungeon Magic: Sword of the Elements",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "339-dungeon-magic-sword-of-the-elements",
+      "episode_title": "Dungeon Magic: Sword of the Elements"
+    },
+    {
+      "name": "Barker Bill's Trick Shooting",
+      "kind": "game",
+      "description": "Next week's NES Zapper game.",
+      "timestamp": "1:19:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barker_Bill's_Trick_Shooting",
+          "label": "Wikipedia: Barker Bill's Trick Shooting",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "347-barker-bills-trick-shooting",
+      "episode_title": "Barker Bill's Trick Shooting"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The light gun the hosts must dust off for the next episode.",
+      "timestamp": "1:19:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Bob Barker",
+      "kind": "person",
+      "description": "Game show host joked about due to the Barker Bill name.",
+      "timestamp": "1:20:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bob_Barker",
+          "label": "Wikipedia: Bob Barker",
+          "source": "wikipedia",
+          "note": "American media personality (1923–2023)"
+        }
+      ]
+    },
+    {
+      "name": "Legend of Grimrock",
+      "kind": "game",
+      "description": "Dungeon crawler one host played for about 15 minutes.",
+      "timestamp": "06:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Legend_of_Grimrock",
+          "label": "Wikipedia: Legend of Grimrock",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    }
+  ]
+}

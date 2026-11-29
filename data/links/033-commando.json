@@ -1,0 +1,449 @@
+{
+  "episode": 33,
+  "title": "033 - Commando",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget exhausted, so Wikipedia plus Essential list only)",
+  "transcript_hash": "0e0fcd974aaf",
+  "items": [
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "The episode's game: Capcom's 1985 arcade run-and-gun, ported to the NES, starring Super Joe.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Developer and publisher of Commando; the hosts praise its early playable NES ports.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Captain Commando",
+      "kind": "game",
+      "description": "Joked-about Capcom mascot, used for the 'Captain Commando Super Series' pun on Capcom's games.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Commando_(video_game)",
+          "label": "Wikipedia: Captain Commando (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "The first game the show covered; the hosts recall its heavy sprite flicker.",
+      "timestamp": "04:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Earlier episode game; its arcade version was better, and an Xbox Live Arcade remake changed a lot.",
+      "timestamp": "03:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Capcom arcade hit and the next episode's game; also called a horror game.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The hosts say Commando would have worked better as a Super NES game.",
+      "timestamp": "01:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console limiting Commando with its sprite limits and flicker.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "Compared to skipping sections of a song; the pacifist run echoes lowest-score challenges.",
+      "timestamp": "08:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+          "label": "Wikipedia: Guitar Hero",
+          "source": "wikipedia",
+          "note": "Series of rhythm video games"
+        }
+      ]
+    },
+    {
+      "name": "Tokuro Fujiwara",
+      "kind": "person",
+      "description": "Director of Commando, Ghosts 'n Goblins and Mega Man; conceived Resident Evil's origins at Capcom.",
+      "timestamp": "18:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokuro_Fujiwara",
+          "label": "Wikipedia: Tokuro Fujiwara",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "NES title credited to Fujiwara's lineup at Capcom.",
+      "timestamp": "18:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Resident Evil",
+      "kind": "game",
+      "description": "Horror series that grew out of Fujiwara's earlier game Sweet Home.",
+      "timestamp": "18:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil",
+          "label": "Wikipedia: Resident Evil",
+          "source": "wikipedia",
+          "note": "Japanese horror game series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Bionic Commando",
+      "kind": "game",
+      "description": "Spiritual successor to Commando, with Super Joe appearing in some entries.",
+      "timestamp": "19:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bionic_Commando_(1988_video_game)",
+          "label": "Wikipedia: Bionic Commando (1988 video game)",
+          "source": "wikipedia",
+          "note": "Platform game"
+        }
+      ],
+      "episode_key": "141-bionic-commando",
+      "episode_title": "Bionic Commando"
+    },
+    {
+      "name": "Sweet Home",
+      "kind": "game",
+      "description": "Fujiwara's 1989 horror game that inspired Resident Evil; the hosts want to see it.",
+      "timestamp": "19:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sweet_Home_(video_game)",
+          "label": "Wikipedia: Sweet Home (video game)",
+          "source": "wikipedia",
+          "note": "1989 role-playing video game"
+        }
+      ],
+      "episode_key": "nb-022-sweet-home",
+      "episode_title": "Sweet Home"
+    },
+    {
+      "name": "Silent Hill",
+      "kind": "game",
+      "description": "Brought up as a comparison for Sweet Home's spooky feel.",
+      "timestamp": "19:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Hill",
+          "label": "Wikipedia: Silent Hill",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil 7: Biohazard",
+      "kind": "game",
+      "description": "Cited as a modern game recreating the intimate haunted-house feel.",
+      "timestamp": "20:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_7%3A_Biohazard",
+          "label": "Wikipedia: Resident Evil 7: Biohazard",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Outlast",
+      "kind": "game",
+      "description": "Indie-style horror game mentioned in the haunted-house comparison.",
+      "timestamp": "20:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Outlast",
+          "label": "Wikipedia: Outlast",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shinji Mikami",
+      "kind": "person",
+      "description": "Resident Evil and Dino Crisis director who praised Fujiwara as a mentor.",
+      "timestamp": "21:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shinji_Mikami",
+          "label": "Wikipedia: Shinji Mikami",
+          "source": "wikipedia",
+          "note": "Japanese video game designer, director and producer"
+        }
+      ]
+    },
+    {
+      "name": "Dino Crisis",
+      "kind": "game",
+      "description": "Mikami-directed Capcom game that Sean says he likes.",
+      "timestamp": "21:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dino_Crisis",
+          "label": "Wikipedia: Dino Crisis",
+          "source": "wikipedia",
+          "note": "Game series published by Capcom"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Mentioned in the analogy about Miyamoto not controlling the home port of Donkey Kong.",
+      "timestamp": "22:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Donkey Kong creator, used in an analogy about arcade designers and ports.",
+      "timestamp": "22:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Mercs",
+      "kind": "game",
+      "description": "Commando's 1989 sequel, little known as Commando 2.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mercs",
+          "label": "Wikipedia: Mercs",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wolf of the Battlefield: Commando 3",
+      "kind": "game",
+      "description": "Capcom's 2008 Commando sequel released for Xbox Live Arcade.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolf_of_the_Battlefield%3A_Commando_3",
+          "label": "Wikipedia: Wolf of the Battlefield: Commando 3",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Xbox Live Arcade",
+      "kind": "hardware",
+      "description": "Digital service that got Capcom's remakes of 1942 and Commando.",
+      "timestamp": "30:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_Live_Arcade",
+          "label": "Wikipedia: Xbox Live Arcade",
+          "source": "wikipedia",
+          "note": "Digital video game download service"
+        }
+      ]
+    },
+    {
+      "name": "Golden Joystick Awards",
+      "kind": "event_or_term",
+      "description": "Commando won Best Arcade Style Game at the 1986 awards.",
+      "timestamp": "31:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golden_Joystick_Awards",
+          "label": "Wikipedia: Golden Joystick Awards",
+          "source": "wikipedia",
+          "note": "Annual video game award ceremony"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong 3",
+      "kind": "game",
+      "description": "Mentioned when Joe discusses an episode he wasn't part of.",
+      "timestamp": "32:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+          "label": "Wikipedia: Donkey Kong 3",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "020-donkey-kong-3",
+      "episode_title": "DONKEY KONG 3"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Compared to the purple flames at the end of levels.",
+      "timestamp": "27:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania",
+          "label": "Wikipedia: Castlevania",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Example of Japanese games using circle as confirm and X as back.",
+      "timestamp": "38:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "The Twilight Zone",
+      "kind": "film_tv_music",
+      "description": "Used for a joke about swapped buttons being a terrifying episode.",
+      "timestamp": "38:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Twilight_Zone",
+          "label": "Wikipedia: The Twilight Zone",
+          "source": "wikipedia",
+          "note": "American TV anthology series (1959–1964)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on whether each game is essential.",
+      "timestamp": "31:30",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

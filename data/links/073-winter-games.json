@@ -1,0 +1,552 @@
+{
+  "episode": 73,
+  "title": "073 - Winter Games",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia-only (web search budget was exhausted), links verified by script",
+  "transcript_hash": "9b7d264e6835",
+  "items": [
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "The episode's game: Epyx's multi-event winter sports compilation, ported to the NES.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Epyx",
+      "kind": "company",
+      "description": "The American developer behind Winter Games, Summer Games and World Games; bankrupt in 1989.",
+      "timestamp": "07:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Epyx",
+          "label": "Wikipedia: Epyx",
+          "source": "wikipedia",
+          "note": "Defunct video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Summer Games",
+      "kind": "game",
+      "description": "Epyx's earlier Olympic-style sports compilation that preceded Winter Games.",
+      "timestamp": "08:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Summer_Games_(video_game)",
+          "label": "Wikipedia: Summer Games (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Summer Games II",
+      "kind": "game",
+      "description": "The sequel to Summer Games, which Winter Games never got.",
+      "timestamp": "07:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Summer_Games_II",
+          "label": "Wikipedia: Summer Games II",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "World Games",
+      "kind": "game",
+      "description": "The Epyx follow-up to Winter Games featuring events from around the world.",
+      "timestamp": "08:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Games_(video_game)",
+          "label": "Wikipedia: World Games (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "171-world-games",
+      "episode_title": "World Games"
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "The home computer Epyx made many games for.",
+      "timestamp": "08:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "TOSE",
+      "kind": "company",
+      "description": "Japanese contract developer that made many games uncredited, compared to the NES port's developer.",
+      "timestamp": "09:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Olympic Games",
+      "kind": "event_or_term",
+      "description": "What Winter Games is based on but could not name due to trademark.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Olympic_Games",
+          "label": "Wikipedia: Olympic Games",
+          "source": "wikipedia",
+          "note": "Series of international multi-sport events"
+        }
+      ]
+    },
+    {
+      "name": "Winter Olympic Games",
+      "kind": "event_or_term",
+      "description": "The manual includes a history of the Winter Games and where they were held.",
+      "timestamp": "18:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Olympic_Games",
+          "label": "Wikipedia: Winter Olympic Games",
+          "source": "wikipedia",
+          "note": "Major international multi-sport event"
+        }
+      ]
+    },
+    {
+      "name": "1988 Winter Olympics",
+      "kind": "event_or_term",
+      "description": "The Calgary, Alberta games the manual says the game is set at.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1988_Winter_Olympics",
+          "label": "Wikipedia: 1988 Winter Olympics",
+          "source": "wikipedia",
+          "note": "Multi-sport event in Calgary, Canada"
+        }
+      ]
+    },
+    {
+      "name": "The 3-D Battles of WorldRunner",
+      "kind": "game",
+      "description": "One of the September 1987 games nominated for the crossover game.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_3-D_Battles_of_WorldRunner",
+          "label": "Wikipedia: The 3-D Battles of WorldRunner",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "059-the-3-d-battles-of-worldrunner",
+      "episode_title": "THE 3-D BATTLES OF WORLDRUNNER"
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "September 1987 game; Sean's crossover pick with Double Dribble.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami basketball game used in several crossover ideas.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "Lode Runner",
+      "kind": "game",
+      "description": "September 1987 game crossed with Raid on Bungeling Bay.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner",
+          "label": "Wikipedia: Lode Runner",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "062-lode-runner",
+      "episode_title": "LODE RUNNER"
+    },
+    {
+      "name": "Raid on Bungeling Bay",
+      "kind": "game",
+      "description": "Helicopter game by Will Wright, said to share a universe with Lode Runner.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        }
+      ],
+      "episode_key": "063-raid-on-bungeling-bay",
+      "episode_title": "RAID ON BUNGELING BAY"
+    },
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "September 1987 game on the nomination list.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "066-spelunker",
+      "episode_title": "SPELUNKER"
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "September 1987 game; post-show idea to fight Deadly Towers bosses.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Stadium Events",
+      "kind": "game",
+      "description": "Power Pad sports game, called the ugliest game of the month.",
+      "timestamp": "02:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "069-stadium-events",
+      "episode_title": "STADIUM EVENTS"
+    },
+    {
+      "name": "Star Voyager",
+      "kind": "game",
+      "description": "Space combat game with a cluttered HUD, used for crossover ideas.",
+      "timestamp": "02:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Voyager",
+          "label": "Wikipedia: Star Voyager",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "070-star-voyager",
+      "episode_title": "STAR VOYAGER"
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "September 1987 shooter on the nomination list.",
+      "timestamp": "02:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "The floor-mat accessory used by Stadium Events and other athletic games.",
+      "timestamp": "12:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Track & Field",
+      "kind": "game",
+      "description": "Konami's Olympic-style mini-game compilation that one host enjoyed.",
+      "timestamp": "12:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+          "label": "Wikipedia: Track & Field (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "042-track-field",
+      "episode_title": "TRACK & FIELD"
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "N64 party game with a bobsled mini-game the hosts found clearer than Winter Games.",
+      "timestamp": "24:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party_(video_game)",
+          "label": "Wikipedia: Mario Party (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Keep Talking and Nobody Explodes",
+      "kind": "game",
+      "description": "Game where one player defuses a bomb while others read the manual, compared to bobsled.",
+      "timestamp": "22:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Keep_Talking_and_Nobody_Explodes",
+          "label": "Wikipedia: Keep Talking and Nobody Explodes",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bobsleigh",
+      "kind": "event_or_term",
+      "description": "The winter sport and first event the hosts discussed.",
+      "timestamp": "19:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bobsleigh",
+          "label": "Wikipedia: Bobsleigh",
+          "source": "wikipedia",
+          "note": "Olympic team winter sport"
+        }
+      ]
+    },
+    {
+      "name": "Figure skating",
+      "kind": "event_or_term",
+      "description": "Event with a very convoluted control scheme in the game.",
+      "timestamp": "25:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Figure_skating",
+          "label": "Wikipedia: Figure skating",
+          "source": "wikipedia",
+          "note": "Ice sport performed on figure skates"
+        }
+      ]
+    },
+    {
+      "name": "Apolo Anton Ohno",
+      "kind": "person",
+      "description": "Olympic short track speed skater and Dancing with the Stars winner mentioned during speed skating.",
+      "timestamp": "30:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apolo_Ohno",
+          "label": "Wikipedia: Apolo Ohno",
+          "source": "wikipedia",
+          "note": "American short track speed skater (born 1982)"
+        }
+      ]
+    },
+    {
+      "name": "Short track speed skating",
+      "kind": "event_or_term",
+      "description": "The sport the hosts distinguish from long-track speed skating.",
+      "timestamp": "30:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Short-track_speed_skating",
+          "label": "Wikipedia: Short-track speed skating",
+          "source": "wikipedia",
+          "note": "Competitive skating on an ice hockey rink"
+        }
+      ]
+    },
+    {
+      "name": "Speed skating",
+      "kind": "event_or_term",
+      "description": "Event played with both thumbs in rhythm; a 400 meter race in the game.",
+      "timestamp": "30:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Speed_skating",
+          "label": "Wikipedia: Speed skating",
+          "source": "wikipedia",
+          "note": "Competitive form of ice skating"
+        }
+      ]
+    },
+    {
+      "name": "Freestyle skiing (hot dog aerials)",
+      "kind": "event_or_term",
+      "description": "Real-life name for the game's hot dog aerials event.",
+      "timestamp": "34:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freestyle_skiing",
+          "label": "Wikipedia: Freestyle skiing",
+          "source": "wikipedia",
+          "note": "Competitive sport"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk",
+      "kind": "person",
+      "description": "Skateboarder cited as teaching that a flip followed by a stunt scores high.",
+      "timestamp": "35:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk",
+          "label": "Wikipedia: Tony Hawk",
+          "source": "wikipedia",
+          "note": "American professional skateboarder (born 1968)"
+        }
+      ]
+    },
+    {
+      "name": "Luge",
+      "kind": "event_or_term",
+      "description": "Event in other versions of Winter Games but not the NES version.",
+      "timestamp": "39:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luge",
+          "label": "Wikipedia: Luge",
+          "source": "wikipedia",
+          "note": "Sliding sport and type of sled"
+        }
+      ]
+    },
+    {
+      "name": "Biathlon",
+      "kind": "event_or_term",
+      "description": "Skiing and shooting event missing from the NES version.",
+      "timestamp": "39:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Biathlon",
+          "label": "Wikipedia: Biathlon",
+          "source": "wikipedia",
+          "note": "Winter sport of skiing and rifle shooting"
+        }
+      ]
+    },
+    {
+      "name": "Ski jumping",
+      "kind": "event_or_term",
+      "description": "Event in other ports but not the NES version.",
+      "timestamp": "39:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ski_jumping",
+          "label": "Wikipedia: Ski jumping",
+          "source": "wikipedia",
+          "note": "Skiing winter sport"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun the hosts imagined using for a biathlon event.",
+      "timestamp": "39:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Captain Phillips",
+      "kind": "film_tv_music",
+      "description": "Film joked about regarding pirates and a ladder crossover idea.",
+      "timestamp": "07:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Phillips_(film)",
+          "label": "Wikipedia: Captain Phillips (film)",
+          "source": "wikipedia",
+          "note": "2013 film by Paul Greengrass"
+        }
+      ]
+    },
+    {
+      "name": "Space Jam",
+      "kind": "film_tv_music",
+      "description": "Film cited as proof basketball improves anything.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Jam",
+          "label": "Wikipedia: Space Jam",
+          "source": "wikipedia",
+          "note": "1996 film by Joe Pytka"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "episode": 301,
+  "title": "301 - Snake's Revenge",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "0b2bf113e225",
+  "items": [
+    {
+      "name": "Snake's Revenge",
+      "kind": "game",
+      "description": "The episode's game: Konami's 1990 Western-market Metal Gear sequel for the NES, made without Hideo Kojima.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snake's_Revenge",
+          "label": "Wikipedia: Snake's Revenge",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "The first Metal Gear, which the hosts played earlier on NES and compare against throughout.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Metal Gear 2: Solid Snake",
+      "kind": "game",
+      "description": "Kojima's true sequel, made for the MSX2 and never released on the NES.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_2%3A_Solid_Snake",
+          "label": "Wikipedia: Metal Gear 2: Solid Snake",
+          "source": "wikipedia",
+          "note": "1990 stealth action game"
+        }
+      ]
+    },
+    {
+      "name": "Hideo Kojima",
+      "kind": "person",
+      "description": "Creator of Metal Gear, uninvolved in Snake's Revenge.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+          "label": "Wikipedia: Hideo Kojima",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "MSX",
+      "kind": "hardware",
+      "description": "Japanese home computer platform where the original Metal Gear games debuted.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MSX",
+          "label": "Wikipedia: MSX",
+          "source": "wikipedia",
+          "note": "Family of standardized home computer architectures released between 1983 and 1992"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Publisher and owner of Metal Gear, which made Snake's Revenge without Kojima.",
+      "timestamp": "02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Mentioned as an example of a creator who doesn't personally make every sequel in his series.",
+      "timestamp": "02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Antarctic Adventure",
+      "kind": "game",
+      "description": "Kojima's first game, played on a NEStalgia Bytes episode.",
+      "timestamp": "03:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antarctic_Adventure",
+          "label": "Wikipedia: Antarctic Adventure",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Developers Conference",
+      "kind": "event_or_term",
+      "description": "Where Kojima called Snake's Revenge a crappy game in 2009.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Developers_Conference",
+          "label": "Wikipedia: Game Developers Conference",
+          "source": "wikipedia",
+          "note": "Annual video game developer conference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Magazine whose interview had Kojima saying he doesn't consider it a bad game.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid V: The Phantom Pain",
+      "kind": "game",
+      "description": "Kojima's game, released after his split with Konami, with the balloon extraction mechanic.",
+      "timestamp": "04:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_V%3A_The_Phantom_Pain",
+          "label": "Wikipedia: Metal Gear Solid V: The Phantom Pain",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Online",
+      "kind": "game",
+      "description": "Online Metal Gear game that Kojima was thought not to be involved in.",
+      "timestamp": "04:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Online",
+          "label": "Wikipedia: Metal Gear Online",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "The PlayStation game that retold the NES and MSX events through codec calls.",
+      "timestamp": "04:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear",
+          "label": "Wikipedia: Metal Gear",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Console where the Metal Gear Solid series began.",
+      "timestamp": "04:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid 3: Subsistence",
+      "kind": "game",
+      "description": "Re-release the hosts recall as having the 8-bit Metal Gear games playable.",
+      "timestamp": "05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater",
+          "label": "Wikipedia: Metal Gear Solid 3: Snake Eater",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Death Stranding",
+      "kind": "game",
+      "description": "Kojima's post-Konami game, with a sequel mentioned.",
+      "timestamp": "05:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Death_Stranding",
+          "label": "Wikipedia: Death Stranding",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dishonored 2",
+      "kind": "game",
+      "description": "Modern stealth game used as comparison for permanently clearing out enemies.",
+      "timestamp": "10:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dishonored_2",
+          "label": "Wikipedia: Dishonored 2",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Adventures of Link",
+      "kind": "game",
+      "description": "Side-scrolling Zelda, compared to Snake's Revenge's side-scrolling mode.",
+      "timestamp": "13:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Side-scrolling run-and-gun that the side-scrolling sections resemble.",
+      "timestamp": "13:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Rush'n Attack",
+      "kind": "game",
+      "description": "Konami side-scroller, called Russian Attack by the hosts, compared to the side-scrolling stages.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rush'n_Attack",
+          "label": "Wikipedia: Rush'n Attack",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "041-rushn-attack",
+      "episode_title": "RUSH'N ATTACK"
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "kind": "game",
+      "description": "Game Sean has been playing, where bosses must be cheesed.",
+      "timestamp": "35:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldur's_Gate_3",
+          "label": "Wikipedia: Baldur's Gate 3",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Big Boss",
+      "kind": "other",
+      "description": "Series antagonist who returns as a cyborg final boss in Snake's Revenge.",
+      "timestamp": "42:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Boss_(Metal_Gear)",
+          "label": "Wikipedia: Big Boss (Metal Gear)",
+          "source": "wikipedia",
+          "note": "Fictional character from the Metal Gear series"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear REX",
+      "kind": "other",
+      "description": "The Metal Gear model in Metal Gear Solid, mentioned in the naming discussion.",
+      "timestamp": "43:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(mecha)",
+          "label": "Wikipedia: Metal Gear (mecha)",
+          "source": "wikipedia",
+          "note": "Fictional weapon"
+        }
+      ]
+    },
+    {
+      "name": "Ray Romano",
+      "kind": "person",
+      "description": "Joked about when discussing the Metal Gear RAY name.",
+      "timestamp": "44:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ray_Romano",
+          "label": "Wikipedia: Ray Romano",
+          "source": "wikipedia",
+          "note": "American comedian and actor (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Christopher Walken",
+      "kind": "person",
+      "description": "Actor said to be the model for Solid Snake's face.",
+      "timestamp": "49:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Christopher_Walken",
+          "label": "Wikipedia: Christopher Walken",
+          "source": "wikipedia",
+          "note": "American actor (born 1943)"
+        }
+      ]
+    },
+    {
+      "name": "Colossus",
+      "kind": "other",
+      "description": "X-Men character the hosts compared Snake's bio image to.",
+      "timestamp": "50:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Colossus_(character)",
+          "label": "Wikipedia: Colossus (character)",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Deadpool",
+      "kind": "film_tv_music",
+      "description": "Film where Colossus appears, mentioned in the Colossus comparison.",
+      "timestamp": "50:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadpool_(film)",
+          "label": "Wikipedia: Deadpool (film)",
+          "source": "wikipedia",
+          "note": "2016 film by Tim Miller"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list on which each episode's game gets a vote.",
+      "timestamp": "53:49",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Snoopy's Silly Sports Spectacular",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "59:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snoopy's_Silly_Sports_Spectacular",
+          "label": "Wikipedia: Snoopy's Silly Sports Spectacular",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "302-snoopys-silly-sports-spectacular",
+      "episode_title": "Snoopy's Silly Sports Spectacular"
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where the NEStalgia Bites bonus episodes are hosted.",
+      "timestamp": "59:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}

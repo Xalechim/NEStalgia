@@ -1,0 +1,419 @@
+{
+  "episode": 55,
+  "title": "055 - Elevator Action",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search unavailable; Wikipedia only)",
+  "transcript_hash": "501197394f78",
+  "items": [
+    {
+      "name": "Elevator Action",
+      "kind": "game",
+      "description": "The episode's game: Taito's 1983 arcade spy game, ported to the NES in 1987.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action",
+          "label": "Wikipedia: Elevator Action",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Japanese arcade company that made the original Elevator Action and Burger Time.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Popeye",
+      "kind": "game",
+      "description": "Earlier NES game the hosts thought looked as archaic as Elevator Action.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_(video_game)",
+          "label": "Wikipedia: Popeye (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Home console whose graphics the hosts compared to Elevator Action's.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Hitman",
+      "kind": "game",
+      "description": "Stealth franchise whose hero is Agent 47; the hosts joked about its link to Agent 17.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hitman_(franchise)",
+          "label": "Wikipedia: Hitman (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "The previous week's NES episode, referenced for its prequel joke.",
+      "timestamp": "02:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Earlier NES shooter, remembered for its slow, bubble-like bullets.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Nintendo's light gun, which the hosts imagined using in an Elevator Action game.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Zapper game the hosts mentioned when discussing shooting games.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Another Zapper shooting game mentioned alongside Duck Hunt.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's robot accessory, which the hosts joked could control Agent 17.",
+      "timestamp": "05:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as a joke example of whether avoiding enemies makes a game stealth.",
+      "timestamp": "07:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Splinter Cell",
+      "kind": "game",
+      "description": "Stealth series known for shooting out lights, like Elevator Action.",
+      "timestamp": "07:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Clancy's_Splinter_Cell",
+          "label": "Wikipedia: Tom Clancy's Splinter Cell",
+          "source": "wikipedia",
+          "note": "Stealth video game series"
+        }
+      ]
+    },
+    {
+      "name": "James Bond",
+      "kind": "film_tv_music",
+      "description": "Spy film franchise at peak popularity when Elevator Action came out in 1983.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "Roger Moore",
+      "kind": "person",
+      "description": "Actor who played Bond in the early 1980s.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roger_Moore",
+          "label": "Wikipedia: Roger Moore",
+          "source": "wikipedia",
+          "note": "English actor (1927–2017)"
+        }
+      ]
+    },
+    {
+      "name": "Aliens",
+      "kind": "film_tv_music",
+      "description": "James Cameron's film, pitched with a dollar sign in the title.",
+      "timestamp": "08:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aliens_(film)",
+          "label": "Wikipedia: Aliens (film)",
+          "source": "wikipedia",
+          "note": "1986 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "James Cameron",
+      "kind": "person",
+      "description": "Director who reportedly pitched Aliens with a dollar sign on a whiteboard.",
+      "timestamp": "08:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Cameron",
+          "label": "Wikipedia: James Cameron",
+          "source": "wikipedia",
+          "note": "Canadian filmmaker and explorer (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "BurgerTime",
+      "kind": "game",
+      "description": "Other Taito-style arcade game built around a quirky trend, here fast food.",
+      "timestamp": "09:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "kind": "company",
+      "description": "Arcade restaurant chain, a place to compete on high scores.",
+      "timestamp": "12:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chuck_E._Cheese",
+          "label": "Wikipedia: Chuck E. Cheese",
+          "source": "wikipedia",
+          "note": "American entertainment restaurant chain"
+        }
+      ]
+    },
+    {
+      "name": "Elevator Action Returns",
+      "kind": "game",
+      "description": "1994 arcade sequel, released in North America as Elevator Action II.",
+      "timestamp": "13:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action_Returns",
+          "label": "Wikipedia: Elevator Action Returns",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Elevator Action EX",
+      "kind": "game",
+      "description": "2000 Game Boy Color update of the original game.",
+      "timestamp": "13:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action_EX",
+          "label": "Wikipedia: Elevator Action EX",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Elevator Action Old & New",
+      "kind": "game",
+      "description": "2002 Game Boy Advance update of the game.",
+      "timestamp": "13:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action_Old_%26_New",
+          "label": "Wikipedia: Elevator Action Old & New",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Square Enix",
+      "kind": "company",
+      "description": "Publisher of Elevator Action Deluxe and, back then, the Hitman games.",
+      "timestamp": "14:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_Enix",
+          "label": "Wikipedia: Square Enix",
+          "source": "wikipedia",
+          "note": "Japanese entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Gunpoint",
+      "kind": "game",
+      "description": "Indie infiltration game with elevators and stairs that resembles Elevator Action.",
+      "timestamp": "16:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gunpoint_(video_game)",
+          "label": "Wikipedia: Gunpoint (video game)",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "Stealth series recommended for fans of Elevator Action.",
+      "timestamp": "17:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear",
+          "label": "Wikipedia: Metal Gear",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Arcade classic with few levels, compared to Elevator Action's score-chasing loop.",
+      "timestamp": "18:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, voted on each episode.",
+      "timestamp": "21:35",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "A View to a Kill",
+      "kind": "film_tv_music",
+      "description": "Roger Moore Bond film with an elevator scene.",
+      "timestamp": "28:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_View_to_a_Kill",
+          "label": "Wikipedia: A View to a Kill",
+          "source": "wikipedia",
+          "note": "1985 James Bond film by John Glen"
+        }
+      ]
+    }
+  ]
+}

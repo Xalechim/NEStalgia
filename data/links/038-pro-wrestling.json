@@ -1,0 +1,540 @@
+{
+  "episode": 38,
+  "title": "038 - Pro Wrestling",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted)",
+  "transcript_hash": "be5a0cfc9009",
+  "items": [
+    {
+      "name": "Pro Wrestling",
+      "kind": "game",
+      "description": "The episode's game: Nintendo's 1987 NES wrestling game with a referee, rope running and the VWA belt.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_(NES_video_game)",
+          "label": "Wikipedia: Pro Wrestling (NES video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "The earlier Data East NES wrestling game the hosts compare this one against.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "Nintendo's NES street-fighting game, jokingly said to have needed special characters like these.",
+      "timestamp": "20:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "WrestleMania",
+      "kind": "event_or_term",
+      "description": "The WWF's flagship event; the hosts date the 1980s wrestling boom to WrestleMania in 1985 and III in 1987.",
+      "timestamp": "01:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania",
+          "label": "Wikipedia: WrestleMania",
+          "source": "wikipedia",
+          "note": "WWE premium live event series"
+        }
+      ]
+    },
+    {
+      "name": "Hulk Hogan",
+      "kind": "person",
+      "description": "Wrestler whose Hulkamania craze fueled the mid-80s wrestling boom.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "WWE",
+      "kind": "company",
+      "description": "The wrestling company, formerly WWF, whose storylines and pay-per-views the hosts discuss.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE",
+          "label": "Wikipedia: WWE",
+          "source": "wikipedia",
+          "note": "American professional wrestling and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Hell in a Cell (Mankind and The Undertaker, 1998)",
+      "kind": "event_or_term",
+      "description": "The 1998 match where Mankind was thrown off the cage by The Undertaker.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hell_in_a_Cell",
+          "label": "Wikipedia: Hell in a Cell",
+          "source": "wikipedia",
+          "note": "Professional wrestling match type"
+        }
+      ]
+    },
+    {
+      "name": "The Undertaker",
+      "kind": "person",
+      "description": "Wrestler who threw Mankind off Hell in a Cell in 1998.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Undertaker",
+          "label": "Wikipedia: The Undertaker",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Mick Foley",
+      "kind": "person",
+      "description": "The wrestler behind Mankind, thrown off the cage in 1998.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mick_Foley",
+          "label": "Wikipedia: Mick Foley",
+          "source": "wikipedia",
+          "note": "American professional wrestler and author (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Monday Night Raw",
+      "kind": "film_tv_music",
+      "description": "WWF's weekly show; the Raw is War era is cited as wrestling's supposed peak.",
+      "timestamp": "01:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE_Raw",
+          "label": "Wikipedia: WWE Raw",
+          "source": "wikipedia",
+          "note": "Professional wrestling television program"
+        }
+      ]
+    },
+    {
+      "name": "WWF SmackDown!",
+      "kind": "game",
+      "description": "PlayStation wrestling series where you build storylines and play through seasons.",
+      "timestamp": "06:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_SmackDown!_(video_game)",
+          "label": "Wikipedia: WWF SmackDown! (video game)",
+          "source": "wikipedia",
+          "note": "2000 professional wrestling video game"
+        }
+      ]
+    },
+    {
+      "name": "WWF SmackDown! 2: Know Your Role",
+      "kind": "game",
+      "description": "The sequel in that series, whose title the hosts recite.",
+      "timestamp": "06:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_SmackDown!_2%3A_Know_Your_Role",
+          "label": "Wikipedia: WWF SmackDown! 2: Know Your Role",
+          "source": "wikipedia",
+          "note": "2000 professional wrestling video game"
+        }
+      ]
+    },
+    {
+      "name": "WWF SmackDown! Just Bring It",
+      "kind": "game",
+      "description": "Another SmackDown title; the hosts quote the series' catchphrase titles.",
+      "timestamp": "06:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_SmackDown!_Just_Bring_It",
+          "label": "Wikipedia: WWF SmackDown! Just Bring It",
+          "source": "wikipedia",
+          "note": "2001 professional wrestling video game"
+        }
+      ]
+    },
+    {
+      "name": "World Wide Fund for Nature",
+      "kind": "company",
+      "description": "Joked about as the Wildlife Foundation, since WWF used to also mean the wrestling company.",
+      "timestamp": "06:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Wildlife_Fund",
+          "label": "Wikipedia: World Wildlife Fund",
+          "source": "wikipedia",
+          "note": "International non-governmental environmental organization"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Sony console where wrestling games first offered full seasons and pay-per-views.",
+      "timestamp": "06:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Rick and Morty",
+      "kind": "film_tv_music",
+      "description": "Show referenced for the joke about needing a high IQ to understand something.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_and_Morty",
+          "label": "Wikipedia: Rick and Morty",
+          "source": "wikipedia",
+          "note": "American adult animated science fiction sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Creature from the Black Lagoon",
+      "kind": "film_tv_music",
+      "description": "The classic monster film the swamp-creature wrestler Amazon reminds a host of.",
+      "timestamp": "08:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Creature_from_the_Black_Lagoon",
+          "label": "Wikipedia: Creature from the Black Lagoon",
+          "source": "wikipedia",
+          "note": "1954 film by William Alland"
+        }
+      ]
+    },
+    {
+      "name": "Carl Sagan",
+      "kind": "person",
+      "description": "Astronomer quoted for the idea that we are all made of stars.",
+      "timestamp": "13:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carl_Sagan",
+          "label": "Wikipedia: Carl Sagan",
+          "source": "wikipedia",
+          "note": "American scientist and science communicator (1934–1996)"
+        }
+      ]
+    },
+    {
+      "name": "2001: A Space Odyssey",
+      "kind": "film_tv_music",
+      "description": "Film whose Star Child the hosts mix up with Mass Effect 3's ending.",
+      "timestamp": "13:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2001%3A_A_Space_Odyssey",
+          "label": "Wikipedia: 2001: A Space Odyssey",
+          "source": "wikipedia",
+          "note": "1968 film by Stanley Kubrick"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect 3",
+      "kind": "game",
+      "description": "Running joke: the hosts still puzzle over its ending, including the Star Child and the Crucible.",
+      "timestamp": "13:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_3",
+          "label": "Wikipedia: Mass Effect 3",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mueller special counsel investigation",
+      "kind": "event_or_term",
+      "description": "Joked about as a model for a formal investigation into Mass Effect 3.",
+      "timestamp": "13:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mueller_special_counsel_investigation",
+          "label": "Wikipedia: Mueller special counsel investigation",
+          "source": "wikipedia",
+          "note": "U.S. investigation into Russian interference in U.S. elections"
+        }
+      ]
+    },
+    {
+      "name": "Ric Flair",
+      "kind": "person",
+      "description": "Wrestler the hosts think the in-game Golden Shot champion resembles.",
+      "timestamp": "19:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ric_Flair",
+          "label": "Wikipedia: Ric Flair",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1949)"
+        }
+      ]
+    },
+    {
+      "name": "Cars 2",
+      "kind": "game",
+      "description": "Joked about as a licensed game that could use a random story twist.",
+      "timestamp": "21:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cars_2%3A_The_Video_Game",
+          "label": "Wikipedia: Cars 2: The Video Game",
+          "source": "wikipedia",
+          "note": "2011 racing video game"
+        }
+      ]
+    },
+    {
+      "name": "The Curious Case of Benjamin Button",
+      "kind": "film_tv_music",
+      "description": "Film jokingly offered as the missing storyline for Cars 2.",
+      "timestamp": "21:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Curious_Case_of_Benjamin_Button_(film)",
+          "label": "Wikipedia: The Curious Case of Benjamin Button (film)",
+          "source": "wikipedia",
+          "note": "2008 film by David Fincher"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Fighting series where a host wants these Nintendo wrestlers to appear.",
+      "timestamp": "21:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Trojan",
+      "kind": "game",
+      "description": "The previous episode's game, praised for solid hit detection.",
+      "timestamp": "22:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trojan_(video_game)",
+          "label": "Wikipedia: Trojan (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "037-trojan",
+      "episode_title": "TROJAN"
+    },
+    {
+      "name": "Tennis",
+      "kind": "game",
+      "description": "Nintendo NES sports game whose music Pro Wrestling reuses and whose controls are compared.",
+      "timestamp": "25:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tennis_(1984_video_game)",
+          "label": "Wikipedia: Tennis (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "015-tennis",
+      "episode_title": "TENNIS"
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "Nintendo NES sports game sharing music with Pro Wrestling.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "Nintendo Research & Development 3",
+      "kind": "company",
+      "description": "The Nintendo internal team that made Pro Wrestling.",
+      "timestamp": "27:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Integrated_Research_%26_Development",
+          "label": "Wikipedia: Nintendo Integrated Research & Development",
+          "source": "wikipedia",
+          "note": "Defunct R&D division of Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Research & Development 1",
+      "kind": "company",
+      "description": "The Nintendo team mentioned as working on the most important games.",
+      "timestamp": "27:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Research_%26_Development_1",
+          "label": "Wikipedia: Nintendo Research & Development 1",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Fire Pro Wrestling",
+      "kind": "game",
+      "description": "Long-running wrestling game series with fictional wrestlers, created by Pro Wrestling's director.",
+      "timestamp": "29:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Pro_Wrestling",
+          "label": "Wikipedia: Fire Pro Wrestling",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Game Informer",
+      "kind": "website_or_article",
+      "description": "Magazine that ranked Pro Wrestling 79th best game of all time in 2001.",
+      "timestamp": "31:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Informer",
+          "label": "Wikipedia: Game Informer",
+          "source": "wikipedia",
+          "note": "American monthly video game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Rory Fitzpatrick",
+      "kind": "person",
+      "description": "Hockey player whose all-star ballot-stuffing campaign the hosts joke about.",
+      "timestamp": "31:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rory_Fitzpatrick",
+          "label": "Wikipedia: Rory Fitzpatrick",
+          "source": "wikipedia",
+          "note": "American ice hockey player and politician"
+        }
+      ]
+    },
+    {
+      "name": "Halo: Combat Evolved",
+      "kind": "game",
+      "description": "Game compared to Pro Wrestling to show how odd top-100 lists are.",
+      "timestamp": "32:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo%3A_Combat_Evolved",
+          "label": "Wikipedia: Halo: Combat Evolved",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Football series the host played in 2D on Game Boy Advance.",
+      "timestamp": "37:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld where a host played a 2D Madden.",
+      "timestamp": "37:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "Next episode's game: Rare's first NES game, which the hosts joke about pronouncing.",
+      "timestamp": "37:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    }
+  ]
+}

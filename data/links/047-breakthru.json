@@ -1,0 +1,286 @@
+{
+  "episode": 47,
+  "title": "047 - Breakthru",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links verified by script; web search unavailable (budget exhausted)",
+  "transcript_hash": "b22491889eb6",
+  "items": [
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "The developer and publisher of Breakthru, called lovable losers by the hosts.",
+      "timestamp": "01:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The hosts' previous two-person episodes, covering the Donkey Kong series.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong",
+          "label": "Wikipedia: Donkey Kong",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Hot Wheels",
+      "kind": "other",
+      "description": "Toy car line the hosts compare the player's vehicle to.",
+      "timestamp": "01:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hot_Wheels",
+          "label": "Wikipedia: Hot Wheels",
+          "source": "wikipedia",
+          "note": "Brand of scale model cars by Mattel"
+        }
+      ]
+    },
+    {
+      "name": "Trojan",
+      "kind": "game",
+      "description": "Another side-scroller with an overworld-style progress map, compared to Breakthru's map screen.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trojan_(video_game)",
+          "label": "Wikipedia: Trojan (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "037-trojan",
+      "episode_title": "TROJAN"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Capcom platformer used for comparison on story, checkpoints and run length.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Earlier overhead shooter the hosts compare to Breakthru, including its one-soldier-versus-an-army setup.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Another 1980s military shooter with Vietnam-like art style.",
+      "timestamp": "13:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Shooter with a cap on firing rate, even with a turbo controller.",
+      "timestamp": "12:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned as having a halfway checkpoint, like Ghosts 'n Goblins.",
+      "timestamp": "17:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Nintendo driving shooter where the car and rider explode and reassemble, like a respawn in Breakthru.",
+      "timestamp": "25:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Super Meat Boy",
+      "kind": "game",
+      "description": "Indie platformer that uses memorization but allows expressive play, contrasted with Breakthru.",
+      "timestamp": "20:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Meat_Boy",
+          "label": "Wikipedia: Super Meat Boy",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shinobi",
+      "kind": "game",
+      "description": "Arcade game a listener remembered playing at a local pizza place.",
+      "timestamp": "16:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shinobi_(1987_video_game)",
+          "label": "Wikipedia: Shinobi (1987 video game)",
+          "source": "wikipedia",
+          "note": "Hack and slash video game"
+        }
+      ]
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "Arcade game a listener remembered playing at a local pizza place.",
+      "timestamp": "16:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Arcade game a listener remembered playing at a local pizza place.",
+      "timestamp": "16:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Heavy Barrel",
+      "kind": "game",
+      "description": "Data East arcade game a listener remembered playing at a local pizza place.",
+      "timestamp": "16:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Heavy_Barrel",
+          "label": "Wikipedia: Heavy Barrel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "286-heavy-barrel",
+      "episode_title": "Heavy Barrel"
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Next episode's game.",
+      "timestamp": "25:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Scud missile",
+      "kind": "event_or_term",
+      "description": "The hosts joke that the game's giant missiles are Scuds.",
+      "timestamp": "08:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R-17_Elbrus",
+          "label": "Wikipedia: R-17 Elbrus",
+          "source": "wikipedia",
+          "note": "Short-range ballistic missile"
+        }
+      ]
+    },
+    {
+      "name": "Vietnam War",
+      "kind": "event_or_term",
+      "description": "Where the hosts assume this 1980s military setting is modeled on.",
+      "timestamp": "13:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vietnam_War",
+          "label": "Wikipedia: Vietnam War",
+          "source": "wikipedia",
+          "note": "1955–1975 war in Southeast Asia"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+  "episode": 165,
+  "title": "165 - Ultima Exodus",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script (web search budget was exhausted, so Wikipedia-only)",
+  "transcript_hash": "a48a7cd28285",
+  "items": [
+    {
+      "name": "Ultima: Exodus",
+      "kind": "game",
+      "description": "The episode's game: the NES port of the third Ultima, rebuilt with new music, graphics and menus.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_III%3A_Exodus",
+          "label": "Wikipedia: Ultima III: Exodus",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dungeons & Dragons",
+      "kind": "other",
+      "description": "The tabletop role-playing game that Ultima's party, races, classes and gold system borrow from.",
+      "timestamp": "08:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+          "label": "Wikipedia: Dungeons & Dragons",
+          "source": "wikipedia",
+          "note": "Fantasy role-playing game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Japanese RPG franchise the hosts contrast with Western RPGs and say is coming later in the show.",
+      "timestamp": "01:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Dragon Quest",
+      "kind": "game",
+      "description": "Japanese RPG series (Dragon Warrior in North America) the hosts expect to cover later.",
+      "timestamp": "01:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest",
+          "label": "Wikipedia: Dragon Quest",
+          "source": "wikipedia",
+          "note": "Japanese video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Fallout",
+      "kind": "game",
+      "description": "Example Mike gives of a Western RPG that feels nothing like Final Fantasy.",
+      "timestamp": "00:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+          "label": "Wikipedia: Fallout (video game)",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "Home computer where Ultima and similar RPGs lived before reaching the NES.",
+      "timestamp": "08:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer that, like the Apple II, had RPGs long before the NES.",
+      "timestamp": "08:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Popeye",
+      "kind": "game",
+      "description": "Earlier NES episode the hosts joke ran 30 to 50 minutes despite little gameplay.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye_(video_game)",
+          "label": "Wikipedia: Popeye (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Arcade classic they say you could play for 20 hours if you loved it.",
+      "timestamp": "02:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared to Ultima as a sprawling exploration game with new weapons and armor.",
+      "timestamp": "03:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Pokemon",
+      "kind": "game",
+      "description": "Used repeatedly as a comparison, including its start-button menu and save habits.",
+      "timestamp": "13:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "PlayStation RPG whose old save files one host mentions.",
+      "timestamp": "05:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "Host kept extra saves at favorite cutscenes in this game.",
+      "timestamp": "05:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Host saved before every boss, and keeps a level 99 file.",
+      "timestamp": "06:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
+          "label": "Wikipedia: Kingdom Hearts (video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts II",
+      "kind": "game",
+      "description": "Cited as an action RPG where grinding was actually enjoyable.",
+      "timestamp": "45:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_II",
+          "label": "Wikipedia: Kingdom Hearts II",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Red Dead Redemption",
+      "kind": "game",
+      "description": "Host kept a save before the story railroads you, to wander freely afterward.",
+      "timestamp": "08:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption",
+          "label": "Wikipedia: Red Dead Redemption",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario World",
+      "kind": "game",
+      "description": "Used to argue that an easy-mode power-up like the cape still leaves a fun game.",
+      "timestamp": "30:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_World",
+          "label": "Wikipedia: Super Mario World",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "One host's favorite Mario game; also compared for its edge-of-screen pixel quirk.",
+      "timestamp": "30:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Example of a strategy RPG, which Ultima's grid combat resembles.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "XCOM",
+      "kind": "game",
+      "description": "Tactical game cited as proof that moving around in combat can work well.",
+      "timestamp": "1:33:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/XCOM",
+          "label": "Wikipedia: XCOM",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy XII",
+      "kind": "game",
+      "description": "Mentioned as a game with a very large party.",
+      "timestamp": "28:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_XII",
+          "label": "Wikipedia: Final Fantasy XII",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy II",
+      "kind": "game",
+      "description": "Host recalls a character named after him leaving the party and turning out to be a villain.",
+      "timestamp": "26:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_II",
+          "label": "Wikipedia: Final Fantasy II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Uncharted",
+      "kind": "game",
+      "description": "Nathan Drake, its hero, is joked about as a mass killer.",
+      "timestamp": "1:01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uncharted",
+          "label": "Wikipedia: Uncharted",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "Compared for the detail of its first-person dungeon scenes versus Ultima's wireframes.",
+      "timestamp": "1:07:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Golgo 13",
+      "kind": "game",
+      "description": "Another NES game with a 3D maze section, which Ultima's dungeons beat.",
+      "timestamp": "1:09:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Used as an example of preparation done right, like its stripped-of-gear starting island.",
+      "timestamp": "1:24:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fallout: New Vegas",
+      "kind": "game",
+      "description": "Cited for its survival mode where you must eat and manage yourself.",
+      "timestamp": "1:14:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout%3A_New_Vegas",
+          "label": "Wikipedia: Fallout: New Vegas",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ultima IV: Quest of the Avatar",
+      "kind": "game",
+      "description": "The next Ultima the hosts plan to play, hoping it fixes the problems.",
+      "timestamp": "05:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_IV%3A_Quest_of_the_Avatar",
+          "label": "Wikipedia: Ultima IV: Quest of the Avatar",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "420-ultima-quest-of-the-avatar",
+      "episode_title": "Ultima: Quest of the Avatar"
+    },
+    {
+      "name": "Ultima V: Warriors of Destiny",
+      "kind": "game",
+      "description": "Fifth Ultima, which the hosts are unsure ever came to the NES.",
+      "timestamp": "2:10:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_V%3A_Warriors_of_Destiny",
+          "label": "Wikipedia: Ultima V: Warriors of Destiny",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ultima",
+      "kind": "game",
+      "description": "The long-running RPG series; nine numbered games, the last in 1999.",
+      "timestamp": "2:06:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_(series)",
+          "label": "Wikipedia: Ultima (series)",
+          "source": "wikipedia",
+          "note": "Role-playing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Ultima Underworld",
+      "kind": "game",
+      "description": "Spinoff credited with creating the first-person RPG and immersive sim.",
+      "timestamp": "2:06:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_Underworld%3A_The_Stygian_Abyss",
+          "label": "Wikipedia: Ultima Underworld: The Stygian Abyss",
+          "source": "wikipedia",
+          "note": "1992 first-person role-playing video game"
+        }
+      ]
+    },
+    {
+      "name": "Ultima Online",
+      "kind": "game",
+      "description": "The Ultima MMO, home of the ecosystem collapse and the death of Lord British.",
+      "timestamp": "2:06:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_Online",
+          "label": "Wikipedia: Ultima Online",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "EverQuest",
+      "kind": "game",
+      "description": "MMO the hosts guess may have been the first one, rather than Ultima Online.",
+      "timestamp": "2:06:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EverQuest",
+          "label": "Wikipedia: EverQuest",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Lord British",
+      "kind": "person",
+      "description": "Richard Garriott's in-game alter ego, who gives level ups and was killed in an Ultima Online beta.",
+      "timestamp": "41:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_Garriott",
+          "label": "Wikipedia: Richard Garriott",
+          "source": "wikipedia",
+          "note": "American video game developer, entrepreneur and space tourist (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Dance Aerobics",
+      "kind": "game",
+      "description": "Next week's NES game, played with the Power Pad, joked to be unlocked by beating Ultima.",
+      "timestamp": "2:17:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Aerobics",
+          "label": "Wikipedia: Dance Aerobics",
+          "source": "wikipedia",
+          "note": "1987 music video game"
+        }
+      ],
+      "episode_key": "166-dance-aerobics",
+      "episode_title": "DANCE AEROBICS"
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "NES dance-mat accessory used with Dance Aerobics; they joke any NES game can be played on it.",
+      "timestamp": "2:17:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Dungeon crawl",
+      "kind": "event_or_term",
+      "description": "Genre of the first-person wireframe dungeons in Ultima.",
+      "timestamp": "1:07:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeon_crawl",
+          "label": "Wikipedia: Dungeon crawl",
+          "source": "wikipedia",
+          "note": "Type of scenario in fantasy role-playing games"
+        }
+      ]
+    },
+    {
+      "name": "Role-playing video game",
+      "kind": "event_or_term",
+      "description": "The genre under discussion, including Western RPG, CRPG and JRPG distinctions.",
+      "timestamp": "00:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Role-playing_video_game",
+          "label": "Wikipedia: Role-playing video game",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Strategy role-playing video game",
+      "kind": "event_or_term",
+      "description": "SRPG, the genre Ultima's grid-based combat resembles.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tactical_role-playing_game",
+          "label": "Wikipedia: Tactical role-playing game",
+          "source": "wikipedia",
+          "note": "Video game subgenre"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The game they joke a kid should have bought instead; also its warp zones as discoverable secrets.",
+      "timestamp": "1:34:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Store where the imaginary seven-year-old Bobby would have found this game.",
+      "timestamp": "1:34:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "NFL team the hosts joke about, noting the show is sponsored by them.",
+      "timestamp": "2:18:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "John Elway",
+      "kind": "person",
+      "description": "Hosts joke Sean must remember Elway is not the owner of the Denver Broncos.",
+      "timestamp": "2:18:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Elway",
+          "label": "Wikipedia: John Elway",
+          "source": "wikipedia",
+          "note": "American football player and executive (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Denver Broncos",
+      "kind": "team_or_league",
+      "description": "NFL team in the owner joke.",
+      "timestamp": "2:18:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Denver_Broncos",
+          "label": "Wikipedia: Denver Broncos",
+          "source": "wikipedia",
+          "note": "NFL team in Denver, Colorado"
+        }
+      ]
+    }
+  ]
+}

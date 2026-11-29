@@ -1,0 +1,502 @@
+{
+  "episode": 179,
+  "title": "179 - Mystery Quest",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links verified by script (web search budget was exhausted, so no other sites)",
+  "transcript_hash": "4994e13dac00",
+  "items": [
+    {
+      "name": "Mystery Quest",
+      "kind": "game",
+      "description": "This episode's game, a platformer-adventure about a young wizard in training, with odd physics and hidden power-ups.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mystery_Quest_(video_game)",
+          "label": "Wikipedia: Mystery Quest (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Wizard",
+      "kind": "film_tv_music",
+      "description": "The 1989 video game movie that gave the first public look at Super Mario Bros. 3.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Wizard_(1989_film)",
+          "label": "Wikipedia: The Wizard (1989 film)",
+          "source": "wikipedia",
+          "note": "1989 film by Todd Holland"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Previewed in The Wizard, which the hosts call that year's E3 at the movie theaters.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Electronic Entertainment Expo",
+      "kind": "event_or_term",
+      "description": "The game industry trade show (E3), joked about as being replaced by a movie theater in 1989.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E3",
+          "label": "Wikipedia: E3",
+          "source": "wikipedia",
+          "note": "American video game industry event (1995–2021)"
+        }
+      ]
+    },
+    {
+      "name": "Dungeons & Dragons",
+      "kind": "game",
+      "description": "The tabletop RPG whose influence the hosts suspect behind early wizard-themed games.",
+      "timestamp": "01:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+          "label": "Wikipedia: Dungeons & Dragons",
+          "source": "wikipedia",
+          "note": "Fantasy role-playing game"
+        }
+      ]
+    },
+    {
+      "name": "Hagrid",
+      "kind": "person",
+      "description": "Harry Potter character, joked about for telling Harry he is a wizard before any training.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hagrid",
+          "label": "Wikipedia: Hagrid",
+          "source": "wikipedia",
+          "note": "Harry Potter character"
+        }
+      ]
+    },
+    {
+      "name": "Square",
+      "kind": "company",
+      "description": "Credited as publisher of Mystery Quest; the hosts debate whether they also developed it.",
+      "timestamp": "09:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_(video_game_company)",
+          "label": "Wikipedia: Square (video game company)",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Naughty Dog",
+      "kind": "company",
+      "description": "Studio name that confusingly turned up while the hosts looked up who made the game.",
+      "timestamp": "10:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Naughty_Dog",
+          "label": "Wikipedia: Naughty Dog",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Mythic Quest",
+      "kind": "film_tv_music",
+      "description": "The current TV comedy series the hosts confuse with Mystery Quest and Mystic Quest.",
+      "timestamp": "10:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mythic_Quest",
+          "label": "Wikipedia: Mythic Quest",
+          "source": "wikipedia",
+          "note": "American comedy television series"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy Mystic Quest",
+      "kind": "game",
+      "description": "The Final Fantasy spinoff the hosts mistakenly thought the TV show was based on.",
+      "timestamp": "11:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_Mystic_Quest",
+          "label": "Wikipedia: Final Fantasy Mystic Quest",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Legacy of the Wizard",
+      "kind": "game",
+      "description": "A previous episode's large NES game about backtracking and finding things, compared with this one.",
+      "timestamp": "15:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Legacy_of_the_Wizard",
+          "label": "Wikipedia: Legacy of the Wizard",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "177-legacy-of-the-wizard",
+      "episode_title": "Legacy of the Wizard"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Used in a joke about hiding its power-ups instead of showing them.",
+      "timestamp": "13:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Mappy-Land",
+      "kind": "game",
+      "description": "Last week's game, which also needed several playthroughs and changed its story four times.",
+      "timestamp": "20:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mappy-Land",
+          "label": "Wikipedia: Mappy-Land",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "178-mappy-land",
+      "episode_title": "Mappy Land"
+    },
+    {
+      "name": "Nobuo Uematsu",
+      "kind": "person",
+      "description": "Composer credited with the music for this game, before he became famous for Final Fantasy.",
+      "timestamp": "22:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobuo_Uematsu",
+          "label": "Wikipedia: Nobuo Uematsu",
+          "source": "wikipedia",
+          "note": "Japanese composer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "The series that made Uematsu famous, after this game.",
+      "timestamp": "22:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "3-D WorldRunner",
+      "kind": "game",
+      "description": "Another Square NES game with Uematsu music, mentioned as not having a great soundtrack.",
+      "timestamp": "22:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_3-D_Battles_of_WorldRunner",
+          "label": "Wikipedia: The 3-D Battles of WorldRunner",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Famicom Disk System",
+      "kind": "hardware",
+      "description": "The Japanese disk add-on where Hao's Mystery Adventure first appeared.",
+      "timestamp": "26:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Crazy Taxi",
+      "kind": "game",
+      "description": "Mentioned in a joke chain of things called crazy.",
+      "timestamp": "27:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crazy_Taxi_(video_game)",
+          "label": "Wikipedia: Crazy Taxi (video game)",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Crazy Frog",
+      "kind": "film_tv_music",
+      "description": "Another entry in the joke chain of crazy things.",
+      "timestamp": "27:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crazy_Frog",
+          "label": "Wikipedia: Crazy Frog",
+          "source": "wikipedia",
+          "note": "Swedish CGI-animated character"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's running list of the NES games the hosts vote essential.",
+      "timestamp": "27:58",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Mambo No. 5",
+      "kind": "film_tv_music",
+      "description": "Song quoted by a host while casting a not-essential vote.",
+      "timestamp": "30:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mambo_No._5",
+          "label": "Wikipedia: Mambo No. 5",
+          "source": "wikipedia",
+          "note": "1949 instrumental mambo song by Dámaso Pérez Prado"
+        }
+      ]
+    },
+    {
+      "name": "Game Maker",
+      "kind": "hardware",
+      "description": "Game-creation software for Windows, used to say a child could make a game like this.",
+      "timestamp": "31:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameMaker",
+          "label": "Wikipedia: GameMaker",
+          "source": "wikipedia",
+          "note": "Game creation system"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used for a joke about a version with only Goombas.",
+      "timestamp": "31:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Goomba",
+      "kind": "event_or_term",
+      "description": "The Mario enemy at the center of the Super Goomba World joke.",
+      "timestamp": "31:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goomba",
+          "label": "Wikipedia: Goomba",
+          "source": "wikipedia",
+          "note": "Super Mario character"
+        }
+      ]
+    },
+    {
+      "name": "Predator",
+      "kind": "game",
+      "description": "Next week's game, based on the Arnold Schwarzenegger film.",
+      "timestamp": "32:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_(video_game)",
+          "label": "Wikipedia: Predator (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "180-predator",
+      "episode_title": "Predator"
+    },
+    {
+      "name": "Predator",
+      "kind": "film_tv_music",
+      "description": "The 1987 film starring Arnold Schwarzenegger that the next game is based on.",
+      "timestamp": "32:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_(film)",
+          "label": "Wikipedia: Predator (film)",
+          "source": "wikipedia",
+          "note": "1987 film by John McTiernan"
+        }
+      ],
+      "episode_key": "180-predator",
+      "episode_title": "Predator"
+    },
+    {
+      "name": "Arnold Schwarzenegger",
+      "kind": "person",
+      "description": "Star of the movie Predator.",
+      "timestamp": "32:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+          "label": "Wikipedia: Arnold Schwarzenegger",
+          "source": "wikipedia",
+          "note": "Austrian and American bodybuilder, actor and politician (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Jekyll and Mr. Hyde",
+      "kind": "game",
+      "description": "A recent NES game based on a book, named while discussing the last movie-based game.",
+      "timestamp": "32:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(video_game)",
+          "label": "Wikipedia: Dr. Jekyll and Mr. Hyde (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "174-dr-jekyll-and-mr-hyde",
+      "episode_title": "Dr. Jekyll and Mr. Hyde"
+    },
+    {
+      "name": "Friday the 13th",
+      "kind": "game",
+      "description": "The last movie game the hosts could remember, over 20 episodes earlier.",
+      "timestamp": "32:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_the_13th_(1989_video_game)",
+          "label": "Wikipedia: Friday the 13th (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "161-friday-the-13th",
+      "episode_title": "Friday the 13th"
+    },
+    {
+      "name": "Taboo: The Sixth Sense",
+      "kind": "game",
+      "description": "An upcoming episode's game, from Rare, based on a board game.",
+      "timestamp": "33:15",
+      "links": [],
+      "episode_key": "181-taboo-the-sixth-sense",
+      "episode_title": "Taboo: The Sixth Sense"
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "Developer of Taboo, which was making board game adaptations at the time.",
+      "timestamp": "33:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Taboo",
+      "kind": "game",
+      "description": "The party board game that the NES game adapts.",
+      "timestamp": "33:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taboo_(game)",
+          "label": "Wikipedia: Taboo (game)",
+          "source": "wikipedia",
+          "note": "1989 word guessing party game"
+        }
+      ]
+    },
+    {
+      "name": "Operation Wolf",
+      "kind": "game",
+      "description": "An upcoming episode's game, a light-gun-style shooter, jokingly guessed to be Operation with a wolf.",
+      "timestamp": "33:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_Wolf",
+          "label": "Wikipedia: Operation Wolf",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "182-operation-wolf",
+      "episode_title": "Operation Wolf"
+    },
+    {
+      "name": "Operation (game)",
+      "kind": "game",
+      "description": "The board game joked about when guessing what Operation Wolf is.",
+      "timestamp": "33:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_(game)",
+          "label": "Wikipedia: Operation (game)",
+          "source": "wikipedia",
+          "note": "Battery-operated game of physical skill"
+        }
+      ]
+    }
+  ]
+}

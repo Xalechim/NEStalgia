@@ -1,0 +1,558 @@
+{
+  "episode": 166,
+  "title": "166 - Dance Aerobics",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ddc7a3f6d48e",
+  "items": [
+    {
+      "name": "Dance Aerobics",
+      "kind": "game",
+      "description": "This episode's game: a 1989 Power Pad workout game with warm-ups, stamp-pass progression and a music mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Aerobics",
+          "label": "Wikipedia: Dance Aerobics",
+          "source": "wikipedia",
+          "note": "1987 music video game"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "The floor-mat controller the game uses; the hosts wonder why NES games for it were still arriving.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the podcast covers, discussed as it was in 1989.",
+      "timestamp": "00:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "Japanese company that originally made the Family Fun Fitness pad and, per the hosts, this game.",
+      "timestamp": "00:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Human Entertainment",
+      "kind": "company",
+      "description": "Developer credited with converting Dance Aerobics, also behind Super Team Games and World Class Track Meet.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Human_Entertainment",
+          "label": "Wikipedia: Human Entertainment",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Published the game in North America and bought the Family Fun Fitness pad from Bandai.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Super Team Games",
+      "kind": "game",
+      "description": "Earlier Human Entertainment Power Pad game with camp-style workout events, compared with this one.",
+      "timestamp": "02:29",
+      "links": [],
+      "episode_key": "140-super-team-games",
+      "episode_title": "SUPER TEAM GAMES"
+    },
+    {
+      "name": "World Class Track Meet",
+      "kind": "game",
+      "description": "Human Entertainment's Power Pad track-and-field game, mentioned among their camp-and-workout games.",
+      "timestamp": "02:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "112-world-class-track-meet",
+      "episode_title": "WORLD CLASS TRACK MEET"
+    },
+    {
+      "name": "Athletic World",
+      "kind": "game",
+      "description": "Another Power Pad game from the same developer, recalled as part of their workout style.",
+      "timestamp": "02:29",
+      "links": [],
+      "episode_key": "046-athletic-world",
+      "episode_title": "ATHLETIC WORLD"
+    },
+    {
+      "name": "Twister",
+      "kind": "other",
+      "description": "The board game the hosts argue Dance Aerobics resembles, and that they wish the Power Pad had adapted.",
+      "timestamp": "02:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twister_(game)",
+          "label": "Wikipedia: Twister (game)",
+          "source": "wikipedia",
+          "note": "Game of physical skill"
+        }
+      ]
+    },
+    {
+      "name": "Wii Fit",
+      "kind": "game",
+      "description": "Wii fitness game compared with Dance Aerobics, including how players can cheat at it.",
+      "timestamp": "03:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Fit",
+          "label": "Wikipedia: Wii Fit",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's robot accessory, mentioned as a sign of the early family-market push.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun the hosts say seemed a better peripheral bet than the Power Pad.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Just Dance",
+      "kind": "game",
+      "description": "Wii dance game that only tracks one arm, compared with how this game ignores your hands.",
+      "timestamp": "10:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Just_Dance_(video_game)",
+          "label": "Wikipedia: Just Dance (video game)",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii Remote",
+      "kind": "hardware",
+      "description": "The Wii controller used for motion tracking in Just Dance and Skyward Sword.",
+      "timestamp": "10:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Remote",
+          "label": "Wikipedia: Wii Remote",
+          "source": "wikipedia",
+          "note": "Game controller for the Wii and Wii U"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Skyward Sword",
+      "kind": "game",
+      "description": "Wii Zelda game used to discuss whether flicking your wrist counts as cheating motion controls.",
+      "timestamp": "11:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Skyward_Sword",
+          "label": "Wikipedia: The Legend of Zelda: Skyward Sword",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "R.O.B. game that can be played without the robot, compared to playing without the Power Pad.",
+      "timestamp": "13:44",
+      "links": [],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    },
+    {
+      "name": "Empire State Building",
+      "kind": "other",
+      "description": "Skyline landmark visible in the game's background, prompting a debate about where the loft is.",
+      "timestamp": "16:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Empire_State_Building",
+          "label": "Wikipedia: Empire State Building",
+          "source": "wikipedia",
+          "note": "Office skyscraper in Manhattan, New York"
+        }
+      ]
+    },
+    {
+      "name": "Chrysler Building",
+      "kind": "other",
+      "description": "Second skyline landmark in the background art, used to guess the heroine's location.",
+      "timestamp": "16:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrysler_Building",
+          "label": "Wikipedia: Chrysler Building",
+          "source": "wikipedia",
+          "note": "Office skyscraper in Manhattan, New York"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart 8 Deluxe",
+      "kind": "game",
+      "description": "Used as an example of a game that gives you everything unlocked from the start.",
+      "timestamp": "20:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+          "label": "Wikipedia: Mario Kart 8",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart 8",
+      "kind": "game",
+      "description": "Original Wii U game whose unlockables Deluxe hands over immediately.",
+      "timestamp": "20:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+          "label": "Wikipedia: Mario Kart 8",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "FAO Schwarz",
+      "kind": "company",
+      "description": "Toy store from the movie Big, where the giant floor piano scene takes place.",
+      "timestamp": "24:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FAO_Schwarz",
+          "label": "Wikipedia: FAO Schwarz",
+          "source": "wikipedia",
+          "note": "American toy brand and store"
+        }
+      ]
+    },
+    {
+      "name": "Big",
+      "kind": "film_tv_music",
+      "description": "1988 film with the famous giant floor piano scene, invoked for the piano mode.",
+      "timestamp": "24:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_(film)",
+          "label": "Wikipedia: Big (film)",
+          "source": "wikipedia",
+          "note": "1988 film directed by Penny Marshall"
+        }
+      ]
+    },
+    {
+      "name": "Mary Had a Little Lamb",
+      "kind": "film_tv_music",
+      "description": "Nursery rhyme the music mode plays with sheet music for you to copy.",
+      "timestamp": "24:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mary_Had_a_Little_Lamb",
+          "label": "Wikipedia: Mary Had a Little Lamb",
+          "source": "wikipedia",
+          "note": "Nursery rhyme"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Adventure",
+      "kind": "game",
+      "description": "Dreamcast game whose Chao raising became a side-activity favorite, compared to the piano mode.",
+      "timestamp": "25:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Adventure",
+          "label": "Wikipedia: Sonic Adventure",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dance Dance Revolution",
+      "kind": "game",
+      "description": "Dance-pad rhythm series the hosts say Dance Aerobics and Mat Melodies come close to.",
+      "timestamp": "26:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
+          "label": "Wikipedia: Dance Dance Revolution",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Miracle Piano Teaching System",
+      "kind": "hardware",
+      "description": "Full piano keyboard accessory the hosts recall, unsure whether it was NES or SNES.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Miracle_Piano_Teaching_System",
+          "label": "Wikipedia: Miracle Piano Teaching System",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "262-the-miracle-piano-teaching-system",
+      "episode_title": "The Miracle Piano Teaching System"
+    },
+    {
+      "name": "Monster Party",
+      "kind": "game",
+      "description": "Human Entertainment NES game the hosts check while scanning the developer's list.",
+      "timestamp": "33:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monster_Party",
+          "label": "Wikipedia: Monster Party",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "191-monster-party",
+      "episode_title": "MONSTER PARTY"
+    },
+    {
+      "name": "Street Cop",
+      "kind": "game",
+      "description": "Upcoming Power Pad game where you step on buttons to move, jump and club criminals.",
+      "timestamp": "34:07",
+      "links": [],
+      "episode_key": "194-street-cop",
+      "episode_title": "Street Cop"
+    },
+    {
+      "name": "Short Order / Eggsplode!",
+      "kind": "game",
+      "description": "Power Pad game the hosts say is one of the last two left to review.",
+      "timestamp": "34:57",
+      "links": [],
+      "episode_key": "247-short-order-eggsplode",
+      "episode_title": "Short Order / Eggsplode"
+    },
+    {
+      "name": "Ultima: Exodus",
+      "kind": "game",
+      "description": "Joked about as a game that could be played on the Power Pad; covered in an earlier episode.",
+      "timestamp": "34:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_III%3A_Exodus",
+          "label": "Wikipedia: Ultima III: Exodus",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "165-ultima-exodus",
+      "episode_title": "Ultima Exodus"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Benchmark for what belongs on the Essential Games List.",
+      "timestamp": "37:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Benchmark for the Essential Games List, alongside Super Mario Bros.",
+      "timestamp": "37:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of NES games worth playing today, which this game did not make.",
+      "timestamp": "35:38",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "John Elway's Quarterback",
+      "kind": "game",
+      "description": "Next week's game, a 1989 football title.",
+      "timestamp": "39:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Elway's_Quarterback",
+          "label": "Wikipedia: John Elway's Quarterback",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "167-john-elways-quarterback",
+      "episode_title": "John Elway's Quarterback"
+    },
+    {
+      "name": "John Elway",
+      "kind": "person",
+      "description": "Hall of Fame Denver Broncos quarterback and later team executive, namesake of next week's game.",
+      "timestamp": "39:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Elway",
+          "label": "Wikipedia: John Elway",
+          "source": "wikipedia",
+          "note": "American football player and executive (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Denver Broncos",
+      "kind": "team_or_league",
+      "description": "Elway's NFL team, back-to-back Super Bowl champions per the game's title.",
+      "timestamp": "39:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Denver_Broncos",
+          "label": "Wikipedia: Denver Broncos",
+          "source": "wikipedia",
+          "note": "NFL team in Denver, Colorado"
+        }
+      ]
+    },
+    {
+      "name": "Josh Allen",
+      "kind": "person",
+      "description": "Buffalo Bills quarterback the hosts joke could get his own game.",
+      "timestamp": "39:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Josh_Allen",
+          "label": "Wikipedia: Josh Allen",
+          "source": "wikipedia",
+          "note": "American football player (born 1996)"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "NFL team mentioned in the joke about a Bills quarterback game.",
+      "timestamp": "39:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts III",
+      "kind": "game",
+      "description": "Mentioned at the end as having been released two years earlier.",
+      "timestamp": "41:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_III",
+          "label": "Wikipedia: Kingdom Hearts III",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    }
+  ]
+}

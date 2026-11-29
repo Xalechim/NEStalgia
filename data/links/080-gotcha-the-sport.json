@@ -1,0 +1,349 @@
+{
+  "episode": 80,
+  "title": "080 - Gotcha! the Sport!",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), verified by script",
+  "transcript_hash": "1e89218687ab",
+  "items": [
+    {
+      "name": "Gotcha! The Sport!",
+      "kind": "game",
+      "description": "This episode's game, an LJN light gun paintball capture-the-flag game that also uses the controller.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gotcha!_The_Sport!",
+          "label": "Wikipedia: Gotcha! The Sport!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The only Zapper game on the Essential Games List so far, used as the benchmark for light gun purity.",
+      "timestamp": "24:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Another Zapper game Joe says to own alongside Duck Hunt before picking up Gotcha!",
+      "timestamp": "27:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "Earlier light gun episode where Joe suggested jumping with the A button while shooting with the Zapper.",
+      "timestamp": "04:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "025-gumshoe",
+      "episode_title": "GUMSHOE"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Nintendo's light gun accessory, used here at the same time as the controller.",
+      "timestamp": "03:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "The publisher of Gotcha!, known for poor licensed NES games, now defunct.",
+      "timestamp": "05:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "Defunct publisher that owned LJN as a subsidiary.",
+      "timestamp": "07:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "Publisher the hosts compare to LJN for repeated weak NES games.",
+      "timestamp": "06:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "A Bandai NES game cited as a poor example of the company's output.",
+      "timestamp": "06:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "M.U.S.C.L.E.",
+      "kind": "game",
+      "description": "A Bandai wrestling game based on a license, mentioned alongside Tag Team Wrestling.",
+      "timestamp": "06:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Match%3A_M.U.S.C.L.E.",
+          "label": "Wikipedia: Tag Team Match: M.U.S.C.L.E.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Angry Video Game Nerd",
+      "kind": "film_tv_music",
+      "description": "Web series by James Rolfe (Cinemassacre) that ranted about LJN games.",
+      "timestamp": "05:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angry_Video_Game_Nerd",
+          "label": "Wikipedia: Angry Video Game Nerd",
+          "source": "wikipedia",
+          "note": "American retro gaming review comedy web series"
+        }
+      ]
+    },
+    {
+      "name": "Paintball",
+      "kind": "event_or_term",
+      "description": "The sport the game is based on, which the hosts debate being called Gotcha.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paintball",
+          "label": "Wikipedia: Paintball",
+          "source": "wikipedia",
+          "note": "Competitive shooting team sport"
+        }
+      ]
+    },
+    {
+      "name": "Capture the flag",
+      "kind": "event_or_term",
+      "description": "The game's objective, which the hosts say it could also have been named after.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capture_the_flag",
+          "label": "Wikipedia: Capture the flag",
+          "source": "wikipedia",
+          "note": "Traditional outdoor sport"
+        }
+      ]
+    },
+    {
+      "name": "Light gun",
+      "kind": "event_or_term",
+      "description": "The type of shooting game controller this game belongs to.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Light_gun",
+          "label": "Wikipedia: Light gun",
+          "source": "wikipedia",
+          "note": "Video game pointing device"
+        }
+      ]
+    },
+    {
+      "name": "Cathode-ray tube",
+      "kind": "hardware",
+      "description": "Old-style TVs needed for a real Zapper to work, which the hosts lack.",
+      "timestamp": "03:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cathode_ray_tube",
+          "label": "Wikipedia: Cathode ray tube",
+          "source": "wikipedia",
+          "note": "Vacuum tube used to display images"
+        }
+      ]
+    },
+    {
+      "name": "Wii Remote",
+      "kind": "hardware",
+      "description": "Used with its sensor bar by one host to emulate the light gun.",
+      "timestamp": "04:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Remote",
+          "label": "Wikipedia: Wii Remote",
+          "source": "wikipedia",
+          "note": "Game controller for the Wii and Wii U"
+        }
+      ]
+    },
+    {
+      "name": "DualShock 4",
+      "kind": "hardware",
+      "description": "The PS4 controller touchpad that one host used to aim in emulation.",
+      "timestamp": "03:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DualShock",
+          "label": "Wikipedia: DualShock",
+          "source": "wikipedia",
+          "note": "Line of gamepads developed by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Bronx",
+      "kind": "other",
+      "description": "The second stage's setting, which the manual calls a steamy urban ghetto.",
+      "timestamp": "16:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bronx",
+          "label": "Wikipedia: The Bronx",
+          "source": "wikipedia",
+          "note": "Borough and county in New York, US"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Its Green Hill Zone is compared to this game's forest opening stage.",
+      "timestamp": "16:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's robot accessory, imagined as a partner in a co-op version of this game.",
+      "timestamp": "22:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Power Glove",
+      "kind": "hardware",
+      "description": "Nintendo controller joked about for holding a gun in one hand and a controller in the other.",
+      "timestamp": "22:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Glove",
+          "label": "Wikipedia: Power Glove",
+          "source": "wikipedia",
+          "note": "Controller accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Cited as the style of platforming that could be combined with a light gun co-op idea.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "Sean's football team, mentioned in the sign-off banter.",
+      "timestamp": "29:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    }
+  ]
+}

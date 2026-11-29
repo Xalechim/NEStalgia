@@ -1,0 +1,224 @@
+{
+  "episode": 321,
+  "title": "321 - Jeopardy 25",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia titles checked by script; web search unavailable (budget exhausted)",
+  "transcript_hash": "36404379680c",
+  "items": [
+    {
+      "name": "Jeopardy!",
+      "kind": "game",
+      "description": "The original NES Jeopardy game the hosts played in an earlier episode.",
+      "timestamp": "01:06",
+      "links": [],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Jeopardy! Junior Edition",
+      "kind": "game",
+      "description": "The next NES Jeopardy sequel the hosts mention playing.",
+      "timestamp": "01:38",
+      "links": [],
+      "episode_key": "228-jeopardy-junior-edition",
+      "episode_title": "Jeopardy Junior Edition"
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "The long-running TV game show the NES games are based on.",
+      "timestamp": "14:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Alex Trebek",
+      "kind": "person",
+      "description": "Longtime Jeopardy host, compared to Rare as a non-American from Canada.",
+      "timestamp": "11:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alex_Trebek",
+          "label": "Wikipedia: Alex Trebek",
+          "source": "wikipedia",
+          "note": "Canadian-American TV personality (1940–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "British developer of the NES Jeopardy games and the first non-Japanese third party on the NES.",
+      "timestamp": "11:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "Rare's earlier NES game, mentioned as their first release.",
+      "timestamp": "11:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "The first game removed from the Essential Games List, voted off in episode five.",
+      "timestamp": "09:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's ongoing vote on which NES games are essential.",
+      "timestamp": "09:56",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Human Torch",
+      "kind": "other",
+      "description": "Marvel hero whose real name, Johnny Storm, was a Jeopardy question; the answer must be exact.",
+      "timestamp": "04:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Human_Torch",
+          "label": "Wikipedia: Human Torch",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Pepé Le Pew",
+      "kind": "other",
+      "description": "Cartoon skunk used as an example of needing the exact name in an answer.",
+      "timestamp": "04:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pep%C3%A9_Le_Pew",
+          "label": "Wikipedia: Pepé Le Pew",
+          "source": "wikipedia",
+          "note": "Warner Bros. theatrical cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Captain Power and the Soldiers of the Future",
+      "kind": "film_tv_music",
+      "description": "1987 sci-fi TV series that had its own category in the game.",
+      "timestamp": "05:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Power_and_the_Soldiers_of_the_Future",
+          "label": "Wikipedia: Captain Power and the Soldiers of the Future",
+          "source": "wikipedia",
+          "note": "1987 Canadian TV series or program"
+        }
+      ]
+    },
+    {
+      "name": "Three's Company",
+      "kind": "film_tv_music",
+      "description": "Sitcom referenced in a garbled trivia answer.",
+      "timestamp": "05:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Three's_Company",
+          "label": "Wikipedia: Three's Company",
+          "source": "wikipedia",
+          "note": "American television sitcom (1977–1984)"
+        }
+      ]
+    },
+    {
+      "name": "Wordle",
+      "kind": "other",
+      "description": "Word-guessing game the hosts used to share results with each other.",
+      "timestamp": "06:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wordle",
+          "label": "Wikipedia: Wordle",
+          "source": "wikipedia",
+          "note": "2021 browser game"
+        }
+      ]
+    },
+    {
+      "name": "Who Wants to Be a Millionaire",
+      "kind": "film_tv_music",
+      "description": "Game show cited as having real stakes and thrills compared to Jeopardy.",
+      "timestamp": "13:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire%3F",
+          "label": "Wikipedia: Who Wants to Be a Millionaire?",
+          "source": "wikipedia",
+          "note": "Game show franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Last Starfighter",
+      "kind": "game",
+      "description": "Next week's episode game.",
+      "timestamp": "14:33",
+      "links": [],
+      "episode_key": "322-the-last-starfighter",
+      "episode_title": "The Last Starfighter"
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Joked that Super Jeopardy sounds like a SNES game.",
+      "timestamp": "08:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

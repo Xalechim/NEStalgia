@@ -1,0 +1,434 @@
+{
+  "episode": 281,
+  "title": "281 - Burai Fighter",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia links only (web search budget exhausted), links verified by script",
+  "transcript_hash": "230b8ea57c1a",
+  "items": [
+    {
+      "name": "Burai Fighter",
+      "kind": "game",
+      "description": "This episode's NES game: an eight-direction shmup with auto-scrolling stages in which the Burai cyborgs threaten the universe.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Burai_Fighter",
+          "label": "Wikipedia: Burai Fighter",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Mentioned as a shooter where you can fire in several directions but must walk in the direction you shoot.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "Capcom NES shmup compared for its A and B buttons shooting right and left.",
+      "timestamp": "05:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Star Fox 64",
+      "kind": "game",
+      "description": "Rail shooter compared to Burai Fighter's camera-led stages and secret routes.",
+      "timestamp": "07:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_64",
+          "label": "Wikipedia: Star Fox 64",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Cited for auto-scrolling stages where the screen can crush you.",
+      "timestamp": "08:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared as a top-down game where you control where the screen goes.",
+      "timestamp": "14:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shmup whose power-up selection system is contrasted with Burai Fighter's red orbs.",
+      "timestamp": "16:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Series whose boss-weakness strategy is compared to Burai Fighter's laser, ring and missile weaknesses.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Stellaris",
+      "kind": "game",
+      "description": "Space strategy game joked about when discussing wanting to conquer the entire galaxy.",
+      "timestamp": "23:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stellaris_(video_game)",
+          "label": "Wikipedia: Stellaris (video game)",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "ColecoVision",
+      "kind": "hardware",
+      "description": "Console the plain box art reminded Sean of.",
+      "timestamp": "27:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ColecoVision",
+          "label": "Wikipedia: ColecoVision",
+          "source": "wikipedia",
+          "note": "Second-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that got Burai Fighter Deluxe.",
+      "timestamp": "27:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Color",
+      "kind": "hardware",
+      "description": "Handheld that got the colorized Space Marauder.",
+      "timestamp": "27:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+          "label": "Wikipedia: Game Boy Color",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Game Link Cable",
+      "kind": "hardware",
+      "description": "The cable used for the Game Boy versus mode.",
+      "timestamp": "27:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Link_Cable",
+          "label": "Wikipedia: Game Link Cable",
+          "source": "wikipedia",
+          "note": "Accessory for the Game Boy line"
+        }
+      ]
+    },
+    {
+      "name": "Codename: Viper",
+      "kind": "game",
+      "description": "Next week's NES game, a Capcom title developed by Arc System Works.",
+      "timestamp": "34:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Code_Name%3A_Viper",
+          "label": "Wikipedia: Code Name: Viper",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "282-code-name-viper",
+      "episode_title": "Code Name: Viper"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Publisher of Codename: Viper.",
+      "timestamp": "34:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Arc System Works",
+      "kind": "company",
+      "description": "Developer of Codename: Viper and later fighting games like Dragon Ball FighterZ and BlazBlue.",
+      "timestamp": "34:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arc_System_Works",
+          "label": "Wikipedia: Arc System Works",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball FighterZ",
+      "kind": "game",
+      "description": "Arc System Works fighting game the hosts praised for its looks.",
+      "timestamp": "34:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball_FighterZ",
+          "label": "Wikipedia: Dragon Ball FighterZ",
+          "source": "wikipedia",
+          "note": "2018 2.5D Dragon Ball fighting game"
+        }
+      ]
+    },
+    {
+      "name": "BlazBlue",
+      "kind": "game",
+      "description": "Arc System Works fighting game series.",
+      "timestamp": "34:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BlazBlue",
+          "label": "Wikipedia: BlazBlue",
+          "source": "wikipedia",
+          "note": "Fighting game series"
+        }
+      ]
+    },
+    {
+      "name": "Conflict",
+      "kind": "game",
+      "description": "The NES game after Codename: Viper, made by Vic Tokai.",
+      "timestamp": "35:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Conflict_(video_game)",
+          "label": "Wikipedia: Conflict (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "283-conflict",
+      "episode_title": "Conflict"
+    },
+    {
+      "name": "Ratchet & Clank",
+      "kind": "game",
+      "description": "Series whose gadgets inspired a hypothetical shmup, including a weapon that makes enemies dance.",
+      "timestamp": "35:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank",
+          "label": "Wikipedia: Ratchet & Clank",
+          "source": "wikipedia",
+          "note": "Series of platform video games"
+        }
+      ]
+    },
+    {
+      "name": "Out of the Park Baseball",
+      "kind": "game",
+      "description": "Baseball management sim joked about as a shmup idea.",
+      "timestamp": "37:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Out_of_the_Park_Baseball",
+          "label": "Wikipedia: Out of the Park Baseball",
+          "source": "wikipedia",
+          "note": "Sports simulation video game series"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Mentioned as having done a similar inflation idea.",
+      "timestamp": "38:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog",
+          "label": "Wikipedia: Sonic the Hedgehog",
+          "source": "wikipedia",
+          "note": "Video game and media franchise"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Kirby's Dream Land",
+      "kind": "game",
+      "description": "Game with a level the hosts thought resembled a shmup stage.",
+      "timestamp": "38:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby's_Dream_Land",
+          "label": "Wikipedia: Kirby's Dream Land",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kirby Air Ride",
+      "kind": "game",
+      "description": "GameCube racing game referenced for riding stars.",
+      "timestamp": "38:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby_Air_Ride",
+          "label": "Wikipedia: Kirby Air Ride",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Masahiro Sakurai",
+      "kind": "person",
+      "description": "Kirby creator and director of Kid Icarus: Uprising.",
+      "timestamp": "39:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masahiro_Sakurai",
+          "label": "Wikipedia: Masahiro Sakurai",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus: Uprising",
+      "kind": "game",
+      "description": "3DS on-rails shooter directed by Sakurai.",
+      "timestamp": "39:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus%3A_Uprising",
+          "label": "Wikipedia: Kid Icarus: Uprising",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 3DS",
+      "kind": "hardware",
+      "description": "Handheld for Kid Icarus: Uprising.",
+      "timestamp": "39:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+          "label": "Wikipedia: Nintendo 3DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The shmup genre, discussed throughout.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Rail shooter",
+      "kind": "event_or_term",
+      "description": "Genre debated as overlapping with shmups.",
+      "timestamp": "07:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rail_shooter",
+          "label": "Wikipedia: Rail shooter",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "episode": 113,
+  "title": "113 - Adventure Island",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "62149e6d7f7a",
+  "items": [
+    {
+      "name": "Adventure Island",
+      "kind": "game",
+      "description": "The episode's main game: Hudson Soft's 1988 NES platformer starring Master Higgins, a caveman-style Super Mario Bros. lookalike.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_(video_game)",
+          "label": "Wikipedia: Adventure Island (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Developer of Adventure Island, later absorbed by Konami in 2012.",
+      "timestamp": "08:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Takahashi Meijin",
+      "kind": "person",
+      "description": "Hudson Soft employee known as 16-shot, who inspired Master Higgins and could hit a button 16 times a second.",
+      "timestamp": "06:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Takahashi_Meijin",
+          "label": "Wikipedia: Takahashi Meijin",
+          "source": "wikipedia",
+          "note": "Japanese businessman"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The platformer the hosts keep comparing Adventure Island to, for controls, level count and power-ups.",
+      "timestamp": "05:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Wonder Boy",
+      "kind": "game",
+      "description": "The Sega arcade game Adventure Island was essentially a port of, renamed because Sega owned the name.",
+      "timestamp": "08:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonder_Boy_(video_game)",
+          "label": "Wikipedia: Wonder Boy (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega",
+      "kind": "company",
+      "description": "Owner of the Wonder Boy name, which is why Hudson had to rename the game.",
+      "timestamp": "08:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega",
+          "label": "Wikipedia: Sega",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island II",
+      "kind": "game",
+      "description": "The NES sequel the hosts mention among the series.",
+      "timestamp": "34:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_II",
+          "label": "Wikipedia: Adventure Island II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "432-adventure-island-ii",
+      "episode_title": "Adventure Island II"
+    },
+    {
+      "name": "Adventure Island 3",
+      "kind": "game",
+      "description": "The third NES entry in the series.",
+      "timestamp": "34:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_3",
+          "label": "Wikipedia: Adventure Island 3",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island 4",
+      "kind": "game",
+      "description": "Famicom-only fourth game, released only in Japan.",
+      "timestamp": "35:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_IV",
+          "label": "Wikipedia: Adventure Island IV",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Adventure Island",
+      "kind": "game",
+      "description": "Super Nintendo entry in the series.",
+      "timestamp": "36:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Adventure_Island",
+          "label": "Wikipedia: Super Adventure Island",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "New Adventure Island",
+      "kind": "game",
+      "description": "TurboGrafx-16 entry in the series.",
+      "timestamp": "36:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Adventure_Island",
+          "label": "Wikipedia: New Adventure Island",
+          "source": "wikipedia",
+          "note": "1992 platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island: The Beginning",
+      "kind": "game",
+      "description": "Wii prequel in the series.",
+      "timestamp": "36:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island%3A_The_Beginning",
+          "label": "Wikipedia: Adventure Island: The Beginning",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dream Mix TV World Fighters",
+      "kind": "game",
+      "description": "Japan-only GameCube crossover fighter where Master Higgins is playable.",
+      "timestamp": "37:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DreamMix_TV_World_Fighters",
+          "label": "Wikipedia: DreamMix TV World Fighters",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Current owner of the Adventure Island series after absorbing Hudson Soft.",
+      "timestamp": "38:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Karnov",
+      "kind": "game",
+      "description": "Previous episode's game, criticized for adding extras to the Mario formula.",
+      "timestamp": "05:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karnov",
+          "label": "Wikipedia: Karnov",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "090-karnov",
+      "episode_title": "KARNOV"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Capcom NES game disqualified from the best box art discussion; on the essential list.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Gun.Smoke",
+      "kind": "game",
+      "description": "Hosts' pick for best Capcom box art, with a spaghetti Western vibe.",
+      "timestamp": "02:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+          "label": "Wikipedia: Gun.Smoke",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "093-gun-smoke",
+      "episode_title": "GUN.SMOKE"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shooter whose box art plainly says World War II flyer game.",
+      "timestamp": "03:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "Capcom shooter praised for its box art with an Iron Man-looking hero.",
+      "timestamp": "03:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Capcom game whose box art looks like a bad family photo.",
+      "timestamp": "03:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Capcom game whose box says destroy the enemy army in yellow Arial text.",
+      "timestamp": "04:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Publisher whose NES box art was the listener question.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Full House",
+      "kind": "film_tv_music",
+      "description": "Sitcom joked about at the start, with Bob Saget and Uncle Jesse.",
+      "timestamp": "00:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Full_House",
+          "label": "Wikipedia: Full House",
+          "source": "wikipedia",
+          "note": "American television sitcom (1987–1995)"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Series with a button-mashing minigame used to estimate button presses per second.",
+      "timestamp": "08:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Compared for its colorful palette.",
+      "timestamp": "20:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Super Mario boss compared with the repeating Adventure Island boss.",
+      "timestamp": "25:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "The Flintstones",
+      "kind": "film_tv_music",
+      "description": "Cartoon the hosts compare the caveman setting to.",
+      "timestamp": "06:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Flintstones",
+          "label": "Wikipedia: The Flintstones",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 2",
+      "kind": "hardware",
+      "description": "Console that got a Japan-only remake of Adventure Island.",
+      "timestamp": "35:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+          "label": "Wikipedia: PlayStation 2",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "GameCube",
+      "kind": "hardware",
+      "description": "Console that got the remake and Dream Mix TV World Fighters.",
+      "timestamp": "35:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameCube",
+          "label": "Wikipedia: GameCube",
+          "source": "wikipedia",
+          "note": "Video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console for Super Adventure Island and its sequel.",
+      "timestamp": "36:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "TurboGrafx-16",
+      "kind": "hardware",
+      "description": "Console for New Adventure Island.",
+      "timestamp": "36:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+          "label": "Wikipedia: TurboGrafx-16",
+          "source": "wikipedia",
+          "note": "Fourth-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Console for Adventure Island: The Beginning.",
+      "timestamp": "36:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Sega Master System",
+      "kind": "hardware",
+      "description": "One system where Wonder Boy can be played.",
+      "timestamp": "09:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_System",
+          "label": "Wikipedia: Master System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Another Sega system for Wonder Boy.",
+      "timestamp": "09:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Short arcade game used to discuss shortening Adventure Island; judged not essential.",
+      "timestamp": "43:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Mentioned in a joke about an untold story, supposedly a trilogy of movies.",
+      "timestamp": "33:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Tecmo Star Force",
+      "kind": "game",
+      "description": "Arcade port Hudson wanted to do alongside Wonder Boy.",
+      "timestamp": "39:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Force",
+          "label": "Wikipedia: Star Force",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Lode Runner",
+      "kind": "game",
+      "description": "PC game that was moving to consoles in that era.",
+      "timestamp": "39:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner",
+          "label": "Wikipedia: Lode Runner",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "062-lode-runner",
+      "episode_title": "LODE RUNNER"
+    },
+    {
+      "name": "The Legend of Kage",
+      "kind": "game",
+      "description": "Game plugged in the first Nintendo Power mailbox letter.",
+      "timestamp": "48:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Kage",
+          "label": "Wikipedia: The Legend of Kage",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "056-the-legend-of-kage",
+      "episode_title": "THE LEGEND OF KAGE"
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's magazine, whose July/August 1988 first issue the post-show reads.",
+      "timestamp": "46:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Mischief Makers",
+      "kind": "game",
+      "description": "N64 game Mike once called a hotline about.",
+      "timestamp": "51:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mischief_Makers",
+          "label": "Wikipedia: Mischief Makers",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console that Mischief Makers, Super Mario 64, Wave Race 64 and Star Fox 64 ran on.",
+      "timestamp": "51:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

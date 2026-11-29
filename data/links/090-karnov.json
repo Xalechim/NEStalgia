@@ -1,0 +1,646 @@
+{
+  "episode": 90,
+  "title": "090 - Karnov",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript; web search budget was exhausted so only Wikipedia links were resolved",
+  "transcript_hash": "92f027ea9eeb",
+  "items": [
+    {
+      "name": "Karnov",
+      "kind": "game",
+      "description": "The episode's game: a fire-breathing strongman seeks the lost treasure of Babylon across nine levels.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karnov",
+          "label": "Wikipedia: Karnov",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer and publisher of Karnov, accused of forcing a mascot and of making many non-essential games.",
+      "timestamp": "01:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "Cited as a mascot that started strong with its first three games but was later let go by Sony.",
+      "timestamp": "02:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rayman",
+      "kind": "game",
+      "description": "Named alongside Crash Bandicoot as a platforming mascot star.",
+      "timestamp": "02:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rayman_(video_game)",
+          "label": "Wikipedia: Rayman (video game)",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared to Karnov's walk-right, fireball gameplay and used as the benchmark for mascots.",
+      "timestamp": "03:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Sky Kid",
+      "kind": "game",
+      "description": "The only game so far that scrolled to the left.",
+      "timestamp": "03:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sky_Kid",
+          "label": "Wikipedia: Sky Kid",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "065-sky-kid",
+      "episode_title": "SKY KID"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Mentioned as an exploration game where you move in any direction.",
+      "timestamp": "03:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Recalled for a level where you move left then right in a zigzag.",
+      "timestamp": "03:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Ronald Reagan",
+      "kind": "person",
+      "description": "Joked about as a Cold War leader Karnov supposedly helped broker peace with.",
+      "timestamp": "06:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+          "label": "Wikipedia: Ronald Reagan",
+          "source": "wikipedia",
+          "note": "President of the United States from 1981 to 1989"
+        }
+      ]
+    },
+    {
+      "name": "Yoshi",
+      "kind": "game",
+      "description": "Used in an analogy about Mario games that let Yoshi fly you across the map for easier play.",
+      "timestamp": "07:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshi",
+          "label": "Wikipedia: Yoshi",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Ice Climber",
+      "kind": "game",
+      "description": "Mentioned as having a precise, short jump compared with Karnov's floaty one.",
+      "timestamp": "10:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+          "label": "Wikipedia: Ice Climber",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "009-ice-climber",
+      "episode_title": "ICE CLIMBER"
+    },
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "Mentioned for its weird, short jump.",
+      "timestamp": "10:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "066-spelunker",
+      "episode_title": "SPELUNKER"
+    },
+    {
+      "name": "EarthBound",
+      "kind": "game",
+      "description": "The gold spawning enemy reminded a host of the silver UFO enemies in this game.",
+      "timestamp": "17:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EarthBound",
+          "label": "Wikipedia: EarthBound",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Half-Life",
+      "kind": "game",
+      "description": "Used as an example of fair, learnable enemy surprises such as ceiling monsters.",
+      "timestamp": "18:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Half-Life_(video_game)",
+          "label": "Wikipedia: Half-Life (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Its Reaper enemies change music when they spot you, the closest thing to a sound-cue warning.",
+      "timestamp": "19:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "Mentioned as a cheating device used to get the wings outside the flying stage.",
+      "timestamp": "20:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Compared to Karnov's blue hit state, like losing armor on the first hit.",
+      "timestamp": "22:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Blue Man Group",
+      "kind": "team_or_league",
+      "description": "Joked that the blue Karnov might be joining the group.",
+      "timestamp": "22:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blue_Man_Group",
+          "label": "Wikipedia: Blue Man Group",
+          "source": "wikipedia",
+          "note": "American performance art company"
+        }
+      ]
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Its Theme A was suggested as more fitting Russian music for the game.",
+      "timestamp": "37:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Praised for its desert music; the hosts may cover it years from now.",
+      "timestamp": "38:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Master Chief",
+      "kind": "person",
+      "description": "Brought up as a hypothetical mascot status comparison for Karnov.",
+      "timestamp": "38:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_Chief_(Halo)",
+          "label": "Wikipedia: Master Chief (Halo)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Mickey Mouse",
+      "kind": "person",
+      "description": "Discussed as a mascot, including whether design or Steamboat Willie made him iconic.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Mouse",
+          "label": "Wikipedia: Mickey Mouse",
+          "source": "wikipedia",
+          "note": "Disney cartoon character and mascot"
+        }
+      ]
+    },
+    {
+      "name": "Steamboat Willie",
+      "kind": "film_tv_music",
+      "description": "The 1928 cartoon with synced sound that made Mickey Mouse a hit.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steamboat_Willie",
+          "label": "Wikipedia: Steamboat Willie",
+          "source": "wikipedia",
+          "note": "1928 film by Walt Disney and Ub Iwerks"
+        }
+      ]
+    },
+    {
+      "name": "Plane Crazy",
+      "kind": "film_tv_music",
+      "description": "One of Mickey's earlier cartoons than Steamboat Willie, where he smokes a cigarette.",
+      "timestamp": "41:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Plane_Crazy",
+          "label": "Wikipedia: Plane Crazy",
+          "source": "wikipedia",
+          "note": "1929 film by Walt Disney and Ub Iwerks"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "A mascot built with heavy marketing and design thought, still a mascot despite bad games.",
+      "timestamp": "41:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(character)",
+          "label": "Wikipedia: Sonic the Hedgehog (character)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Minecraft",
+      "kind": "game",
+      "description": "Its character Steve was named as a mascot home run.",
+      "timestamp": "43:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minecraft",
+          "label": "Wikipedia: Minecraft",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "One of the only big franchises seen so far; Simon Belmont is not clearly Konami's mascot.",
+      "timestamp": "44:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Compared to Karnov as a game whose rules Karnov followed poorly; Capcom's character.",
+      "timestamp": "44:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Mentioned as likely to favor Ryu over Mega Man as a mascot.",
+      "timestamp": "44:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Bad Dudes vs. DragonNinja",
+      "kind": "game",
+      "description": "Data East game where a version of Karnov is the level one boss.",
+      "timestamp": "45:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bad_Dudes_Vs._DragonNinja",
+          "label": "Wikipedia: Bad Dudes Vs. DragonNinja",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fighter's History",
+      "kind": "game",
+      "description": "Data East's fighting game series in which Karnov is the final boss and later playable.",
+      "timestamp": "45:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fighter's_History",
+          "label": "Wikipedia: Fighter's History",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Karnov's Revenge",
+      "kind": "game",
+      "description": "Fighter's History sequel starring Karnov, with a secret boss bull fight.",
+      "timestamp": "46:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karnov's_Revenge",
+          "label": "Wikipedia: Karnov's Revenge",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Fighting game the hosts compare Fighter's History to, along with Zangief's feel.",
+      "timestamp": "45:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Zangief",
+      "kind": "person",
+      "description": "Street Fighter character whose look Karnov was compared to in Karnov's Revenge.",
+      "timestamp": "46:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zangief",
+          "label": "Wikipedia: Zangief",
+          "source": "wikipedia",
+          "note": "Street Fighter character"
+        }
+      ]
+    },
+    {
+      "name": "Karate Champ",
+      "kind": "game",
+      "description": "Earlier Data East fighter whose bonus-round bull appears as a secret boss in Karnov's Revenge.",
+      "timestamp": "47:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+          "label": "Wikipedia: Karate Champ",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "036-karate-champ",
+      "episode_title": "KARATE CHAMP"
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "NES game with flower pots thrown from windowsills, confused with Karate Champ's bonus.",
+      "timestamp": "48:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "Street Slam",
+      "kind": "game",
+      "description": "Neo Geo basketball game with Karnov in the alley background wearing a K shirt.",
+      "timestamp": "49:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Slam",
+          "label": "Wikipedia: Street Slam",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shantae and the Pirate's Curse",
+      "kind": "game",
+      "description": "Its ghost helper resembles Karnov, fueling a fan theory the hosts file under conspiracy.",
+      "timestamp": "50:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shantae_and_the_Pirate's_Curse",
+          "label": "Wikipedia: Shantae and the Pirate's Curse",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Renegade",
+      "kind": "game",
+      "description": "Next week's episode, made by Technos Japan.",
+      "timestamp": "54:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Renegade_(video_game)",
+          "label": "Wikipedia: Renegade (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "091-renegade",
+      "episode_title": "RENEGADE"
+    },
+    {
+      "name": "Technos Japan",
+      "kind": "company",
+      "description": "Developer of Renegade, the next episode.",
+      "timestamp": "54:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Techn%C5%8Ds_Japan",
+          "label": "Wikipedia: Technōs Japan",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "The big game coming two episodes later.",
+      "timestamp": "55:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Contra (Vampire Weekend album)",
+      "kind": "film_tv_music",
+      "description": "The Vampire Weekend album one host knows by the name Contra.",
+      "timestamp": "55:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(album)",
+          "label": "Wikipedia: Contra (album)",
+          "source": "wikipedia",
+          "note": "2010 studio album by Vampire Weekend"
+        }
+      ]
+    },
+    {
+      "name": "Mikhail Gorbachev",
+      "kind": "person",
+      "description": "Joked about alongside Reagan as a Cold War leader Karnov helped broker peace with.",
+      "timestamp": "06:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev",
+          "label": "Wikipedia: Mikhail Gorbachev",
+          "source": "wikipedia",
+          "note": "Leader of the Soviet Union from 1985 to 1991"
+        }
+      ]
+    }
+  ]
+}

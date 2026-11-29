@@ -1,0 +1,563 @@
+{
+  "episode": 335,
+  "title": "335 - The Adventures of Gigligans Island",
+  "generated": "2026-11-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, Wikipedia titles only (web search budget exhausted), links verified by script",
+  "transcript_hash": "e00e42bec19b",
+  "items": [
+    {
+      "name": "The Adventures of Gilligan's Island",
+      "kind": "game",
+      "description": "Today's NES game, where you play the Skipper escorting Gilligan across four episode-style island levels against a timer.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Gilligan's_Island",
+          "label": "Wikipedia: The Adventures of Gilligan's Island",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gilligan's Island",
+      "kind": "film_tv_music",
+      "description": "The 1960s CBS sitcom about seven castaways that the game is based on.",
+      "timestamp": "00:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gilligan's_Island",
+          "label": "Wikipedia: Gilligan's Island",
+          "source": "wikipedia",
+          "note": "American television series (1964–1967)"
+        }
+      ]
+    },
+    {
+      "name": "Gilligan's Planet",
+      "kind": "film_tv_music",
+      "description": "The 1982 Saturday morning cartoon spinoff where the castaways crash land on an alien planet.",
+      "timestamp": "05:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gilligan's_Planet",
+          "label": "Wikipedia: Gilligan's Planet",
+          "source": "wikipedia",
+          "note": "1982 American TV series or program"
+        }
+      ]
+    },
+    {
+      "name": "The New Adventures of Gilligan",
+      "kind": "film_tv_music",
+      "description": "A 1970s Saturday morning cartoon version of the show, still set on the island.",
+      "timestamp": "24:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_New_Adventures_of_Gilligan",
+          "label": "Wikipedia: The New Adventures of Gilligan",
+          "source": "wikipedia",
+          "note": "1974 American TV series or program"
+        }
+      ]
+    },
+    {
+      "name": "Rescue from Gilligan's Island",
+      "kind": "film_tv_music",
+      "description": "The 1978 made-for-TV movie in which the castaways escape the island and then end up back on it.",
+      "timestamp": "24:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rescue_from_Gilligan's_Island",
+          "label": "Wikipedia: Rescue from Gilligan's Island",
+          "source": "wikipedia",
+          "note": "1978 television film directed by Leslie H. Martinson"
+        }
+      ]
+    },
+    {
+      "name": "The Castaways on Gilligan's Island",
+      "kind": "film_tv_music",
+      "description": "The 1979 follow-up TV movie to the show's reunion.",
+      "timestamp": "25:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Castaways_on_Gilligan's_Island",
+          "label": "Wikipedia: The Castaways on Gilligan's Island",
+          "source": "wikipedia",
+          "note": "1979 made-for-television film directed by Earl Bellamy"
+        }
+      ]
+    },
+    {
+      "name": "The Harlem Globetrotters on Gilligan's Island",
+      "kind": "film_tv_music",
+      "description": "A 1981 TV movie where the Harlem Globetrotters visit the castaways.",
+      "timestamp": "25:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Harlem_Globetrotters_on_Gilligan's_Island",
+          "label": "Wikipedia: The Harlem Globetrotters on Gilligan's Island",
+          "source": "wikipedia",
+          "note": "1981 made-for-television film"
+        }
+      ]
+    },
+    {
+      "name": "A Boy and His Blob: Trouble on Blobolonia",
+      "kind": "game",
+      "description": "An NES game whose talking-companion system is compared to the Skipper and Gilligan banter.",
+      "timestamp": "03:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Boy_and_His_Blob%3A_Trouble_on_Blobolonia",
+          "label": "Wikipedia: A Boy and His Blob: Trouble on Blobolonia",
+          "source": "wikipedia",
+          "note": "1989 NES video game"
+        }
+      ]
+    },
+    {
+      "name": "The Three Stooges",
+      "kind": "game",
+      "description": "An earlier NES licensed game full of trivia and minigames, contrasted with this one.",
+      "timestamp": "02:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Three_Stooges_(video_game)",
+          "label": "Wikipedia: The Three Stooges (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "231-the-three-stooges",
+      "episode_title": "The Three Stooges"
+    },
+    {
+      "name": "Gun.Smoke",
+      "kind": "game",
+      "description": "An NES shooter named as a Western TV-style title the hosts joked about.",
+      "timestamp": "29:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+          "label": "Wikipedia: Gun.Smoke",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "093-gun-smoke",
+      "episode_title": "GUN.SMOKE"
+    },
+    {
+      "name": "Battle Chess",
+      "kind": "game",
+      "description": "Announced as next week's episode.",
+      "timestamp": "33:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_Chess",
+          "label": "Wikipedia: Battle Chess",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "336-battle-chess",
+      "episode_title": "Battle Chess"
+    },
+    {
+      "name": "Crystalis",
+      "kind": "game",
+      "description": "A bigger upcoming NES game one host will play for the first time.",
+      "timestamp": "33:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crystalis",
+          "label": "Wikipedia: Crystalis",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "338-crystalis",
+      "episode_title": "Crystalis"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "The landmark RPG coming in a couple of weeks.",
+      "timestamp": "34:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Mad Max",
+      "kind": "film_tv_music",
+      "description": "The film franchise behind an upcoming NES game, joked about alongside Mel Gibson.",
+      "timestamp": "34:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max",
+          "label": "Wikipedia: Mad Max",
+          "source": "wikipedia",
+          "note": "Australian media franchise"
+        }
+      ],
+      "episode_key": "343-mad-max",
+      "episode_title": "Mad Max"
+    },
+    {
+      "name": "Mel Gibson",
+      "kind": "person",
+      "description": "The actor who starred in Mad Max, referenced as 'the guy we can't talk about anymore'.",
+      "timestamp": "34:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mel_Gibson",
+          "label": "Wikipedia: Mel Gibson",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1956)"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary",
+      "kind": "game",
+      "description": "An upcoming NES game based on the drawing board game, which Joe loves.",
+      "timestamp": "34:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary",
+          "label": "Wikipedia: Pictionary",
+          "source": "wikipedia",
+          "note": "Word guessing game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Halo",
+      "kind": "game",
+      "description": "The Xbox franchise joked about as being a very long way off in the chronological run.",
+      "timestamp": "34:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo%3A_Combat_Evolved",
+          "label": "Wikipedia: Halo: Combat Evolved",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Human Entertainment",
+      "kind": "company",
+      "description": "The Japanese studio that developed the game, which Bandai published.",
+      "timestamp": "33:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Human_Entertainment",
+          "label": "Wikipedia: Human Entertainment",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "The publisher of the game, seen as a company that usually knew what it was doing.",
+      "timestamp": "32:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "A publisher compared with Bandai as one that fumbled through licensed games.",
+      "timestamp": "32:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "A publisher notorious for weak licensed games, compared with Bandai.",
+      "timestamp": "32:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Nick at Nite",
+      "kind": "company",
+      "description": "The cable channel that ran sitcom reruns, including Gilligan's Island, in the nineties.",
+      "timestamp": "01:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nick_at_Nite",
+          "label": "Wikipedia: Nick at Nite",
+          "source": "wikipedia",
+          "note": "Nighttime programming block on Nickelodeon"
+        }
+      ]
+    },
+    {
+      "name": "CBS",
+      "kind": "company",
+      "description": "The network that aired both Gilligan's Island and Survivor.",
+      "timestamp": "23:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CBS",
+          "label": "Wikipedia: CBS",
+          "source": "wikipedia",
+          "note": "American broadcast television and radio network"
+        }
+      ]
+    },
+    {
+      "name": "Survivor",
+      "kind": "film_tv_music",
+      "description": "The reality show where tribal council votes people off the island, compared with the game.",
+      "timestamp": "23:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+          "label": "Wikipedia: Survivor (American TV series)",
+          "source": "wikipedia",
+          "note": "American reality television series"
+        }
+      ]
+    },
+    {
+      "name": "Steve Urkel",
+      "kind": "person",
+      "description": "The Family Matters character compared with Gilligan as a comic core of a sitcom.",
+      "timestamp": "00:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steve_Urkel",
+          "label": "Wikipedia: Steve Urkel",
+          "source": "wikipedia",
+          "note": "Fictional character on the sitcom Family Matters"
+        }
+      ]
+    },
+    {
+      "name": "Lost",
+      "kind": "film_tv_music",
+      "description": "The plane-crash island TV series, including its Flash Sideways and Dharma Initiative.",
+      "timestamp": "08:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lost_(TV_series)",
+          "label": "Wikipedia: Lost (TV series)",
+          "source": "wikipedia",
+          "note": "American television series (2004–2010)"
+        }
+      ]
+    },
+    {
+      "name": "Cheers",
+      "kind": "film_tv_music",
+      "description": "A sitcom Nick at Nite favored and a joked-about future video game.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cheers",
+          "label": "Wikipedia: Cheers",
+          "source": "wikipedia",
+          "note": "American television sitcom (1982–1993)"
+        }
+      ]
+    },
+    {
+      "name": "Three's Company",
+      "kind": "film_tv_music",
+      "description": "A sitcom Nick at Nite chose for its theme song, like Gilligan's Island.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Three's_Company",
+          "label": "Wikipedia: Three's Company",
+          "source": "wikipedia",
+          "note": "American television sitcom (1977–1984)"
+        }
+      ]
+    },
+    {
+      "name": "The Honeymooners",
+      "kind": "film_tv_music",
+      "description": "A classic sitcom joked about as a possible NES game.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Honeymooners",
+          "label": "Wikipedia: The Honeymooners",
+          "source": "wikipedia",
+          "note": "American television sitcom (1955–1956)"
+        }
+      ]
+    },
+    {
+      "name": "I Love Lucy",
+      "kind": "film_tv_music",
+      "description": "A classic sitcom joked about as a possible NES game.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/I_Love_Lucy",
+          "label": "Wikipedia: I Love Lucy",
+          "source": "wikipedia",
+          "note": "American sitcom (1951–1957)"
+        }
+      ]
+    },
+    {
+      "name": "Bonanza",
+      "kind": "film_tv_music",
+      "description": "A Western series joked about as a future NES game.",
+      "timestamp": "29:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bonanza",
+          "label": "Wikipedia: Bonanza",
+          "source": "wikipedia",
+          "note": "American Western television series (1959–1973)"
+        }
+      ]
+    },
+    {
+      "name": "Full House",
+      "kind": "film_tv_music",
+      "description": "The sitcom joked about as a future tournament simulator game.",
+      "timestamp": "29:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Full_House",
+          "label": "Wikipedia: Full House",
+          "source": "wikipedia",
+          "note": "American television sitcom (1987–1995)"
+        }
+      ]
+    },
+    {
+      "name": "No Man's Sky",
+      "kind": "game",
+      "description": "The space exploration game with planet-sized worlds, raised when imagining an open planet Gilligan game.",
+      "timestamp": "27:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/No_Man's_Sky",
+          "label": "Wikipedia: No Man's Sky",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "The RPG where you are trapped in Midgar for disc one, used as a model for a Gilligan game.",
+      "timestamp": "28:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fallout: New Vegas",
+      "kind": "game",
+      "description": "Cited for hardcore survival rules the island game could have used.",
+      "timestamp": "20:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout%3A_New_Vegas",
+          "label": "Wikipedia: Fallout: New Vegas",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroidvania",
+      "kind": "event_or_term",
+      "description": "The genre of games where new abilities unlock new areas, suggested for the castaways.",
+      "timestamp": "21:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroidvania",
+          "label": "Wikipedia: Metroidvania",
+          "source": "wikipedia",
+          "note": "Video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "Escort mission",
+      "kind": "event_or_term",
+      "description": "The video game mission type where you protect an ally, which Gilligan's role resembles.",
+      "timestamp": "12:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Quest_(video_games)",
+          "label": "Wikipedia: Quest (video games)",
+          "source": "wikipedia",
+          "note": "Player task in video games"
+        }
+      ]
+    },
+    {
+      "name": "Robocop",
+      "kind": "film_tv_music",
+      "description": "Violent title mentioned as what a dad might object to his kid playing.",
+      "timestamp": "30:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop",
+          "label": "Wikipedia: RoboCop",
+          "source": "wikipedia",
+          "note": "1987 film by Paul Verhoeven"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "245-robocop",
+      "episode_title": "RoboCop"
+    }
+  ]
+}
