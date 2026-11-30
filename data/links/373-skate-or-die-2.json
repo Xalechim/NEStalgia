@@ -1,0 +1,552 @@
+{
+  "episode": 373,
+  "title": "373 - Skate or Die 2",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "9156d486407a",
+  "items": [
+    {
+      "name": "Skate or Die 2: The Search for Double Trouble",
+      "kind": "game",
+      "description": "The episode's game, a 1990 EA adventure-style skateboarding sequel with a separate half pipe mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die_2%3A_The_Search_for_Double_Trouble",
+          "label": "Wikipedia: Skate or Die 2: The Search for Double Trouble",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/12457/",
+          "label": "Skate or Die 2: The Search for Double Trouble - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Skate_or_Die_2:_The_Search_for_Double_Trouble",
+          "label": "Skate or Die 2 - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Skate%20or%20Die%202%20-%20The%20Search%20for%20Double%20Trouble%20%28USA%29_text.pdf",
+          "label": "Skate or Die 2 US manual (text) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Skate or Die!",
+      "kind": "game",
+      "description": "The first game, which used a hub of minigames like the high jump, race, joust and half pipe.",
+      "timestamp": "15:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die!",
+          "label": "Wikipedia: Skate or Die!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/48",
+          "label": "Skate or Die - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "151-skate-or-die",
+      "episode_title": "Skate or Die"
+    },
+    {
+      "name": "Neversoft",
+      "kind": "company",
+      "description": "The studio behind Tony Hawk games, remembered for its logo animation of a worm escaping the letters.",
+      "timestamp": "03:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neversoft",
+          "label": "Wikipedia: Neversoft",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Arts",
+      "kind": "company",
+      "description": "Publisher and developer of Skate or Die 2, once an art-collective-style studio that credited its developers.",
+      "timestamp": "04:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Arts",
+          "label": "Wikipedia: Electronic Arts",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Leviathan",
+      "kind": "film_tv_music",
+      "description": "Black metal project of Jeff Whitehead, the skater on the Skate or Die 2 cover, per listener mail.",
+      "timestamp": "06:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leviathan_(musical_project)",
+          "label": "Wikipedia: Leviathan (musical project)",
+          "source": "wikipedia",
+          "note": "American black metal solo project"
+        }
+      ]
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "The PS2 remake opened with a music video for a Seether song.",
+      "timestamp": "02:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Seether",
+      "kind": "film_tv_music",
+      "description": "Band whose song played in a music video before the PS2 Spy Hunter remake.",
+      "timestamp": "02:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Seether",
+          "label": "Wikipedia: Seether",
+          "source": "wikipedia",
+          "note": "South African rock band"
+        }
+      ]
+    },
+    {
+      "name": "Halo: Combat Evolved",
+      "kind": "game",
+      "description": "Mentioned for its famous title menu music.",
+      "timestamp": "02:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo%3A_Combat_Evolved",
+          "label": "Wikipedia: Halo: Combat Evolved",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cold (band)",
+      "kind": "film_tv_music",
+      "description": "Band that contributed music to PsyOps: The Mindgate Conspiracy.",
+      "timestamp": "02:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cold_(band)",
+          "label": "Wikipedia: Cold (band)",
+          "source": "wikipedia",
+          "note": "American rock band"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Classics",
+      "kind": "game",
+      "description": "The double-feature cartridge with a memorable select screen.",
+      "timestamp": "02:08",
+      "links": [],
+      "episode_key": "123-donkey-kong-classics",
+      "episode_title": "DONKEY KONG CLASSICS"
+    },
+    {
+      "name": "Pictionary",
+      "kind": "game",
+      "description": "An NES game joked about for its main menu.",
+      "timestamp": "01:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+          "label": "Wikipedia: Pictionary (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Funny or Die",
+      "kind": "website_or_article",
+      "description": "Comedy website named as the most famous \"or Die\" title.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Funny_or_Die",
+          "label": "Wikipedia: Funny or Die",
+          "source": "wikipedia",
+          "note": "American comedy website/film/TV production company"
+        }
+      ]
+    },
+    {
+      "name": "Rodney Dangerfield",
+      "kind": "person",
+      "description": "The comedian the character Rodney resembles.",
+      "timestamp": "09:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rodney_Dangerfield",
+          "label": "Wikipedia: Rodney Dangerfield",
+          "source": "wikipedia",
+          "note": "American stand-up comedian (1921–2004)"
+        }
+      ]
+    },
+    {
+      "name": "Ariel",
+      "kind": "film_tv_music",
+      "description": "The Little Mermaid princess the girlfriend character clearly resembles.",
+      "timestamp": "08:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ariel_(The_Little_Mermaid)",
+          "label": "Wikipedia: Ariel (The Little Mermaid)",
+          "source": "wikipedia",
+          "note": "Character from The Little Mermaid"
+        }
+      ]
+    },
+    {
+      "name": "John Wick",
+      "kind": "film_tv_music",
+      "description": "Film series about revenge for a killed dog, joked about for the mayor's wife.",
+      "timestamp": "11:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Wick_(film)",
+          "label": "Wikipedia: John Wick (film)",
+          "source": "wikipedia",
+          "note": "2014 American film directed by Chad Stahelski"
+        }
+      ]
+    },
+    {
+      "name": "Crazy Taxi",
+      "kind": "game",
+      "description": "Compared to the timed mall delivery level.",
+      "timestamp": "22:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crazy_Taxi",
+          "label": "Wikipedia: Crazy Taxi",
+          "source": "wikipedia",
+          "note": "Series of racing video games"
+        }
+      ]
+    },
+    {
+      "name": "Paperboy",
+      "kind": "game",
+      "description": "Compared to Skate or Die 2 as another game where the vehicle is just a means to an end.",
+      "timestamp": "22:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "147-paperboy",
+      "episode_title": "Paperboy"
+    },
+    {
+      "name": "BMX",
+      "kind": "event_or_term",
+      "description": "The bike style from Paperboy's obstacle course comparison.",
+      "timestamp": "22:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BMX",
+          "label": "Wikipedia: BMX",
+          "source": "wikipedia",
+          "note": "Cycle sport"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk's Pro Skater",
+      "kind": "game",
+      "description": "The series that shapes how the hosts expect skateboarding games to play.",
+      "timestamp": "16:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk's_Pro_Skater",
+          "label": "Wikipedia: Tony Hawk's Pro Skater",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk's Pro Skater 2",
+      "kind": "game",
+      "description": "The sequel used to illustrate how different Skate or Die 2 is from its predecessor.",
+      "timestamp": "16:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk's_Pro_Skater_2",
+          "label": "Wikipedia: Tony Hawk's Pro Skater 2",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "Used to describe a hypothetical 3D platformer sequel to Skate or Die.",
+      "timestamp": "16:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mark McGwire",
+      "kind": "person",
+      "description": "Baseball slugger in the hosts' joke about a bat-wielding beat-em-up with a baseball mode.",
+      "timestamp": "31:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mark_McGwire",
+          "label": "Wikipedia: Mark McGwire",
+          "source": "wikipedia",
+          "note": "American baseball player and coach (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Field of Dreams",
+      "kind": "film_tv_music",
+      "description": "Baseball film referenced in the joke game idea.",
+      "timestamp": "31:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Field_of_Dreams",
+          "label": "Wikipedia: Field of Dreams",
+          "source": "wikipedia",
+          "note": "1989 film by Phil Alden Robinson"
+        }
+      ]
+    },
+    {
+      "name": "WWF Betrayal",
+      "kind": "game",
+      "description": "Game Boy Color WWF beat-em-up where Stephanie McMahon is kidnapped, raised as a parallel to non-sport games.",
+      "timestamp": "32:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_Betrayal",
+          "label": "Wikipedia: WWF Betrayal",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-24982/",
+          "label": "WWF Betrayal - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Stephanie McMahon",
+      "kind": "person",
+      "description": "Kidnapped in the story of WWF Betrayal.",
+      "timestamp": "33:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stephanie_McMahon",
+          "label": "Wikipedia: Stephanie McMahon",
+          "source": "wikipedia",
+          "note": "American businesswoman and professional wrestler (born 1976)"
+        }
+      ]
+    },
+    {
+      "name": "Vince McMahon",
+      "kind": "person",
+      "description": "WWF owner revealed as the culprit in WWF Betrayal.",
+      "timestamp": "33:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vince_McMahon",
+          "label": "Wikipedia: Vince McMahon",
+          "source": "wikipedia",
+          "note": "American professional wrestling promoter (born 1945)"
+        }
+      ]
+    },
+    {
+      "name": "Linda McMahon",
+      "kind": "person",
+      "description": "Wife of Vince McMahon, joked about in relation to the Department of Education.",
+      "timestamp": "33:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Linda_McMahon",
+          "label": "Wikipedia: Linda McMahon",
+          "source": "wikipedia",
+          "note": "American administrator and business executive (born 1948)"
+        }
+      ]
+    },
+    {
+      "name": "Man on Fire",
+      "kind": "film_tv_music",
+      "description": "Film about a kidnapping, compared to the WWF Betrayal plot.",
+      "timestamp": "34:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Man_on_Fire_(2004_film)",
+          "label": "Wikipedia: Man on Fire (2004 film)",
+          "source": "wikipedia",
+          "note": "2004 film by Tony Scott"
+        }
+      ]
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "NES game the final warehouse stage reminded the hosts of.",
+      "timestamp": "34:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Roller Games",
+      "kind": "game",
+      "description": "An earlier episode's game, a non-sport take on a sport.",
+      "timestamp": "32:20",
+      "links": [],
+      "episode_key": "372-rollergames",
+      "episode_title": "Rollergames"
+    },
+    {
+      "name": "The Rock",
+      "kind": "person",
+      "description": "Playable wrestler in WWF Betrayal.",
+      "timestamp": "32:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dwayne_Johnson",
+          "label": "Wikipedia: Dwayne Johnson",
+          "source": "wikipedia",
+          "note": "American actor and professional wrestler (born 1972)"
+        }
+      ]
+    },
+    {
+      "name": "Stone Cold Steve Austin",
+      "kind": "person",
+      "description": "Playable wrestler in WWF Betrayal.",
+      "timestamp": "32:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stone_Cold_Steve_Austin",
+          "label": "Wikipedia: Stone Cold Steve Austin",
+          "source": "wikipedia",
+          "note": "American wrestler & actor (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "The Undertaker",
+      "kind": "person",
+      "description": "Playable wrestler in WWF Betrayal.",
+      "timestamp": "32:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Undertaker",
+          "label": "Wikipedia: The Undertaker",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Triple H",
+      "kind": "person",
+      "description": "Playable wrestler in WWF Betrayal.",
+      "timestamp": "32:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Triple_H",
+          "label": "Wikipedia: Triple H",
+          "source": "wikipedia",
+          "note": "American business executive, professional wrestling promoter and wrestler (born 1969)"
+        }
+      ]
+    },
+    {
+      "name": "X Games",
+      "kind": "event_or_term",
+      "description": "Extreme sports event where the half pipe tricks would fit.",
+      "timestamp": "42:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_Games",
+          "label": "Wikipedia: X Games",
+          "source": "wikipedia",
+          "note": "Extreme sports tournament"
+        }
+      ]
+    },
+    {
+      "name": "Volcom",
+      "kind": "company",
+      "description": "Skate clothing brand joked about for posers.",
+      "timestamp": "40:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volcom",
+          "label": "Wikipedia: Volcom",
+          "source": "wikipedia",
+          "note": "Lifestyle brand"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "37:44",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

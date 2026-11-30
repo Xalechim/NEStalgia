@@ -1,0 +1,480 @@
+{
+  "episode": 372,
+  "title": "372 - Rollergames",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "d841301ead08",
+  "items": [
+    {
+      "name": "RollerGames (NES)",
+      "kind": "game",
+      "description": "The episode's game: a side-scrolling beat-'em-up and platformer on skates, based on the TV show.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RollerGames_(video_game)",
+          "label": "Wikipedia: RollerGames (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Rollergames",
+          "label": "Rollergames - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://konami.fandom.com/wiki/RollerGames_(NES)",
+          "label": "RollerGames (NES) - Konami Wiki",
+          "source": "other"
+        },
+        {
+          "url": "https://www.mobygames.com/game/11274/rollergames/",
+          "label": "RollerGames - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "RollerGames (TV series)",
+      "kind": "film_tv_music",
+      "description": "The 1989 televised roller derby spectacle that lasted one season and inspired the game.",
+      "timestamp": "00:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RollerGames",
+          "label": "Wikipedia: RollerGames",
+          "source": "wikipedia",
+          "note": "1989 TV series or program"
+        },
+        {
+          "url": "https://thetvdb.com/series/rollergames/episodes/7067531",
+          "label": "RollerGames - TheTVDB",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Roller derby",
+      "kind": "event_or_term",
+      "description": "The contact skating sport that the show gave a theatrical makeover.",
+      "timestamp": "01:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roller_derby",
+          "label": "Wikipedia: Roller derby",
+          "source": "wikipedia",
+          "note": "Contact sport on roller skates"
+        }
+      ]
+    },
+    {
+      "name": "Los Angeles T-Birds",
+      "kind": "team_or_league",
+      "description": "The show's heroic team, managed by Bill Griffith Jr., and a playable team in the game.",
+      "timestamp": "01:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roller_Games",
+          "label": "Wikipedia: Roller Games",
+          "source": "wikipedia",
+          "note": "Sports entertainment spectacle"
+        }
+      ]
+    },
+    {
+      "name": "Sports entertainment",
+      "kind": "event_or_term",
+      "description": "Scripted athletic contests built on characters and storylines, as in pro wrestling.",
+      "timestamp": "01:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sports_entertainment",
+          "label": "Wikipedia: Sports entertainment",
+          "source": "wikipedia",
+          "note": "Theatrical entertainment mimicking competitive sport"
+        }
+      ]
+    },
+    {
+      "name": "Dave Meltzer",
+      "kind": "person",
+      "description": "Wrestling journalist who rates matches out of five stars, cited as a model for scoring.",
+      "timestamp": "02:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dave_Meltzer",
+          "label": "Wikipedia: Dave Meltzer",
+          "source": "wikipedia",
+          "note": "American wrestling historian (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Macho Man Randy Savage",
+      "kind": "person",
+      "description": "Larger-than-life pro wrestler, used to compare cartoonish personalities.",
+      "timestamp": "08:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Randy_Savage",
+          "label": "Wikipedia: Randy Savage",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1952–2011)"
+        }
+      ]
+    },
+    {
+      "name": "Battletoads",
+      "kind": "game",
+      "description": "NES game with similar alternating beat-'em-up and obstacle levels, due in a later episode.",
+      "timestamp": "15:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)",
+          "label": "Wikipedia: Battletoads (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Roger Goodell",
+      "kind": "person",
+      "description": "NFL commissioner, used for a joke about a football version of the rescue plot.",
+      "timestamp": "16:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roger_Goodell",
+          "label": "Wikipedia: Roger Goodell",
+          "source": "wikipedia",
+          "note": "American businessman and NFL commissioner"
+        }
+      ]
+    },
+    {
+      "name": "Patrick Mahomes",
+      "kind": "person",
+      "description": "NFL quarterback in the hosts' joke football rescue party.",
+      "timestamp": "16:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patrick_Mahomes",
+          "label": "Wikipedia: Patrick Mahomes",
+          "source": "wikipedia",
+          "note": "American football player (born 1995)"
+        }
+      ]
+    },
+    {
+      "name": "Josh Allen",
+      "kind": "person",
+      "description": "Buffalo Bills quarterback in the same joke.",
+      "timestamp": "16:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Josh_Allen",
+          "label": "Wikipedia: Josh Allen",
+          "source": "wikipedia",
+          "note": "American football player (born 1996)"
+        }
+      ]
+    },
+    {
+      "name": "Joe Burrow",
+      "kind": "person",
+      "description": "Cincinnati Bengals quarterback in the same joke.",
+      "timestamp": "16:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Burrow",
+          "label": "Wikipedia: Joe Burrow",
+          "source": "wikipedia",
+          "note": "American football player (born 1996)"
+        }
+      ]
+    },
+    {
+      "name": "Dance Dance Revolution",
+      "kind": "game",
+      "description": "Rhythm game played on a dance pad, mentioned in the joke.",
+      "timestamp": "16:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
+          "label": "Wikipedia: Dance Dance Revolution",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Skate or Die 2",
+      "kind": "game",
+      "description": "The next episode's game, praised for modeling skateboard momentum and physics.",
+      "timestamp": "17:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die_2%3A_The_Search_for_Double_Trouble",
+          "label": "Wikipedia: Skate or Die 2: The Search for Double Trouble",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "151-skate-or-die",
+      "episode_title": "Skate or Die"
+    },
+    {
+      "name": "Skate or Die!",
+      "kind": "game",
+      "description": "The first game, cited for its emphasis on skateboard momentum.",
+      "timestamp": "24:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die!",
+          "label": "Wikipedia: Skate or Die!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "151-skate-or-die",
+      "episode_title": "Skate or Die"
+    },
+    {
+      "name": "Wally George",
+      "kind": "person",
+      "description": "Halftime commentator on the show, remembered for leaning into Miss Georgia Hayes.",
+      "timestamp": "27:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wally_George",
+          "label": "Wikipedia: Wally George",
+          "source": "wikipedia",
+          "note": "American television and radio commentator (1931–2003)"
+        }
+      ]
+    },
+    {
+      "name": "WCW Monday Nitro",
+      "kind": "film_tv_music",
+      "description": "Wrestling show that took its act on the road, cited for a Mall of America idea.",
+      "timestamp": "29:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WCW_Monday_Nitro",
+          "label": "Wikipedia: WCW Monday Nitro",
+          "source": "wikipedia",
+          "note": "Professional wrestling television program"
+        }
+      ]
+    },
+    {
+      "name": "Mall of America",
+      "kind": "other",
+      "description": "Minnesota shopping mall suggested as a venue for the show.",
+      "timestamp": "29:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mall_of_America",
+          "label": "Wikipedia: Mall of America",
+          "source": "wikipedia",
+          "note": "Megamall in Hennepin County, Minnesota, U.S."
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shooter whose NES version slows down with many enemies on screen.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "RollerGames (arcade)",
+      "kind": "game",
+      "description": "Konami's arcade version, a four-on-four skating brawler closer to the real show.",
+      "timestamp": "34:15",
+      "links": [
+        {
+          "url": "https://tcrf.net/RollerGames_(Arcade)",
+          "label": "RollerGames (Arcade) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://arcade-museum.com/Videogame/rollergames",
+          "label": "RollerGames - Arcade Museum",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "XFL",
+      "kind": "team_or_league",
+      "description": "Football league compared as another entertainment-first sport.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/XFL_(2001)",
+          "label": "Wikipedia: XFL (2001)",
+          "source": "wikipedia",
+          "note": "Former American football league"
+        }
+      ]
+    },
+    {
+      "name": "He Hate Me",
+      "kind": "person",
+      "description": "Rod Smart, the XFL player famous for his jersey nickname.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rod_Smart",
+          "label": "Wikipedia: Rod Smart",
+          "source": "wikipedia",
+          "note": "American football player (born 1977)"
+        }
+      ]
+    },
+    {
+      "name": "Tommy Maddox",
+      "kind": "person",
+      "description": "Quarterback who played in the XFL and later the NFL.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tommy_Maddox",
+          "label": "Wikipedia: Tommy Maddox",
+          "source": "wikipedia",
+          "note": "American football player (born 1971)"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Gretzky's 3D Hockey",
+      "kind": "game",
+      "description": "Arcade hockey game with one-on-one fights, compared with the arcade RollerGames.",
+      "timestamp": "37:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey",
+          "label": "Wikipedia: Wayne Gretzky's 3D Hockey",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Fighting game that had not yet come out when the arcade RollerGames appeared.",
+      "timestamp": "38:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "MAME",
+      "kind": "other",
+      "description": "Arcade emulator, contrasted with real cabinets and custom controls.",
+      "timestamp": "38:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MAME",
+          "label": "Wikipedia: MAME",
+          "source": "wikipedia",
+          "note": "Multi-system emulator"
+        }
+      ]
+    },
+    {
+      "name": "Big Buck Hunter",
+      "kind": "game",
+      "description": "Arcade hunting game that is easy to find in bars.",
+      "timestamp": "39:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Buck_Hunter",
+          "label": "Wikipedia: Big Buck Hunter",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "RollerJam",
+      "kind": "film_tv_music",
+      "description": "1999 TNN roller derby show that used inline skates and a banked track.",
+      "timestamp": "39:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RollerJam",
+          "label": "Wikipedia: RollerJam",
+          "source": "wikipedia",
+          "note": "American television series"
+        },
+        {
+          "url": "https://rollerderby.fandom.com/wiki/RollerJam",
+          "label": "RollerJam - Roller Derby Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Inline skates",
+      "kind": "event_or_term",
+      "description": "Rollerblades, compared with quad skates for speed and turning.",
+      "timestamp": "39:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Inline_skates",
+          "label": "Wikipedia: Inline skates",
+          "source": "wikipedia",
+          "note": "Boots with wheels arranged in a single line"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "Beat-'em-up that RollerGames is compared to, minus the good parts.",
+      "timestamp": "43:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list of essential NES games, where RollerGames is not essential.",
+      "timestamp": "41:14",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

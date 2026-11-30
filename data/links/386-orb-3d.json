@@ -1,0 +1,366 @@
+{
+  "episode": 386,
+  "title": "386 - Orb 3D",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "0b53c92fed86",
+  "items": [
+    {
+      "name": "Orb 3D",
+      "kind": "game",
+      "description": "This episode's game: a 1990 NES puzzle game where paddles steer a floating orb to hit targets in 3D space.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/nes/orb-3d",
+          "label": "Orb 3D - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Orb%203D%20%28USA%29_text.pdf",
+          "label": "Orb 3D (USA) manual - Internet Archive",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/orb-3d/",
+          "label": "Orb 3D - NES Guide",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Beyond the Black Hole",
+      "kind": "game",
+      "description": "The original computer game that Orb 3D was released as before the NES version.",
+      "timestamp": "02:44",
+      "links": [
+        {
+          "url": "https://mobygames.com/game/669/beyond-the-black-hole",
+          "label": "Beyond the Black Hole - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Software Toolworks",
+      "kind": "company",
+      "description": "The developer of Orb 3D, known for Chessmaster, Mavis Beacon and educational games.",
+      "timestamp": "02:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Software_Toolworks",
+          "label": "Wikipedia: The Software Toolworks",
+          "source": "wikipedia",
+          "note": "American software developer"
+        }
+      ]
+    },
+    {
+      "name": "Chessmaster",
+      "kind": "game",
+      "description": "The Software Toolworks chess series, which the hosts played earlier on the NES.",
+      "timestamp": "02:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chessmaster",
+          "label": "Wikipedia: Chessmaster",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "254-chessmaster",
+      "episode_title": "Chessmaster"
+    },
+    {
+      "name": "Mavis Beacon Teaches Typing",
+      "kind": "other",
+      "description": "The typing tutor software also made by the Software Toolworks.",
+      "timestamp": "02:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mavis_Beacon_Teaches_Typing",
+          "label": "Wikipedia: Mavis Beacon Teaches Typing",
+          "source": "wikipedia",
+          "note": "Software designed to teach touch typing"
+        }
+      ]
+    },
+    {
+      "name": "Mario's Early Years! Fun with Numbers",
+      "kind": "game",
+      "description": "One of the Software Toolworks' educational Mario games.",
+      "timestamp": "03:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario's_Early_Years!",
+          "label": "Wikipedia: Mario's Early Years!",
+          "source": "wikipedia",
+          "note": "1993-1994 video games"
+        },
+        {
+          "url": "https://mobygames.com/game/marios-early-years-fun-with-numbers",
+          "label": "Mario's Early Years: Fun with Numbers - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Mario's Early Years! Preschool Fun",
+      "kind": "game",
+      "description": "Another educational Mario game from the Software Toolworks.",
+      "timestamp": "03:21",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/60511/",
+          "label": "Mario's Early Years: Preschool Fun - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Orb 3D manual",
+      "kind": "website_or_article",
+      "description": "The manual describing the Greenovision 3D glasses and controls.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Orb%203D%20%28USA%29_text.pdf",
+          "label": "Orb 3D (USA) manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Anaglyph 3D glasses",
+      "kind": "event_or_term",
+      "description": "The red and blue stereoscopic glasses the hosts expected from the packaging.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anaglyph_3D",
+          "label": "Wikipedia: Anaglyph 3D",
+          "source": "wikipedia",
+          "note": "Method of representing images in 3D"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 3DS",
+      "kind": "hardware",
+      "description": "Compared to the glasses-free 3D effect the manual seemed to describe.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+          "label": "Wikipedia: Nintendo 3DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Breakout",
+      "kind": "game",
+      "description": "The paddle-and-ball arcade game that Orb 3D resembles.",
+      "timestamp": "04:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
+          "label": "Wikipedia: Breakout (video game)",
+          "source": "wikipedia",
+          "note": "1976 action video game"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "The paddle game the host first compared the controls to.",
+      "timestamp": "03:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pinball",
+      "kind": "event_or_term",
+      "description": "Level two uses pinball-style pins and the game is likened to breakout meets pinball.",
+      "timestamp": "06:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinball",
+          "label": "Wikipedia: Pinball",
+          "source": "wikipedia",
+          "note": "Arcade entertainment machine"
+        }
+      ],
+      "episode_key": "011-pinball",
+      "episode_title": "Pinball"
+    },
+    {
+      "name": "WarioWare",
+      "kind": "game",
+      "description": "Compared to Orb 3D because each level changes the rules quickly.",
+      "timestamp": "07:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WarioWare%2C_Inc.%3A_Mega_Microgames!",
+          "label": "Wikipedia: WarioWare, Inc.: Mega Microgames!",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Boy",
+      "kind": "hardware",
+      "description": "Nintendo's 3D console, suggested as the ideal home for Orb 3D.",
+      "timestamp": "10:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtual_Boy",
+          "label": "Wikipedia: Virtual Boy",
+          "source": "wikipedia",
+          "note": "1995 stereoscopic game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Mario's Tennis",
+      "kind": "game",
+      "description": "The Virtual Boy game the hosts played earlier, praised for conveying depth.",
+      "timestamp": "11:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario's_Tennis",
+          "label": "Wikipedia: Mario's Tennis",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Blockbuster",
+      "kind": "company",
+      "description": "The video rental chain where kids might have rented Orb 3D.",
+      "timestamp": "18:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+          "label": "Wikipedia: Blockbuster (retailer)",
+          "source": "wikipedia",
+          "note": "American video rental corporation (1985–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre the cover might have led players to expect.",
+      "timestamp": "18:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Steam",
+      "kind": "website_or_article",
+      "description": "The PC storefront where a neon indie Orb 3D might appear.",
+      "timestamp": "19:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steam_(service)",
+          "label": "Wikipedia: Steam (service)",
+          "source": "wikipedia",
+          "note": "Video game distribution platform"
+        }
+      ]
+    },
+    {
+      "name": "Synthwave",
+      "kind": "film_tv_music",
+      "description": "The music style imagined for a modern Orb 3D.",
+      "timestamp": "19:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Synthwave",
+          "label": "Wikipedia: Synthwave",
+          "source": "wikipedia",
+          "note": "Music genre"
+        }
+      ]
+    },
+    {
+      "name": "Miami Vice",
+      "kind": "film_tv_music",
+      "description": "Joked about as the theme of an Orb 2D sequel.",
+      "timestamp": "20:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Miami_Vice",
+          "label": "Wikipedia: Miami Vice",
+          "source": "wikipedia",
+          "note": "American crime drama television series (1984–1990)"
+        }
+      ]
+    },
+    {
+      "name": "Clair Obscur: Expedition 33",
+      "kind": "game",
+      "description": "The recent game one host joked the other played without the earlier entries.",
+      "timestamp": "20:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clair_Obscur%3A_Expedition_33",
+          "label": "Wikipedia: Clair Obscur: Expedition 33",
+          "source": "wikipedia",
+          "note": "2025 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Atari Jaguar",
+      "kind": "hardware",
+      "description": "Joked about as the home of a hypothetical Orb 4D.",
+      "timestamp": "22:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Jaguar",
+          "label": "Wikipedia: Atari Jaguar",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Tesseract",
+      "kind": "event_or_term",
+      "description": "The hypercube, a four-dimensional shape, discussed for Orb 4D.",
+      "timestamp": "22:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tesseract",
+          "label": "Wikipedia: Tesseract",
+          "source": "wikipedia",
+          "note": "Four-dimensional analogue of the cube"
+        }
+      ]
+    }
+  ]
+}

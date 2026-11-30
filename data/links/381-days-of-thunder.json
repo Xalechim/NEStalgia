@@ -1,0 +1,466 @@
+{
+  "episode": 381,
+  "title": "381 - Days of Thunder",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "028acaf38fa0",
+  "items": [
+    {
+      "name": "Days of Thunder (NES)",
+      "kind": "game",
+      "description": "The episode's game: a simplified NASCAR racer based on the Tom Cruise film, where you play rookie Cole Trickle.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Days_of_Thunder_(1990_video_game)",
+          "label": "Wikipedia: Days of Thunder (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 racing video game"
+        },
+        {
+          "url": "https://tcrf.net/Days_of_Thunder_(NES,_Beam_Software)",
+          "label": "Days of Thunder (NES, Beam Software) - The Cutting Room Floor",
+          "source": "other"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587218-days-of-thunder/data",
+          "label": "Days of Thunder Release Information - GameFAQs",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/details/days-of-thunder-nes-unpublished-chris-oberth",
+          "label": "Days of Thunder [NES] (Unpublished) - Internet Archive",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Days of Thunder (film)",
+      "kind": "film_tv_music",
+      "description": "The 1990 Tom Cruise NASCAR movie the game is based on; Mike and Sean hadn't seen it.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Days_of_Thunder",
+          "label": "Wikipedia: Days of Thunder",
+          "source": "wikipedia",
+          "note": "1990 sports action drama film by Tony Scott"
+        }
+      ]
+    },
+    {
+      "name": "Tom Cruise",
+      "kind": "person",
+      "description": "Stars in the movie as Cole Trickle and appears on the game's box art.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "label": "Wikipedia: Tom Cruise",
+          "source": "wikipedia",
+          "note": "American actor and film producer (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Randy Quaid",
+      "kind": "person",
+      "description": "Actor in Days of Thunder, praised as the cast highlight.",
+      "timestamp": "00:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Randy_Quaid",
+          "label": "Wikipedia: Randy Quaid",
+          "source": "wikipedia",
+          "note": "American actor (born 1950)"
+        }
+      ]
+    },
+    {
+      "name": "Robert Duvall",
+      "kind": "person",
+      "description": "Actor in the movie's cast.",
+      "timestamp": "00:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_Duvall",
+          "label": "Wikipedia: Robert Duvall",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (1931–2026)"
+        }
+      ]
+    },
+    {
+      "name": "Nicole Kidman",
+      "kind": "person",
+      "description": "Actress in the movie; joked about hugging the player after a win.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicole_Kidman",
+          "label": "Wikipedia: Nicole Kidman",
+          "source": "wikipedia",
+          "note": "Australian and American actress (born 1967)"
+        }
+      ]
+    },
+    {
+      "name": "John C. Reilly",
+      "kind": "person",
+      "description": "Actor in the movie's cast.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_C._Reilly",
+          "label": "Wikipedia: John C. Reilly",
+          "source": "wikipedia",
+          "note": "American actor (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun",
+      "kind": "film_tv_music",
+      "description": "The 1986 Tom Cruise film from the same team; Days of Thunder is called Top Gun for cars.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun",
+          "label": "Wikipedia: Top Gun",
+          "source": "wikipedia",
+          "note": "1986 action drama film by Tony Scott"
+        }
+      ],
+      "episode_key": "086-top-gun",
+      "episode_title": "TOP GUN"
+    },
+    {
+      "name": "NASCAR",
+      "kind": "event_or_term",
+      "description": "The stock car racing series the movie and game are about.",
+      "timestamp": "02:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NASCAR",
+          "label": "Wikipedia: NASCAR",
+          "source": "wikipedia",
+          "note": "American automobile racing company"
+        }
+      ]
+    },
+    {
+      "name": "Talladega Nights: The Ballad of Ricky Bobby",
+      "kind": "film_tv_music",
+      "description": "Will Ferrell NASCAR comedy that one host calls his Days of Thunder.",
+      "timestamp": "04:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Talladega_Nights%3A_The_Ballad_of_Ricky_Bobby",
+          "label": "Wikipedia: Talladega Nights: The Ballad of Ricky Bobby",
+          "source": "wikipedia",
+          "note": "2006 American sports comedy film"
+        }
+      ]
+    },
+    {
+      "name": "Dale Earnhardt",
+      "kind": "person",
+      "description": "NASCAR legend who is not in the movie.",
+      "timestamp": "04:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dale_Earnhardt",
+          "label": "Wikipedia: Dale Earnhardt",
+          "source": "wikipedia",
+          "note": "American racing driver (1951–2001)"
+        }
+      ]
+    },
+    {
+      "name": "NASCAR Thunder",
+      "kind": "game",
+      "description": "A NASCAR video game series Mike recalled when wondering about the title.",
+      "timestamp": "04:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NASCAR_Thunder_2002",
+          "label": "Wikipedia: NASCAR Thunder 2002",
+          "source": "wikipedia",
+          "note": "2001 video game developed by EA Tiburon and published by EA Sports"
+        }
+      ]
+    },
+    {
+      "name": "Formula One",
+      "kind": "event_or_term",
+      "description": "Open-wheel racing series mentioned alongside NASCAR, including team radio chatter.",
+      "timestamp": "05:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "label": "Wikipedia: Formula One",
+          "source": "wikipedia",
+          "note": "Motorsport championship held worldwide"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future (NES game)",
+      "kind": "game",
+      "description": "Movie tie-in game compared to Days of Thunder for how it adapts its film.",
+      "timestamp": "06:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_(1989_video_game)",
+          "label": "Wikipedia: Back to the Future (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Mighty Ducks",
+      "kind": "film_tv_music",
+      "description": "Hypothetical hockey game example of a movie that is easily turned into a game.",
+      "timestamp": "07:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Mighty_Ducks",
+          "label": "Wikipedia: The Mighty Ducks",
+          "source": "wikipedia",
+          "note": "Disney media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Days of Thunder NES manual",
+      "kind": "website_or_article",
+      "description": "The game's manual, with an overview in the voice of Cole Trickle's team.",
+      "timestamp": "08:26",
+      "links": [
+        {
+          "url": "https://archive.org/details/DaysOfThunderNESHiResScans",
+          "label": "Days of Thunder (NES) Manual Scans - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Daytona 500",
+      "kind": "event_or_term",
+      "description": "The race Cole Trickle is trying to win; the first track is Daytona Beach.",
+      "timestamp": "09:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daytona_500",
+          "label": "Wikipedia: Daytona 500",
+          "source": "wikipedia",
+          "note": "Auto race held in Daytona, Florida, United States"
+        }
+      ]
+    },
+    {
+      "name": "Gran Turismo",
+      "kind": "game",
+      "description": "Racing sim series cited for smooth apex-turn driving.",
+      "timestamp": "12:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_(series)",
+          "label": "Wikipedia: Gran Turismo (series)",
+          "source": "wikipedia",
+          "note": "Series of racing video games"
+        }
+      ]
+    },
+    {
+      "name": "Pit stop",
+      "kind": "event_or_term",
+      "description": "Racing pit stop, which the game turns into a minigame where you control each crew member.",
+      "timestamp": "17:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pit_stop",
+          "label": "Wikipedia: Pit stop",
+          "source": "wikipedia",
+          "note": "Mid race maintenance stops in autosport"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun: Maverick",
+      "kind": "film_tv_music",
+      "description": "The Top Gun sequel mentioned in the sequel discussion.",
+      "timestamp": "30:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun%3A_Maverick",
+          "label": "Wikipedia: Top Gun: Maverick",
+          "source": "wikipedia",
+          "note": "2022 action drama film by Joseph Kosinski"
+        }
+      ]
+    },
+    {
+      "name": "Margot Robbie",
+      "kind": "person",
+      "description": "Actress rumored for Days of Thunder 2.",
+      "timestamp": "31:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Margot_Robbie",
+          "label": "Wikipedia: Margot Robbie",
+          "source": "wikipedia",
+          "note": "Australian actress and film producer (born 1990)"
+        }
+      ]
+    },
+    {
+      "name": "Stephen A. Smith",
+      "kind": "person",
+      "description": "Sports commentator joked about taking a hot take on a racing incident.",
+      "timestamp": "32:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stephen_A._Smith",
+          "label": "Wikipedia: Stephen A. Smith",
+          "source": "wikipedia",
+          "note": "American TV personality (born 1967)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games; Days of Thunder did not make it.",
+      "timestamp": "34:16",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "Ranked: Days of Thunder falls below it.",
+      "timestamp": "38:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "Ranked above Days of Thunder.",
+      "timestamp": "39:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "077-rad-racer",
+      "episode_title": "RAD RACER"
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "Better than Days of Thunder in the racing rankings.",
+      "timestamp": "39:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "097-r-c-pro-am",
+      "episode_title": "R.C. PRO-AM"
+    },
+    {
+      "name": "Cobra Triangle",
+      "kind": "game",
+      "description": "Water racing game ranked above Days of Thunder.",
+      "timestamp": "39:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Triangle",
+          "label": "Wikipedia: Cobra Triangle",
+          "source": "wikipedia",
+          "note": "1989 NES game"
+        }
+      ],
+      "episode_key": "198-cobra-triangle",
+      "episode_title": "Cobra Triangle"
+    },
+    {
+      "name": "Al Unser Jr.'s Turbo Racing",
+      "kind": "game",
+      "description": "Hard racer ranked above Days of Thunder.",
+      "timestamp": "40:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Unser_Jr.'s_Turbo_Racing",
+          "label": "Wikipedia: Al Unser Jr.'s Turbo Racing",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "278-al-unser-jrs-turbo-racing",
+      "episode_title": "Al Unser Jr's Turbo Racing"
+    },
+    {
+      "name": "Rad Racer II",
+      "kind": "game",
+      "description": "Sequel that accelerates like Days of Thunder; ranked below it.",
+      "timestamp": "40:55",
+      "links": [],
+      "episode_key": "328-rad-racer-ii",
+      "episode_title": "Rad Racer II"
+    },
+    {
+      "name": "Bigfoot",
+      "kind": "game",
+      "description": "Monster truck game ranked below Days of Thunder.",
+      "timestamp": "40:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bigfoot_(video_game)",
+          "label": "Wikipedia: Bigfoot (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "348-bigfoot",
+      "episode_title": "Bigfoot"
+    },
+    {
+      "name": "Top Gun (NES)",
+      "kind": "game",
+      "description": "Its carrier landing sequence compared to Days of Thunder's pit stop.",
+      "timestamp": "41:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun_(1987_video_game)",
+          "label": "Wikipedia: Top Gun (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,654 @@
+{
+  "episode": 407,
+  "title": "407 - Dirty Harry",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "dd9cb03be66a",
+  "items": [
+    {
+      "name": "Dirty Harry",
+      "kind": "game",
+      "description": "The episode's game: a 1990 NES side-scroller where Harry cleans up San Francisco and takes on the Anaconda.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dirty_Harry_(1990_video_game)",
+          "label": "Wikipedia: Dirty Harry (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/29832/dirty-harry/",
+          "label": "Dirty Harry - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Dirty_Harry",
+          "label": "Dirty Harry - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Dirty%20Harry%20%28USA%29_text.pdf",
+          "label": "Dirty Harry NES manual (text) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Dirty Harry",
+      "kind": "film_tv_music",
+      "description": "The 1971 Clint Eastwood film that introduced the loose-cannon cop; the game shares no plot with it.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dirty_Harry",
+          "label": "Wikipedia: Dirty Harry",
+          "source": "wikipedia",
+          "note": "1971 film by Don Siegel"
+        }
+      ]
+    },
+    {
+      "name": "Clint Eastwood",
+      "kind": "person",
+      "description": "Star of the Dirty Harry films and director of Sudden Impact.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+          "label": "Wikipedia: Clint Eastwood",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1930)"
+        }
+      ]
+    },
+    {
+      "name": "Gran Torino",
+      "kind": "film_tv_music",
+      "description": "Eastwood film whose disapproving-glare gif was one host's main exposure to him.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Torino",
+          "label": "Wikipedia: Gran Torino",
+          "source": "wikipedia",
+          "note": "2008 film by Clint Eastwood"
+        }
+      ]
+    },
+    {
+      "name": "Fast & Furious",
+      "kind": "film_tv_music",
+      "description": "Used as a joke about how many sequels is too many in a movie franchise.",
+      "timestamp": "01:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fast_%26_Furious",
+          "label": "Wikipedia: Fast & Furious",
+          "source": "wikipedia",
+          "note": "Universal Pictures media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Sudden Impact",
+      "kind": "film_tv_music",
+      "description": "The fourth Dirty Harry film, directed by Eastwood; it contains the no-ketchup hot dog line.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sudden_Impact",
+          "label": "Wikipedia: Sudden Impact",
+          "source": "wikipedia",
+          "note": "1983 film by Clint Eastwood"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max 2",
+      "kind": "film_tv_music",
+      "description": "Sequel originally released as The Road Warrior, used as an example of untitled-number sequels.",
+      "timestamp": "02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_2",
+          "label": "Wikipedia: Mad Max 2",
+          "source": "wikipedia",
+          "note": "1981 Australian post-apocalyptic action film"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "Mentioned with The Empire Strikes Back as films whose titles were later changed.",
+      "timestamp": "02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+          "label": "Wikipedia: Star Wars (film)",
+          "source": "wikipedia",
+          "note": "1977 film by George Lucas"
+        }
+      ]
+    },
+    {
+      "name": "The Good, the Bad and the Ugly",
+      "kind": "film_tv_music",
+      "description": "Eastwood spaghetti western the hosts know him from.",
+      "timestamp": "03:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Good%2C_the_Bad_and_the_Ugly",
+          "label": "Wikipedia: The Good, the Bad and the Ugly",
+          "source": "wikipedia",
+          "note": "1966 film directed by Sergio Leone"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future Part III",
+      "kind": "film_tv_music",
+      "description": "Marty McFly pretends to be Clint Eastwood in this film.",
+      "timestamp": "03:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_III",
+          "label": "Wikipedia: Back to the Future Part III",
+          "source": "wikipedia",
+          "note": "1990 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "354-back-to-the-future-part-ii-iii",
+      "episode_title": "Back to the Future Part II & III"
+    },
+    {
+      "name": "Dollars Trilogy",
+      "kind": "film_tv_music",
+      "description": "The Man with No Name spaghetti westerns starring Eastwood.",
+      "timestamp": "03:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dollars_Trilogy",
+          "label": "Wikipedia: Dollars Trilogy",
+          "source": "wikipedia",
+          "note": "1964–1966 Western films directed by Sergio Leone"
+        }
+      ]
+    },
+    {
+      "name": "Spaghetti Western",
+      "kind": "event_or_term",
+      "description": "Italian-made westerns that made Eastwood famous.",
+      "timestamp": "03:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spaghetti_Western",
+          "label": "Wikipedia: Spaghetti Western",
+          "source": "wikipedia",
+          "note": "Italian Western subgenre"
+        }
+      ]
+    },
+    {
+      "name": "Invictus",
+      "kind": "film_tv_music",
+      "description": "Eastwood-directed film in the host's Blu-ray collection.",
+      "timestamp": "06:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Invictus_(film)",
+          "label": "Wikipedia: Invictus (film)",
+          "source": "wikipedia",
+          "note": "2009 biographical sports drama film"
+        }
+      ]
+    },
+    {
+      "name": "Zodiac",
+      "kind": "film_tv_music",
+      "description": "David Fincher's 2007 film, which references Dirty Harry.",
+      "timestamp": "06:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zodiac_(film)",
+          "label": "Wikipedia: Zodiac (film)",
+          "source": "wikipedia",
+          "note": "2007 film by David Fincher"
+        }
+      ]
+    },
+    {
+      "name": "David Fincher",
+      "kind": "person",
+      "description": "Director of Zodiac.",
+      "timestamp": "06:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Fincher",
+          "label": "Wikipedia: David Fincher",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Zodiac Killer",
+      "kind": "event_or_term",
+      "description": "Unidentified serial killer; Dirty Harry's villain was inspired by him.",
+      "timestamp": "06:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zodiac_Killer",
+          "label": "Wikipedia: Zodiac Killer",
+          "source": "wikipedia",
+          "note": "Serial killer in California in the 1960s"
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "kind": "company",
+      "description": "Joked about for its I'm Feeling Lucky button and anniversary Doodles.",
+      "timestamp": "07:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Google",
+          "label": "Wikipedia: Google",
+          "source": "wikipedia",
+          "note": "American multinational technology company"
+        }
+      ]
+    },
+    {
+      "name": "Google Doodle",
+      "kind": "event_or_term",
+      "description": "Special Google logos for anniversaries; hosts joke about pitching one for Dirty Harry.",
+      "timestamp": "08:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Google_Doodle",
+          "label": "Wikipedia: Google Doodle",
+          "source": "wikipedia",
+          "note": "Change to Google's logo on anniversaries and special days"
+        }
+      ]
+    },
+    {
+      "name": "Magnum Force",
+      "kind": "film_tv_music",
+      "description": "The second Dirty Harry film, asked about when the game's snakes came up.",
+      "timestamp": "11:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magnum_Force",
+          "label": "Wikipedia: Magnum Force",
+          "source": "wikipedia",
+          "note": "1973 American film"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones and the Raiders of the Lost Ark",
+      "kind": "film_tv_music",
+      "description": "Joked as the source of the game's snakes and laser floors.",
+      "timestamp": "11:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+          "label": "Wikipedia: Raiders of the Lost Ark",
+          "source": "wikipedia",
+          "note": "1981 adventure film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "James Bond",
+      "kind": "film_tv_music",
+      "description": "The 007 spy franchise, which the game's gadgets resemble.",
+      "timestamp": "11:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "Compared to the Dirty Harry sprite as a human-looking beat-em-up character.",
+      "timestamp": "11:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Joked about when praising the game's enterable side-scrolling city.",
+      "timestamp": "15:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Michael Jackson",
+      "kind": "person",
+      "description": "Joked about the white-suited disguise in the game.",
+      "timestamp": "21:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jackson",
+          "label": "Wikipedia: Michael Jackson",
+          "source": "wikipedia",
+          "note": "American singer and songwriter (1958–2009)"
+        }
+      ]
+    },
+    {
+      "name": "Dirty Harry film series",
+      "kind": "film_tv_music",
+      "description": "Five films from 1971 to 1988.",
+      "timestamp": "24:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dirty_Harry_(film_series)",
+          "label": "Wikipedia: Dirty Harry (film series)",
+          "source": "wikipedia",
+          "note": "American action film series"
+        }
+      ]
+    },
+    {
+      "name": "Alcatraz Island",
+      "kind": "other",
+      "description": "Setting of the game's final stage.",
+      "timestamp": "25:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alcatraz_Island",
+          "label": "Wikipedia: Alcatraz Island",
+          "source": "wikipedia",
+          "note": "Island in San Francisco Bay, California, US"
+        }
+      ]
+    },
+    {
+      "name": "San Francisco",
+      "kind": "other",
+      "description": "The city Harry patrols, in the films and the game.",
+      "timestamp": "08:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/San_Francisco",
+          "label": "Wikipedia: San Francisco",
+          "source": "wikipedia",
+          "note": "City and county in California, US"
+        }
+      ]
+    },
+    {
+      "name": "Hot dog",
+      "kind": "event_or_term",
+      "description": "Health pickup, and the source of the famous no-ketchup line.",
+      "timestamp": "26:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hot_dog",
+          "label": "Wikipedia: Hot dog",
+          "source": "wikipedia",
+          "note": "Sausage in a bun"
+        }
+      ]
+    },
+    {
+      "name": "Crab Rangoon",
+      "kind": "event_or_term",
+      "description": "Fried dumpling with cream cheese, joked about as a hot dog topping.",
+      "timestamp": "28:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crab_Rangoon",
+          "label": "Wikipedia: Crab Rangoon",
+          "source": "wikipedia",
+          "note": "American Chinese dumpling appetizers"
+        }
+      ]
+    },
+    {
+      "name": "Piccalilli",
+      "kind": "event_or_term",
+      "description": "Pickled pepper relish the hosts call a Western New York hot dog topping.",
+      "timestamp": "29:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Piccalilli",
+          "label": "Wikipedia: Piccalilli",
+          "source": "wikipedia",
+          "note": "British relish of chopped pickled vegetables and spices"
+        }
+      ]
+    },
+    {
+      "name": "Chicago-style hot dog",
+      "kind": "event_or_term",
+      "description": "Style with a full dill pickle, mentioned as a Chicago thing.",
+      "timestamp": "29:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chicago-style_hot_dog",
+          "label": "Wikipedia: Chicago-style hot dog",
+          "source": "wikipedia",
+          "note": "Regional variation of the American hot dog"
+        }
+      ]
+    },
+    {
+      "name": "Kingpin",
+      "kind": "other",
+      "description": "Marvel villain the Anaconda boss resembles.",
+      "timestamp": "30:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingpin_(character)",
+          "label": "Wikipedia: Kingpin (character)",
+          "source": "wikipedia",
+          "note": "Marvel Comics supervillain"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher",
+      "kind": "game",
+      "description": "NES game whose sprites resemble the Anaconda.",
+      "timestamp": "30:51",
+      "links": [],
+      "episode_key": "397-the-punisher",
+      "episode_title": "The Punisher"
+    },
+    {
+      "name": "Every Which Way but Loose",
+      "kind": "film_tv_music",
+      "description": "Eastwood film; Clyde the orangutan is the infinite lives password.",
+      "timestamp": "33:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Every_Which_Way_but_Loose",
+          "label": "Wikipedia: Every Which Way but Loose",
+          "source": "wikipedia",
+          "note": "1978 film by James Fargo"
+        }
+      ]
+    },
+    {
+      "name": "Play Misty for Me",
+      "kind": "film_tv_music",
+      "description": "Eastwood's directorial debut; Misty is a level-two password.",
+      "timestamp": "34:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Play_Misty_for_Me",
+          "label": "Wikipedia: Play Misty for Me",
+          "source": "wikipedia",
+          "note": "1971 psychological thriller film by Clint Eastwood"
+        }
+      ]
+    },
+    {
+      "name": "Space Cowboys",
+      "kind": "film_tv_music",
+      "description": "Eastwood film with no password reference in the game.",
+      "timestamp": "34:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Cowboys",
+          "label": "Wikipedia: Space Cowboys",
+          "source": "wikipedia",
+          "note": "2000 film by Clint Eastwood"
+        }
+      ]
+    },
+    {
+      "name": "J. Edgar",
+      "kind": "film_tv_music",
+      "description": "Eastwood-directed biopic of J. Edgar Hoover.",
+      "timestamp": "34:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/J._Edgar",
+          "label": "Wikipedia: J. Edgar",
+          "source": "wikipedia",
+          "note": "2011 film by Clint Eastwood"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games that the hosts vote on.",
+      "timestamp": "34:08",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Mighty Bomb Jack",
+      "kind": "game",
+      "description": "Tecmo 1986 platformer revisited in the catch-up segment, with bomb-order skipping.",
+      "timestamp": "38:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mighty_Bomb_Jack",
+          "label": "Wikipedia: Mighty Bomb Jack",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://tcrf.net/Mighty_Bomb_Jack",
+          "label": "Mighty Bomb Jack - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "049-mighty-bomb-jack",
+      "episode_title": "MIGHTY BOMB JACK"
+    },
+    {
+      "name": "Bomb Jack",
+      "kind": "game",
+      "description": "1984 arcade game that Mighty Bomb Jack follows.",
+      "timestamp": "39:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomb_Jack",
+          "label": "Wikipedia: Bomb Jack",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned as a game with level skipping.",
+      "timestamp": "41:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Ring King",
+      "kind": "game",
+      "description": "Next catch-up game Sean plans to play.",
+      "timestamp": "44:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ring_King",
+          "label": "Wikipedia: Ring King",
+          "source": "wikipedia",
+          "note": "1985 boxing video game"
+        }
+      ],
+      "episode_key": "064-ring-king",
+      "episode_title": "RING KING"
+    },
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "Racing game with 3D glasses, among Sean's upcoming catch-up games.",
+      "timestamp": "44:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "077-rad-racer",
+      "episode_title": "RAD RACER"
+    },
+    {
+      "name": "Cobra Command",
+      "kind": "game",
+      "description": "Another upcoming catch-up game.",
+      "timestamp": "44:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Command_(1988_video_game)",
+          "label": "Wikipedia: Cobra Command (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "137-cobra-command",
+      "episode_title": "Cobra Command"
+    }
+  ]
+}

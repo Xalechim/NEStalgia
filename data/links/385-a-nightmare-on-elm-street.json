@@ -1,0 +1,544 @@
+{
+  "episode": 385,
+  "title": "385 - A Nightmare on Elm Street",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "082db4706054",
+  "items": [
+    {
+      "name": "A Nightmare on Elm Street",
+      "kind": "game",
+      "description": "The episode's game: Rare's 1990 LJN action platformer, based mostly on Dream Warriors.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_(video_game)",
+          "label": "Wikipedia: A Nightmare on Elm Street (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.nintendolife.com/games/nes/a_nightmare_on_elm_street",
+          "label": "A Nightmare on Elm Street (1990) - Nintendo Life",
+          "source": "other"
+        },
+        {
+          "url": "https://classicgamesdb.com/platform/nes/a-nightmare-on-elm-street/",
+          "label": "A Nightmare on Elm Street (1990) - Classic Games DB",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesjunk.com/2023/10/08/elmstreet/",
+          "label": "A Nightmare on Elm Street NES review - NES Junk",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "Developer of this game, with a strong early NES record and some weaker licensed work.",
+      "timestamp": "02:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "Publisher of the game, known for licensed NES titles.",
+      "timestamp": "02:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Friday the 13th",
+      "kind": "game",
+      "description": "LJN's NES Friday the 13th, compared for its lurking Jason; developed by Atlas.",
+      "timestamp": "03:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_the_13th_(1989_video_game)",
+          "label": "Wikipedia: Friday the 13th (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "161-friday-the-13th",
+      "episode_title": "Friday the 13th"
+    },
+    {
+      "name": "NES Four Score",
+      "kind": "hardware",
+      "description": "Accessory that allows four players at once, which this game supports.",
+      "timestamp": "04:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        }
+      ]
+    },
+    {
+      "name": "Freddy Krueger",
+      "kind": "person",
+      "description": "The film villain whose bones the player collects.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freddy_Krueger",
+          "label": "Wikipedia: Freddy Krueger",
+          "source": "wikipedia",
+          "note": "Character from A Nightmare on Elm Street"
+        }
+      ]
+    },
+    {
+      "name": "A Nightmare on Elm Street 3: Dream Warriors",
+      "kind": "film_tv_music",
+      "description": "The 1987 film this game is most closely based on.",
+      "timestamp": "00:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street_3%3A_Dream_Warriors",
+          "label": "Wikipedia: A Nightmare on Elm Street 3: Dream Warriors",
+          "source": "wikipedia",
+          "note": "1987 film by Chuck Russell"
+        }
+      ]
+    },
+    {
+      "name": "A Nightmare on Elm Street",
+      "kind": "film_tv_music",
+      "description": "The original 1984 slasher film the hosts discuss and Sean has seen.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street",
+          "label": "Wikipedia: A Nightmare on Elm Street",
+          "source": "wikipedia",
+          "note": "1984 film by Wes Craven"
+        }
+      ]
+    },
+    {
+      "name": "Freddy vs. Jason",
+      "kind": "film_tv_music",
+      "description": "The 2003 crossover film Sean treats as part of the fan canon.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freddy_vs._Jason",
+          "label": "Wikipedia: Freddy vs. Jason",
+          "source": "wikipedia",
+          "note": "2003 American slasher film by Ronny Yu"
+        }
+      ]
+    },
+    {
+      "name": "Friday the 13th",
+      "kind": "film_tv_music",
+      "description": "The slasher film series featuring Jason Voorhees.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_the_13th_(franchise)",
+          "label": "Wikipedia: Friday the 13th (franchise)",
+          "source": "wikipedia",
+          "note": "American horror franchise"
+        }
+      ],
+      "episode_key": "161-friday-the-13th",
+      "episode_title": "Friday the 13th"
+    },
+    {
+      "name": "Michael Myers",
+      "kind": "person",
+      "description": "The Halloween slasher, compared with Freddy and Jason for scariness.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Myers_(Halloween)",
+          "label": "Wikipedia: Michael Myers (Halloween)",
+          "source": "wikipedia",
+          "note": "Fictional character in the Halloween franchise"
+        }
+      ]
+    },
+    {
+      "name": "Jason Voorhees",
+      "kind": "person",
+      "description": "The Friday the 13th villain, compared with Freddy.",
+      "timestamp": "01:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jason_Voorhees",
+          "label": "Wikipedia: Jason Voorhees",
+          "source": "wikipedia",
+          "note": "Antagonist of the Friday the 13th franchise"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Another NES game with a day and night cycle.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Dr. Jekyll and Mr. Hyde",
+      "kind": "game",
+      "description": "The NES game with a two-world mechanic, compared with this one.",
+      "timestamp": "05:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(video_game)",
+          "label": "Wikipedia: Dr. Jekyll and Mr. Hyde (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "174-dr-jekyll-and-mr-hyde",
+      "episode_title": "Dr. Jekyll and Mr. Hyde"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as an example of a game that never starts with an enemy rushing you.",
+      "timestamp": "08:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Naruto",
+      "kind": "film_tv_music",
+      "description": "Anime ninja series the hosts joke about when discussing ninja powers.",
+      "timestamp": "15:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Naruto",
+          "label": "Wikipedia: Naruto",
+          "source": "wikipedia",
+          "note": "Japanese manga series by Masashi Kishimoto"
+        }
+      ]
+    },
+    {
+      "name": "Chain Chomp",
+      "kind": "other",
+      "description": "Mario enemy the hosts compare Freddy's chain-of-beads boss form to.",
+      "timestamp": "16:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chain_Chomp",
+          "label": "Wikipedia: Chain Chomp",
+          "source": "wikipedia",
+          "note": "Mario series enemy"
+        }
+      ]
+    },
+    {
+      "name": "MobyGames",
+      "kind": "website_or_article",
+      "description": "Game database Mike uses for back-of-the-box text and trivia.",
+      "timestamp": "21:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MobyGames",
+          "label": "Wikipedia: MobyGames",
+          "source": "wikipedia",
+          "note": "Video game database"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Magazine that reported the early concept of playing as Freddy.",
+      "timestamp": "21:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Home",
+      "kind": "game",
+      "description": "Famous Famicom horror RPG, mentioned as too mechanical to be scary.",
+      "timestamp": "23:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sweet_Home_(video_game)",
+          "label": "Wikipedia: Sweet Home (video game)",
+          "source": "wikipedia",
+          "note": "1989 role-playing video game"
+        }
+      ],
+      "episode_key": "nb-022-sweet-home",
+      "episode_title": "Sweet Home"
+    },
+    {
+      "name": "Resident Evil 7",
+      "kind": "game",
+      "description": "Horror game Sean quit early on.",
+      "timestamp": "24:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_7%3A_Biohazard",
+          "label": "Wikipedia: Resident Evil 7: Biohazard",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Little Nightmares",
+      "kind": "game",
+      "description": "Indie side-scrolling horror game with a dream-like feel.",
+      "timestamp": "25:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Nightmares",
+          "label": "Wikipedia: Little Nightmares",
+          "source": "wikipedia",
+          "note": "2017 puzzle-solving horror game"
+        }
+      ]
+    },
+    {
+      "name": "Psychonauts",
+      "kind": "game",
+      "description": "Platformer set in dreams and minds, cited as a dream-state game.",
+      "timestamp": "25:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Psychonauts",
+          "label": "Wikipedia: Psychonauts",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Johnny Depp",
+      "kind": "person",
+      "description": "Actor who appeared in the 1984 film as a young man.",
+      "timestamp": "29:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Johnny_Depp",
+          "label": "Wikipedia: Johnny Depp",
+          "source": "wikipedia",
+          "note": "American actor (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Nintendo's crossover fighter, where Freddy has not appeared.",
+      "timestamp": "29:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Dead by Daylight",
+      "kind": "game",
+      "description": "Asymmetric multiplayer horror game that includes Freddy and many other horror icons.",
+      "timestamp": "29:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dead_by_Daylight",
+          "label": "Wikipedia: Dead by Daylight",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Five Nights at Freddy's",
+      "kind": "game",
+      "description": "Horror franchise whose bear character appears in Dead by Daylight.",
+      "timestamp": "30:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Five_Nights_at_Freddy's_(video_game)",
+          "label": "Wikipedia: Five Nights at Freddy's (video game)",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nemesis",
+      "kind": "person",
+      "description": "Resident Evil villain, also a Dead by Daylight character.",
+      "timestamp": "30:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nemesis_(Resident_Evil)",
+          "label": "Wikipedia: Nemesis (Resident Evil)",
+          "source": "wikipedia",
+          "note": "Fictional character in Resident Evil franchise"
+        }
+      ]
+    },
+    {
+      "name": "Bloodborne",
+      "kind": "game",
+      "description": "FromSoftware game Sean likens the Deathslinger's look to.",
+      "timestamp": "30:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bloodborne",
+          "label": "Wikipedia: Bloodborne",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Angry Video Game Nerd",
+      "kind": "person",
+      "description": "Web series whose four-player footage Mike watched.",
+      "timestamp": "32:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angry_Video_Game_Nerd",
+          "label": "Wikipedia: Angry Video Game Nerd",
+          "source": "wikipedia",
+          "note": "American retro gaming review comedy web series"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Run-and-gun game used in a joke about Freddy crossing genres.",
+      "timestamp": "23:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Joked about as a genre Freddy could appear in.",
+      "timestamp": "23:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "game",
+      "description": "Movie game Sean respects for building mechanics from the film.",
+      "timestamp": "36:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1990_video_game)",
+          "label": "Wikipedia: Ghostbusters (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Jaws",
+      "kind": "game",
+      "description": "NES game that tried to make mechanics from the movie.",
+      "timestamp": "36:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "081-jaws",
+      "episode_title": "JAWS"
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Joked about as a modern open-ended take on this game.",
+      "timestamp": "38:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Orb 3D",
+      "kind": "game",
+      "description": "The next episode's game.",
+      "timestamp": "38:38",
+      "links": [],
+      "episode_key": "386-orb-3d",
+      "episode_title": "Orb-3D"
+    }
+  ]
+}

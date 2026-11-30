@@ -1,0 +1,395 @@
+{
+  "episode": 403,
+  "title": "403 - Rad Gravity",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "9497029349b6",
+  "items": [
+    {
+      "name": "The Adventures of Rad Gravity",
+      "kind": "game",
+      "description": "The episode's main game, a 1990 sci-fi platformer from Interplay where Rad and Kakos reactivate the galaxy's CompuMinds.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Rad_Gravity",
+          "label": "Wikipedia: The Adventures of Rad Gravity",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/The_Adventures_of_Rad_Gravity",
+          "label": "StrategyWiki: The Adventures of Rad Gravity",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/wd/3030-14621",
+          "label": "Giant Bomb: Adventures of Rad Gravity",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.destructoid.com/?p=33728",
+          "label": "Destructoid: RetRose Tinted: Rad Gravity",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Digger T. Rock",
+      "kind": "game",
+      "description": "Sean's joking pick for a December 1990 birth-month game, released the same month as Rad Gravity.",
+      "timestamp": "01:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Digger_T._Rock",
+          "label": "Wikipedia: Digger T. Rock",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/digger-t-rock-the-legend-of-the-lost-city/",
+          "label": "Hardcore Gaming 101: Digger T. Rock",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "406-digger-t-rock",
+      "episode_title": "Digger T. Rock"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on which NES games are essential.",
+      "timestamp": "01:11",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Wasteland",
+      "kind": "game",
+      "description": "Interplay's early computer RPG, made by the same designer as Rad Gravity.",
+      "timestamp": "08:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wasteland_(video_game)",
+          "label": "Wikipedia: Wasteland (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Interplay Productions",
+      "kind": "company",
+      "description": "The developer of Rad Gravity and Wasteland.",
+      "timestamp": "08:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Interplay_Entertainment",
+          "label": "Wikipedia: Interplay Entertainment",
+          "source": "wikipedia",
+          "note": "American video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Silver Surfer",
+      "kind": "game",
+      "description": "An earlier episode's game that also had a long comic book story in the manual and a 'rad' name.",
+      "timestamp": "03:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silver_Surfer_(video_game)",
+          "label": "Wikipedia: Silver Surfer (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Maniac Mansion",
+      "kind": "game",
+      "description": "Another Western-made NES game that felt different from typical NES games.",
+      "timestamp": "07:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Maniac_Mansion",
+          "label": "Wikipedia: Maniac Mansion",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "367-maniac-mansion",
+      "episode_title": "Maniac Mansion"
+    },
+    {
+      "name": "A Boy and His Blob: Trouble on Blobolonia",
+      "kind": "game",
+      "description": "Another Western-developed NES game, cited alongside Maniac Mansion.",
+      "timestamp": "07:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Boy_and_His_Blob%3A_Trouble_on_Blobolonia",
+          "label": "Wikipedia: A Boy and His Blob: Trouble on Blobolonia",
+          "source": "wikipedia",
+          "note": "1989 NES video game"
+        }
+      ]
+    },
+    {
+      "name": "Flash Gordon",
+      "kind": "film_tv_music",
+      "description": "Classic space-opera hero that Rad Gravity's pulp style evokes.",
+      "timestamp": "05:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flash_Gordon",
+          "label": "Wikipedia: Flash Gordon",
+          "source": "wikipedia",
+          "note": "Comic strip character created 1934"
+        }
+      ]
+    },
+    {
+      "name": "Thunderbirds",
+      "kind": "film_tv_music",
+      "description": "1960s puppet sci-fi series the hosts thought Rad's look resembled.",
+      "timestamp": "05:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thunderbirds_(TV_series)",
+          "label": "Wikipedia: Thunderbirds (TV series)",
+          "source": "wikipedia",
+          "note": "British science fiction television series (1965–1966)"
+        }
+      ],
+      "episode_key": "377-thunderbirds",
+      "episode_title": "Thunderbirds"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Compared with Rad Gravity's non-linear planet order, which lacks Metroid-style unlocks.",
+      "timestamp": "14:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "No Man's Sky",
+      "kind": "game",
+      "description": "Joked about as the 'NES No Man's Sky' for finding coordinates to new planets.",
+      "timestamp": "15:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/No_Man's_Sky",
+          "label": "Wikipedia: No Man's Sky",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Used as a comparison for enemies with attack patterns.",
+      "timestamp": "11:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared for enemies that simply appear in front of you.",
+      "timestamp": "11:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Ninja Gaiden II: The Dark Sword of Chaos",
+      "kind": "game",
+      "description": "An NES game with wind gusts that make platforming harder.",
+      "timestamp": "22:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_II%3A_The_Dark_Sword_of_Chaos",
+          "label": "Wikipedia: Ninja Gaiden II: The Dark Sword of Chaos",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "308-ninja-gaiden-ii-the-dark-sword-of-chaos",
+      "episode_title": "Ninja Gaiden II: The Dark Sword of Chaos"
+    },
+    {
+      "name": "Super Mario Bros.: The Lost Levels",
+      "kind": "game",
+      "description": "Covered in an earlier episode, it also has wind levels.",
+      "timestamp": "22:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.%3A_The_Lost_Levels",
+          "label": "Wikipedia: Super Mario Bros.: The Lost Levels",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ratchet & Clank",
+      "kind": "game",
+      "description": "Compared for weapons that are fun to play around with rather than required.",
+      "timestamp": "25:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_(2002_video_game)",
+          "label": "Wikipedia: Ratchet & Clank (2002 video game)",
+          "source": "wikipedia",
+          "note": "Platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari 800",
+      "kind": "hardware",
+      "description": "Microcomputer the game feels like it was originally made for.",
+      "timestamp": "31:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+          "label": "Wikipedia: Atari 8-bit computers",
+          "source": "wikipedia",
+          "note": "1979–1991 home computer series"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Microcomputer the game feels like it was originally made for.",
+      "timestamp": "31:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Mr. Burns",
+      "kind": "film_tv_music",
+      "description": "The Simpsons villain, whose finger-steepling Rad's idle animation resembles.",
+      "timestamp": "29:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mr._Burns",
+          "label": "Wikipedia: Mr. Burns",
+          "source": "wikipedia",
+          "note": "Fictional character from The Simpsons franchise"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Sonic's foot-tapping idle animation was compared with Rad's.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Mario falling asleep when idle was compared with Sonic's impatience.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Joked about as a game help line for stuck kids.",
+      "timestamp": "34:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters theme song",
+      "kind": "film_tv_music",
+      "description": "The theme song was name-checked as a joke about whom to call.",
+      "timestamp": "34:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(song)",
+          "label": "Wikipedia: Ghostbusters (song)",
+          "source": "wikipedia",
+          "note": "1984 single by Ray Parker Jr."
+        }
+      ]
+    },
+    {
+      "name": "Platform game",
+      "kind": "event_or_term",
+      "description": "The genre of Rad Gravity, with stage-by-stage side-scrolling play.",
+      "timestamp": "02:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Platformer",
+          "label": "Wikipedia: Platformer",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    }
+  ]
+}

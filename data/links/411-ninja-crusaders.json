@@ -1,0 +1,475 @@
+{
+  "episode": 411,
+  "title": "411 - Ninja Crusaders",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e93abe0f32bb",
+  "items": [
+    {
+      "name": "Ninja Crusaders",
+      "kind": "game",
+      "description": "This episode's game: an NES side-scrolling ninja platformer where heroes transform into animals to fight aliens and robots.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Crusaders",
+          "label": "Wikipedia: Ninja Crusaders",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/ninja-crusaders/",
+          "label": "Ninja Crusaders - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/29726/ninja-crusaders/",
+          "label": "Ninja Crusaders - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Ninja_Crusaders",
+          "label": "Ninja Crusaders - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "The NES ninja action series the hosts compare Ninja Crusaders to for plot and movement.",
+      "timestamp": "01:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Compared for its robot-and-alien plot and two-player focus.",
+      "timestamp": "01:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Metal Gear Solid 4",
+      "kind": "game",
+      "description": "Joked about as the source of robot designs in the game.",
+      "timestamp": "01:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_4%3A_Guns_of_the_Patriots",
+          "label": "Wikipedia: Metal Gear Solid 4: Guns of the Patriots",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Blade",
+      "kind": "film_tv_music",
+      "description": "A Hong Kong martial arts film that Criterion is releasing, brought up because of the hero named Blade.",
+      "timestamp": "02:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Blade_(film)",
+          "label": "Wikipedia: The Blade (film)",
+          "source": "wikipedia",
+          "note": "1995 Hong Kong film by Tsui Hark"
+        },
+        {
+          "url": "https://www.criterion.com/films/34862-the-blade",
+          "label": "The Blade - Criterion Collection",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Criterion Collection",
+      "kind": "company",
+      "description": "The home-video label releasing The Blade.",
+      "timestamp": "02:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Criterion_Collection",
+          "label": "Wikipedia: The Criterion Collection",
+          "source": "wikipedia",
+          "note": "American home video distribution company"
+        }
+      ]
+    },
+    {
+      "name": "Cowboys & Aliens",
+      "kind": "film_tv_music",
+      "description": "2011 film with Daniel Craig and Harrison Ford, compared to the game's ambition.",
+      "timestamp": "03:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cowboys_%26_Aliens",
+          "label": "Wikipedia: Cowboys & Aliens",
+          "source": "wikipedia",
+          "note": "2011 film by Jon Favreau"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "Suggested as the spark for the late-80s ninja craze; first comics by Laird and Eastman in 1984.",
+      "timestamp": "03:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "The Karate Kid",
+      "kind": "film_tv_music",
+      "description": "Mentioned as a martial arts hit that helped fuel the trend.",
+      "timestamp": "04:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid",
+          "label": "Wikipedia: The Karate Kid",
+          "source": "wikipedia",
+          "note": "1984 film by John Avildsen"
+        }
+      ],
+      "episode_key": "082-the-karate-kid",
+      "episode_title": "THE KARATE KID"
+    },
+    {
+      "name": "Kevin Eastman and Peter Laird",
+      "kind": "person",
+      "description": "Creators of the Ninja Turtles comics.",
+      "timestamp": "04:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kevin_Eastman",
+          "label": "Wikipedia: Kevin Eastman",
+          "source": "wikipedia",
+          "note": "American comic book artist and writer"
+        }
+      ]
+    },
+    {
+      "name": "Animorphs",
+      "kind": "film_tv_music",
+      "description": "Book and TV series about kids who transform into animals.",
+      "timestamp": "07:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Animorphs",
+          "label": "Wikipedia: Animorphs",
+          "source": "wikipedia",
+          "note": "Science fantasy young adult book series"
+        }
+      ]
+    },
+    {
+      "name": "Little Nemo: The Dream Master",
+      "kind": "game",
+      "description": "NES game where you ride animals, offered as a prior animal-transformation example.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Nemo%3A_The_Dream_Master",
+          "label": "Wikipedia: Little Nemo: The Dream Master",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "364-little-nemo-the-dream-master",
+      "episode_title": "Little Nemo: The Dream Master"
+    },
+    {
+      "name": "Castlevania III: Dracula's Curse",
+      "kind": "game",
+      "description": "Alucard can turn into a bat, cited as an earlier transformation mechanic.",
+      "timestamp": "08:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_III%3A_Dracula's_Curse",
+          "label": "Wikipedia: Castlevania III: Dracula's Curse",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "357-castlevania-iii-draculas-curse",
+      "episode_title": "Castlevania III: Dracula's Curse"
+    },
+    {
+      "name": "Alucard",
+      "kind": "other",
+      "description": "Castlevania III ally who transforms into a bat.",
+      "timestamp": "08:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alucard_(Castlevania)",
+          "label": "Wikipedia: Alucard (Castlevania)",
+          "source": "wikipedia",
+          "note": "Fictional character in Castlevania video games"
+        }
+      ]
+    },
+    {
+      "name": "Jackie Chan's Action Kung Fu",
+      "kind": "game",
+      "description": "An earlier episode's game, whose unlimited-continue design Joe disliked.",
+      "timestamp": "13:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackie_Chan's_Action_Kung_Fu",
+          "label": "Wikipedia: Jackie Chan's Action Kung Fu",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "409-jackie-chans-action-kung-fu",
+      "episode_title": "Jackie Chan's Action Kung-Fu"
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "Genre the hosts abbreviate as shmup and keep comparing the game to.",
+      "timestamp": "12:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Beat 'em up",
+      "kind": "event_or_term",
+      "description": "Genre; the hosts joke about calling them bups.",
+      "timestamp": "19:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beat_'em_up",
+          "label": "Wikipedia: Beat 'em up",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Shuriken",
+      "kind": "event_or_term",
+      "description": "Throwing star weapon that turns you into the tiger.",
+      "timestamp": "05:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shuriken",
+          "label": "Wikipedia: Shuriken",
+          "source": "wikipedia",
+          "note": "Throwable Japanese concealed weapon"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared as a game you can enjoy without reaching the end.",
+      "timestamp": "27:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Mario villain; the hosts joke about the Goombas being his army.",
+      "timestamp": "31:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Goomba",
+      "kind": "other",
+      "description": "Mario enemy mentioned in a joke about story.",
+      "timestamp": "31:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goomba",
+          "label": "Wikipedia: Goomba",
+          "source": "wikipedia",
+          "note": "Super Mario character"
+        }
+      ]
+    },
+    {
+      "name": "Gremlins",
+      "kind": "film_tv_music",
+      "description": "Used for a joke that you should not play the game at night.",
+      "timestamp": "43:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins",
+          "label": "Wikipedia: Gremlins",
+          "source": "wikipedia",
+          "note": "1984 film by Joe Dante"
+        }
+      ]
+    },
+    {
+      "name": "Xenomorph",
+      "kind": "film_tv_music",
+      "description": "The 80s and 90s habit of copying Xenomorph designs for alien enemies and bosses.",
+      "timestamp": "35:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xenomorph",
+          "label": "Wikipedia: Xenomorph",
+          "source": "wikipedia",
+          "note": "Alien franchise extraterrestrial species"
+        }
+      ]
+    },
+    {
+      "name": "NMK",
+      "kind": "company",
+      "description": "The Japanese developer of Ninja Crusaders, which moved on to arcade shooters.",
+      "timestamp": "40:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NMK_(company)",
+          "label": "Wikipedia: NMK (company)",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Thunder Dragon",
+      "kind": "game",
+      "description": "NMK arcade shooter the developer moved on to.",
+      "timestamp": "40:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thunder_Dragon",
+          "label": "Wikipedia: Thunder Dragon",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Black Heart",
+      "kind": "game",
+      "description": "NMK arcade shooter the developer moved on to.",
+      "timestamp": "40:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Heart_(video_game)",
+          "label": "Wikipedia: Black Heart (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://kotaku.com/games/arcade-archives-hacha-mecha-fighter",
+          "label": "Arcade Archives Hacha Mecha Fighter - Kotaku",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Hacha Mecha Fighter",
+      "kind": "game",
+      "description": "NMK shooter whose name Mike botched; a shmup despite sounding like a fighting game.",
+      "timestamp": "40:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hacha_Mecha_Fighter",
+          "label": "Wikipedia: Hacha Mecha Fighter",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Arcade Archives",
+      "kind": "other",
+      "description": "Hamster's series of arcade ports on PS5 and Switch, where the NMK shooters are sold.",
+      "timestamp": "40:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arcade_Archives",
+          "label": "Wikipedia: Arcade Archives",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo World Cup",
+      "kind": "game",
+      "description": "Next week's game, an NES soccer title (transcript hears it as Ninja World Cup).",
+      "timestamp": "48:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_World_Cup",
+          "label": "Wikipedia: Nintendo World Cup",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "412-nintendo-world-cup",
+      "episode_title": "Nintendo World Cup"
+    },
+    {
+      "name": "Shadow of the Ninja",
+      "kind": "game",
+      "description": "Upcoming ninja NES game.",
+      "timestamp": "48:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadow_of_the_Ninja",
+          "label": "Wikipedia: Shadow of the Ninja",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "414-shadow-of-the-ninja",
+      "episode_title": "Shadow of the Ninja"
+    }
+  ]
+}

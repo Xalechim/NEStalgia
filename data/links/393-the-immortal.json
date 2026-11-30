@@ -1,0 +1,430 @@
+{
+  "episode": 393,
+  "title": "393 - The Immortal",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "d5cf04e09655",
+  "items": [
+    {
+      "name": "The Immortal",
+      "kind": "game",
+      "description": "The episode's game: an isometric, trap-filled action adventure about an old wizard, by Will Harvey and Electronic Arts.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Immortal_(video_game)",
+          "label": "Wikipedia: The Immortal (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/The_Immortal",
+          "label": "The Immortal - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/2532/the-immortal/",
+          "label": "The Immortal (1990) - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.denofgeek.com/games/the-immortal-nes-dark-souls/",
+          "label": "Why The Immortal for NES Was More Difficult Than Dark Souls Will Ever Be",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Will Harvey",
+      "kind": "person",
+      "description": "Designer of The Immortal, credited in the title; later founded internet companies after this, his last game.",
+      "timestamp": "01:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Will_Harvey",
+          "label": "Wikipedia: Will Harvey",
+          "source": "wikipedia",
+          "note": "American computer programmer and businessperson (born 1966/1967)"
+        },
+        {
+          "url": "https://www.mobygames.com/person/409/will-harvey/",
+          "label": "Will Harvey - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Arts",
+      "kind": "company",
+      "description": "Publisher of The Immortal, which credited its artists with photos in the instruction booklet.",
+      "timestamp": "01:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Arts",
+          "label": "Wikipedia: Electronic Arts",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Shadowgate",
+      "kind": "game",
+      "description": "Point-and-click adventure with many ways to die, used as the main comparison for The Immortal.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadowgate",
+          "label": "Wikipedia: Shadowgate",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/shadowgate/",
+          "label": "Shadowgate - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "246-shadowgate",
+      "episode_title": "Shadowgate"
+    },
+    {
+      "name": "Shadowrun",
+      "kind": "game",
+      "description": "Isometric RPG that one host briefly thought The Immortal resembled.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadowrun_(1993_video_game)",
+          "label": "Wikipedia: Shadowrun (1993 video game)",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Isometric video game graphics",
+      "kind": "event_or_term",
+      "description": "The angled viewpoint used for exploring The Immortal's dungeon.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Isometric_video_game_graphics",
+          "label": "Wikipedia: Isometric video game graphics",
+          "source": "wikipedia",
+          "note": "Type of video game graphics"
+        }
+      ]
+    },
+    {
+      "name": "Vampire bat",
+      "kind": "event_or_term",
+      "description": "The hosts joke about the bats in the game being described as vampire bats.",
+      "timestamp": "07:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vampire_bat",
+          "label": "Wikipedia: Vampire bat",
+          "source": "wikipedia",
+          "note": "Subfamily of bats"
+        }
+      ]
+    },
+    {
+      "name": "Dracula",
+      "kind": "film_tv_music",
+      "description": "Joked about when discussing whether the vampire bats could turn into him.",
+      "timestamp": "07:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dracula",
+          "label": "Wikipedia: Dracula",
+          "source": "wikipedia",
+          "note": "1897 novel by Bram Stoker"
+        }
+      ]
+    },
+    {
+      "name": "Digital rights management",
+      "kind": "event_or_term",
+      "description": "One host wonders if the Codex of the Serpent hint book worked like copy protection.",
+      "timestamp": "11:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Digital_rights_management",
+          "label": "Wikipedia: Digital rights management",
+          "source": "wikipedia",
+          "note": "Technology to control access to copyrighted works and prevent unauthorized copying"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Its NES release came with a first-dungeon walkthrough, compared to The Immortal's manual.",
+      "timestamp": "12:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Website with guides the hosts used to solve the puzzles, including the amulet room.",
+      "timestamp": "12:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Will-o'-the-wisp",
+      "kind": "event_or_term",
+      "description": "The floating lights in the game's early levels that can be turned into a force field.",
+      "timestamp": "12:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Will-o'-the-wisp",
+          "label": "Wikipedia: Will-o'-the-wisp",
+          "source": "wikipedia",
+          "note": "Atmospheric ghost lights"
+        }
+      ]
+    },
+    {
+      "name": "Speedrun",
+      "kind": "event_or_term",
+      "description": "Mentioned as a way experts might skip the green slime room.",
+      "timestamp": "14:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Speedrunning",
+          "label": "Wikipedia: Speedrunning",
+          "source": "wikipedia",
+          "note": "Act of playing a video game as quickly as possible"
+        }
+      ]
+    },
+    {
+      "name": "Gandalf",
+      "kind": "film_tv_music",
+      "description": "The staff-like beam of light in the amulet room was mistaken for his staff.",
+      "timestamp": "19:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gandalf",
+          "label": "Wikipedia: Gandalf",
+          "source": "wikipedia",
+          "note": "Fictional character created by J. R. R. Tolkien"
+        }
+      ]
+    },
+    {
+      "name": "Rock 'Em Sock 'Em Robots",
+      "kind": "other",
+      "description": "Toy used to describe the game's one-on-one duel combat system.",
+      "timestamp": "22:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rock_'Em_Sock_'Em_Robots",
+          "label": "Wikipedia: Rock 'Em Sock 'Em Robots",
+          "source": "wikipedia",
+          "note": "Two-player action toy and game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII Rebirth",
+      "kind": "game",
+      "description": "Its boxing minigame requires reading enemy tells, like The Immortal's duels.",
+      "timestamp": "25:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth",
+          "label": "Wikipedia: Final Fantasy VII Rebirth",
+          "source": "wikipedia",
+          "note": "2024 video game"
+        }
+      ]
+    },
+    {
+      "name": "Elden Ring",
+      "kind": "game",
+      "description": "Cited for its style of players leaving vague hint notes for others.",
+      "timestamp": "30:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elden_Ring",
+          "label": "Wikipedia: Elden Ring",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man 3",
+      "kind": "game",
+      "description": "The next episode's game, mentioned as having freer final boss fights.",
+      "timestamp": "50:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_3",
+          "label": "Wikipedia: Mega Man 3",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "394-mega-man-3",
+      "episode_title": "Mega Man 3"
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "Cheat device the hosts say they would have used on a hard game like this.",
+      "timestamp": "55:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        }
+      ]
+    },
+    {
+      "name": "GameShark",
+      "kind": "hardware",
+      "description": "Cheat device one host used growing up on later consoles.",
+      "timestamp": "55:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameShark",
+          "label": "Wikipedia: GameShark",
+          "source": "wikipedia",
+          "note": "Brand of video game cheating devices"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "One of the few NES games a host played as a kid.",
+      "timestamp": "55:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "game",
+      "description": "One of the few NES games a host played as a kid.",
+      "timestamp": "55:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(NES_video_game)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Quest 64",
+      "kind": "game",
+      "description": "N64 RPG that came with a strategy guide a host never read.",
+      "timestamp": "56:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Quest_64",
+          "label": "Wikipedia: Quest 64",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Red and Blue",
+      "kind": "game",
+      "description": "Games whose strategy guides a host read until the pages fell off.",
+      "timestamp": "57:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+          "label": "Wikipedia: Pokémon Red, Blue, and Yellow",
+          "source": "wikipedia",
+          "note": "1996 video games"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "kind": "game",
+      "description": "Another game whose strategy guide a host loved to reread.",
+      "timestamp": "57:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
+          "label": "Wikipedia: The Legend of Zelda: Ocarina of Time",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Solstice",
+      "kind": "game",
+      "description": "Isometric NES puzzle adventure, compared with The Immortal and Shadowgate in the wrap-up.",
+      "timestamp": "1:02:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solstice_(1990_video_game)",
+          "label": "Wikipedia: Solstice (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Solstice:_The_Quest_for_the_Staff_of_Demnos",
+          "label": "Solstice - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "332-solstice",
+      "episode_title": "Solstice"
+    },
+    {
+      "name": "Portal",
+      "kind": "game",
+      "description": "Cerebral puzzle game contrasted with The Immortal's pressure of bats and action.",
+      "timestamp": "1:04:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Portal_(video_game)",
+          "label": "Wikipedia: Portal (video game)",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    }
+  ]
+}

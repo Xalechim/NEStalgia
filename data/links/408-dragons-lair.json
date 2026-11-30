@@ -1,0 +1,530 @@
+{
+  "episode": 408,
+  "title": "408 - Dragon's Lair",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ed91b7d9fef3",
+  "items": [
+    {
+      "name": "Dragon's Lair (NES)",
+      "kind": "game",
+      "description": "The episode's game: a 1990 side-scrolling platformer based on the arcade title, developed by MotiveTime.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon's_Lair_(1990_video_game)",
+          "label": "Wikipedia: Dragon's Lair (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/dragons-lair-nes/",
+          "label": "Dragon's Lair (NES) - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Dragon's_Lair_(NES)",
+          "label": "Dragon's Lair (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Dragon%27s%20Lair%20%28USA%29_text.pdf",
+          "label": "Dragon's Lair (USA) NES manual - Internet Archive",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Dragon's Lair (arcade, 1983)",
+      "kind": "game",
+      "description": "The original Laserdisc arcade game, a Don Bluth cartoon played with timed button presses.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon's_Lair_(1983_video_game)",
+          "label": "Wikipedia: Dragon's Lair (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 LaserDisc-based arcade game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1503/",
+          "label": "Dragon's Lair - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Don Bluth",
+      "kind": "person",
+      "description": "Animator whose studio made the original Dragon's Lair, credited on the NES title screen.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Don_Bluth",
+          "label": "Wikipedia: Don Bluth",
+          "source": "wikipedia",
+          "note": "American filmmaker and animator (born 1937)"
+        }
+      ]
+    },
+    {
+      "name": "Sullivan Bluth Studios",
+      "kind": "company",
+      "description": "Animation studio behind Dragon's Lair; its interactive arm is named on the long title screen.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Don_Bluth_Entertainment",
+          "label": "Wikipedia: Don Bluth Entertainment",
+          "source": "wikipedia",
+          "note": "Irish-American animation studio (1979–1995)"
+        }
+      ]
+    },
+    {
+      "name": "CSG Imagesoft",
+      "kind": "company",
+      "description": "The publisher that released the NES Dragon's Lair in North America.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sony_Imagesoft",
+          "label": "Wikipedia: Sony Imagesoft",
+          "source": "wikipedia",
+          "note": "Former American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Laserdisc",
+      "kind": "hardware",
+      "description": "The optical disc format the original Dragon's Lair ran on; the hosts share Laserdisc memories.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LaserDisc",
+          "label": "Wikipedia: LaserDisc",
+          "source": "wikipedia",
+          "note": "Optical analog video disc format"
+        }
+      ]
+    },
+    {
+      "name": "Criterion Collection",
+      "kind": "company",
+      "description": "Film label that first released movies on Laserdisc, mentioned as a Laserdisc collector draw.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Criterion_Collection",
+          "label": "Wikipedia: The Criterion Collection",
+          "source": "wikipedia",
+          "note": "American home video distribution company"
+        }
+      ]
+    },
+    {
+      "name": "Dirk the Daring",
+      "kind": "other",
+      "description": "The hero of Dragon's Lair, a deliberately dorky knight.",
+      "timestamp": "05:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon's_Lair",
+          "label": "Wikipedia: Dragon's Lair",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Pitfall!",
+      "kind": "game",
+      "description": "Cited as a comparison for the NES game's smooth, rotoscoped-style animation.",
+      "timestamp": "07:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pitfall!",
+          "label": "Wikipedia: Pitfall!",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Its double volcano safe spot is compared to the cheesy tricks needed in Dragon's Lair.",
+      "timestamp": "17:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "The Impossible Game",
+      "kind": "game",
+      "description": "Brutal square-jumping Xbox Live Arcade game compared to the arcade Dragon's Lair.",
+      "timestamp": "23:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Impossible_Game",
+          "label": "Wikipedia: The Impossible Game",
+          "source": "wikipedia",
+          "note": "2009 platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Quick time event",
+      "kind": "event_or_term",
+      "description": "The button-timing prompts that make up the arcade Dragon's Lair.",
+      "timestamp": "21:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Quick_time_event",
+          "label": "Wikipedia: Quick time event",
+          "source": "wikipedia",
+          "note": "Gameplay element"
+        }
+      ]
+    },
+    {
+      "name": "Bloodborne",
+      "kind": "game",
+      "description": "Used in a hypothetical about a JRPG version of a game that misses its original appeal.",
+      "timestamp": "24:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bloodborne",
+          "label": "Wikipedia: Bloodborne",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "A tough NES game the hosts previously covered, and argued whether its deaths were cheap.",
+      "timestamp": "27:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Cool Spot",
+      "kind": "game",
+      "description": "Platformer starring 7 Up's mascot, raised during the Sprite tangent.",
+      "timestamp": "32:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cool_Spot",
+          "label": "Wikipedia: Cool Spot",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sprite (drink)",
+      "kind": "other",
+      "description": "The soda the hosts spend a tangent on, including its logo and bottle rebrand.",
+      "timestamp": "32:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sprite_(drink)",
+          "label": "Wikipedia: Sprite (drink)",
+          "source": "wikipedia",
+          "note": "Lemon-lime soft drink"
+        }
+      ]
+    },
+    {
+      "name": "Burger King",
+      "kind": "company",
+      "description": "The fast food chain whose app and 'You rule' slogan came up in the tangent.",
+      "timestamp": "35:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Burger_King",
+          "label": "Wikipedia: Burger King",
+          "source": "wikipedia",
+          "note": "American fast food restaurant chain"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Its 2D sprite coins in a 3D world are compared to the missing coins in Dragon's Lair.",
+      "timestamp": "42:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Coleco Adam",
+      "kind": "hardware",
+      "description": "The Coleco computer that got the first home port of Dragon's Lair in 1984.",
+      "timestamp": "43:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Coleco_Adam",
+          "label": "Wikipedia: Coleco Adam",
+          "source": "wikipedia",
+          "note": "Home computer by Coleco, released in 1983"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/dragons-lair-coleco/",
+          "label": "Dragon's Lair (Coleco) - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Dragon's Lair (SNES)",
+      "kind": "game",
+      "description": "The 1993 Super Nintendo platformer, similar in concept to the NES game but smoother.",
+      "timestamp": "44:58",
+      "links": [
+        {
+          "url": "https://dragonslair.fandom.com/wiki/Dragon%27s_Lair_(SNES)",
+          "label": "Dragon's Lair (SNES) - Dragon's Lair Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Dragon's Lair: The Legend",
+      "kind": "game",
+      "description": "A 1991 Game Boy platformer where Dirk collects 194 Lifestone fragments.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon's_Lair%3A_The_Legend",
+          "label": "Wikipedia: Dragon's Lair: The Legend",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/dragons-lair-the-legend-game-boy/",
+          "label": "Dragon's Lair: The Legend (Game Boy) - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Dragon's Lair (Game Boy Color)",
+      "kind": "game",
+      "description": "The 2001 Game Boy Color version that recreated the full-motion-video style.",
+      "timestamp": "47:25",
+      "links": [
+        {
+          "url": "https://timeextension.com/features/the-making-of-dragonrs-lairrs-impossible-game-boy-color-port",
+          "label": "The Making of Dragon's Lair's Impossible Game Boy Color Port - Time Extension",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Tarzan (video game)",
+      "kind": "game",
+      "description": "The Game Boy Color Tarzan game whose video tech led to the Dragon's Lair GBC demo.",
+      "timestamp": "48:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarzan_(video_game)",
+          "label": "Wikipedia: Tarzan (video game)",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon's Lair II: Time Warp",
+      "kind": "game",
+      "description": "The first sequel to the arcade game, also a Laserdisc quick-time-event title.",
+      "timestamp": "49:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon's_Lair_II%3A_Time_Warp",
+          "label": "Wikipedia: Dragon's Lair II: Time Warp",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon's Lair III: The Curse of Mordread",
+      "kind": "game",
+      "description": "The third entry, released straight to home computers with a visual downgrade.",
+      "timestamp": "49:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon's_Lair_III%3A_The_Curse_of_Mordread",
+          "label": "Wikipedia: Dragon's Lair III: The Curse of Mordread",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon's Lair 3D: Return to the Lair",
+      "kind": "game",
+      "description": "A 2002 cel-shaded 3D entry on Xbox, GameCube and PS2.",
+      "timestamp": "51:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon's_Lair_3D%3A_Return_to_the_Lair",
+          "label": "Wikipedia: Dragon's Lair 3D: Return to the Lair",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Franky, Joe & Dirk: On the Tiles",
+      "kind": "game",
+      "description": "A 1993 Game Boy sliding-puzzle game starring Dirk and two other Elite Systems characters.",
+      "timestamp": "52:17",
+      "links": [
+        {
+          "url": "https://dragonslair.fandom.com/wiki/Franky,_Joe_%26_Dirk:_On_the_Tiles",
+          "label": "Franky, Joe & Dirk: On the Tiles - Dragon's Lair Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Elite Systems",
+      "kind": "company",
+      "description": "British publisher behind the Dragon's Lair Game Boy games and Dr. Franken and Joe & Mac.",
+      "timestamp": "52:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elite_Systems",
+          "label": "Wikipedia: Elite Systems",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Joe & Mac",
+      "kind": "game",
+      "description": "Caveman platformer series whose Joe appears in the Game Boy puzzle game.",
+      "timestamp": "52:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_%26_Mac",
+          "label": "Wikipedia: Joe & Mac",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Joked about as the first crossover of Frankie, Joe and Dirk.",
+      "timestamp": "52:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Masahiro Sakurai",
+      "kind": "person",
+      "description": "Creator of Smash Bros., joked about regarding a combined character.",
+      "timestamp": "53:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Masahiro_Sakurai",
+          "label": "Wikipedia: Masahiro Sakurai",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's own ranked list where the hosts vote on whether each game is essential.",
+      "timestamp": "53:14",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Azura's Wrath",
+      "kind": "game",
+      "description": "A quick-time-event-heavy brawler and rail shooter the hosts contrast with Dragon's Lair.",
+      "timestamp": "57:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Asura's_Wrath",
+          "label": "Wikipedia: Asura's Wrath",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atlantis no Nazo",
+      "kind": "game",
+      "description": "A recent episode's NES game, referenced for its seven lives.",
+      "timestamp": "41:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atlantis_no_Nazo",
+          "label": "Wikipedia: Atlantis no Nazo",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Déjà Vu (NES)",
+      "kind": "game",
+      "description": "A recently covered NES episode the hosts joke about.",
+      "timestamp": "41:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(video_game)",
+          "label": "Wikipedia: Déjà Vu (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "episode": 379,
+  "title": "379 - Ultimate Basketball",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1ecdf7af4b51",
+  "items": [
+    {
+      "name": "Ultimate Basketball",
+      "kind": "game",
+      "description": "This episode's game, a 1990 NES basketball game with fictional teams and a two-press shooting system.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultimate_Basketball",
+          "label": "Wikipedia: Ultimate Basketball",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://tcrf.net/Ultimate_Basketball_(NES)",
+          "label": "Ultimate Basketball (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/ultimate-basketball",
+          "label": "Ultimate Basketball - NES Guide",
+          "source": "reference"
+        },
+        {
+          "url": "https://64scener.com/manuals/ultimbas.txt",
+          "label": "Ultimate Basketball NES manual (text)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Frisbee",
+      "kind": "event_or_term",
+      "description": "Joked about as an example of an 'ultimate' sport with new rules.",
+      "timestamp": "00:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultimate_frisbee",
+          "label": "Wikipedia: Ultimate frisbee",
+          "source": "wikipedia",
+          "note": "Team sport played with a thrown disc"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami's earlier NES basketball game, compared to Ultimate Basketball for its look and dunk cutscenes.",
+      "timestamp": "10:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "The arcade basketball hit that most people remember from playing with friends.",
+      "timestamp": "09:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "NFL Blitz",
+      "kind": "game",
+      "description": "Cited as a modern sports game that thrived once it dropped real-world licensing.",
+      "timestamp": "17:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NFL_Blitz",
+          "label": "Wikipedia: NFL Blitz",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Its kicking power meter was compared to the shot meter the hosts wanted.",
+      "timestamp": "14:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Aicom",
+      "kind": "company",
+      "description": "The developer of Ultimate Basketball, also behind Amagon and Ultimate Football.",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aicom",
+          "label": "Wikipedia: Aicom",
+          "source": "wikipedia",
+          "note": "Japanese video game developer (1988–2001)"
+        },
+        {
+          "url": "https://www.mobygames.com/company/aicom-corporation",
+          "label": "Aicom Corporation - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "American Sammy",
+      "kind": "company",
+      "description": "The North American publisher of Ultimate Basketball and of Aicom's other games.",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sammy_Corporation",
+          "label": "Wikipedia: Sammy Corporation",
+          "source": "wikipedia",
+          "note": "Developer and retailer of pachinko machines"
+        }
+      ]
+    },
+    {
+      "name": "Amagon",
+      "kind": "game",
+      "description": "An earlier Aicom NES game about a marine who turns into a muscular caveman-like hero (called Omegon in the transcript).",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amagon",
+          "label": "Wikipedia: Amagon",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Amagon",
+          "label": "Amagon - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "173-amagon",
+      "episode_title": "Amagon"
+    },
+    {
+      "name": "Astyanax",
+      "kind": "game",
+      "description": "Another 1990 NES game made by Aicom (transcript spelled it Ashton X).",
+      "timestamp": "19:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Astyanax",
+          "label": "Wikipedia: The Astyanax",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "279-astyanax",
+      "episode_title": "Astyanax"
+    },
+    {
+      "name": "Football Fury",
+      "kind": "game",
+      "description": "The Super Nintendo game by the same developer, known in Japan as Ultimate Football, with made-up conferences.",
+      "timestamp": "19:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Football_Fury",
+          "label": "Wikipedia: Football Fury",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Football_Fury",
+          "label": "Football Fury - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "Recalled for an earlier NES game with a confusing menu, compared to this game's team-select cursor.",
+      "timestamp": "23:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The list where the hosts vote on whether each game is essential.",
+      "timestamp": "20:14",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

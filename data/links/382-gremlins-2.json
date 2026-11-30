@@ -1,0 +1,479 @@
+{
+  "episode": 382,
+  "title": "382 - Gremlins 2",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "472def45800e",
+  "items": [
+    {
+      "name": "Gremlins 2: The New Batch",
+      "kind": "game",
+      "description": "The episode's game: Sunsoft's top-down action platformer starring Gizmo, based on the 1990 film.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins_2%3A_The_New_Batch_(video_game)",
+          "label": "Wikipedia: Gremlins 2: The New Batch (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/gremlins-2-the-new-batch-nes/",
+          "label": "Gremlins 2: The New Batch (NES) - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Gremlins_2:_The_New_Batch_(NES)",
+          "label": "Gremlins 2: The New Batch (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Gremlins%202%20-%20The%20New%20Batch%20%28USA%29_text.pdf",
+          "label": "Gremlins 2 NES manual (USA) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Gremlins 2: The New Batch (film)",
+      "kind": "film_tv_music",
+      "description": "The 1990 movie the game is based on, which the hosts compare to the original.",
+      "timestamp": "00:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins_2%3A_The_New_Batch",
+          "label": "Wikipedia: Gremlins 2: The New Batch",
+          "source": "wikipedia",
+          "note": "1990 horror comedy film directed by Joe Dante"
+        }
+      ]
+    },
+    {
+      "name": "Gremlins",
+      "kind": "film_tv_music",
+      "description": "The 1984 original film; the hosts note there was no NES Gremlins 1 game.",
+      "timestamp": "01:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins",
+          "label": "Wikipedia: Gremlins",
+          "source": "wikipedia",
+          "note": "1984 film by Joe Dante"
+        }
+      ]
+    },
+    {
+      "name": "Gizmo",
+      "kind": "other",
+      "description": "The cute Mogwai hero of the films and the playable character in the game.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins",
+          "label": "Wikipedia: Gremlins",
+          "source": "wikipedia",
+          "note": "1984 film by Joe Dante"
+        }
+      ]
+    },
+    {
+      "name": "Mogwai",
+      "kind": "event_or_term",
+      "description": "The creatures in Gremlins; mistreating them spawns the Gremlins.",
+      "timestamp": "14:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins",
+          "label": "Wikipedia: Gremlins",
+          "source": "wikipedia",
+          "note": "1984 film by Joe Dante"
+        }
+      ]
+    },
+    {
+      "name": "Furby",
+      "kind": "other",
+      "description": "The talking toy; Mike owned a Gizmo toy that was like a Furby.",
+      "timestamp": "03:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Furby",
+          "label": "Wikipedia: Furby",
+          "source": "wikipedia",
+          "note": "Electronic robotic toy"
+        }
+      ]
+    },
+    {
+      "name": "Sunsoft",
+      "kind": "company",
+      "description": "Developer and publisher of the game, known for great NES soundtracks.",
+      "timestamp": "06:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sun_Corporation",
+          "label": "Wikipedia: Sun Corporation",
+          "source": "wikipedia",
+          "note": "Japanese electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Mentioned as a developer with a distinctive look and sound, like Sunsoft.",
+      "timestamp": "06:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Mentioned alongside Konami as having a recognizable NES look and sound.",
+      "timestamp": "06:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Blaster Master",
+      "kind": "game",
+      "description": "Another NES game whose color gradients resemble this game's look.",
+      "timestamp": "06:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blaster_Master",
+          "label": "Wikipedia: Blaster Master",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "135-blaster-master",
+      "episode_title": "BLASTER MASTER"
+    },
+    {
+      "name": "Batman: The Video Game",
+      "kind": "game",
+      "description": "Sunsoft's earlier NES movie tie-in, praised by the hosts and given a late essential vote.",
+      "timestamp": "06:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_The_Video_Game",
+          "label": "Wikipedia: Batman: The Video Game",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/batman-the-video-game-nes/",
+          "label": "Batman: The Video Game (NES) - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "270-batman-the-video-game",
+      "episode_title": "Batman: The Video Game"
+    },
+    {
+      "name": "Antarctic Adventure",
+      "kind": "game",
+      "description": "An earlier episode's cute penguin game, compared to Gizmo's waddle.",
+      "timestamp": "07:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antarctic_Adventure",
+          "label": "Wikipedia: Antarctic Adventure",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Antarctic_Adventure",
+          "label": "Antarctic Adventure - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Used as the comparison for the top-down view of this game.",
+      "timestamp": "07:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda",
+          "label": "Wikipedia: The Legend of Zelda",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "The Legend of Zelda: Link's Awakening",
+      "kind": "game",
+      "description": "A Zelda game with jumping, cited as an exception among top-down games.",
+      "timestamp": "08:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Link's_Awakening",
+          "label": "Wikipedia: The Legend of Zelda: Link's Awakening",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Yoshi",
+      "kind": "other",
+      "description": "Compared to the balloons that save you from falling in a pit.",
+      "timestamp": "25:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshi",
+          "label": "Wikipedia: Yoshi",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Billy Peltzer",
+      "kind": "person",
+      "description": "Human protagonist of the films, who the hosts debate playing as.",
+      "timestamp": "14:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins",
+          "label": "Wikipedia: Gremlins",
+          "source": "wikipedia",
+          "note": "1984 film by Joe Dante"
+        }
+      ]
+    },
+    {
+      "name": "Christopher Lee",
+      "kind": "person",
+      "description": "Actor in Gremlins 2, mentioned for his Count Dooku and Saruman roles.",
+      "timestamp": "16:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Christopher_Lee",
+          "label": "Wikipedia: Christopher Lee",
+          "source": "wikipedia",
+          "note": "English actor and singer (1922–2015)"
+        }
+      ]
+    },
+    {
+      "name": "Count Dooku",
+      "kind": "other",
+      "description": "Star Wars character played by Christopher Lee, joked about in the film's cast.",
+      "timestamp": "16:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Count_Dooku",
+          "label": "Wikipedia: Count Dooku",
+          "source": "wikipedia",
+          "note": "Fictional character in Star Wars"
+        }
+      ]
+    },
+    {
+      "name": "Saruman",
+      "kind": "other",
+      "description": "Lord of the Rings wizard also played by Christopher Lee.",
+      "timestamp": "17:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saruman",
+          "label": "Wikipedia: Saruman",
+          "source": "wikipedia",
+          "note": "Fictional character created by J. R. R. Tolkien"
+        }
+      ]
+    },
+    {
+      "name": "Hulk Hogan",
+      "kind": "person",
+      "description": "Wrestler who appears in the movie's fourth-wall break; hosts expected him in the game.",
+      "timestamp": "29:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Gremlins 2: The New Batch (DOS)",
+      "kind": "game",
+      "description": "The poorly received PC version where you play as Billy hunting Gremlins.",
+      "timestamp": "30:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins_2%3A_The_New_Batch_(video_game)",
+          "label": "Wikipedia: Gremlins 2: The New Batch (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/gremlins-2-the-new-batch-computer/",
+          "label": "Gremlins 2: The New Batch (Computer) - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "MS-DOS",
+      "kind": "hardware",
+      "description": "The PC operating system the other Gremlins 2 game ran on.",
+      "timestamp": "30:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MS-DOS",
+          "label": "Wikipedia: MS-DOS",
+          "source": "wikipedia",
+          "note": "Microsoft computer operating system"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "The hosts joke about a Gremlins game where you catch and battle Gremlins.",
+      "timestamp": "15:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Pikachu",
+      "kind": "other",
+      "description": "Joked about as a Pokemon-style companion Mogwai.",
+      "timestamp": "15:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pikachu",
+          "label": "Wikipedia: Pikachu",
+          "source": "wikipedia",
+          "note": "Pokémon species"
+        }
+      ]
+    },
+    {
+      "name": "Impidimp",
+      "kind": "other",
+      "description": "A Gremlin-like Pokemon, number 859, which the hosts looked up.",
+      "timestamp": "31:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_generation_VIII_Pok%C3%A9mon",
+          "label": "Wikipedia: List of generation VIII Pokémon",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Morgrem",
+      "kind": "other",
+      "description": "Impidimp's evolution, another Gremlin-inspired Pokemon.",
+      "timestamp": "31:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_generation_VIII_Pok%C3%A9mon",
+          "label": "Wikipedia: List of generation VIII Pokémon",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Alfred Pennyworth",
+      "kind": "other",
+      "description": "Batman's butler, discussed in a joking pitch and pronunciation tangent.",
+      "timestamp": "38:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alfred_Pennyworth",
+          "label": "Wikipedia: Alfred Pennyworth",
+          "source": "wikipedia",
+          "note": "Fictional character throughout the DC Universe"
+        }
+      ]
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "Hosts joke about pronouncing Mario versus Alfred.",
+      "timestamp": "38:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Batman",
+      "kind": "other",
+      "description": "The character from the Sunsoft Batman game; joke pitch of Gizmo in the Batman world.",
+      "timestamp": "37:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman",
+          "label": "Wikipedia: Batman",
+          "source": "wikipedia",
+          "note": "DC Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Frankenstein's monster",
+      "kind": "other",
+      "description": "Hosts compare mixing up Gremlins and Gizmo to Frankenstein and his monster.",
+      "timestamp": "33:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frankenstein's_monster",
+          "label": "Wikipedia: Frankenstein's monster",
+          "source": "wikipedia",
+          "note": "1818 fictional character by Mary Shelley"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list where the hosts vote on whether the game is essential.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

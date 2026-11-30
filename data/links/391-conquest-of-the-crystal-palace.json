@@ -1,0 +1,381 @@
+{
+  "episode": 391,
+  "title": "391 - Conquest of the Crystal Palace",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1d22cecec86c",
+  "items": [
+    {
+      "name": "Conquest of the Crystal Palace",
+      "kind": "game",
+      "description": "The episode's game: a 1990 side-scrolling action platformer by Quest where Prince Farron and his dog Zap retake a palace.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Conquest_of_the_Crystal_Palace",
+          "label": "Wikipedia: Conquest of the Crystal Palace",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/conquest-of-the-crystal-palace/",
+          "label": "Hardcore Gaming 101: Conquest of the Crystal Palace",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/15728",
+          "label": "MobyGames: Conquest of the Crystal Palace",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Quest",
+      "kind": "company",
+      "description": "The game's developer, whose staff later made the Ogre Battle and Final Fantasy Tactics games.",
+      "timestamp": "01:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Quest_Corporation",
+          "label": "Wikipedia: Quest Corporation",
+          "source": "wikipedia",
+          "note": "Video game company"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy Tactics",
+      "kind": "game",
+      "description": "Strategy game made by former Quest talent, mentioned as where the developer's staff went next.",
+      "timestamp": "01:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_Tactics",
+          "label": "Wikipedia: Final Fantasy Tactics",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ogre Battle",
+      "kind": "game",
+      "description": "Real-time strategy series from Quest, starting on the Super Nintendo; the hosts discuss how it differs from Tactics Ogre.",
+      "timestamp": "35:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ogre_Battle%3A_The_March_of_the_Black_Queen",
+          "label": "Wikipedia: Ogre Battle: The March of the Black Queen",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tactics Ogre",
+      "kind": "game",
+      "description": "Turn-based strategy series from Quest, the sibling to the real-time Ogre Battle games.",
+      "timestamp": "35:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tactics_Ogre",
+          "label": "Wikipedia: Tactics Ogre",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared to the game's level length, the 'no jump' run joke, and its confusing final castle maze.",
+      "timestamp": "02:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Cited as a game with similar action-platformer traits.",
+      "timestamp": "02:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Anchorman",
+      "kind": "film_tv_music",
+      "description": "The talking dog scene reminded Sean of the dog's monologue to the bears in this movie.",
+      "timestamp": "05:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anchorman%3A_The_Legend_of_Ron_Burgundy",
+          "label": "Wikipedia: Anchorman: The Legend of Ron Burgundy",
+          "source": "wikipedia",
+          "note": "2004 film by Adam McKay"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Mentioned for its large boss sprites, which the hosts compared to this game's bosses.",
+      "timestamp": "21:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Ninja Kid",
+      "kind": "game",
+      "description": "An earlier bare-bones NES game from the original run, used to show how far games had come.",
+      "timestamp": "23:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Kid",
+          "label": "Wikipedia: Ninja Kid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "031-ninja-kid",
+      "episode_title": "NINJA KID"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "One of the classic NES action platformers fans should play before this one.",
+      "timestamp": "34:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania",
+          "label": "Wikipedia: Castlevania",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Classic NES action platformer named as a prerequisite for this game.",
+      "timestamp": "34:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Cheat Code Central",
+      "kind": "website_or_article",
+      "description": "Website Mike used in the AOL days to look up cheat codes.",
+      "timestamp": "25:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CheatCodes.com",
+          "label": "Wikipedia: CheatCodes.com",
+          "source": "wikipedia",
+          "note": "Gaming website"
+        }
+      ]
+    },
+    {
+      "name": "AOL",
+      "kind": "company",
+      "description": "Internet service on which Mike found cheat websites growing up.",
+      "timestamp": "25:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/AOL",
+          "label": "Wikipedia: AOL",
+          "source": "wikipedia",
+          "note": "American internet portal"
+        }
+      ]
+    },
+    {
+      "name": "Tips & Tricks",
+      "kind": "other",
+      "description": "Video game magazine Mike bought to find cheats.",
+      "timestamp": "25:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tips_%26_Tricks",
+          "label": "Wikipedia: Tips & Tricks",
+          "source": "wikipedia",
+          "note": "American video game magazine"
+        }
+      ]
+    },
+    {
+      "name": "XCOM",
+      "kind": "game",
+      "description": "Turn-based strategy series raised when discussing strategy franchises that went real-time.",
+      "timestamp": "36:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/XCOM",
+          "label": "Wikipedia: XCOM",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "The Bureau: XCOM Declassified",
+      "kind": "game",
+      "description": "XCOM spinoff that was a squad-based third-person shooter.",
+      "timestamp": "36:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bureau%3A_XCOM_Declassified",
+          "label": "Wikipedia: The Bureau: XCOM Declassified",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Turn-based tactical RPG series the hosts imagined as real-time strategy.",
+      "timestamp": "37:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem Warriors",
+      "kind": "game",
+      "description": "Dynasty Warriors-style Fire Emblem spinoff the hosts had forgotten existed.",
+      "timestamp": "37:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem_Warriors",
+          "label": "Wikipedia: Fire Emblem Warriors",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hyrule Warriors",
+      "kind": "game",
+      "description": "Zelda entry in the Warriors style that Sean expected Nintendo to extend to other series.",
+      "timestamp": "37:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hyrule_Warriors",
+          "label": "Wikipedia: Hyrule Warriors",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dynasty Warriors",
+      "kind": "game",
+      "description": "The hack-and-slash series that inspired the Warriors crossover games.",
+      "timestamp": "37:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dynasty_Warriors",
+          "label": "Wikipedia: Dynasty Warriors",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Animal Crossing",
+      "kind": "game",
+      "description": "Sean joked about wanting an 'Animal Crossing Warriors' game.",
+      "timestamp": "37:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Animal_Crossing",
+          "label": "Wikipedia: Animal Crossing",
+          "source": "wikipedia",
+          "note": "Video game series developed by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "CNN",
+      "kind": "company",
+      "description": "The news network the shop's 'QNN' news segment seems to parody.",
+      "timestamp": "12:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CNN",
+          "label": "Wikipedia: CNN",
+          "source": "wikipedia",
+          "note": "American news channel"
+        }
+      ]
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Super Mario Bros. final boss, compared to this game's confusing final level.",
+      "timestamp": "29:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's recurring list where the hosts decide whether this game is essential.",
+      "timestamp": "33:18",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

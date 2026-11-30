@@ -1,0 +1,319 @@
+{
+  "episode": 398,
+  "title": "398 - Puzznic",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "4975e27c4847",
+  "items": [
+    {
+      "name": "Puzznic",
+      "kind": "game",
+      "description": "This episode's game: a match-the-blocks puzzle game with a timed Puzznic mode and a Gravnic mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Puzznic",
+          "label": "Wikipedia: Puzznic",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/15247",
+          "label": "Puzznic - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Puzznic_(NES)",
+          "label": "Puzznic (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.video-games-museum.com/en/faqs/Nes/6378-Puzznic.pdf",
+          "label": "Puzznic FAQ/Walkthrough",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Gravnic",
+      "kind": "game",
+      "description": "The NES game's second mode, where you shift every piece at once with a giant on-screen directional pad.",
+      "timestamp": "22:43",
+      "links": [
+        {
+          "url": "https://nesguide.com/games/puzznic/",
+          "label": "Puzznic - NES Guide",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Puzznic arcade version",
+      "kind": "game",
+      "description": "The original 1989 Taito arcade game, which revealed naked women as you cleared stages.",
+      "timestamp": "01:21",
+      "links": [
+        {
+          "url": "https://www.tcrf.net/Puzznic_(Arcade)",
+          "label": "Puzznic (Arcade) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "FM Towns",
+      "kind": "hardware",
+      "description": "The expensive Japanese Fujitsu computer whose Puzznic version kept the adult content.",
+      "timestamp": "32:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FM_Towns",
+          "label": "Wikipedia: FM Towns",
+          "source": "wikipedia",
+          "note": "Japanese personal computer"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Platforms/FM_Towns",
+          "label": "FM Towns - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Compared with Puzznic as a falling-block puzzle game with a different kind of board.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Palamedes",
+      "kind": "game",
+      "description": "The earlier dice puzzle game from the show; its box art made dice into characters, like Puzznic's.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Palamedes_(video_game)",
+          "label": "Wikipedia: Palamedes (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "396-palamedes",
+      "episode_title": "Palamedes"
+    },
+    {
+      "name": "Dr. Mario",
+      "kind": "game",
+      "description": "Another NES puzzle game; one host says Puzznic holds up better than it does.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Mario",
+          "label": "Wikipedia: Dr. Mario",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "389-dr-mario",
+      "episode_title": "Dr. Mario"
+    },
+    {
+      "name": "Candy Crush Saga",
+      "kind": "game",
+      "description": "Mobile match game the hosts compare Puzznic to.",
+      "timestamp": "04:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Candy_Crush_Saga",
+          "label": "Wikipedia: Candy Crush Saga",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bejeweled",
+      "kind": "game",
+      "description": "Match-three game with cascades and power-ups, used to show what Puzznic lacks.",
+      "timestamp": "04:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bejeweled_(video_game)",
+          "label": "Wikipedia: Bejeweled (video game)",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rubik's Cube",
+      "kind": "other",
+      "description": "Compared to Puzznic's speed-for-score play, since solvers take pride in solving it fast.",
+      "timestamp": "12:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+          "label": "Wikipedia: Rubik's Cube",
+          "source": "wikipedia",
+          "note": "3D combination puzzle"
+        }
+      ]
+    },
+    {
+      "name": "2048",
+      "kind": "game",
+      "description": "Sliding-tile puzzle that Gravnic reminded a host of, where every piece moves at once.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2048_(video_game)",
+          "label": "Wikipedia: 2048 (video game)",
+          "source": "wikipedia",
+          "note": "2014 puzzle game"
+        }
+      ]
+    },
+    {
+      "name": "Threes",
+      "kind": "game",
+      "description": "The sliding-tile game that 2048 was based on, mentioned as the possible original.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Threes",
+          "label": "Wikipedia: Threes",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "One of the last systems to get a version of Puzznic.",
+      "timestamp": "31:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Boxxle",
+      "kind": "game",
+      "description": "Game Boy box-pushing puzzle a host loved as a kid; he remembered it as 'Box It'.",
+      "timestamp": "37:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boxxle",
+          "label": "Wikipedia: Boxxle",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/16328/boxxle/",
+          "label": "Boxxle - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo handheld that Boxxle was played on.",
+      "timestamp": "37:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon Gold and Silver",
+      "kind": "game",
+      "description": "Its ice-path sliding puzzles reminded a host of Gravnic.",
+      "timestamp": "37:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+          "label": "Wikipedia: Pokémon Gold and Silver",
+          "source": "wikipedia",
+          "note": "1999 video games"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon Crystal",
+      "kind": "game",
+      "description": "Also has the ice-path sliding puzzles compared to Gravnic.",
+      "timestamp": "37:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Crystal",
+          "label": "Wikipedia: Pokémon Crystal",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Japanese company that made the Puzznic arcade game.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Al-Qaeda",
+      "kind": "other",
+      "description": "Joked about in response to the manual's 'You've shot your last terrorist' line.",
+      "timestamp": "06:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Al-Qaeda",
+          "label": "Wikipedia: Al-Qaeda",
+          "source": "wikipedia",
+          "note": "Pan-Islamist militant organization"
+        }
+      ]
+    },
+    {
+      "name": "Bubble Bath Babes",
+      "kind": "game",
+      "description": "Earlier NEStalgia Bites episode the hosts say would have suited the arcade reveal talk.",
+      "timestamp": "40:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubble_Bath_Babes",
+          "label": "Wikipedia: Bubble Bath Babes",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    }
+  ]
+}

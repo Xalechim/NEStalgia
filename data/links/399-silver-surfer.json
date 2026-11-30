@@ -1,0 +1,635 @@
+{
+  "episode": 399,
+  "title": "399 - Silver Surfer",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a54c25e48da2",
+  "items": [
+    {
+      "name": "Silver Surfer (NES)",
+      "kind": "game",
+      "description": "The episode's game: a 1990 side-scrolling and overhead shmup by Software Creations, known for its brutal difficulty.",
+      "timestamp": "07:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silver_Surfer_(video_game)",
+          "label": "Wikipedia: Silver Surfer (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Silver_Surfer",
+          "label": "Silver Surfer - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/18505/silver-surfer/user-review/2572231/",
+          "label": "Silver Surfer - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-12487/",
+          "label": "Silver Surfer - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Silver Surfer",
+      "kind": "other",
+      "description": "The Marvel cosmic hero made of chrome, the episode's star character and former herald of Galactus.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silver_Surfer",
+          "label": "Wikipedia: Silver Surfer",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "The Secret World of Alex Mack",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon 90s show about a girl who turns into liquid chrome goo, joked about in the opening.",
+      "timestamp": "00:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Secret_World_of_Alex_Mack",
+          "label": "Wikipedia: The Secret World of Alex Mack",
+          "source": "wikipedia",
+          "note": "American television series (1994–1998)"
+        }
+      ]
+    },
+    {
+      "name": "Capri Sun",
+      "kind": "other",
+      "description": "Juice drink whose commercials featured kids turning into metallic ooze, compared to the Surfer.",
+      "timestamp": "00:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capri-Sun",
+          "label": "Wikipedia: Capri-Sun",
+          "source": "wikipedia",
+          "note": "Brand of juice pouches"
+        }
+      ]
+    },
+    {
+      "name": "Joe Satriani",
+      "kind": "person",
+      "description": "Guitarist whose album Surfing with the Alien featured the Silver Surfer on its cover.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Satriani",
+          "label": "Wikipedia: Joe Satriani",
+          "source": "wikipedia",
+          "note": "American guitarist (born 1956)"
+        }
+      ]
+    },
+    {
+      "name": "Surfing with the Alien",
+      "kind": "film_tv_music",
+      "description": "Joe Satriani's 1987 album whose Silver Surfer cover art was later replaced.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Surfing_with_the_Alien",
+          "label": "Wikipedia: Surfing with the Alien",
+          "source": "wikipedia",
+          "note": "1987 studio album by Joe Satriani"
+        },
+        {
+          "url": "https://www.denofgeek.com/culture/how-marvel-silver-surfer-met-rock-guitar-god/",
+          "label": "How Marvel's Silver Surfer Met a Rock Guitar God",
+          "source": "other"
+        },
+        {
+          "url": "https://ultimateclassicrock.com/joe-satriani-surfing-with-alien-new-cover/",
+          "label": "Satriani Surfing with the Alien new cover",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Marvel Comics",
+      "kind": "company",
+      "description": "Publisher of Silver Surfer, which reportedly forced the Satriani cover change.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_Comics",
+          "label": "Wikipedia: Marvel Comics",
+          "source": "wikipedia",
+          "note": "American comic book publisher"
+        }
+      ]
+    },
+    {
+      "name": "T-1000",
+      "kind": "film_tv_music",
+      "description": "Liquid-metal robot from Terminator 2, compared to the chrome Surfer.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/T-1000",
+          "label": "Wikipedia: T-1000",
+          "source": "wikipedia",
+          "note": "Robotic antagonist in \"Terminator 2: Judgment Day\""
+        }
+      ]
+    },
+    {
+      "name": "Gushers",
+      "kind": "other",
+      "description": "Fruit snack from a commercial where kids turned into fruit shapes.",
+      "timestamp": "02:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fruit_Gushers",
+          "label": "Wikipedia: Fruit Gushers",
+          "source": "wikipedia",
+          "note": "Fruit snack with liquid filling"
+        }
+      ]
+    },
+    {
+      "name": "Rhino",
+      "kind": "other",
+      "description": "Armored Spider-Man villain the hosts compared to the Surfer's nakedness.",
+      "timestamp": "02:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rhino_(character)",
+          "label": "Wikipedia: Rhino (character)",
+          "source": "wikipedia",
+          "note": "Fictional character appearing in Marvel Comics"
+        }
+      ]
+    },
+    {
+      "name": "Galactus",
+      "kind": "other",
+      "description": "Planet-eating cosmic being whose herald was the Silver Surfer.",
+      "timestamp": "03:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galactus",
+          "label": "Wikipedia: Galactus",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Jack Kirby",
+      "kind": "person",
+      "description": "Legendary comics artist who co-created the Silver Surfer.",
+      "timestamp": "04:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jack_Kirby",
+          "label": "Wikipedia: Jack Kirby",
+          "source": "wikipedia",
+          "note": "American comic book artist (1917–1994)"
+        }
+      ]
+    },
+    {
+      "name": "Stan Lee",
+      "kind": "person",
+      "description": "Marvel writer and co-creator of the Silver Surfer with Jack Kirby.",
+      "timestamp": "04:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stan_Lee",
+          "label": "Wikipedia: Stan Lee",
+          "source": "wikipedia",
+          "note": "American comic book writer (1922–2018)"
+        }
+      ]
+    },
+    {
+      "name": "Infinity Gauntlet",
+      "kind": "other",
+      "description": "Marvel cosmic storyline where the Surfer helps stop Thanos.",
+      "timestamp": "05:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Infinity_Gauntlet",
+          "label": "Wikipedia: The Infinity Gauntlet",
+          "source": "wikipedia",
+          "note": "1991 American comic book storyline"
+        }
+      ]
+    },
+    {
+      "name": "Thanos",
+      "kind": "other",
+      "description": "Villain who wields the Infinity Gauntlet.",
+      "timestamp": "06:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thanos",
+          "label": "Wikipedia: Thanos",
+          "source": "wikipedia",
+          "note": "Marvel Comics supervillain"
+        }
+      ]
+    },
+    {
+      "name": "Software Creations",
+      "kind": "company",
+      "description": "British developer of the NES Silver Surfer.",
+      "timestamp": "07:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Software_Creations",
+          "label": "Wikipedia: Software Creations",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre of the game, often shortened to shmup.",
+      "timestamp": "08:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Gun.Smoke",
+      "kind": "game",
+      "description": "Capcom shooter mentioned in a shmup definition debate.",
+      "timestamp": "08:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+          "label": "Wikipedia: Gun.Smoke",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "093-gun-smoke",
+      "episode_title": "GUN.SMOKE"
+    },
+    {
+      "name": "Time Crisis",
+      "kind": "game",
+      "description": "Rail-shooter series raised in the shmup definition debate.",
+      "timestamp": "09:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Time_Crisis_(video_game)",
+          "label": "Wikipedia: Time Crisis (video game)",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Angry Video Game Nerd",
+      "kind": "person",
+      "description": "YouTube reviewer whose Silver Surfer episode made the game famous for difficulty.",
+      "timestamp": "11:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angry_Video_Game_Nerd",
+          "label": "Wikipedia: Angry Video Game Nerd",
+          "source": "wikipedia",
+          "note": "American retro gaming review comedy web series"
+        },
+        {
+          "url": "https://cinemassacre.com/silver-surfer-nes-angry-video-game-nerd-avgn-episode-27",
+          "label": "Silver Surfer (NES) - AVGN Episode 27",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shmup used as a comparison for one-hit enemies and option power-ups.",
+      "timestamp": "12:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Mephisto",
+      "kind": "other",
+      "description": "Satan-like Marvel villain whose world is a level in the game.",
+      "timestamp": "14:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mephisto_(Marvel_Comics)",
+          "label": "Wikipedia: Mephisto (Marvel Comics)",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Mortal Kombat",
+      "kind": "game",
+      "description": "Fighting game with a character named Reptile.",
+      "timestamp": "15:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat",
+          "label": "Wikipedia: Mortal Kombat",
+          "source": "wikipedia",
+          "note": "Video game series and multimedia franchise"
+        }
+      ]
+    },
+    {
+      "name": "Mr. Sinister",
+      "kind": "other",
+      "description": "X-Men villain the final boss portrait resembles.",
+      "timestamp": "27:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mister_Sinister",
+          "label": "Wikipedia: Mister Sinister",
+          "source": "wikipedia",
+          "note": "Marvel Comics supervillain"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect 3",
+      "kind": "game",
+      "description": "Game with the Marauder Shields meme about its final boss fight.",
+      "timestamp": "28:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_3",
+          "label": "Wikipedia: Mass Effect 3",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tim Follin",
+      "kind": "person",
+      "description": "Composer of the game's celebrated NES music.",
+      "timestamp": "34:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tim_Follin",
+          "label": "Wikipedia: Tim Follin",
+          "source": "wikipedia",
+          "note": "English video game music composer"
+        },
+        {
+          "url": "https://www.gamesradar.com/uk/game-music-of-the-day-silver-surfer/",
+          "label": "Game music of the day: Silver Surfer",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary (NES)",
+      "kind": "game",
+      "description": "Earlier episode whose Tim Follin music the hosts praised.",
+      "timestamp": "34:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+          "label": "Wikipedia: Pictionary (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Summer Carnival '92: Recca",
+      "kind": "game",
+      "description": "Very fast Famicom bullet hell shmup the hosts played on a NEStalgia Bites episode.",
+      "timestamp": "35:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Recca",
+          "label": "Wikipedia: Recca",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/recca/",
+          "label": "Recca - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Bloodborne",
+      "kind": "game",
+      "description": "Game Mike keeps meaning to replay in new game plus.",
+      "timestamp": "41:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bloodborne",
+          "label": "Wikipedia: Bloodborne",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "Series cited as having a second quest.",
+      "timestamp": "41:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "NES game famous for its Second Quest.",
+      "timestamp": "41:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Marvel's Spider-Man",
+      "kind": "game",
+      "description": "PS4/PS5 Spider-Man games Joe loves but never replayed on hard mode.",
+      "timestamp": "42:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_(video_game)",
+          "label": "Wikipedia: Marvel's Spider-Man (video game)",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Marvel: Ultimate Alliance",
+      "kind": "game",
+      "description": "Game where the Silver Surfer is an unlockable playable character.",
+      "timestamp": "43:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel%3A_Ultimate_Alliance",
+          "label": "Wikipedia: Marvel: Ultimate Alliance",
+          "source": "wikipedia",
+          "note": "2006 superhero action roleplaying game"
+        }
+      ]
+    },
+    {
+      "name": "Fantastic Four: Rise of the Silver Surfer",
+      "kind": "film_tv_music",
+      "description": "2007 movie where the Surfer is a villain and Galactus is a cloud.",
+      "timestamp": "43:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fantastic_Four%3A_Rise_of_the_Silver_Surfer",
+          "label": "Wikipedia: Fantastic Four: Rise of the Silver Surfer",
+          "source": "wikipedia",
+          "note": "2007 film by Tim Story"
+        }
+      ]
+    },
+    {
+      "name": "The Fantastic Four: First Steps",
+      "kind": "film_tv_music",
+      "description": "The 2025 Fantastic Four movie the hosts haven't seen.",
+      "timestamp": "44:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Fantastic_Four%3A_First_Steps",
+          "label": "Wikipedia: The Fantastic Four: First Steps",
+          "source": "wikipedia",
+          "note": "2025 Marvel Studios film"
+        }
+      ]
+    },
+    {
+      "name": "Lego Marvel Super Heroes",
+      "kind": "game",
+      "description": "Game where the Surfer is playable.",
+      "timestamp": "45:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lego_Marvel_Super_Heroes",
+          "label": "Wikipedia: Lego Marvel Super Heroes",
+          "source": "wikipedia",
+          "note": "2013 action-adventure game"
+        }
+      ]
+    },
+    {
+      "name": "Marvel Cosmic Invasion",
+      "kind": "game",
+      "description": "Retro beat-em-up that added the Silver Surfer to its roster.",
+      "timestamp": "45:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_Cosmic_Invasion",
+          "label": "Wikipedia: Marvel Cosmic Invasion",
+          "source": "wikipedia",
+          "note": "2025 video game"
+        },
+        {
+          "url": "https://gameinformer.com/2025/07/25/silver-surfer-and-beta-ray-bill-join-marvel-cosmic-invasion-roster",
+          "label": "Silver Surfer and Beta Ray Bill join Marvel Cosmic Invasion roster",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+      "kind": "game",
+      "description": "Beat-em-up revival by the Cosmic Invasion developers.",
+      "timestamp": "45:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Shredder's_Revenge",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles: Shredder's Revenge",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        }
+      ]
+    },
+    {
+      "name": "X-Men (arcade)",
+      "kind": "game",
+      "description": "The well-known Marvel beat-em-up everyone remembers.",
+      "timestamp": "45:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X-Men_(1992_video_game)",
+          "label": "Wikipedia: X-Men (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Marvel vs. Capcom",
+      "kind": "game",
+      "description": "Crossover fighting series the Surfer never joined.",
+      "timestamp": "46:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom",
+          "label": "Wikipedia: Marvel vs. Capcom",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Marvel vs. Capcom 3",
+      "kind": "game",
+      "description": "Entry where character endings include Silver Surfer in Zero's.",
+      "timestamp": "46:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultimate_Marvel_vs._Capcom_3",
+          "label": "Wikipedia: Ultimate Marvel vs. Capcom 3",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    }
+  ]
+}

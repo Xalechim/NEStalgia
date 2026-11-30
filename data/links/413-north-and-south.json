@@ -1,0 +1,528 @@
+{
+  "episode": 413,
+  "title": "413 - North and South",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "8fe369a9ed50",
+  "items": [
+    {
+      "name": "North & South",
+      "kind": "game",
+      "description": "The episode's game: a Civil War strategy game mixing a board-style map with action mini-games.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/North_%26_South_(video_game)",
+          "label": "Wikipedia: North & South (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/North_And_South",
+          "label": "North & South - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/North_and_South",
+          "label": "North & South - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Les Tuniques Bleues",
+      "kind": "other",
+      "description": "The Belgian comic series about the American Civil War that the game is based on.",
+      "timestamp": "04:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Les_Tuniques_Bleues",
+          "label": "Wikipedia: Les Tuniques Bleues",
+          "source": "wikipedia",
+          "note": "Belgian comic series"
+        },
+        {
+          "url": "https://www.lambiek.net/artists/l/lambil.htm",
+          "label": "Les Tuniques Bleues, by Lambil - Lambiek",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Bluecoats: North & South",
+      "kind": "game",
+      "description": "The 2020 Nintendo Switch remake, which adds first-person shooter battles.",
+      "timestamp": "32:38",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/bluecoats-north-south",
+          "label": "The Bluecoats: North & South - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.nintendolife.com/eshop/bluecoats_north_and_south",
+          "label": "The Bluecoats North & South - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Risk",
+      "kind": "game",
+      "description": "The conquest board game the strategy map is compared to.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Risk_(game)",
+          "label": "Wikipedia: Risk (game)",
+          "source": "wikipedia",
+          "note": "1957 map-based war board game"
+        }
+      ]
+    },
+    {
+      "name": "Koei",
+      "kind": "company",
+      "description": "Publisher of the grand strategy games the hosts have covered on the NES.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koei",
+          "label": "Wikipedia: Koei",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "A Koei grand strategy game the hosts compare as more spreadsheet-like.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition_(video_game)",
+          "label": "Wikipedia: Nobunaga's Ambition (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "Romance of the Three Kingdoms",
+      "kind": "game",
+      "description": "Another Koei strategy game covered earlier on the show.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_(video_game)",
+          "label": "Wikipedia: Romance of the Three Kingdoms (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "229-romance-of-the-three-kingdoms",
+      "episode_title": "Romance of the Three Kingdoms"
+    },
+    {
+      "name": "Genghis Khan",
+      "kind": "game",
+      "description": "A Koei strategy game covered earlier on the show.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genghis_Khan_(video_game)",
+          "label": "Wikipedia: Genghis Khan (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bandit Kings of Ancient China",
+      "kind": "game",
+      "description": "The most recent strategy game the hosts played before this one.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandit_Kings_of_Ancient_China",
+          "label": "Wikipedia: Bandit Kings of Ancient China",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "404-bandit-kings-of-ancient-china",
+      "episode_title": "Bandit Kings of Ancient China"
+    },
+    {
+      "name": "Defender of the Crown",
+      "kind": "game",
+      "description": "An earlier NES episode the hosts call strategy-adjacent, like this game.",
+      "timestamp": "03:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Defender_of_the_Crown",
+          "label": "Wikipedia: Defender of the Crown",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "199-defender-of-the-crown",
+      "episode_title": "Defender of the Crown"
+    },
+    {
+      "name": "American Civil War",
+      "kind": "event_or_term",
+      "description": "The 1861 to 1865 war the game is set in.",
+      "timestamp": "00:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/American_Civil_War",
+          "label": "Wikipedia: American Civil War",
+          "source": "wikipedia",
+          "note": "1861–1865 conflict in the United States"
+        }
+      ]
+    },
+    {
+      "name": "Fort Sumter",
+      "kind": "event_or_term",
+      "description": "The game's intro misnames it; the real fort's capture opened the war.",
+      "timestamp": "07:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Sumter",
+          "label": "Wikipedia: Battle of Fort Sumter",
+          "source": "wikipedia",
+          "note": "Opening battle of the American Civil War"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "The party game series Mike joked the mini-games resemble.",
+      "timestamp": "00:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The fort mini-game is compared to its race to the flag.",
+      "timestamp": "14:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "The Oregon Trail",
+      "kind": "game",
+      "description": "Mentioned as a model for hazards like dysentery while moving armies.",
+      "timestamp": "12:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Oregon_Trail_(1971_video_game)",
+          "label": "Wikipedia: The Oregon Trail (1971 video game)",
+          "source": "wikipedia",
+          "note": "Text-based strategy game"
+        }
+      ]
+    },
+    {
+      "name": "Amiga",
+      "kind": "hardware",
+      "description": "One of the computers the game first came out on.",
+      "timestamp": "30:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiga",
+          "label": "Wikipedia: Amiga",
+          "source": "wikipedia",
+          "note": "Family of personal computers sold by Commodore"
+        }
+      ]
+    },
+    {
+      "name": "Atari ST",
+      "kind": "hardware",
+      "description": "Another original computer platform for the game.",
+      "timestamp": "30:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_ST",
+          "label": "Wikipedia: Atari ST",
+          "source": "wikipedia",
+          "note": "Line of home computers from Atari Corporation"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Another computer the game was released on.",
+      "timestamp": "30:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "ZX Spectrum",
+      "kind": "hardware",
+      "description": "The European home computer the hosts say should be named that way.",
+      "timestamp": "30:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ZX_Spectrum",
+          "label": "Wikipedia: ZX Spectrum",
+          "source": "wikipedia",
+          "note": "1982 home computer"
+        }
+      ]
+    },
+    {
+      "name": "Abraham Lincoln: Vampire Hunter",
+      "kind": "film_tv_music",
+      "description": "Alternate-history Civil War story with vampires, brought up as other media.",
+      "timestamp": "33:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln%3A_Vampire_Hunter",
+          "label": "Wikipedia: Abraham Lincoln: Vampire Hunter",
+          "source": "wikipedia",
+          "note": "2012 film by Timur Bekmambetov"
+        }
+      ]
+    },
+    {
+      "name": "The Guns of the South",
+      "kind": "other",
+      "description": "Harry Turtledove novel where time travelers arm the Confederacy with modern rifles.",
+      "timestamp": "33:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Guns_of_the_South",
+          "label": "Wikipedia: The Guns of the South",
+          "source": "wikipedia",
+          "note": "1992 novel by Harry Turtledove"
+        }
+      ]
+    },
+    {
+      "name": "Harry Turtledove",
+      "kind": "person",
+      "description": "Alternate-history author of The Guns of the South.",
+      "timestamp": "34:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Harry_Turtledove",
+          "label": "Wikipedia: Harry Turtledove",
+          "source": "wikipedia",
+          "note": "American author (born 1949)"
+        }
+      ]
+    },
+    {
+      "name": "The Man in the High Castle",
+      "kind": "film_tv_music",
+      "description": "Philip K. Dick alternate-history story and its Amazon series, discussed in a tangent.",
+      "timestamp": "35:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Man_in_the_High_Castle",
+          "label": "Wikipedia: The Man in the High Castle",
+          "source": "wikipedia",
+          "note": "1962 novel by Philip K. Dick"
+        }
+      ]
+    },
+    {
+      "name": "Philip K. Dick",
+      "kind": "person",
+      "description": "Author of the book The Man in the High Castle.",
+      "timestamp": "35:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Philip_K._Dick",
+          "label": "Wikipedia: Philip K. Dick",
+          "source": "wikipedia",
+          "note": "American science fiction author (1928–1982)"
+        }
+      ]
+    },
+    {
+      "name": "For All Mankind",
+      "kind": "film_tv_music",
+      "description": "Apple TV alternate-history series asked about in the same tangent.",
+      "timestamp": "36:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+          "label": "Wikipedia: For All Mankind (TV series)",
+          "source": "wikipedia",
+          "note": "2019 American science fiction drama"
+        }
+      ]
+    },
+    {
+      "name": "Damnation",
+      "kind": "game",
+      "description": "A 2009 steampunk Civil War shooter for PS3 and Xbox 360.",
+      "timestamp": "36:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Damnation_(video_game)",
+          "label": "Wikipedia: Damnation (video game)",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Darkest of Days",
+      "kind": "game",
+      "description": "A seventh-generation shooter where you play a Civil War soldier recruited by time travelers.",
+      "timestamp": "36:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Darkest_of_Days",
+          "label": "Wikipedia: Darkest of Days",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Loki",
+      "kind": "film_tv_music",
+      "description": "Marvel series whose time authority is compared to the game's time-travel premise.",
+      "timestamp": "37:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loki_(TV_series)",
+          "label": "Wikipedia: Loki (TV series)",
+          "source": "wikipedia",
+          "note": "2021 Marvel Studios television series"
+        }
+      ]
+    },
+    {
+      "name": "Wario's Woods",
+      "kind": "game",
+      "description": "A later NES game joked about as coming up.",
+      "timestamp": "42:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wario's_Woods",
+          "label": "Wikipedia: Wario's Woods",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Robert E. Lee",
+      "kind": "person",
+      "description": "Confederate general, imagined in a diplomatic marriage joke.",
+      "timestamp": "41:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_E._Lee",
+          "label": "Wikipedia: Robert E. Lee",
+          "source": "wikipedia",
+          "note": "Confederate States Army general (1807–1870)"
+        }
+      ]
+    },
+    {
+      "name": "Stonewall Jackson",
+      "kind": "person",
+      "description": "Confederate general, in the same joke.",
+      "timestamp": "41:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stonewall_Jackson",
+          "label": "Wikipedia: Stonewall Jackson",
+          "source": "wikipedia",
+          "note": "Confederate States Army general (1824–1863)"
+        }
+      ]
+    },
+    {
+      "name": "William Tecumseh Sherman",
+      "kind": "person",
+      "description": "Union general, in the same joke.",
+      "timestamp": "41:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/William_Tecumseh_Sherman",
+          "label": "Wikipedia: William Tecumseh Sherman",
+          "source": "wikipedia",
+          "note": "United States Army general (1820–1891)"
+        }
+      ]
+    },
+    {
+      "name": "Tupac Shakur",
+      "kind": "person",
+      "description": "Rapper in the closing Tupac versus Biggie joke.",
+      "timestamp": "42:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tupac_Shakur",
+          "label": "Wikipedia: Tupac Shakur",
+          "source": "wikipedia",
+          "note": "American rapper and actor (1971–1996)"
+        }
+      ]
+    },
+    {
+      "name": "The Notorious B.I.G.",
+      "kind": "person",
+      "description": "Rapper in the same joke.",
+      "timestamp": "42:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Notorious_B.I.G.",
+          "label": "Wikipedia: The Notorious B.I.G.",
+          "source": "wikipedia",
+          "note": "American rapper (1972–1997)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games, voted on each episode.",
+      "timestamp": "38:31",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

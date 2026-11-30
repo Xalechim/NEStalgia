@@ -1,0 +1,521 @@
+{
+  "episode": 390,
+  "title": "390 - Arch Rivals",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "97970b5929ff",
+  "items": [
+    {
+      "name": "Arch Rivals",
+      "kind": "game",
+      "description": "The episode's game: Midway's two-on-two arcade basketball brawler, ported to the NES in November 1990.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arch_Rivals",
+          "label": "Wikipedia: Arch Rivals",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/arch-rivals/",
+          "label": "Arch Rivals - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/arch-rivals/3030-8857/",
+          "label": "Arch Rivals - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Arch%20Rivals%20-%20A%20Basketbrawl%21%20%28USA%29_text.pdf",
+          "label": "Arch Rivals NES manual (text)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Midway Games",
+      "kind": "company",
+      "description": "Arcade developer and publisher of the original Arch Rivals and its later basketball games.",
+      "timestamp": "02:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Midway_Games",
+          "label": "Wikipedia: Midway Games",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "Midway's 1993 arcade basketball hit, which toned down Arch Rivals' violence.",
+      "timestamp": "02:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Charles Barkley: Shut Up and Jam",
+      "kind": "game",
+      "description": "Mistakenly name-checked by a host; a basketball game with Charles Barkley.",
+      "timestamp": "02:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barkley_Shut_Up_and_Jam!",
+          "label": "Wikipedia: Barkley Shut Up and Jam!",
+          "source": "wikipedia",
+          "note": "1994 basketball video game"
+        }
+      ]
+    },
+    {
+      "name": "NFL Blitz",
+      "kind": "game",
+      "description": "Midway's over-the-top arcade football series, compared to Arch Rivals' roughness.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NFL_Blitz",
+          "label": "Wikipedia: NFL Blitz",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "NHL Hitz",
+      "kind": "game",
+      "description": "Midway's arcade-style hockey series in the Blitz mold.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NHL_Hitz_2002",
+          "label": "Wikipedia: NHL Hitz 2002",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "MLB Slugfest",
+      "kind": "game",
+      "description": "Midway's arcade baseball entry in the Blitz family.",
+      "timestamp": "04:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MLB_Slugfest%3A_Loaded",
+          "label": "Wikipedia: MLB Slugfest: Loaded",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Compared to Arch Rivals' light slapstick hitting, which is not that hard.",
+      "timestamp": "04:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Gretzky's 3D Hockey",
+      "kind": "game",
+      "description": "N64 hockey game one host loved, used to discuss ideal period length.",
+      "timestamp": "07:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey",
+          "label": "Wikipedia: Wayne Gretzky's 3D Hockey",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Its Princess Peach floating jump was compared to a slow dunk animation.",
+      "timestamp": "16:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Mentioned alongside Princess Peach when comparing the slow dunk.",
+      "timestamp": "16:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party_(video_game)",
+          "label": "Wikipedia: Mario Party (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Brawl",
+      "kind": "game",
+      "description": "Its random tripping was compared to Arch Rivals' debris on the court.",
+      "timestamp": "20:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Brawl",
+          "label": "Wikipedia: Super Smash Bros. Brawl",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rampage",
+      "kind": "game",
+      "description": "Used as an analogy for lasting destruction, like the shattered backboard glass.",
+      "timestamp": "24:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_(video_game)",
+          "label": "Wikipedia: Rampage (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "149-rampage",
+      "episode_title": "RAMPAGE"
+    },
+    {
+      "name": "Micro Machines",
+      "kind": "game",
+      "description": "Covered the previous week on the Patreon-only Bytes show, with hidden character stats.",
+      "timestamp": "22:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Micro_Machines_(video_game)",
+          "label": "Wikipedia: Micro Machines (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "British Knights",
+      "kind": "company",
+      "description": "Sneaker brand whose product placement appears in the game.",
+      "timestamp": "26:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/British_Knights",
+          "label": "Wikipedia: British Knights",
+          "source": "wikipedia",
+          "note": "Shoe brand"
+        }
+      ]
+    },
+    {
+      "name": "Kool Moe Dee",
+      "kind": "person",
+      "description": "Rapper who endorsed British Knights; his song 'How Ya Like Me Now' was in the campaign.",
+      "timestamp": "27:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kool_Moe_Dee",
+          "label": "Wikipedia: Kool Moe Dee",
+          "source": "wikipedia",
+          "note": "American rapper (born 1962)"
+        },
+        {
+          "url": "https://andscape.com/features/kool-moe-dee-and-british-knights-the-story-of-one-of-hip-hops-earliest-sneaker-campaigns/",
+          "label": "Kool Moe Dee and British Knights: one of hip-hop's earliest sneaker campaigns",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "MC Hammer",
+      "kind": "person",
+      "description": "Rapper signed by British Knights in 1990.",
+      "timestamp": "28:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MC_Hammer",
+          "label": "Wikipedia: MC Hammer",
+          "source": "wikipedia",
+          "note": "American rapper (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "New York Knicks",
+      "kind": "team_or_league",
+      "description": "Example of an orange and blue team for the arcade cabinet's jersey colors.",
+      "timestamp": "32:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Knicks",
+          "label": "Wikipedia: New York Knicks",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in New York City"
+        }
+      ]
+    },
+    {
+      "name": "Boston Celtics",
+      "kind": "team_or_league",
+      "description": "Example of a team recognizable by green alone.",
+      "timestamp": "32:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boston_Celtics",
+          "label": "Wikipedia: Boston Celtics",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in Boston, Massachusetts"
+        }
+      ]
+    },
+    {
+      "name": "Video Power",
+      "kind": "film_tv_music",
+      "description": "Acclaim-backed 1990s TV show hosted by Johnny Arcade.",
+      "timestamp": "33:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Video_Power",
+          "label": "Wikipedia: Video Power",
+          "source": "wikipedia",
+          "note": "American television series"
+        },
+        {
+          "url": "https://oldschoolgamermagazine.com/video-power-and-the-power-team-when-acclaim-took-to-the-airwaves-with-johnny-arcade",
+          "label": "Video Power and The Power Team",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "David Arquette",
+      "kind": "person",
+      "description": "Mentioned in connection with Johnny Arcade; the host of Video Power was actually Stivi Paskoski.",
+      "timestamp": "33:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Arquette",
+          "label": "Wikipedia: David Arquette",
+          "source": "wikipedia",
+          "note": "American actor, producer, and professional wrestler (born 1971)"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "Publisher of the NES Arch Rivals and sponsor of Video Power.",
+      "timestamp": "34:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Narc",
+      "kind": "game",
+      "description": "Arcade and NES game whose policeman hero Max Force was a Power Team member.",
+      "timestamp": "34:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Narc_(video_game)",
+          "label": "Wikipedia: Narc (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "350-narc",
+      "episode_title": "NARC"
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "Source of the knight Kuros in The Power Team.",
+      "timestamp": "34:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "Bigfoot",
+      "kind": "other",
+      "description": "Monster truck that appeared as a Power Team character.",
+      "timestamp": "34:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bigfoot_(truck)",
+          "label": "Wikipedia: Bigfoot (truck)",
+          "source": "wikipedia",
+          "note": "Monster truck"
+        }
+      ],
+      "episode_key": "348-bigfoot",
+      "episode_title": "Bigfoot"
+    },
+    {
+      "name": "Rugrats",
+      "kind": "film_tv_music",
+      "description": "Cartoon where a cool greaser character was compared to Spider from Micro Machines.",
+      "timestamp": "36:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rugrats",
+          "label": "Wikipedia: Rugrats",
+          "source": "wikipedia",
+          "note": "American animated television series (1991–2004)"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Used as shorthand for primitive pre-1985 sports games.",
+      "timestamp": "37:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list of games voted essential.",
+      "timestamp": "38:48",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "Football game voted Essential, held up as deeper than Arch Rivals.",
+      "timestamp": "39:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami's NES basketball game that listeners would add to the conversation.",
+      "timestamp": "42:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7221/double-dribble/",
+          "label": "Double Dribble - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "RBI Baseball",
+      "kind": "game",
+      "description": "Cited as a great NES sports game still not preferred over childhood favorites.",
+      "timestamp": "43:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.B.I._Baseball",
+          "label": "Wikipedia: R.B.I. Baseball",
+          "source": "wikipedia",
+          "note": "Baseball video game series"
+        }
+      ],
+      "episode_key": "105-r-b-i-baseball",
+      "episode_title": "R.B.I BASEBALL"
+    },
+    {
+      "name": "Baseball Stars",
+      "kind": "game",
+      "description": "Great NES baseball game mentioned in the nostalgia-bias discussion.",
+      "timestamp": "43:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_Stars",
+          "label": "Wikipedia: Baseball Stars",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "197-baseball-stars",
+      "episode_title": "Baseball Stars"
+    },
+    {
+      "name": "Jordan vs. Bird: One on One",
+      "kind": "game",
+      "description": "Basketball game that Double Dribble is said to beat.",
+      "timestamp": "43:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jordan_vs._Bird%3A_One_on_One",
+          "label": "Wikipedia: Jordan vs. Bird: One on One",
+          "source": "wikipedia",
+          "note": "1988 sports video game"
+        }
+      ],
+      "episode_key": "209-jordan-vs-bird-one-on-one",
+      "episode_title": "Jordan VS Bird: One on One"
+    }
+  ]
+}

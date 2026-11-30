@@ -1,0 +1,669 @@
+{
+  "episode": 397,
+  "title": "397 - The Punisher",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "78e4009dc329",
+  "items": [
+    {
+      "name": "The Punisher",
+      "kind": "game",
+      "description": "The episode's game: LJN's 1990 over-the-shoulder rail shooter, developed by Beam Software.",
+      "timestamp": "06:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Punisher_(1991_NES_video_game)",
+          "label": "Wikipedia: The Punisher (1991 NES video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-27725/",
+          "label": "The Punisher - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://openretro.org/nes/the-punisher",
+          "label": "The Punisher - OpenRetro",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Punisher",
+      "kind": "person",
+      "description": "Marvel vigilante Frank Castle, whose family's murder sets him on his violent path.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punisher",
+          "label": "Wikipedia: Punisher",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        },
+        {
+          "url": "https://www.marvel.com/articles/comics/flashback-friday-the-punisher",
+          "label": "Flashback Friday: The Punisher - Marvel",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Amazing Spider-Man #129",
+      "kind": "website_or_article",
+      "description": "Comic issue where the Punisher first appeared; Mike notes how expensive it is.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_129",
+          "label": "Wikipedia: The Amazing Spider-Man 129",
+          "source": "wikipedia",
+          "note": "129th issue of The Amazing Spider-Man"
+        },
+        {
+          "url": "https://www.marvel.com/comics/issue/6515/read",
+          "label": "The Amazing Spider-Man (1963) #129 - Marvel",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "person",
+      "description": "Compared to the Punisher for a tragic origin; the Punisher debuted in his comic.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man",
+          "label": "Wikipedia: Spider-Man",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Franken-Castle",
+      "kind": "other",
+      "description": "Comic storyline that turns the Punisher into a stitched-together monster.",
+      "timestamp": "02:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punisher_(2009_series)",
+          "label": "Wikipedia: Punisher (2009 series)",
+          "source": "wikipedia",
+          "note": "2009 Marvel Comics comic book series"
+        }
+      ]
+    },
+    {
+      "name": "Cosmic Ghost Rider",
+      "kind": "person",
+      "description": "Future version of Punisher who becomes the Herald of Galactus.",
+      "timestamp": "02:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cosmic_Ghost_Rider",
+          "label": "Wikipedia: Cosmic Ghost Rider",
+          "source": "wikipedia",
+          "note": "Superhero created by Marvel Comics"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher (2004 film)",
+      "kind": "film_tv_music",
+      "description": "Tom Jane's dark, hyper-violent Punisher movie, Mike's first Marvel favorite.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Punisher_(2004_film)",
+          "label": "Wikipedia: The Punisher (2004 film)",
+          "source": "wikipedia",
+          "note": "Film by Jonathan Hensleigh"
+        }
+      ]
+    },
+    {
+      "name": "Thomas Jane",
+      "kind": "person",
+      "description": "Actor who played the Punisher in the 2004 film.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thomas_Jane",
+          "label": "Wikipedia: Thomas Jane",
+          "source": "wikipedia",
+          "note": "American actor (born 1969)"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher (1989 film)",
+      "kind": "film_tv_music",
+      "description": "Earlier Punisher movie starring Dolph Lundgren.",
+      "timestamp": "03:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Punisher_(1989_film)",
+          "label": "Wikipedia: The Punisher (1989 film)",
+          "source": "wikipedia",
+          "note": "1989 film directed by Mark Goldblatt"
+        }
+      ]
+    },
+    {
+      "name": "Dolph Lundgren",
+      "kind": "person",
+      "description": "Played the Punisher in the 1989 film.",
+      "timestamp": "03:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dolph_Lundgren",
+          "label": "Wikipedia: Dolph Lundgren",
+          "source": "wikipedia",
+          "note": "Swedish and American actor and martial artist (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Jon Bernthal",
+      "kind": "person",
+      "description": "Actor who played the Punisher in the Netflix Daredevil and Punisher series.",
+      "timestamp": "03:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jon_Bernthal",
+          "label": "Wikipedia: Jon Bernthal",
+          "source": "wikipedia",
+          "note": "American actor (born 1976)"
+        }
+      ]
+    },
+    {
+      "name": "Daredevil (TV series)",
+      "kind": "film_tv_music",
+      "description": "Netflix series where Jon Bernthal's Punisher first appeared.",
+      "timestamp": "03:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daredevil_(TV_series)",
+          "label": "Wikipedia: Daredevil (TV series)",
+          "source": "wikipedia",
+          "note": "2015–2018 Marvel Television series"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher (TV series)",
+      "kind": "film_tv_music",
+      "description": "Netflix spinoff starring Jon Bernthal as Frank Castle.",
+      "timestamp": "03:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Punisher_(TV_series)",
+          "label": "Wikipedia: The Punisher (TV series)",
+          "source": "wikipedia",
+          "note": "2017–2019 Marvel Television series"
+        }
+      ]
+    },
+    {
+      "name": "Arrested Development",
+      "kind": "film_tv_music",
+      "description": "Sitcom where Tom Jane's 'I just want my kids back' line gets joked about.",
+      "timestamp": "04:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arrested_Development",
+          "label": "Wikipedia: Arrested Development",
+          "source": "wikipedia",
+          "note": "American television sitcom"
+        }
+      ]
+    },
+    {
+      "name": "The Bear",
+      "kind": "film_tv_music",
+      "description": "Series in which Jon Bernthal plays a restaurant-linked character.",
+      "timestamp": "04:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bear_(TV_series)",
+          "label": "Wikipedia: The Bear (TV series)",
+          "source": "wikipedia",
+          "note": "American television series"
+        }
+      ]
+    },
+    {
+      "name": "Archie Meets the Punisher",
+      "kind": "website_or_article",
+      "description": "Straight-faced 1994 crossover comic with Archie, whose cover the hosts read aloud.",
+      "timestamp": "05:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Archie_Meets_the_Punisher",
+          "label": "Wikipedia: Archie Meets the Punisher",
+          "source": "wikipedia",
+          "note": "1994 one-shot crossover comic book"
+        },
+        {
+          "url": "https://bookriot.com/crossing-the-streams-punisher-and-archie/",
+          "label": "Crossing the Streams: Punisher and Archie - Book Riot",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "Toy and game publisher with a poor reputation for licensed NES games.",
+      "timestamp": "06:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Beam Software",
+      "kind": "company",
+      "description": "Australian studio that developed the NES Punisher.",
+      "timestamp": "06:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beam_Software",
+          "label": "Wikipedia: Beam Software",
+          "source": "wikipedia",
+          "note": "Australian video game studio"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun the hosts imagine this game using; it has no Zapper support.",
+      "timestamp": "06:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Time Crisis",
+      "kind": "game",
+      "description": "On-rails shooter series compared to what a Zapper version might be.",
+      "timestamp": "06:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Time_Crisis",
+          "label": "Wikipedia: Time Crisis",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Kingpin",
+      "kind": "person",
+      "description": "Marvel crime boss and the game's final boss.",
+      "timestamp": "17:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingpin_(character)",
+          "label": "Wikipedia: Kingpin (character)",
+          "source": "wikipedia",
+          "note": "Marvel Comics supervillain"
+        }
+      ]
+    },
+    {
+      "name": "Jigsaw",
+      "kind": "person",
+      "description": "Punisher villain who is a boss and introduces melee combat.",
+      "timestamp": "25:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jigsaw_(Marvel_Comics)",
+          "label": "Wikipedia: Jigsaw (Marvel Comics)",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Compared for choosing stage order; here the targets have no rock-paper-scissors effect.",
+      "timestamp": "23:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "NES game with a 3D maze segment, joked about as a boss-fight shift.",
+      "timestamp": "28:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "Franchise the hosts joke could share a world with this game.",
+      "timestamp": "30:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Daredevil",
+      "kind": "person",
+      "description": "Marvel hero said to share an ooze origin with the Turtles.",
+      "timestamp": "31:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_character)",
+          "label": "Wikipedia: Daredevil (Marvel Comics character)",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Punisher Kills the Marvel Universe",
+      "kind": "website_or_article",
+      "description": "1995 one-shot comic where the Punisher kills the whole Marvel Universe.",
+      "timestamp": "18:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punisher_Kills_the_Marvel_Universe",
+          "label": "Wikipedia: Punisher Kills the Marvel Universe",
+          "source": "wikipedia",
+          "note": "1995 Marvel Comics one-shot by Garth Ennis"
+        },
+        {
+          "url": "https://www.marvel.com/comics/issue/18956",
+          "label": "Punisher Kills the Marvel Universe (1995) #1 - Marvel",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man: Into the Spider-Verse",
+      "kind": "film_tv_music",
+      "description": "Animated film with a huge Kingpin.",
+      "timestamp": "35:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man%3A_Into_the_Spider-Verse",
+          "label": "Wikipedia: Spider-Man: Into the Spider-Verse",
+          "source": "wikipedia",
+          "note": "2018 animated superhero film"
+        }
+      ]
+    },
+    {
+      "name": "Vincent D'Onofrio",
+      "kind": "person",
+      "description": "Actor who played the Kingpin in the Netflix Daredevil.",
+      "timestamp": "37:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vincent_D'Onofrio",
+          "label": "Wikipedia: Vincent D'Onofrio",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher (1990 computer game)",
+      "kind": "game",
+      "description": "DOS Punisher game with driving, street raid and scuba modes.",
+      "timestamp": "38:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Punisher_(1990_computer_game)",
+          "label": "Wikipedia: The Punisher (1990 computer game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher: The Ultimate Payback!",
+      "kind": "game",
+      "description": "Game Boy version, adds Spider-Man cameos.",
+      "timestamp": "40:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Punisher%3A_The_Ultimate_Payback!",
+          "label": "Wikipedia: The Punisher: The Ultimate Payback!",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/The_Punisher:_The_Ultimate_Payback!",
+          "label": "The Punisher: The Ultimate Payback! - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher (1993 video game)",
+      "kind": "game",
+      "description": "Capcom beat-em-up, mostly arcade-only; the most notable Punisher game.",
+      "timestamp": "40:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Punisher_(1993_video_game)",
+          "label": "Wikipedia: The Punisher (1993 video game)",
+          "source": "wikipedia",
+          "note": "1993 beat 'em up game"
+        },
+        {
+          "url": "https://tcrf.net/The_Punisher_(Arcade)",
+          "label": "The Punisher (Arcade) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/The_Punisher_(1993)",
+          "label": "The Punisher (1993) - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Marvel vs. Capcom Fighting Collection: Arcade Classics",
+      "kind": "game",
+      "description": "Collection that finally let players revisit the arcade Punisher.",
+      "timestamp": "40:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom_Fighting_Collection%3A_Arcade_Classics",
+          "label": "Wikipedia: Marvel vs. Capcom Fighting Collection: Arcade Classics",
+          "source": "wikipedia",
+          "note": "2024 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher (2005 video game)",
+      "kind": "game",
+      "description": "Third-person PS2 Punisher shooter.",
+      "timestamp": "41:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Punisher_(2005_video_game)",
+          "label": "Wikipedia: The Punisher (2005 video game)",
+          "source": "wikipedia",
+          "note": "2005 action video game"
+        }
+      ]
+    },
+    {
+      "name": "The Punisher: No Mercy",
+      "kind": "game",
+      "description": "PS3 arena first-person shooter from Zen Studios.",
+      "timestamp": "41:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Punisher%3A_No_Mercy",
+          "label": "Wikipedia: The Punisher: No Mercy",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        },
+        {
+          "url": "https://giantbomb.com/the-punisher-no-mercy/3030-23899/releases/",
+          "label": "The Punisher: No Mercy - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Max Payne",
+      "kind": "game",
+      "description": "Third-person shooter already out when the 2005 Punisher launched.",
+      "timestamp": "43:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Max_Payne",
+          "label": "Wikipedia: Max Payne",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Scott Hall",
+      "kind": "person",
+      "description": "Wrestler Razor Ramon, whom the 2005 game's Punisher resembled.",
+      "timestamp": "43:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scott_Hall",
+          "label": "Wikipedia: Scott Hall",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1958–2022)"
+        }
+      ]
+    },
+    {
+      "name": "Hitman",
+      "kind": "game",
+      "description": "Stealth series Mike says the Punisher could be a violent version of.",
+      "timestamp": "44:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hitman_(franchise)",
+          "label": "Wikipedia: Hitman (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Rampage",
+      "kind": "game",
+      "description": "Game Joe likes for its environmental destruction.",
+      "timestamp": "48:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_(video_game)",
+          "label": "Wikipedia: Rampage (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "149-rampage",
+      "episode_title": "RAMPAGE"
+    },
+    {
+      "name": "Red Faction",
+      "kind": "game",
+      "description": "Shooter known for destructible environments.",
+      "timestamp": "48:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Faction",
+          "label": "Wikipedia: Red Faction",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Batman: Arkham City",
+      "kind": "game",
+      "description": "Game with a button to mourn Batman's parents.",
+      "timestamp": "49:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_City",
+          "label": "Wikipedia: Batman: Arkham City",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Batman",
+      "kind": "person",
+      "description": "Hero with a tragic origin, like the Punisher.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman",
+          "label": "Wikipedia: Batman",
+          "source": "wikipedia",
+          "note": "DC Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games, voted on each episode.",
+      "timestamp": "44:33",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}
