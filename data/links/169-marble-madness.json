@@ -1,0 +1,630 @@
+{
+  "episode": 169,
+  "title": "169 - Marble Madness",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "657488af4d25",
+  "items": [
+    {
+      "name": "Marble Madness",
+      "kind": "game",
+      "description": "The episode's game: the NES port of Atari's 1984 isometric marble racing arcade game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marble_Madness",
+          "label": "Wikipedia: Marble Madness",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.tcrf.net/Marble_Madness_(NES)",
+          "label": "Marble Madness (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.honestgamers.com/3758/nes/marble-madness/game.html",
+          "label": "Marble Madness - HonestGamers",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Marble%20Madness%20%28USA%29_text.pdf",
+          "label": "Marble Madness (USA) NES manual text - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Mark Cerny",
+      "kind": "person",
+      "description": "Designer of the arcade Marble Madness, later a major PlayStation figure.",
+      "timestamp": "43:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mark_Cerny",
+          "label": "Wikipedia: Mark Cerny",
+          "source": "wikipedia",
+          "note": "American video game designer (born c. 1964)"
+        },
+        {
+          "url": "https://www.gamedeveloper.com/game-platforms/gdc-2011-mark-cerny-discusses-i-marble-madness-i-turbulent-development",
+          "label": "GDC 2011: Mark Cerny Discusses Marble Madness' Turbulent Development",
+          "source": "other"
+        },
+        {
+          "url": "https://www.engadget.com/2011/03/06/the-marble-madness-of-mark-cerny/",
+          "label": "The (Marble) Madness of Mark Cerny - Engadget",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Marble Man: Marble Madness II",
+      "kind": "game",
+      "description": "The unreleased 1991 arcade sequel with up to three players, power-ups and a pinball minigame.",
+      "timestamp": "46:55",
+      "links": [
+        {
+          "url": "https://tcrf.net/Marble_Madness_II",
+          "label": "Marble Madness II - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.unseen64.net/2010/06/04/marble-man-marble-madness-2-arcade-cancelled/",
+          "label": "Marble Man: Marble Madness 2 - Unseen64",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Atari Games",
+      "kind": "company",
+      "description": "Arcade company where Cerny worked and which made the original Marble Madness.",
+      "timestamp": "44:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Games",
+          "label": "Wikipedia: Atari Games",
+          "source": "wikipedia",
+          "note": "American arcade game developer"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "British developer that made the NES port of Marble Madness.",
+      "timestamp": "05:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Q*bert",
+      "kind": "game",
+      "description": "Isometric arcade game the hosts compared the 45-degree control option to.",
+      "timestamp": "04:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Q*bert",
+          "label": "Wikipedia: Q*bert",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "163-q-bert",
+      "episode_title": "Q*Bert"
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "Rare's isometric kart racing game for the NES.",
+      "timestamp": "04:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "097-r-c-pro-am",
+      "episode_title": "R.C. PRO-AM"
+    },
+    {
+      "name": "Super Monkey Ball",
+      "kind": "game",
+      "description": "Series where you tilt the stage rather than the ball.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Monkey_Ball",
+          "label": "Wikipedia: Super Monkey Ball",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as a comparison for character identity and for teaching mechanics.",
+      "timestamp": "02:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "NES game whose player character the hosts joked about being.",
+      "timestamp": "02:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "Game where small falls kill you, compared to the marble shattering.",
+      "timestamp": "17:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "066-spelunker",
+      "episode_title": "SPELUNKER"
+    },
+    {
+      "name": "Dark Souls",
+      "kind": "game",
+      "description": "Punishing game cited when discussing penalties for falling.",
+      "timestamp": "14:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls",
+          "label": "Wikipedia: Dark Souls",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Windows 95",
+      "kind": "other",
+      "description": "Joked comparison for the unsettling music: the 'safe to turn off your computer' screen.",
+      "timestamp": "33:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_95",
+          "label": "Wikipedia: Windows 95",
+          "source": "wikipedia",
+          "note": "1995 Microsoft operating system version"
+        }
+      ]
+    },
+    {
+      "name": "Treehouse of Horror VI",
+      "kind": "film_tv_music",
+      "description": "Simpsons episode where Homer enters a CG world, compared to the arcade look.",
+      "timestamp": "33:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Treehouse_of_Horror_VI",
+          "label": "Wikipedia: Treehouse of Horror VI",
+          "source": "wikipedia",
+          "note": "6th episode of the 7th season of The Simpsons"
+        }
+      ]
+    },
+    {
+      "name": "David Wise",
+      "kind": "person",
+      "description": "Rare composer who worked on the NES Marble Madness music.",
+      "timestamp": "32:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Wise_(composer)",
+          "label": "Wikipedia: David Wise (composer)",
+          "source": "wikipedia",
+          "note": "English video game composer"
+        }
+      ]
+    },
+    {
+      "name": "Diddy Kong Racing",
+      "kind": "game",
+      "description": "Rare game with music by the same composer.",
+      "timestamp": "32:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diddy_Kong_Racing",
+          "label": "Wikipedia: Diddy Kong Racing",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Banjo-Kazooie",
+      "kind": "game",
+      "description": "Rare game with music by the same composer; also joked about later.",
+      "timestamp": "32:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
+          "label": "Wikipedia: Banjo-Kazooie",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Knack",
+      "kind": "game",
+      "description": "PlayStation game Mark Cerny created.",
+      "timestamp": "43:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knack_(video_game)",
+          "label": "Wikipedia: Knack (video game)",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Sony console line where Cerny is a major figure.",
+      "timestamp": "43:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation",
+          "label": "Wikipedia: PlayStation",
+          "source": "wikipedia",
+          "note": "Sony's video gaming brand"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man: Miles Morales",
+      "kind": "game",
+      "description": "Recent PlayStation game with a thank-you to Cerny in the credits.",
+      "timestamp": "43:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man%3A_Miles_Morales",
+          "label": "Wikipedia: Marvel's Spider-Man: Miles Morales",
+          "source": "wikipedia",
+          "note": "2020 superhero video game"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "PlayStation game Cerny worked on.",
+      "timestamp": "44:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spyro the Dragon",
+      "kind": "game",
+      "description": "PlayStation game Cerny worked on.",
+      "timestamp": "44:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spyro_the_Dragon",
+          "label": "Wikipedia: Spyro the Dragon",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ratchet & Clank",
+      "kind": "game",
+      "description": "PlayStation franchise Cerny worked on.",
+      "timestamp": "44:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_(2002_video_game)",
+          "label": "Wikipedia: Ratchet & Clank (2002 video game)",
+          "source": "wikipedia",
+          "note": "Platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Uncharted",
+      "kind": "game",
+      "description": "PlayStation franchise Cerny worked on.",
+      "timestamp": "44:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uncharted",
+          "label": "Wikipedia: Uncharted",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Thriller",
+      "kind": "film_tv_music",
+      "description": "Michael Jackson album Cerny reportedly wanted to adapt into a game.",
+      "timestamp": "44:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thriller_(album)",
+          "label": "Wikipedia: Thriller (album)",
+          "source": "wikipedia",
+          "note": "1982 studio album by Michael Jackson"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Arcade fighter that competed with the Marble Madness sequel.",
+      "timestamp": "49:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kirby's Dream Course",
+      "kind": "game",
+      "description": "Isometric physics game seen as similar to Marble Madness.",
+      "timestamp": "49:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby's_Dream_Course",
+          "label": "Wikipedia: Kirby's Dream Course",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog 2",
+      "kind": "game",
+      "description": "Sega game Cerny worked on.",
+      "timestamp": "51:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2",
+          "label": "Wikipedia: Sonic the Hedgehog 2",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Sega",
+      "kind": "company",
+      "description": "Company Cerny worked with in Japan on Sonic 2.",
+      "timestamp": "51:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega",
+          "label": "Wikipedia: Sega",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld that got a Marble Madness port with only three levels.",
+      "timestamp": "52:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "Robotic Operating Buddy accessory-based NES title joked about as barely a game.",
+      "timestamp": "52:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Earlier episode game compared to Marble Madness as a tool for mastering a skill.",
+      "timestamp": "56:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, voted on each episode.",
+      "timestamp": "53:32",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Sea of Thieves",
+      "kind": "game",
+      "description": "Rare's pirate game, joked about as an NES port.",
+      "timestamp": "1:01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+          "label": "Wikipedia: Sea of Thieves",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pirates!",
+      "kind": "game",
+      "description": "Sid Meier's pirate game, which is on the NES.",
+      "timestamp": "1:01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier's_Pirates!",
+          "label": "Wikipedia: Sid Meier's Pirates!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Next week's episode game.",
+      "timestamp": "1:01:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Plants vs. Zombies",
+      "kind": "game",
+      "description": "Joked about alongside Ninja Gaiden.",
+      "timestamp": "1:02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Plants_vs._Zombies",
+          "label": "Wikipedia: Plants vs. Zombies",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Platform where the show and Mike post.",
+      "timestamp": "1:02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "Trackball",
+      "kind": "hardware",
+      "description": "Arcade controller of the original Marble Madness.",
+      "timestamp": "09:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trackball",
+          "label": "Wikipedia: Trackball",
+          "source": "wikipedia",
+          "note": "Pointing device"
+        }
+      ]
+    },
+    {
+      "name": "Isometric video game graphics",
+      "kind": "event_or_term",
+      "description": "The angled 3D look of the game's world.",
+      "timestamp": "04:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Isometric_video_game_graphics",
+          "label": "Wikipedia: Isometric video game graphics",
+          "source": "wikipedia",
+          "note": "Type of video game graphics"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Fever",
+      "kind": "film_tv_music",
+      "description": "Novelty album and the term for gaming obsession, compared to Sean's 'marble madness'.",
+      "timestamp": "01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Fever_(album)",
+          "label": "Wikipedia: Pac-Man Fever (album)",
+          "source": "wikipedia",
+          "note": "1982 studio album by Buckner & Garcia"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,529 @@
+{
+  "episode": 173,
+  "title": "173 - Amagon",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "28126b23cffc",
+  "items": [
+    {
+      "name": "Amagon",
+      "kind": "game",
+      "description": "The episode's game: a 1989 NES action platformer where a Marine turns into the muscular Megagon.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amagon",
+          "label": "Wikipedia: Amagon",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/amagon/",
+          "label": "Amagon - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Amagon",
+          "label": "Amagon - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Amagon%20%28USA%29_text.pdf",
+          "label": "Amagon (USA) NES manual text",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sammy USA Corporation",
+      "kind": "company",
+      "description": "American Sammy, the publisher of the North American release, which the hosts joke about.",
+      "timestamp": "00:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sammy_Corporation",
+          "label": "Wikipedia: Sammy Corporation",
+          "source": "wikipedia",
+          "note": "Developer and retailer of pachinko machines"
+        }
+      ]
+    },
+    {
+      "name": "Cast Away",
+      "kind": "film_tv_music",
+      "description": "Joked about as the movie version of a plane-crash island survival story.",
+      "timestamp": "04:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cast_Away",
+          "label": "Wikipedia: Cast Away",
+          "source": "wikipedia",
+          "note": "2000 film by Robert Zemeckis"
+        }
+      ]
+    },
+    {
+      "name": "Tom Hanks",
+      "kind": "person",
+      "description": "Star of Cast Away, referenced in the island survival joke.",
+      "timestamp": "04:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Hanks",
+          "label": "Wikipedia: Tom Hanks",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1956)"
+        }
+      ]
+    },
+    {
+      "name": "Robert Zemeckis",
+      "kind": "person",
+      "description": "Director of Cast Away, named in the joke about the movie being based on Amagon.",
+      "timestamp": "04:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_Zemeckis",
+          "label": "Wikipedia: Robert Zemeckis",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1951)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared to Amagon for its look and for enemy behavior around ledges.",
+      "timestamp": "05:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Compared to Amagon's rifle, with the hosts saying Amagon feels like Contra with a wimp.",
+      "timestamp": "13:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Thanos",
+      "kind": "film_tv_music",
+      "description": "Used in a joke about cutting enemies in half.",
+      "timestamp": "12:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thanos",
+          "label": "Wikipedia: Thanos",
+          "source": "wikipedia",
+          "note": "Marvel Comics supervillain"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid",
+      "kind": "game",
+      "description": "An earlier NES game the hosts cite as a bad offender for endlessly respawning enemies.",
+      "timestamp": "12:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid_(video_game)",
+          "label": "Wikipedia: The Karate Kid (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "082-the-karate-kid",
+      "episode_title": "THE KARATE KID"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Used as an example of tying a score threshold to a growth power-up.",
+      "timestamp": "18:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Amagon, Arkansas",
+      "kind": "other",
+      "description": "A small Jackson County town whose name matches the game, with a population the hosts say is 98.",
+      "timestamp": "29:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amagon%2C_Arkansas",
+          "label": "Wikipedia: Amagon, Arkansas",
+          "source": "wikipedia",
+          "note": "Town in Arkansas, United States"
+        },
+        {
+          "url": "https://encyclopediaofarkansas.net/entries/amagon-jackson-county/",
+          "label": "Amagon (Jackson County) - Encyclopedia of Arkansas",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Mike Beebe",
+      "kind": "person",
+      "description": "Former Arkansas governor born in Amagon, Arkansas.",
+      "timestamp": "30:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Beebe",
+          "label": "Wikipedia: Mike Beebe",
+          "source": "wikipedia",
+          "note": "Governor of Arkansas from 2007 to 2015"
+        }
+      ]
+    },
+    {
+      "name": "Abraham Lincoln",
+      "kind": "person",
+      "description": "Joked that Amagon is an anagram of the name Abraham Lincoln.",
+      "timestamp": "29:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln",
+          "label": "Wikipedia: Abraham Lincoln",
+          "source": "wikipedia",
+          "note": "President of the United States from 1861 to 1865"
+        }
+      ]
+    },
+    {
+      "name": "Incredible Hulk",
+      "kind": "film_tv_music",
+      "description": "Compared to Amagon's transformation into the muscular Megagon.",
+      "timestamp": "07:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk",
+          "label": "Wikipedia: Hulk",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Power Rangers",
+      "kind": "film_tv_music",
+      "description": "Joke about how the name Megagon sounds like something Power Rangers would call on.",
+      "timestamp": "07:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Rangers",
+          "label": "Wikipedia: Power Rangers",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Flintstones",
+      "kind": "film_tv_music",
+      "description": "The hosts say the hero looks like a Flintstones character holding a gun.",
+      "timestamp": "02:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Flintstones",
+          "label": "Wikipedia: The Flintstones",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Adventures of Lolo",
+      "kind": "game",
+      "description": "The previous episode's game, mentioned when discussing the music.",
+      "timestamp": "29:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on which NES games are essential, held at the end of each episode.",
+      "timestamp": "31:22",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun",
+      "kind": "game",
+      "description": "Sean's protest vote for the Essential Games List.",
+      "timestamp": "37:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun_(1987_video_game)",
+          "label": "Wikipedia: Top Gun (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "086-top-gun",
+      "episode_title": "TOP GUN"
+    },
+    {
+      "name": "Spy vs. Spy",
+      "kind": "game",
+      "description": "A game Joe championed on the Essential Games List.",
+      "timestamp": "37:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_vs._Spy_(1984_video_game)",
+          "label": "Wikipedia: Spy vs. Spy (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "132-spy-vs-spy",
+      "episode_title": "SPY VS SPY"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "A game one host champions for the Essential Games List.",
+      "timestamp": "37:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "A game Sean voted onto the Essential Games List and compared to Amagon's look.",
+      "timestamp": "37:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Strange Case of Dr Jekyll and Mr Hyde",
+      "kind": "other",
+      "description": "The famous novel that inspires next week's game.",
+      "timestamp": "38:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde",
+          "label": "Wikipedia: Strange Case of Dr Jekyll and Mr Hyde",
+          "source": "wikipedia",
+          "note": "1886 novella by Robert Louis Stevenson"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Jekyll and Mr. Hyde",
+      "kind": "game",
+      "description": "Next week's NES game, made by Advanced Communication Company.",
+      "timestamp": "38:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(video_game)",
+          "label": "Wikipedia: Dr. Jekyll and Mr. Hyde (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "174-dr-jekyll-and-mr-hyde",
+      "episode_title": "Dr. Jekyll and Mr. Hyde"
+    },
+    {
+      "name": "Fist of the North Star",
+      "kind": "game",
+      "description": "An upcoming NES game on the show's schedule.",
+      "timestamp": "38:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star_(NES_video_game)",
+          "label": "Wikipedia: Fist of the North Star (NES video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "175-fist-of-the-north-star",
+      "episode_title": "Fist of the North Star"
+    },
+    {
+      "name": "The Guardian Legend",
+      "kind": "game",
+      "description": "An upcoming NES game on the show's schedule.",
+      "timestamp": "38:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Guardian_Legend",
+          "label": "Wikipedia: The Guardian Legend",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "176-the-guardian-legend",
+      "episode_title": "The Guardian Legend"
+    },
+    {
+      "name": "Mappy-Land",
+      "kind": "game",
+      "description": "An upcoming NES game that the hosts guess is related to the Mappy arcade game.",
+      "timestamp": "38:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mappy-Land",
+          "label": "Wikipedia: Mappy-Land",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "178-mappy-land",
+      "episode_title": "Mappy Land"
+    },
+    {
+      "name": "Mappy",
+      "kind": "game",
+      "description": "The arcade game with mice the hosts think Mappy-Land is based on.",
+      "timestamp": "38:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mappy",
+          "label": "Wikipedia: Mappy",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mouse Trap",
+      "kind": "game",
+      "description": "Board game joked about as a missing NES game.",
+      "timestamp": "39:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mouse_Trap_(board_game)",
+          "label": "Wikipedia: Mouse Trap (board game)",
+          "source": "wikipedia",
+          "note": "1963 board game"
+        }
+      ]
+    },
+    {
+      "name": "Monopoly",
+      "kind": "game",
+      "description": "Board game used in a joke about setting up but never playing a game.",
+      "timestamp": "39:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+          "label": "Wikipedia: Monopoly (game)",
+          "source": "wikipedia",
+          "note": "Property-trading board game"
+        }
+      ]
+    },
+    {
+      "name": "Harvest Moon",
+      "kind": "game",
+      "description": "Farming game Joe jokes is the one game where he does not mind the work.",
+      "timestamp": "35:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Harvest_Moon_(video_game)",
+          "label": "Wikipedia: Harvest Moon (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Nintendo designer, joked about as a future interview guest.",
+      "timestamp": "39:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "United States Marine Corps",
+      "kind": "other",
+      "description": "The service branch Amagon is described as the most decorated member of.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/United_States_Marine_Corps",
+          "label": "Wikipedia: United States Marine Corps",
+          "source": "wikipedia",
+          "note": "Naval infantry branch of the U.S. military"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "Genre referenced when Megagon's chest blast reminds the hosts of shmup power-ups.",
+      "timestamp": "23:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    }
+  ]
+}

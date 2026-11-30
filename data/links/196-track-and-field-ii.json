@@ -1,0 +1,615 @@
+{
+  "episode": 196,
+  "title": "196 - Track and Field II",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "f9614755398e",
+  "items": [
+    {
+      "name": "Track & Field II",
+      "kind": "game",
+      "description": "This episode's game: Konami's 1989 NES Olympic sequel with 16 events, exhibitions and a versus mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_II",
+          "label": "Wikipedia: Track & Field II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/track-field-ii/3030-11289/releases/",
+          "label": "Track & Field II - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Track%20%26%20Field%20II%20%28USA%29_text.pdf",
+          "label": "Track & Field II (USA) manual text",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Track_%26_Field_II",
+          "label": "Track & Field II - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Track & Field",
+      "kind": "game",
+      "description": "The original NES game the hosts played about a hundred episodes earlier; the sequel improves its graphics and controls.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+          "label": "Wikipedia: Track & Field (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "042-track-field",
+      "episode_title": "TRACK & FIELD"
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer and publisher of the game, joked about as a would-be endorsement sponsor.",
+      "timestamp": "01:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Team Fortress 2",
+      "kind": "game",
+      "description": "Mentioned as a joke so listeners do not confuse TF2 with Track and Field II.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Team_Fortress_2",
+          "label": "Wikipedia: Team Fortress 2",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Summer Olympic Games",
+      "kind": "event_or_term",
+      "description": "The sporting event the game's events and opening ceremony are modeled on.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Summer_Olympic_Games",
+          "label": "Wikipedia: Summer Olympic Games",
+          "source": "wikipedia",
+          "note": "Major international multi-sport event"
+        }
+      ]
+    },
+    {
+      "name": "Nike",
+      "kind": "company",
+      "description": "Mike joked that he dreamed of landing a Nike endorsement deal like the box art implies.",
+      "timestamp": "01:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nike%2C_Inc.",
+          "label": "Wikipedia: Nike, Inc.",
+          "source": "wikipedia",
+          "note": "American athletic equipment company"
+        }
+      ]
+    },
+    {
+      "name": "Hang gliding",
+      "kind": "event_or_term",
+      "description": "One of the game's exhibition events, questioned as not being an Olympic sport.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hang_gliding",
+          "label": "Wikipedia: Hang gliding",
+          "source": "wikipedia",
+          "note": "Unpowered glider air sport"
+        }
+      ]
+    },
+    {
+      "name": "Archery",
+      "kind": "event_or_term",
+      "description": "One of the new events, played like lining up an artillery shot with a power meter.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Archery",
+          "label": "Wikipedia: Archery",
+          "source": "wikipedia",
+          "note": "Using a bow to shoot arrows"
+        }
+      ]
+    },
+    {
+      "name": "Fencing",
+      "kind": "event_or_term",
+      "description": "New head-to-head event against the computer that the hosts found fairly clear and fun.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fencing",
+          "label": "Wikipedia: Fencing",
+          "source": "wikipedia",
+          "note": "Type of armed combat sport"
+        }
+      ]
+    },
+    {
+      "name": "Triple jump",
+      "kind": "event_or_term",
+      "description": "An event with more involved inputs than simple button mashing.",
+      "timestamp": "05:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Triple_jump",
+          "label": "Wikipedia: Triple jump",
+          "source": "wikipedia",
+          "note": "Track and field event"
+        }
+      ]
+    },
+    {
+      "name": "Taekwondo",
+      "kind": "event_or_term",
+      "description": "The combat event the hosts called janky because repeated middle kicks win.",
+      "timestamp": "17:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taekwondo",
+          "label": "Wikipedia: Taekwondo",
+          "source": "wikipedia",
+          "note": "Korean martial art"
+        }
+      ]
+    },
+    {
+      "name": "Pole vault",
+      "kind": "event_or_term",
+      "description": "Event whose pole-planting timing was frustrating at first but satisfying once learned.",
+      "timestamp": "21:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pole_vault",
+          "label": "Wikipedia: Pole vault",
+          "source": "wikipedia",
+          "note": "Track and field event"
+        }
+      ]
+    },
+    {
+      "name": "Hammer throw",
+      "kind": "event_or_term",
+      "description": "Event using four buttons in order instead of mashing, which filled the power meter best.",
+      "timestamp": "11:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hammer_throw",
+          "label": "Wikipedia: Hammer throw",
+          "source": "wikipedia",
+          "note": "Throwing event in track and field competitions"
+        }
+      ]
+    },
+    {
+      "name": "Butterfly stroke",
+      "kind": "event_or_term",
+      "description": "The faster but oxygen-draining swim style choice in the swimming event.",
+      "timestamp": "13:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Butterfly_stroke",
+          "label": "Wikipedia: Butterfly stroke",
+          "source": "wikipedia",
+          "note": "Swimming stroke"
+        }
+      ]
+    },
+    {
+      "name": "Canoeing",
+      "kind": "event_or_term",
+      "description": "Event with real navigation rather than pure button mashing.",
+      "timestamp": "05:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Canoe",
+          "label": "Wikipedia: Canoe",
+          "source": "wikipedia",
+          "note": "Light boat that is paddled"
+        }
+      ]
+    },
+    {
+      "name": "Diving",
+      "kind": "event_or_term",
+      "description": "The high dive event, disliked for unclear feedback and flopping animations.",
+      "timestamp": "30:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diving_(sport)",
+          "label": "Wikipedia: Diving (sport)",
+          "source": "wikipedia",
+          "note": "Sport of jumping or falling into water from a platform or springboard"
+        }
+      ]
+    },
+    {
+      "name": "Clay pigeon shooting",
+      "kind": "event_or_term",
+      "description": "The shooting event praised for its parallax and Duck Hunt feel.",
+      "timestamp": "24:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clay_pigeon_shooting",
+          "label": "Wikipedia: Clay pigeon shooting",
+          "source": "wikipedia",
+          "note": "Shooting sport"
+        }
+      ]
+    },
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "Compared to for its hard-to-read figure skating event.",
+      "timestamp": "06:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "073-winter-games",
+      "episode_title": "WINTER GAMES"
+    },
+    {
+      "name": "World Games",
+      "kind": "game",
+      "description": "Another multi-event sports game the hosts recalled as button-mashing.",
+      "timestamp": "04:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Games_(video_game)",
+          "label": "Wikipedia: World Games (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "171-world-games",
+      "episode_title": "World Games"
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Mentioned as having no tapping meter like the one in this game.",
+      "timestamp": "10:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "NES Advantage",
+      "kind": "hardware",
+      "description": "Arcade-style NES controller the hosts said would help with button mashing and the D-pad.",
+      "timestamp": "22:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Advantage",
+          "label": "Wikipedia: NES Advantage",
+          "source": "wikipedia",
+          "note": "Accessory for the Nintendo Entertainment System"
+        },
+        {
+          "url": "https://www.ifixit.com/Device/Nintendo_NES_Advantage",
+          "label": "Nintendo NES Advantage - iFixit",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Reminded the hosts of the clay pigeon event's reticle.",
+      "timestamp": "24:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun that the gun bonus event supports but the clay pigeon event does not.",
+      "timestamp": "25:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "16-bit rival launching in late 1989, raising graphics expectations.",
+      "timestamp": "27:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami basketball game cited among its NES sports titles.",
+      "timestamp": "38:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "Blades of Steel",
+      "kind": "game",
+      "description": "Konami hockey game cited among its NES sports titles.",
+      "timestamp": "38:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blades_of_Steel",
+          "label": "Wikipedia: Blades of Steel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "144-blades-of-steel",
+      "episode_title": "BLADES OF STEEL"
+    },
+    {
+      "name": "International Track & Field",
+      "kind": "game",
+      "description": "The 1996 PlayStation 3D entry in the series, released May 1996 per the hosts.",
+      "timestamp": "38:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/International_Track_%26_Field",
+          "label": "Wikipedia: International Track & Field",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/international-track-field_",
+          "label": "International Track & Field - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Sony console that received the 3D International Track & Field.",
+      "timestamp": "38:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "WarioWare",
+      "kind": "game",
+      "description": "Mini-game franchise compared with this game's simple-looking events.",
+      "timestamp": "40:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WarioWare",
+          "label": "Wikipedia: WarioWare",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "New International Track & Field",
+      "kind": "game",
+      "description": "2008 Nintendo DS entry with stylus controls, 24 events and chibi characters.",
+      "timestamp": "41:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_International_Track_%26_Field",
+          "label": "Wikipedia: New International Track & Field",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-20619/",
+          "label": "New International Track & Field - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo DS",
+      "kind": "hardware",
+      "description": "Handheld that hosted the stylus-based new Track & Field.",
+      "timestamp": "42:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+          "label": "Wikipedia: Nintendo DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Console era when putting 'New' in titles was common.",
+      "timestamp": "42:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Solid Snake",
+      "kind": "person",
+      "description": "Metal Gear hero who appears as an unlockable chibi athlete in the DS game.",
+      "timestamp": "45:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solid_Snake",
+          "label": "Wikipedia: Solid Snake",
+          "source": "wikipedia",
+          "note": "Fictional character from the Metal Gear series"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "Konami series joked about for having no discus but clay-like bird shooting.",
+      "timestamp": "45:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear",
+          "label": "Wikipedia: Metal Gear",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Wii Sports",
+      "kind": "game",
+      "description": "Mini-game collection with intuitive controls, contrasted with this game's 16 schemes.",
+      "timestamp": "46:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Sports",
+          "label": "Wikipedia: Wii Sports",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games; this game did not make it.",
+      "timestamp": "45:44",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Library of Babel",
+      "kind": "other",
+      "description": "Borges short story behind the joke site name libraryofbabble.com.",
+      "timestamp": "49:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Library_of_Babel",
+          "label": "Wikipedia: The Library of Babel",
+          "source": "wikipedia",
+          "note": "Short story by Jorge Luis Borges"
+        }
+      ]
+    },
+    {
+      "name": "Venmo",
+      "kind": "company",
+      "description": "Payment app the hosts joke they accept for bribes.",
+      "timestamp": "50:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Venmo",
+          "label": "Wikipedia: Venmo",
+          "source": "wikipedia",
+          "note": "American mobile payment service owned by PayPal"
+        }
+      ]
+    },
+    {
+      "name": "Baseball Stars",
+      "kind": "game",
+      "description": "Next week's episode game.",
+      "timestamp": "51:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_Stars",
+          "label": "Wikipedia: Baseball Stars",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "197-baseball-stars",
+      "episode_title": "Baseball Stars"
+    },
+    {
+      "name": "Louisville Slugger",
+      "kind": "company",
+      "description": "Bat brand joked about as a sponsor of the baseball episode.",
+      "timestamp": "51:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hillerich_%26_Bradsby",
+          "label": "Wikipedia: Hillerich & Bradsby",
+          "source": "wikipedia",
+          "note": "American baseball equipment manufacturer"
+        }
+      ]
+    }
+  ]
+}

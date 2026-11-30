@@ -1,0 +1,608 @@
+{
+  "episode": 201,
+  "title": "201 - Super Dodge Ball",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "435c827ed0da",
+  "items": [
+    {
+      "name": "Super Dodge Ball",
+      "kind": "game",
+      "description": "This episode's game: a Technos dodgeball game with named players, stats, World Cup mode and Beanball mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Dodge_Ball_(1988_video_game)",
+          "label": "Wikipedia: Super Dodge Ball (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Super_Dodge_Ball_%28NES%29",
+          "label": "Super Dodge Ball (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.nintendolife.com/games/nes/super_dodge_ball",
+          "label": "Super Dodge Ball - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Dodgeball",
+      "kind": "event_or_term",
+      "description": "The playground sport the game is based on, and whose rules the hosts compare to their own gym-class versions.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dodgeball",
+          "label": "Wikipedia: Dodgeball",
+          "source": "wikipedia",
+          "note": "Team sport"
+        }
+      ]
+    },
+    {
+      "name": "The Ocho",
+      "kind": "event_or_term",
+      "description": "The made-up ESPN8 'The Ocho' from the movie Dodgeball, joked about as the kind of fringe sport dodgeball is.",
+      "timestamp": "00:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dodgeball%3A_A_True_Underdog_Story",
+          "label": "Wikipedia: Dodgeball: A True Underdog Story",
+          "source": "wikipedia",
+          "note": "2004 sports comedy film by Rawson Thurber"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball",
+      "kind": "film_tv_music",
+      "description": "Joked about as a comparison: collect seven Dragon Balls for a wish, like reviving teammates in dodgeball.",
+      "timestamp": "03:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball",
+          "label": "Wikipedia: Dragon Ball",
+          "source": "wikipedia",
+          "note": "Japanese media franchise created by Akira Toriyama"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as an example of a game you would never describe by listing rules.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "Joked about in the menu discussion: Super Dodge Ball's menu is no Sesame Street counting-by-one-two-three.",
+      "timestamp": "08:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "Mario Tennis (Nintendo 64)",
+      "kind": "game",
+      "description": "Cited as a great sports game that added fun stages with hazards alongside regular play.",
+      "timestamp": "23:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Tennis",
+          "label": "Wikipedia: Mario Tennis",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Compared for its option to turn stage hazards on or off, and for eight-player matches.",
+      "timestamp": "23:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Used as an example of ultimate moves needing special inputs, unlike Super Dodge Ball's power throws.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mortal Kombat",
+      "kind": "game",
+      "description": "Used as an example of fatalities that require specific D-pad sequences.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)",
+          "label": "Wikipedia: Mortal Kombat (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 fighting game"
+        }
+      ]
+    },
+    {
+      "name": "Super Dodge Ball Advance",
+      "kind": "game",
+      "description": "The 2001 Game Boy Advance game Sean owned first; he says it plays much like the NES original.",
+      "timestamp": "32:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Dodge_Ball_Advance",
+          "label": "Wikipedia: Super Dodge Ball Advance",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "The handheld where Sean first played a Super Dodge Ball game.",
+      "timestamp": "32:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-13484/",
+          "label": "Super Dodge Ball Advance - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Kunio-kun",
+      "kind": "game",
+      "description": "The Japanese Technos series that Super Dodge Ball belongs to, hidden from North American players.",
+      "timestamp": "40:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_(video_game_series)",
+          "label": "Wikipedia: River City (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "River City Ransom",
+      "kind": "game",
+      "description": "Another Kunio-kun game; its characters look the same as Super Dodge Ball's players.",
+      "timestamp": "40:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Ransom",
+          "label": "Wikipedia: River City Ransom",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "264-river-city-ransom",
+      "episode_title": "River City Ransom"
+    },
+    {
+      "name": "Renegade",
+      "kind": "game",
+      "description": "The earlier Kunio-kun beat-em-up that shares character sprites with Super Dodge Ball.",
+      "timestamp": "41:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Renegade_(video_game)",
+          "label": "Wikipedia: Renegade (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "091-renegade",
+      "episode_title": "RENEGADE"
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "Technos beat-em-up mentioned as separate from the Kunio-kun games in North America.",
+      "timestamp": "41:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon",
+          "label": "Wikipedia: Double Dragon",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Super Dodge Ball (arcade)",
+      "kind": "game",
+      "description": "The original arcade version, whose pixel art is very close to the NES port.",
+      "timestamp": "41:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Dodge_Ball_(1987_video_game)",
+          "label": "Wikipedia: Super Dodge Ball (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://archive.org/details/arcade_sdodgeb",
+          "label": "Super Dodge Ball arcade - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Strider",
+      "kind": "game",
+      "description": "Last week's episode; its NES version looked far worse than its arcade original, unlike Super Dodge Ball.",
+      "timestamp": "41:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Strider_(1989_NES_video_game)",
+          "label": "Wikipedia: Strider (1989 NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "200-strider",
+      "episode_title": "Strider"
+    },
+    {
+      "name": "Super Dodge Ball (Neo Geo)",
+      "kind": "game",
+      "description": "The Neo Geo version of Super Dodge Ball, listed among the spinoffs.",
+      "timestamp": "41:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Dodge_Ball_(1996_video_game)",
+          "label": "Wikipedia: Super Dodge Ball (1996 video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Super_Dodgeball_Brawlers",
+          "label": "Super Dodgeball Brawlers - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Dodgeball Brawlers",
+      "kind": "game",
+      "description": "The Nintendo DS Kunio-kun dodgeball game released as a successor.",
+      "timestamp": "41:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Dodgeball_Brawlers",
+          "label": "Wikipedia: Super Dodgeball Brawlers",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Crash 'n the Boys: Street Challenge",
+      "kind": "game",
+      "description": "A 1992 Technos Olympic-style sports game with five teams, coming up later on the show.",
+      "timestamp": "41:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_'n'_the_Boys%3A_Street_Challenge",
+          "label": "Wikipedia: Crash 'n' the Boys: Street Challenge",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-8109/",
+          "label": "Crash 'n the Boys: Street Challenge - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "River City Soccer Hooligans",
+      "kind": "game",
+      "description": "A Nintendo DS Kunio-kun soccer game mentioned among the series' spinoffs.",
+      "timestamp": "42:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Soccer_Hooligans",
+          "label": "Wikipedia: River City Soccer Hooligans",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Technos Japan",
+      "kind": "company",
+      "description": "Developer of Super Dodge Ball and the Kunio-kun series, which it chose to rebrand in North America.",
+      "timestamp": "43:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Techn%C5%8Ds_Japan",
+          "label": "Wikipedia: Technōs Japan",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Super Sushi Pinball",
+      "kind": "game",
+      "description": "A canceled NES pinball game teased in a Super Dodge Ball ad, developed by CSG Imagesoft.",
+      "timestamp": "43:50",
+      "links": [
+        {
+          "url": "https://gamehistory.org/super-sushi-pinball/",
+          "label": "Super Sushi Pinball - Video Game History Foundation",
+          "source": "other"
+        },
+        {
+          "url": "https://www.timeextension.com/news/2024/01/sonys-lost-nes-game-super-sushi-pinball-has-been-found-and-preserved",
+          "label": "Sony's lost NES game Super Sushi Pinball found and preserved - Time Extension",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "CSG Imagesoft",
+      "kind": "company",
+      "description": "Sony's game publishing arm, which reportedly spent nearly a million dollars on Super Sushi Pinball.",
+      "timestamp": "43:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sony_Imagesoft",
+          "label": "Wikipedia: Sony Imagesoft",
+          "source": "wikipedia",
+          "note": "Former American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Change.org",
+      "kind": "website_or_article",
+      "description": "The petition site Mike jokes someone should use to revive Super Sushi Pinball.",
+      "timestamp": "44:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Change.org",
+          "label": "Wikipedia: Change.org",
+          "source": "wikipedia",
+          "note": "American petition website"
+        }
+      ]
+    },
+    {
+      "name": "E3",
+      "kind": "event_or_term",
+      "description": "Joked about as the stage for a hypothetical Super Sushi Pinball announcement in 2033.",
+      "timestamp": "44:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E3",
+          "label": "Wikipedia: E3",
+          "source": "wikipedia",
+          "note": "American video game industry event (1995–2021)"
+        }
+      ]
+    },
+    {
+      "name": "List of cancelled NES games",
+      "kind": "website_or_article",
+      "description": "The earlier list of canceled games, including the fourth Donkey Kong game that never came out.",
+      "timestamp": "45:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_cancelled_NES_games",
+          "label": "Wikipedia: List of cancelled NES games",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The unreleased fourth Donkey Kong game that Mike says would be the only thing more important than Super Sushi Pinball.",
+      "timestamp": "45:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Pinball (Nintendo)",
+      "kind": "game",
+      "description": "Nintendo's own bare-bones pinball game from the original 1985 NES launch run.",
+      "timestamp": "46:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinball_(1984_video_game)",
+          "label": "Wikipedia: Pinball (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games; this episode's votes are cast here.",
+      "timestamp": "46:40",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Joe compares Super Dodge Ball's intuitive, skill-based feel to Duck Hunt in episode four.",
+      "timestamp": "49:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Mentioned in a joke about whether its Essential list result affects Super Dodge Ball's.",
+      "timestamp": "51:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Thundercade",
+      "kind": "game",
+      "description": "Next week's game, a 1989 NES shooter based on the arcade game by SETA.",
+      "timestamp": "52:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thundercade",
+          "label": "Wikipedia: Thundercade",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/34370/thundercade",
+          "label": "Thundercade - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "202-thundercade",
+      "episode_title": "Thundercade"
+    },
+    {
+      "name": "Live Aid",
+      "kind": "event_or_term",
+      "description": "Joked about as the charity concert type Joe imagines Thundercade to be.",
+      "timestamp": "53:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Live_Aid",
+          "label": "Wikipedia: Live Aid",
+          "source": "wikipedia",
+          "note": "1985 benefit concert"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can support the show and get NEStalgia Bites episodes at the $5 tier.",
+      "timestamp": "53:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Nuts & Milk",
+      "kind": "game",
+      "description": "A Hudson Soft Famicom puzzle-platformer, the first NEStalgia Bites episode.",
+      "timestamp": "53:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nuts_%26_Milk",
+          "label": "Wikipedia: Nuts & Milk",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/nuts-milk/amp/",
+          "label": "Nuts & Milk - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Nuts_%26_Milk",
+          "label": "Nuts & Milk - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Family Computer",
+      "kind": "hardware",
+      "description": "The Japanese console whose exclusive games are covered in NEStalgia Bites.",
+      "timestamp": "53:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

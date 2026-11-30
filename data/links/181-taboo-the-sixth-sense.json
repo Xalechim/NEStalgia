@@ -1,0 +1,431 @@
+{
+  "episode": 181,
+  "title": "181 - Taboo: The Sixth Sense",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "26c052ad2ab4",
+  "items": [
+    {
+      "name": "Taboo: The Sixth Sense",
+      "kind": "other",
+      "description": "The episode's game: a tarot reading simulator on an NES cartridge, which the hosts debate calling a game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taboo%3A_The_Sixth_Sense",
+          "label": "Wikipedia: Taboo: The Sixth Sense",
+          "source": "wikipedia",
+          "note": "Tarot card reading simulation"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/taboo-the-sixth-sense/",
+          "label": "Taboo: The Sixth Sense - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/13611",
+          "label": "Taboo: The Sixth Sense - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Taboo:_The_Sixth_Sense",
+          "label": "Taboo: The Sixth Sense - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tarot",
+      "kind": "event_or_term",
+      "description": "The 78-card divination deck the cartridge simulates, including major and minor arcana.",
+      "timestamp": "00:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarot",
+          "label": "Wikipedia: Tarot",
+          "source": "wikipedia",
+          "note": "Cards used for games or divination"
+        }
+      ]
+    },
+    {
+      "name": "Ouija",
+      "kind": "other",
+      "description": "Joked about as the next mystical board game Rare might bring to the NES.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ouija",
+          "label": "Wikipedia: Ouija",
+          "source": "wikipedia",
+          "note": "Flat board for communicating with spirits"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The British developer of Taboo, noted for its close ties to Nintendo.",
+      "timestamp": "05:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Tradewest",
+      "kind": "company",
+      "description": "The publisher of Taboo in North America, named in the age-warning discussion.",
+      "timestamp": "05:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tradewest",
+          "label": "Wikipedia: Tradewest",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "New York Mets",
+      "kind": "team_or_league",
+      "description": "Sam and Mike asked the game whether the Mets would win that day.",
+      "timestamp": "13:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Mets",
+          "label": "Wikipedia: New York Mets",
+          "source": "wikipedia",
+          "note": "Major League Baseball franchise"
+        }
+      ]
+    },
+    {
+      "name": "Coney Island",
+      "kind": "other",
+      "description": "Suggested as a place to set up the cartridge as a boardwalk amusement.",
+      "timestamp": "07:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Coney_Island",
+          "label": "Wikipedia: Coney Island",
+          "source": "wikipedia",
+          "note": "Neighborhood in New York City"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "game",
+      "description": "Compared unfavorably to Taboo's smooth on-screen text entry keyboard.",
+      "timestamp": "07:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_video_games",
+          "label": "Wikipedia: Wheel of Fortune video games",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Celtic cross",
+      "kind": "event_or_term",
+      "description": "The ten-card spread arrangement the manual describes for readings.",
+      "timestamp": "10:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarot_card_reading",
+          "label": "Wikipedia: Tarot card reading",
+          "source": "wikipedia",
+          "note": "Using tarot cards to perform divination"
+        }
+      ]
+    },
+    {
+      "name": "Major Arcana",
+      "kind": "event_or_term",
+      "description": "The 22 trump cards of a tarot deck, which the manual explains.",
+      "timestamp": "10:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_Arcana",
+          "label": "Wikipedia: Major Arcana",
+          "source": "wikipedia",
+          "note": "Trump cards of tarot decks"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console whose strict content rules Taboo's nudity and religious imagery apparently slipped past.",
+      "timestamp": "11:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Rare's close ties to Nintendo are cited as odd given the cards' nudity and religious imagery.",
+      "timestamp": "11:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Tarot Mystery",
+      "kind": "game",
+      "description": "A Japan-only Super Famicom tarot simulator, the only other console tarot game the hosts found.",
+      "timestamp": "30:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tarot_Mystery",
+          "label": "Wikipedia: Tarot Mystery",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/wd/3030-44345",
+          "label": "Tarot Mystery - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The 16-bit Super Famicom is where Tarot Mystery appeared.",
+      "timestamp": "30:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Joked that a tarot minigame belongs in Grand Theft Auto, or GTA 6.",
+      "timestamp": "31:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Yakuza",
+      "kind": "game",
+      "description": "Another series the hosts say could host a tarot minigame.",
+      "timestamp": "31:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yakuza_(franchise)",
+          "label": "Wikipedia: Yakuza (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance Video",
+      "kind": "hardware",
+      "description": "Cartridges with cartoons like iCarly or SpongeBob, used as an example of non-games on cartridges.",
+      "timestamp": "32:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance_Video",
+          "label": "Wikipedia: Game Boy Advance Video",
+          "source": "wikipedia",
+          "note": "Video format for Game Boy Advance (2004-2007)"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld that had video cartridges, compared to Taboo as a non-game cartridge.",
+      "timestamp": "32:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "iCarly",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon sitcom whose episodes were sold on Game Boy Advance cartridges.",
+      "timestamp": "32:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ICarly",
+          "label": "Wikipedia: ICarly",
+          "source": "wikipedia",
+          "note": "American teen sitcom"
+        }
+      ]
+    },
+    {
+      "name": "SpongeBob SquarePants",
+      "kind": "film_tv_music",
+      "description": "Cartoon also released as video on Game Boy Advance cartridges.",
+      "timestamp": "32:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+          "label": "Wikipedia: SpongeBob SquarePants",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, which Taboo was voted off.",
+      "timestamp": "13:00",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "A game Joe regrets voting for on the Essential Games List.",
+      "timestamp": "37:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "Another earlier Essential Games vote Joe says he regretted.",
+      "timestamp": "37:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Joe feels betrayed that some people did not put it on the Essential Games List.",
+      "timestamp": "37:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Spy vs. Spy",
+      "kind": "game",
+      "description": "An imperfect game kept on the Essential Games List; a listener thanked them for it.",
+      "timestamp": "38:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_vs._Spy_(1984_video_game)",
+          "label": "Wikipedia: Spy vs. Spy (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "132-spy-vs-spy",
+      "episode_title": "SPY VS SPY"
+    },
+    {
+      "name": "Clubhouse Games: 51 Worldwide Classics",
+      "kind": "game",
+      "description": "A Switch collection that simulates 51 card and board games so you can learn at your own pace.",
+      "timestamp": "45:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clubhouse_Games%3A_51_Worldwide_Classics",
+          "label": "Wikipedia: Clubhouse Games: 51 Worldwide Classics",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "The console where Clubhouse 51 is available today.",
+      "timestamp": "45:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Where the show pins the next four games and interacts with fans.",
+      "timestamp": "46:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    }
+  ]
+}

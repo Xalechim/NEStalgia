@@ -1,0 +1,595 @@
+{
+  "episode": 182,
+  "title": "182 - Operation Wolf",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "f4d8d2ad9143",
+  "items": [
+    {
+      "name": "Operation Wolf",
+      "kind": "game",
+      "description": "This episode's game: a Taito arcade light gun shooter ported to the NES, played with the Zapper or the controller.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_Wolf",
+          "label": "Wikipedia: Operation Wolf",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/operation-wolf/",
+          "label": "Operation Wolf - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/3475/",
+          "label": "Operation Wolf - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Operation%20Wolf%20%28USA%29_text.pdf",
+          "label": "Operation Wolf (USA) NES manual",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Operation Thunderbolt",
+      "kind": "game",
+      "description": "The true sequel to Operation Wolf, arcade in 1988 and later on the Super NES with Super Scope and mouse support.",
+      "timestamp": "34:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_Thunderbolt_(video_game)",
+          "label": "Wikipedia: Operation Thunderbolt (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/9344/operation-thunderbolt/releases/",
+          "label": "Operation Thunderbolt - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Operation Wolf 3",
+      "kind": "game",
+      "description": "Arcade-only third entry, casting players as counter-terrorist operatives with digitized photographic graphics.",
+      "timestamp": "35:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_Wolf_3",
+          "label": "Wikipedia: Operation Wolf 3",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/81011/operation-wolf-3",
+          "label": "Operation Wolf 3 - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Operation Tiger",
+      "kind": "game",
+      "description": "The fourth and final arcade Operation Wolf game, six rounds of rescuing captured soldiers; the hosts liken it to Time Crisis.",
+      "timestamp": "37:44",
+      "links": [
+        {
+          "url": "https://tcrf.net/Operation_Tiger",
+          "label": "Operation Tiger - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Nintendo's light gun, which Operation Wolf is designed for, with only a trigger and no extra button.",
+      "timestamp": "03:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The classic fixed-screen Zapper game the hosts compare against Operation Wolf; it is already on the Essential Games List.",
+      "timestamp": "08:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "An earlier Zapper game that two hosts played on Wii Virtual Console using the Wii Remote.",
+      "timestamp": "40:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "An earlier NES Zapper game that auto-scrolls, which the hosts count as a precursor to Operation Wolf's format.",
+      "timestamp": "07:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "025-gumshoe",
+      "episode_title": "GUMSHOE"
+    },
+    {
+      "name": "Freedom Force",
+      "kind": "game",
+      "description": "Another auto-scrolling NES Zapper game covered earlier on the show.",
+      "timestamp": "07:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freedom_Force_(1988_video_game)",
+          "label": "Wikipedia: Freedom Force (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "098-freedom-force",
+      "episode_title": "FREEDOM FORCE"
+    },
+    {
+      "name": "Time Crisis",
+      "kind": "game",
+      "description": "Namco arcade light gun shooter the hosts call a descendant of Operation Wolf, adding duck-and-cover play.",
+      "timestamp": "09:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Time_Crisis_(video_game)",
+          "label": "Wikipedia: Time Crisis (video game)",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "The House of the Dead",
+      "kind": "game",
+      "description": "Sega arcade light gun shooter named among games Operation Wolf helped pave the way for.",
+      "timestamp": "10:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(video_game)",
+          "label": "Wikipedia: The House of the Dead (video game)",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Virtua Cop",
+      "kind": "game",
+      "description": "Sega arcade light gun game listed among Operation Wolf's descendants.",
+      "timestamp": "39:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtua_Cop",
+          "label": "Wikipedia: Virtua Cop",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mad Dog McCree",
+      "kind": "game",
+      "description": "A digitized-photograph light gun arcade game, mentioned alongside Mortal Kombat and Lethal Enforcers.",
+      "timestamp": "36:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Dog_McCree",
+          "label": "Wikipedia: Mad Dog McCree",
+          "source": "wikipedia",
+          "note": "1990 Western-themed arcade video game"
+        }
+      ]
+    },
+    {
+      "name": "Lethal Enforcers",
+      "kind": "game",
+      "description": "Konami light gun arcade game with digitized photographs, brought up while discussing Operation Wolf 3's graphics.",
+      "timestamp": "37:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lethal_Enforcers",
+          "label": "Wikipedia: Lethal Enforcers",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Big Buck Hunter",
+      "kind": "game",
+      "description": "Arcade shooting-gallery game used as an example of a stationary 'turret' light gun game.",
+      "timestamp": "09:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Buck_Hunter",
+          "label": "Wikipedia: Big Buck Hunter",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Scope",
+      "kind": "hardware",
+      "description": "The Super NES light gun that Operation Thunderbolt supports.",
+      "timestamp": "35:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Scope",
+          "label": "Wikipedia: Super Scope",
+          "source": "wikipedia",
+          "note": "SNES light gun peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Super NES Mouse",
+      "kind": "hardware",
+      "description": "Super NES mouse accessory, also supported by Operation Thunderbolt.",
+      "timestamp": "35:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_NES_Mouse",
+          "label": "Wikipedia: Super NES Mouse",
+          "source": "wikipedia",
+          "note": "SNES peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Wii Virtual Console",
+      "kind": "other",
+      "description": "Nintendo's Wii download service; its Operation Wolf release omitted light gun support, even with the Wii Remote.",
+      "timestamp": "40:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtual_Console",
+          "label": "Wikipedia: Virtual Console",
+          "source": "wikipedia",
+          "note": "Line of downloadable video games for several Nintendo platforms"
+        },
+        {
+          "url": "https://www.nintendolife.com/reviews/2008/02/operation_wolf_virtual_console",
+          "label": "Operation Wolf Virtual Console review - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Wii Remote",
+      "kind": "hardware",
+      "description": "The Wii controller that could have replaced the Zapper in the Virtual Console release but wasn't supported.",
+      "timestamp": "40:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Remote",
+          "label": "Wikipedia: Wii Remote",
+          "source": "wikipedia",
+          "note": "Game controller for the Wii and Wii U"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Joked about because the chickens in Operation Wolf look like Zelda's cuckoos, which kill you if you hurt them.",
+      "timestamp": "24:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "The game the hosts keep voting off the Essential Games List.",
+      "timestamp": "48:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "A game a host vows will always be on the Essential Games List.",
+      "timestamp": "51:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Mortal Kombat",
+      "kind": "game",
+      "description": "Arcade fighter cited for its use of digitized photographs.",
+      "timestamp": "36:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)",
+          "label": "Wikipedia: Mortal Kombat (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 fighting game"
+        }
+      ]
+    },
+    {
+      "name": "Dance Dance Revolution",
+      "kind": "game",
+      "description": "Rhythm game used to argue players can handle holding two controllers at once.",
+      "timestamp": "13:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
+          "label": "Wikipedia: Dance Dance Revolution",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Golden Joystick Awards",
+      "kind": "event_or_term",
+      "description": "The video game awards Operation Wolf won in 1988; The Last of Us Part II is the latest winner.",
+      "timestamp": "42:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golden_Joystick_Awards",
+          "label": "Wikipedia: Golden Joystick Awards",
+          "source": "wikipedia",
+          "note": "Annual video game award ceremony"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us Part II",
+      "kind": "game",
+      "description": "Cited as the most recent Golden Joystick winner.",
+      "timestamp": "43:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_Part_II",
+          "label": "Wikipedia: The Last of Us Part II",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "God of War",
+      "kind": "game",
+      "description": "Mentioned as another Golden Joystick Awards winner.",
+      "timestamp": "43:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)",
+          "label": "Wikipedia: God of War (2018 video game)",
+          "source": "wikipedia",
+          "note": "Action-adventure game"
+        }
+      ]
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "kind": "game",
+      "description": "Mentioned as another Golden Joystick Awards winner.",
+      "timestamp": "43:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+          "label": "Wikipedia: Red Dead Redemption 2",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Adventures of Bayou Billy",
+      "kind": "game",
+      "description": "Next week's episode: a swamp-set NES game.",
+      "timestamp": "48:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Bayou_Billy",
+          "label": "Wikipedia: The Adventures of Bayou Billy",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "183-the-adventures-of-bayou-billy",
+      "episode_title": "The Adventures of Bayou Billy"
+    },
+    {
+      "name": "Town & Country Surf Designs: Wood & Water Rage",
+      "kind": "game",
+      "description": "Mike joked about being shipwrecked on the Hawaiian island where this NES surfing game takes place.",
+      "timestamp": "01:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Town_%26_Country_Surf_Designs%3A_Wood_%26_Water_Rage",
+          "label": "Wikipedia: Town & Country Surf Designs: Wood & Water Rage",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "094-town-country-surf-designs-wood-and-water-rage",
+      "episode_title": "TOWN & COUNTRY SURF DESIGNS: WOOD AND WATER RAGE"
+    },
+    {
+      "name": "Gotcha! The Sport!",
+      "kind": "game",
+      "description": "Earlier NES Zapper game that Sam says he would rather not play than Operation Wolf.",
+      "timestamp": "43:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gotcha!_The_Sport!",
+          "label": "Wikipedia: Gotcha! The Sport!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "080-gotcha-the-sport",
+      "episode_title": "GOTCHA! THE SPORT!"
+    },
+    {
+      "name": "Jackal",
+      "kind": "game",
+      "description": "NES military game cited as another hostage-rescue shooter.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackal_(video_game)",
+          "label": "Wikipedia: Jackal (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "116-jackal",
+      "episode_title": "JACKAL"
+    },
+    {
+      "name": "Rambo",
+      "kind": "game",
+      "description": "The NES game based on the Stallone film, another hostage-rescue game.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1987_video_game)",
+          "label": "Wikipedia: Rambo (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "102-rambo",
+      "episode_title": "RAMBO"
+    },
+    {
+      "name": "Sega Master System",
+      "kind": "hardware",
+      "description": "Home console whose Operation Wolf version has no light gun support and uses the D-pad.",
+      "timestamp": "40:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_System",
+          "label": "Wikipedia: Master System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Alvin and the Chipmunks: Chipwrecked",
+      "kind": "film_tv_music",
+      "description": "Third Alvin and the Chipmunks movie, joked about during the shipwreck podcast riff.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alvin_and_the_Chipmunks%3A_Chipwrecked",
+          "label": "Wikipedia: Alvin and the Chipmunks: Chipwrecked",
+          "source": "wikipedia",
+          "note": "2011 film by Mike Mitchell"
+        }
+      ]
+    },
+    {
+      "name": "The Lion King",
+      "kind": "film_tv_music",
+      "description": "Disney film; hosts recall PC educational games based on it, and note the 1994 game was too late for the NES.",
+      "timestamp": "50:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lion_King",
+          "label": "Wikipedia: The Lion King",
+          "source": "wikipedia",
+          "note": "1994 American animated film"
+        }
+      ]
+    },
+    {
+      "name": "Assassin's Creed",
+      "kind": "game",
+      "description": "Cited as a modern franchise so full of content that it takes forever to finish.",
+      "timestamp": "30:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Assassin's_Creed",
+          "label": "Wikipedia: Assassin's Creed",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Spyro the Dragon",
+      "kind": "game",
+      "description": "A host says playing Spyro as a kid made him not want to harm small animals.",
+      "timestamp": "25:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spyro_the_Dragon",
+          "label": "Wikipedia: Spyro the Dragon",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    }
+  ]
+}

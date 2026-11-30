@@ -1,0 +1,388 @@
+{
+  "episode": 197,
+  "title": "197 - Baseball Stars",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "966169ab46d3",
+  "items": [
+    {
+      "name": "Baseball Stars",
+      "kind": "game",
+      "description": "This week's game: SNK's unlicensed NES baseball title with create-a-player, create-a-team and create-a-league customization and a battery save.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_Stars",
+          "label": "Wikipedia: Baseball Stars",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7718",
+          "label": "Baseball Stars - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Baseball_Stars",
+          "label": "Baseball Stars - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Baseball%20Stars%20%28USA%29_text.pdf",
+          "label": "Baseball Stars instruction manual (archive.org)",
+          "source": "reference"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "The developer and publisher of Baseball Stars, which also made the later Baseball Stars sequels.",
+      "timestamp": "42:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "R.B.I. Baseball",
+      "kind": "game",
+      "description": "The licensed NES baseball game Mike still considers the better, more arcade-like game and left off the Essential list.",
+      "timestamp": "04:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.B.I._Baseball",
+          "label": "Wikipedia: R.B.I. Baseball",
+          "source": "wikipedia",
+          "note": "Baseball video game series"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10371",
+          "label": "R.B.I. Baseball - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "105-r-b-i-baseball",
+      "episode_title": "R.B.I BASEBALL"
+    },
+    {
+      "name": "Baseball Stars Professional",
+      "kind": "game",
+      "description": "The Neo Geo and Neo Geo CD baseball game that the hosts call the prettier, more arcadey follow-up.",
+      "timestamp": "46:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_Stars_Professional",
+          "label": "Wikipedia: Baseball Stars Professional",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/17305/baseball-stars-professional/releases/neo-geo-cd/",
+          "label": "Baseball Stars Professional - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Baseball Stars 2",
+      "kind": "game",
+      "description": "SNK's sequel, mentioned as proof SNK kept making Baseball Stars games.",
+      "timestamp": "46:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_Stars_2",
+          "label": "Wikipedia: Baseball Stars 2",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10281/baseball-stars-2/",
+          "label": "Baseball Stars 2 - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Neo Geo CD",
+      "kind": "hardware",
+      "description": "The SNK console on which the hosts say a Baseball Stars version with beautiful graphics appeared.",
+      "timestamp": "46:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo_CD",
+          "label": "Wikipedia: Neo Geo CD",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "Joked about as an NES game where you could play a commodities market, in a riff on a stock market game.",
+      "timestamp": "01:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition",
+          "label": "Wikipedia: Nobunaga's Ambition",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "game",
+      "description": "The NES game with a gas commodities market, mentioned in the same stock market joke.",
+      "timestamp": "01:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+          "label": "Wikipedia: Ghostbusters (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Mark McGwire",
+      "kind": "person",
+      "description": "Used as an example of a real slugger whose home runs would not give him a big power stat in this unlicensed game.",
+      "timestamp": "06:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mark_McGwire",
+          "label": "Wikipedia: Mark McGwire",
+          "source": "wikipedia",
+          "note": "American baseball player and coach (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "MLB The Show",
+      "kind": "game",
+      "description": "Modern baseball series compared with Baseball Stars, where you develop one player instead of a whole team.",
+      "timestamp": "11:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MLB%3A_The_Show",
+          "label": "Wikipedia: MLB: The Show",
+          "source": "wikipedia",
+          "note": "American baseball video game series"
+        }
+      ]
+    },
+    {
+      "name": "Major League Baseball Featuring Ken Griffey Jr.",
+      "kind": "game",
+      "description": "The N64 baseball game in which Mike tried to play a full season, getting about half of it done.",
+      "timestamp": "19:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Baseball_Featuring_Ken_Griffey_Jr.",
+          "label": "Wikipedia: Major League Baseball Featuring Ken Griffey Jr.",
+          "source": "wikipedia",
+          "note": "1998 baseball video game"
+        }
+      ]
+    },
+    {
+      "name": "Rundown (baseball)",
+      "kind": "event_or_term",
+      "description": "The pickle: a baserunner trapped between bases while fielders throw the ball back and forth to tag him out.",
+      "timestamp": "27:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rundown",
+          "label": "Wikipedia: Rundown",
+          "source": "wikipedia",
+          "note": "Situation in baseball"
+        }
+      ]
+    },
+    {
+      "name": "Mercy rule",
+      "kind": "event_or_term",
+      "description": "The game ends automatically when one team leads by 10 runs, which the hosts compare to football blowouts.",
+      "timestamp": "30:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mercy_rule",
+          "label": "Wikipedia: Mercy rule",
+          "source": "wikipedia",
+          "note": "Rule that ends a sports event due to an insurmountable lead"
+        }
+      ]
+    },
+    {
+      "name": "1916 Cumberland vs. Georgia Tech football game",
+      "kind": "event_or_term",
+      "description": "The infamous 222 to 0 college football blowout, brought up while discussing the mercy rule.",
+      "timestamp": "31:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1916_Cumberland_vs._Georgia_Tech_football_game",
+          "label": "Wikipedia: 1916 Cumberland vs. Georgia Tech football game",
+          "source": "wikipedia",
+          "note": "College football game regarded as the most lopsided game in American Football"
+        },
+        {
+          "url": "https://www.smithsonianmag.com/smart-news/in-1916-georgia-tech-beat-cumberland-college-222-to-0-22745905/",
+          "label": "In 1916, Georgia Tech Beat Cumberland College, 222 to 0 - Smithsonian",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Cited for modern sports games having obscure stats, such as pass block awareness, whose effect nobody can see.",
+      "timestamp": "46:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Mike's analogy: experience share spreading levels evenly could work for a team-building baseball game.",
+      "timestamp": "54:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "The only other sports game Joe or Sean voted onto the Essential list before this one.",
+      "timestamp": "52:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Joked about as the game someone would hold the Essential list vote hostage for.",
+      "timestamp": "52:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Seinfeld",
+      "kind": "film_tv_music",
+      "description": "Used to joke about whether a clip show 100th episode counts as a real episode.",
+      "timestamp": "57:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Seinfeld",
+          "label": "Wikipedia: Seinfeld",
+          "source": "wikipedia",
+          "note": "American television sitcom (1989–1998)"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "game",
+      "description": "Named while joking about which episode was truly the show's 200th.",
+      "timestamp": "57:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(NES_video_game)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Ten Yard Fight",
+      "kind": "game",
+      "description": "The show's first episode, named in the 200th-episode counting joke.",
+      "timestamp": "57:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cobra Triangle",
+      "kind": "game",
+      "description": "One of the next two games on the show, leading to episode 200.",
+      "timestamp": "58:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Triangle",
+          "label": "Wikipedia: Cobra Triangle",
+          "source": "wikipedia",
+          "note": "1989 NES game"
+        }
+      ],
+      "episode_key": "198-cobra-triangle",
+      "episode_title": "Cobra Triangle"
+    },
+    {
+      "name": "Defender of the Crown",
+      "kind": "game",
+      "description": "The other upcoming game, coming up right before episode 200.",
+      "timestamp": "58:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Defender_of_the_Crown",
+          "label": "Wikipedia: Defender of the Crown",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "199-defender-of-the-crown",
+      "episode_title": "Defender of the Crown"
+    }
+  ]
+}

@@ -1,0 +1,756 @@
+{
+  "episode": 159,
+  "title": "159 - WWF Wrestlemania",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "fd777c35fb19",
+  "items": [
+    {
+      "name": "WWF WrestleMania (NES)",
+      "kind": "game",
+      "description": "This episode's game: Rare's 1989 NES wrestling game with an eight-wrestler tournament mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_WrestleMania_(1989_video_game)",
+          "label": "Wikipedia: WWF WrestleMania (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/wwf-wrestlemania/",
+          "label": "WWF WrestleMania at Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/4835",
+          "label": "WWF WrestleMania on MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wwf-wrestlemania/3030-3213/releases/",
+          "label": "WWF WrestleMania on Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Hulk Hogan",
+      "kind": "person",
+      "description": "Wrestling superstar on the box; the hardest opponent and best character in the game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania",
+      "kind": "event_or_term",
+      "description": "WWF's flagship annual event, which began in 1985; the game borrows its name.",
+      "timestamp": "00:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania",
+          "label": "Wikipedia: WrestleMania",
+          "source": "wikipedia",
+          "note": "WWE premium live event series"
+        }
+      ]
+    },
+    {
+      "name": "Vince McMahon",
+      "kind": "person",
+      "description": "WWF owner, joked about as an original member of the podcast.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vince_McMahon",
+          "label": "Wikipedia: Vince McMahon",
+          "source": "wikipedia",
+          "note": "American professional wrestling promoter (born 1945)"
+        }
+      ]
+    },
+    {
+      "name": "Dave Mustaine",
+      "kind": "person",
+      "description": "Metallica co-founder fired from the band, referenced in a joke about leaving the podcast.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dave_Mustaine",
+          "label": "Wikipedia: Dave Mustaine",
+          "source": "wikipedia",
+          "note": "American musician (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Dark Side of the Ring",
+      "kind": "film_tv_music",
+      "description": "Documentary series about wrestling history, the only wrestling one host has watched.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Side_of_the_Ring",
+          "label": "Wikipedia: Dark Side of the Ring",
+          "source": "wikipedia",
+          "note": "Canadian documentary television series on professional wrestling"
+        }
+      ]
+    },
+    {
+      "name": "Stone Cold Steve Austin",
+      "kind": "person",
+      "description": "Star of the 1990s Attitude Era, the wrestling one host grew up watching.",
+      "timestamp": "02:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stone_Cold_Steve_Austin",
+          "label": "Wikipedia: Stone Cold Steve Austin",
+          "source": "wikipedia",
+          "note": "American wrestler & actor (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "Goldberg",
+      "kind": "person",
+      "description": "Wrestler named jokingly among the other WWF stars.",
+      "timestamp": "02:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Goldberg",
+          "label": "Wikipedia: Bill Goldberg",
+          "source": "wikipedia",
+          "note": "American professional wrestler and football player (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Andre the Giant",
+      "kind": "person",
+      "description": "Giant wrestler and a playable, very difficult character; also the star of Princess Bride.",
+      "timestamp": "02:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_the_Giant",
+          "label": "Wikipedia: André the Giant",
+          "source": "wikipedia",
+          "note": "French wrestler and actor (1946–1993)"
+        }
+      ]
+    },
+    {
+      "name": "The Princess Bride",
+      "kind": "film_tv_music",
+      "description": "1987 film in which Andre the Giant played Fezzik.",
+      "timestamp": "02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Princess_Bride",
+          "label": "Wikipedia: The Princess Bride",
+          "source": "wikipedia",
+          "note": "1987 film by Rob Reiner"
+        }
+      ]
+    },
+    {
+      "name": "Big Show",
+      "kind": "person",
+      "description": "Giant wrestler compared to Andre for acting roles.",
+      "timestamp": "02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Show",
+          "label": "Wikipedia: Big Show",
+          "source": "wikipedia",
+          "note": "American professional wrestler and actor (born 1972)"
+        }
+      ]
+    },
+    {
+      "name": "Jingle All the Way",
+      "kind": "film_tv_music",
+      "description": "1996 Christmas comedy featuring the Big Show.",
+      "timestamp": "02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jingle_All_the_Way",
+          "label": "Wikipedia: Jingle All the Way",
+          "source": "wikipedia",
+          "note": "1996 film by Brian Levant"
+        }
+      ]
+    },
+    {
+      "name": "Macho Man Randy Savage",
+      "kind": "person",
+      "description": "Wrestler and favorite of one host; a playable character with a top-rope offense.",
+      "timestamp": "02:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Randy_Savage",
+          "label": "Wikipedia: Randy Savage",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1952–2011)"
+        },
+        {
+          "url": "https://www.complex.com/sports/2015/03/randy-savage-macho-man-wwe-hall-of-fame",
+          "label": "Randy Savage and his entrance music (Complex)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Mega Powers",
+      "kind": "team_or_league",
+      "description": "Tag team of Hulk Hogan and Randy Savage, whose breakup led into WrestleMania V.",
+      "timestamp": "02:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Powers",
+          "label": "Wikipedia: Mega Powers",
+          "source": "wikipedia",
+          "note": "Professional wrestling tag team"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania V",
+      "kind": "event_or_term",
+      "description": "1989 event headlined by the Mega Powers exploding, the year this game came out.",
+      "timestamp": "02:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_V",
+          "label": "Wikipedia: WrestleMania V",
+          "source": "wikipedia",
+          "note": "1989 World Wrestling Federation pay-per-view event"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania IV",
+      "kind": "event_or_term",
+      "description": "1988 event with a long tournament, where Savage won his first WWF title.",
+      "timestamp": "03:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_IV",
+          "label": "Wikipedia: WrestleMania IV",
+          "source": "wikipedia",
+          "note": "1988 World Wrestling Federation pay-per-view event"
+        }
+      ]
+    },
+    {
+      "name": "Slim Jim",
+      "kind": "other",
+      "description": "Meat snack that Macho Man famously endorsed (the hosts joke about Andre's endorsement).",
+      "timestamp": "03:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slim_Jim_(snack_food)",
+          "label": "Wikipedia: Slim Jim (snack food)",
+          "source": "wikipedia",
+          "note": "American brand of meat snack"
+        }
+      ]
+    },
+    {
+      "name": "Bam Bam Bigelow",
+      "kind": "person",
+      "description": "Playable wrestler who can do a cartwheel.",
+      "timestamp": "09:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bam_Bam_Bigelow",
+          "label": "Wikipedia: Bam Bam Bigelow",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1961–2007)"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania III",
+      "kind": "event_or_term",
+      "description": "1987 event where Hogan famously slammed Andre the Giant.",
+      "timestamp": "09:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_III",
+          "label": "Wikipedia: WrestleMania III",
+          "source": "wikipedia",
+          "note": "1987 World Wrestling Federation pay-per-view event"
+        }
+      ]
+    },
+    {
+      "name": "The Honky Tonk Man",
+      "kind": "person",
+      "description": "Elvis-impersonator wrestler; his health power-up looks like a guitar.",
+      "timestamp": "09:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Honky_Tonk_Man",
+          "label": "Wikipedia: The Honky Tonk Man",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1953)"
+        }
+      ]
+    },
+    {
+      "name": "Mr. T",
+      "kind": "person",
+      "description": "Actor who wrestled alongside Hogan at the first WrestleMania.",
+      "timestamp": "11:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mr._T",
+          "label": "Wikipedia: Mr. T",
+          "source": "wikipedia",
+          "note": "American actor and professional wrestler (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania I",
+      "kind": "event_or_term",
+      "description": "The first WrestleMania, in 1985, with Hogan and Mr. T.",
+      "timestamp": "11:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_I",
+          "label": "Wikipedia: WrestleMania I",
+          "source": "wikipedia",
+          "note": "1985 World Wrestling Federation closed-circuit television event"
+        }
+      ]
+    },
+    {
+      "name": "WWF WrestleMania (1989, DOS)",
+      "kind": "game",
+      "description": "Another 1989 computer wrestling game where you pick moves and see photo results, likely MicroLeague Wrestling.",
+      "timestamp": "13:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MicroLeague_Wrestling",
+          "label": "Wikipedia: MicroLeague Wrestling",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/4835/wwf-wrestlemania/releases/dos/",
+          "label": "WWF WrestleMania (DOS release) on MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Pro Wrestling",
+      "kind": "game",
+      "description": "Nintendo's 1987 NES wrestling game, called the best and the standard for the genre.",
+      "timestamp": "14:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pro_Wrestling_(NES_video_game)",
+          "label": "Wikipedia: Pro Wrestling (NES video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://giantbomb.com/pro-wrestling/3030-20707/",
+          "label": "Pro Wrestling on Giant Bomb",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "038-pro-wrestling",
+      "episode_title": "PRO WRESTLING"
+    },
+    {
+      "name": "Pomp and Circumstance",
+      "kind": "film_tv_music",
+      "description": "Elgar march used as Macho Man's theme and played at graduations.",
+      "timestamp": "16:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pomp_and_Circumstance_Marches",
+          "label": "Wikipedia: Pomp and Circumstance Marches",
+          "source": "wikipedia",
+          "note": "Series of marches for orchestra by Edward Elgar"
+        }
+      ]
+    },
+    {
+      "name": "Ice Hockey",
+      "kind": "game",
+      "description": "NES hockey game with three player archetypes, compared to the varied wrestlers.",
+      "timestamp": "18:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Hockey_(1988_video_game)",
+          "label": "Wikipedia: Ice Hockey (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "096-ice-hockey",
+      "episode_title": "ICE HOCKEY"
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "Earlier jankier NES wrestling game with a grapple menu, covered in a previous episode.",
+      "timestamp": "19:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Fighting franchise whose input style the hosts imagine for wrestling games.",
+      "timestamp": "21:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mortal Kombat",
+      "kind": "game",
+      "description": "Fighting franchise mentioned alongside Street Fighter.",
+      "timestamp": "21:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_(1992_video_game)",
+          "label": "Wikipedia: Mortal Kombat (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 fighting game"
+        }
+      ]
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "Simple 2D NES fighting game compared to a strict 2D wrestling game.",
+      "timestamp": "21:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "Trojan",
+      "kind": "game",
+      "description": "Capcom NES game with a fighting mode, by the team behind Street Fighter.",
+      "timestamp": "22:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trojan_(video_game)",
+          "label": "Wikipedia: Trojan (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "037-trojan",
+      "episode_title": "TROJAN"
+    },
+    {
+      "name": "Ted DiBiase",
+      "kind": "person",
+      "description": "The Million Dollar Man, an early easy tournament opponent.",
+      "timestamp": "24:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ted_DiBiase",
+          "label": "Wikipedia: Ted DiBiase",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Mike Tyson",
+      "kind": "person",
+      "description": "Boxer compared to Hogan as the unbeatable final boss.",
+      "timestamp": "26:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mike_Tyson",
+          "label": "Wikipedia: Mike Tyson",
+          "source": "wikipedia",
+          "note": "American boxer and media personality (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "British developer of this game, also behind Slalom and Wizards & Warriors.",
+      "timestamp": "28:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "Rare's earlier NES skiing game, joked about for its big butts.",
+      "timestamp": "28:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "Rare's NES action game, mentioned as another early Rare title.",
+      "timestamp": "28:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "WWF WrestleMania Challenge",
+      "kind": "game",
+      "description": "The next WWF game on the NES, also by Rare, coming next in the series.",
+      "timestamp": "29:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_WrestleMania_Challenge",
+          "label": "Wikipedia: WWF WrestleMania Challenge",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/14718",
+          "label": "WWF WrestleMania Challenge on MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "401-wwf-wrestlemania-challenge",
+      "episode_title": "WWF Wrestlemania Challenge"
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Publisher the hosts imagine making a WWF game.",
+      "timestamp": "29:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Publisher the hosts imagine making a WWF game.",
+      "timestamp": "30:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "Toy and game company that published WWF games on the NES.",
+      "timestamp": "30:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Publisher the hosts imagine making a WWF game.",
+      "timestamp": "30:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "Publisher the hosts imagine making a WWF game.",
+      "timestamp": "30:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Will Wright",
+      "kind": "person",
+      "description": "Designer of SimCity, imagined making a wrestling manager sim.",
+      "timestamp": "30:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Will_Wright_(game_designer)",
+          "label": "Wikipedia: Will Wright (game designer)",
+          "source": "wikipedia",
+          "note": "American video game designer and entrepreneur (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Spore",
+      "kind": "game",
+      "description": "Will Wright's evolution simulation game.",
+      "timestamp": "31:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spore_(2008_video_game)",
+          "label": "Wikipedia: Spore (2008 video game)",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "WWF WrestleMania 2000",
+      "kind": "game",
+      "description": "N64 WWF game one host likes.",
+      "timestamp": "32:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_WrestleMania_2000_(video_game)",
+          "label": "Wikipedia: WWF WrestleMania 2000 (video game)",
+          "source": "wikipedia",
+          "note": "1999 professional wrestling video game"
+        }
+      ]
+    },
+    {
+      "name": "WWF No Mercy",
+      "kind": "game",
+      "description": "Acclaimed N64 wrestling game, tied to a famous catchphrase.",
+      "timestamp": "32:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_No_Mercy_(video_game)",
+          "label": "Wikipedia: WWF No Mercy (video game)",
+          "source": "wikipedia",
+          "note": "2000 professional wrestling video game"
+        }
+      ]
+    },
+    {
+      "name": "WWF SmackDown!",
+      "kind": "game",
+      "description": "PlayStation WWF game that was a host's first wrestling game.",
+      "timestamp": "32:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_SmackDown!_(video_game)",
+          "label": "Wikipedia: WWF SmackDown! (video game)",
+          "source": "wikipedia",
+          "note": "2000 professional wrestling video game"
+        }
+      ]
+    },
+    {
+      "name": "WWF Legends of WrestleMania",
+      "kind": "game",
+      "description": "Game the host recommends instead for playing as the same legends.",
+      "timestamp": "40:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE_Legends_of_WrestleMania",
+          "label": "Wikipedia: WWE Legends of WrestleMania",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "WWE SmackDown! Here Comes the Pain",
+      "kind": "game",
+      "description": "PS2 wrestling game suggested as an alternative pick.",
+      "timestamp": "40:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE_SmackDown!_Here_Comes_the_Pain",
+          "label": "Wikipedia: WWE SmackDown! Here Comes the Pain",
+          "source": "wikipedia",
+          "note": "2003 professional wrestling video game"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street 1 2 3",
+      "kind": "game",
+      "description": "NES game that came close to the Essential Games List.",
+      "timestamp": "41:29",
+      "links": [],
+      "episode_key": "156-sesame-street-123",
+      "episode_title": "Sesame Street 123"
+    }
+  ]
+}

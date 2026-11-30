@@ -1,0 +1,548 @@
+{
+  "episode": 192,
+  "title": "192 - Nobunaga's Ambition",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "230b7d0e8e8c",
+  "items": [
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "The episode's game: Koei's historical strategy simulation about uniting Japan as a daimyo.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition_(video_game)",
+          "label": "Wikipedia: Nobunaga's Ambition (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/5825/nobunagas-ambition/reviews/nes/",
+          "label": "Nobunaga's Ambition - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Nobunaga%27s_Ambition",
+          "label": "Nobunaga's Ambition - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Nobunaga%27s%20Ambition%20%28USA%29_text.pdf",
+          "label": "Nobunaga's Ambition (USA) manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Koei",
+      "kind": "company",
+      "description": "The developer and publisher behind Nobunaga's Ambition and its many historical strategy games.",
+      "timestamp": "02:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koei_Tecmo",
+          "label": "Wikipedia: Koei Tecmo",
+          "source": "wikipedia",
+          "note": "Japanese entertainment holding company"
+        }
+      ]
+    },
+    {
+      "name": "Dead or Alive Xtreme Beach Volleyball",
+      "kind": "game",
+      "description": "Joked about as the game where Nobunaga should have shown up, after Koei merged with Tecmo.",
+      "timestamp": "02:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dead_or_Alive_Xtreme_Beach_Volleyball",
+          "label": "Wikipedia: Dead or Alive Xtreme Beach Volleyball",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Monster Party",
+      "kind": "game",
+      "description": "An earlier NES platformer the hosts struggled to cover because of its absurdity.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monster_Party",
+          "label": "Wikipedia: Monster Party",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "191-monster-party",
+      "episode_title": "MONSTER PARTY"
+    },
+    {
+      "name": "Taboo",
+      "kind": "game",
+      "description": "A board game the hosts compare to other non-game topics they have handled.",
+      "timestamp": "00:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taboo_(game)",
+          "label": "Wikipedia: Taboo (game)",
+          "source": "wikipedia",
+          "note": "1989 word guessing party game"
+        }
+      ]
+    },
+    {
+      "name": "Oda Nobunaga",
+      "kind": "person",
+      "description": "The 16th-century warlord whose unification of Japan the game is based on.",
+      "timestamp": "07:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+          "label": "Wikipedia: Oda Nobunaga",
+          "source": "wikipedia",
+          "note": "Japanese samurai and warlord (1534–1582)"
+        }
+      ]
+    },
+    {
+      "name": "Daimyo",
+      "kind": "event_or_term",
+      "description": "The feudal lords of Japan; the player picks one to lead.",
+      "timestamp": "09:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daimyo",
+          "label": "Wikipedia: Daimyo",
+          "source": "wikipedia",
+          "note": "Powerful feudal territorial lord in pre-modern Japan"
+        }
+      ]
+    },
+    {
+      "name": "Shogun",
+      "kind": "event_or_term",
+      "description": "The military ruler of Japan, the title you win by conquering every fief.",
+      "timestamp": "11:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shogun",
+          "label": "Wikipedia: Shogun",
+          "source": "wikipedia",
+          "note": "Military rulers and nobility of Japan (1185–1868)"
+        }
+      ]
+    },
+    {
+      "name": "4X",
+      "kind": "event_or_term",
+      "description": "The strategy genre (explore, expand, exploit, exterminate) used for comparison.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/4X",
+          "label": "Wikipedia: 4X",
+          "source": "wikipedia",
+          "note": "Genre of strategy-based video and board games"
+        }
+      ]
+    },
+    {
+      "name": "Grand strategy",
+      "kind": "event_or_term",
+      "description": "The genre of large-scale historical strategy games the hosts compare this to.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_strategy_wargame",
+          "label": "Wikipedia: Grand strategy wargame",
+          "source": "wikipedia",
+          "note": "Video and board game genre"
+        }
+      ]
+    },
+    {
+      "name": "Real-time strategy",
+      "kind": "event_or_term",
+      "description": "A faster strategy genre contrasted with slower turn-based games.",
+      "timestamp": "04:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Real-time_strategy_game",
+          "label": "Wikipedia: Real-time strategy game",
+          "source": "wikipedia",
+          "note": "Strategy video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "Europa Universalis",
+      "kind": "game",
+      "description": "Paradox grand strategy series cited as a deeper modern relative.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Europa_Universalis",
+          "label": "Wikipedia: Europa Universalis",
+          "source": "wikipedia",
+          "note": "2000 grand strategy video game"
+        }
+      ]
+    },
+    {
+      "name": "Crusader Kings",
+      "kind": "game",
+      "description": "Paradox strategy series known for dynasty and lineage play, compared to the marry option.",
+      "timestamp": "26:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crusader_Kings",
+          "label": "Wikipedia: Crusader Kings",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Civilization",
+      "kind": "game",
+      "description": "The classic 4X series compared on win conditions and gold-per-turn displays.",
+      "timestamp": "37:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_(series)",
+          "label": "Wikipedia: Civilization (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Paradox Interactive",
+      "kind": "company",
+      "description": "Publisher of grand strategy games where keeping your lineage alive matters.",
+      "timestamp": "26:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paradox_Interactive",
+          "label": "Wikipedia: Paradox Interactive",
+          "source": "wikipedia",
+          "note": "Swedish video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Tokugawa Ieyasu",
+      "kind": "person",
+      "description": "The daimyo Mike kept choosing; later founder of the Tokugawa shogunate.",
+      "timestamp": "19:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokugawa_Ieyasu",
+          "label": "Wikipedia: Tokugawa Ieyasu",
+          "source": "wikipedia",
+          "note": "Shogun of Japan from 1603 to 1605"
+        }
+      ]
+    },
+    {
+      "name": "Takeda Shingen",
+      "kind": "person",
+      "description": "Rival daimyo who expanded across the map in Sean's game.",
+      "timestamp": "21:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Takeda_Shingen",
+          "label": "Wikipedia: Takeda Shingen",
+          "source": "wikipedia",
+          "note": "Japanese samurai and daimyo (1521–1573)"
+        }
+      ]
+    },
+    {
+      "name": "Dungeons & Dragons",
+      "kind": "game",
+      "description": "Compared to the randomly rolled IQ and charisma stats.",
+      "timestamp": "19:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+          "label": "Wikipedia: Dungeons & Dragons",
+          "source": "wikipedia",
+          "note": "Fantasy role-playing game"
+        }
+      ]
+    },
+    {
+      "name": "Nikkei 225",
+      "kind": "event_or_term",
+      "description": "The Japanese stock index, joked about as a missing feature for the rice market.",
+      "timestamp": "31:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nikkei_225",
+          "label": "Wikipedia: Nikkei 225",
+          "source": "wikipedia",
+          "note": "Japanese stock market index"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "One of the other platforms Nobunaga's Ambition was ported to.",
+      "timestamp": "50:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console that later got a version of the game with mouse support.",
+      "timestamp": "54:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        },
+        {
+          "url": "https://www.nintendolife.com/games/snes/nobunagas_ambition",
+          "label": "Nobunaga's Ambition (SNES) - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super NES Mouse",
+      "kind": "hardware",
+      "description": "Peripheral supported by the later Super Nintendo version of the game.",
+      "timestamp": "54:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_NES_Mouse",
+          "label": "Wikipedia: Super NES Mouse",
+          "source": "wikipedia",
+          "note": "SNES peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Blockbuster",
+      "kind": "company",
+      "description": "The video rental chain where players might have rented this and felt tricked.",
+      "timestamp": "49:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+          "label": "Wikipedia: Blockbuster (retailer)",
+          "source": "wikipedia",
+          "note": "American video rental corporation (1985–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Cookie Clicker",
+      "kind": "game",
+      "description": "Idle clicker game compared to watching your numbers grow.",
+      "timestamp": "50:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cookie_Clicker",
+          "label": "Wikipedia: Cookie Clicker",
+          "source": "wikipedia",
+          "note": "2013 incremental game published by DashNet"
+        }
+      ]
+    },
+    {
+      "name": "Universal Paperclips",
+      "kind": "game",
+      "description": "Idle game the hosts reference with clicker games.",
+      "timestamp": "50:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Universal_Paperclips",
+          "label": "Wikipedia: Universal Paperclips",
+          "source": "wikipedia",
+          "note": "2017 browser-based video game"
+        }
+      ]
+    },
+    {
+      "name": "Nobunaga's Ambition II",
+      "kind": "game",
+      "description": "The NES sequel coming up in the chronological run.",
+      "timestamp": "55:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition_II",
+          "label": "Wikipedia: Nobunaga's Ambition II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Nobunaga%27s_Ambition_II",
+          "label": "Nobunaga's Ambition II - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Romance of the Three Kingdoms",
+      "kind": "game",
+      "description": "Koei's next NES historical strategy game, set in ancient China.",
+      "timestamp": "55:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_(video_game)",
+          "label": "Wikipedia: Romance of the Three Kingdoms (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/9093",
+          "label": "Romance of the Three Kingdoms - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Romance%20of%20the%20Three%20Kingdoms%20%28USA%29_text.pdf",
+          "label": "Romance of the Three Kingdoms manual - Internet Archive",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "229-romance-of-the-three-kingdoms",
+      "episode_title": "Romance of the Three Kingdoms"
+    },
+    {
+      "name": "Genghis Khan",
+      "kind": "game",
+      "description": "Another Koei NES strategy game the hosts expect to cover.",
+      "timestamp": "55:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genghis_Khan_(video_game)",
+          "label": "Wikipedia: Genghis Khan (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shooting Range",
+      "kind": "game",
+      "description": "Next week's episode, an NES Zapper game.",
+      "timestamp": "1:00:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shooting_Range_(video_game)",
+          "label": "Wikipedia: Shooting Range (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "193-shooting-range",
+      "episode_title": "Shooting Range"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The light gun needed to play Shooting Range.",
+      "timestamp": "1:00:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man 2",
+      "kind": "game",
+      "description": "An earlier episode the hosts posted about on social media.",
+      "timestamp": "1:01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_2",
+          "label": "Wikipedia: Mega Man 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "190-mega-man-2",
+      "episode_title": "MEGA MAN 2"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Named as a typical NES favorite versus this niche strategy game.",
+      "timestamp": "49:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Named as a typical NES favorite versus this niche strategy game.",
+      "timestamp": "49:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Named as a typical NES favorite versus this niche strategy game.",
+      "timestamp": "49:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on which NES games are essential.",
+      "timestamp": "48:37",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

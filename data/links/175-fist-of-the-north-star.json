@@ -1,0 +1,522 @@
+{
+  "episode": 175,
+  "title": "175 - Fist of the North Star",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "17726123dbfa",
+  "items": [
+    {
+      "name": "Fist of the North Star (NES)",
+      "kind": "game",
+      "description": "This episode's game, a short side-scrolling beat-em-up starring Kenshiro, released in North America by Taxan.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star_(NES_video_game)",
+          "label": "Wikipedia: Fist of the North Star (NES video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Fist_of_the_North_Star_(NES)",
+          "label": "Fist of the North Star (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587280-fist-of-the-north-star/data",
+          "label": "Fist of the North Star release info - GameFAQs",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.gamesdatabase.org/game/nintendo-nes/fist-of-the-north-star",
+          "label": "Fist Of The North Star - Games Database",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Fist of the North Star",
+      "kind": "film_tv_music",
+      "description": "The manga and anime franchise about Kenshiro in a post-nuclear wasteland, which the game is based on.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star",
+          "label": "Wikipedia: Fist of the North Star",
+          "source": "wikipedia",
+          "note": "Japanese manga series and its franchise"
+        }
+      ]
+    },
+    {
+      "name": "Kenshiro",
+      "kind": "person",
+      "description": "The martial artist hero of the series and the character you play in the game.",
+      "timestamp": "04:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kenshiro",
+          "label": "Wikipedia: Kenshiro",
+          "source": "wikipedia",
+          "note": "Fictional character from Fist of the North Star"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball",
+      "kind": "film_tv_music",
+      "description": "Akira Toriyama's anime and manga, compared to Fist of the North Star's popularity and look.",
+      "timestamp": "01:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball",
+          "label": "Wikipedia: Dragon Ball",
+          "source": "wikipedia",
+          "note": "Japanese media franchise created by Akira Toriyama"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Power",
+      "kind": "game",
+      "description": "The NES game that was a rebranded Dragon Ball game, which the hosts compare to this localization.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://tcrf.net/Dragon_Power",
+          "label": "Dragon Power - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "095-dragon-power",
+      "episode_title": "DRAGON POWER"
+    },
+    {
+      "name": "Toonami",
+      "kind": "film_tv_music",
+      "description": "The Cartoon Network anime block where Western viewers might have first seen Fist of the North Star.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toonami",
+          "label": "Wikipedia: Toonami",
+          "source": "wikipedia",
+          "note": "US television animation programming block"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese version of the NES, where this game came out first.",
+      "timestamp": "02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu (Kung-Fu Master)",
+      "kind": "game",
+      "description": "An early 1985 NES game the hosts played earlier, compared for its odd references.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroidvania",
+      "kind": "event_or_term",
+      "description": "A genre of exploration games, which the hosts say the game briefly flirts with.",
+      "timestamp": "12:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroidvania",
+          "label": "Wikipedia: Metroidvania",
+          "source": "wikipedia",
+          "note": "Video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Cited as the last game with unique, stage-themed bosses.",
+      "timestamp": "22:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Mad Max",
+      "kind": "film_tv_music",
+      "description": "The post-apocalyptic film series, referenced for a driving stage the game lacks.",
+      "timestamp": "20:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max",
+          "label": "Wikipedia: Mad Max",
+          "source": "wikipedia",
+          "note": "Australian media franchise"
+        }
+      ],
+      "episode_key": "343-mad-max",
+      "episode_title": "Mad Max"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared to the speedrun strategy of just running right.",
+      "timestamp": "20:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Hokuto no Ken (Famicom)",
+      "kind": "game",
+      "description": "The 1986 Famicom Fist of the North Star game, Japan-only, with very basic graphics.",
+      "timestamp": "29:06",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Hokuto_no_Ken_(Famicom)",
+          "label": "Hokuto no Ken (Famicom) - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Fist of the North Star: 10 Big Brawls for the King of the Universe",
+      "kind": "game",
+      "description": "A 1990 Game Boy fighting game released in North America.",
+      "timestamp": "30:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star%3A_10_Big_Brawls_for_the_King_of_the_Universe",
+          "label": "Wikipedia: Fist of the North Star: 10 Big Brawls for the King of the Universe",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/46851/fist-of-the-north-star-10-big-brawls-for-the-king-of-the-univers/",
+          "label": "10 Big Brawls - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Fist_of_the_North_Star:_10_Big_Brawls_for_the_King_of_the_Universe",
+          "label": "10 Big Brawls - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo's handheld, home of the 1990 Fist of the North Star fighting game.",
+      "timestamp": "31:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Fist of the North Star: Ken's Rage",
+      "kind": "game",
+      "description": "A 2010 Dynasty Warriors-style Fist of the North Star game for PS3 and Xbox 360.",
+      "timestamp": "31:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star%3A_Ken's_Rage",
+          "label": "Wikipedia: Fist of the North Star: Ken's Rage",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        },
+        {
+          "url": "https://koei.fandom.com/wiki/Fist_of_the_North_Star:_Ken's_Rage",
+          "label": "Ken's Rage - Koei Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Dynasty Warriors",
+      "kind": "game",
+      "description": "The hack-and-slash series that Ken's Rage is compared to.",
+      "timestamp": "32:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dynasty_Warriors",
+          "label": "Wikipedia: Dynasty Warriors",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Fist of the North Star: Lost Paradise",
+      "kind": "game",
+      "description": "A 2018 PS4 open-world game from the Yakuza team at Sega.",
+      "timestamp": "33:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star%3A_Lost_Paradise",
+          "label": "Wikipedia: Fist of the North Star: Lost Paradise",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        },
+        {
+          "url": "https://segaretro.org/Fist_of_the_North_Star:_Lost_Paradise",
+          "label": "Lost Paradise - Sega Retro",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.pushsquare.com/games/ps4/fist_of_the_north_star_lost_paradise",
+          "label": "Lost Paradise review - Push Square",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Yakuza",
+      "kind": "game",
+      "description": "Sega's brawler series whose style Lost Paradise borrows, mini-games included.",
+      "timestamp": "33:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yakuza_(franchise)",
+          "label": "Wikipedia: Yakuza (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Sega",
+      "kind": "company",
+      "description": "The developer and publisher of Lost Paradise and the Yakuza games.",
+      "timestamp": "33:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega",
+          "label": "Wikipedia: Sega",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Fallout",
+      "kind": "game",
+      "description": "Joked about as the existing post-apocalyptic game series.",
+      "timestamp": "34:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_(franchise)",
+          "label": "Wikipedia: Fallout (franchise)",
+          "source": "wikipedia",
+          "note": "Video game seriеs"
+        }
+      ]
+    },
+    {
+      "name": "Fist of the North Star (1986 film)",
+      "kind": "film_tv_music",
+      "description": "The animated movie, which the hosts note is on YouTube in an English dub.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fist_of_the_North_Star_(1986_film)",
+          "label": "Wikipedia: Fist of the North Star (1986 film)",
+          "source": "wikipedia",
+          "note": "Japanese anime film"
+        },
+        {
+          "url": "https://archive.org/details/youtube-j88zbhXC6oE",
+          "label": "Fist of the North Star (full film) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sailor Moon",
+      "kind": "film_tv_music",
+      "description": "Anime joked about as a possible future NES game.",
+      "timestamp": "35:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sailor_Moon",
+          "label": "Wikipedia: Sailor Moon",
+          "source": "wikipedia",
+          "note": "Japanese manga series by Naoko Takeuchi"
+        }
+      ]
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "Mentioned as a bad choice to play all day, named in the show as Gyro Might.",
+      "timestamp": "38:56",
+      "links": [],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "Gyrus",
+      "kind": "game",
+      "description": "Mentioned as a good choice to play all day.",
+      "timestamp": "38:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gyruss",
+          "label": "Wikipedia: Gyruss",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "NHL 94",
+      "kind": "game",
+      "description": "Cited as a game people might actually have fond memories of, unlike NHL 97.",
+      "timestamp": "40:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NHL_'94",
+          "label": "Wikipedia: NHL '94",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Marble Madness",
+      "kind": "game",
+      "description": "Joked about as a game people never recover from.",
+      "timestamp": "40:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marble_Madness",
+          "label": "Wikipedia: Marble Madness",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "169-marble-madness",
+      "episode_title": "Marble Madness"
+    },
+    {
+      "name": "The Guardian Legend",
+      "kind": "game",
+      "description": "Next week's game, requested by listeners.",
+      "timestamp": "40:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Guardian_Legend",
+          "label": "Wikipedia: The Guardian Legend",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "176-the-guardian-legend",
+      "episode_title": "The Guardian Legend"
+    },
+    {
+      "name": "Rainn Wilson",
+      "kind": "person",
+      "description": "The actor joked about as the star of a fictional Guardian Legend movie.",
+      "timestamp": "41:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rainn_Wilson",
+          "label": "Wikipedia: Rainn Wilson",
+          "source": "wikipedia",
+          "note": "American actor (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "company",
+      "description": "The social network where the show tells listeners to follow it.",
+      "timestamp": "41:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "RSS",
+      "kind": "event_or_term",
+      "description": "The feed format joked about as a way to follow the show.",
+      "timestamp": "42:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RSS",
+          "label": "Wikipedia: RSS",
+          "source": "wikipedia",
+          "note": "Family of web feed formats"
+        }
+      ]
+    },
+    {
+      "name": "Jack Dorsey",
+      "kind": "person",
+      "description": "Twitter's co-founder, joked about as Jackie Beans.",
+      "timestamp": "42:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jack_Dorsey",
+          "label": "Wikipedia: Jack Dorsey",
+          "source": "wikipedia",
+          "note": "American entrepreneur (born 1976)"
+        }
+      ]
+    },
+    {
+      "name": "Pizza Bagel",
+      "kind": "other",
+      "description": "The snack the host recommends at the end of the show.",
+      "timestamp": "43:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pizza_bagel",
+          "label": "Wikipedia: Pizza bagel",
+          "source": "wikipedia",
+          "note": "Bagel with pizza toppings"
+        }
+      ]
+    }
+  ]
+}

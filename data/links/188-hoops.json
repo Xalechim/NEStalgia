@@ -1,0 +1,376 @@
+{
+  "episode": 188,
+  "title": "188 - Hoops",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "67d95f350d02",
+  "items": [
+    {
+      "name": "Hoops",
+      "kind": "game",
+      "description": "This episode's game: a half-court, two-on-two street basketball game from Jaleco with eight made-up playground players.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hoops_(1988_video_game)",
+          "label": "Wikipedia: Hoops (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/nes/hoops",
+          "label": "Hoops (NES) at MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/hoops/3030-12115/releases/",
+          "label": "Hoops at Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Hoops%20%28USA%29_text.pdf",
+          "label": "Hoops (USA) NES manual text",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Earlier NES basketball game, a more NBA-style simulation, compared with Hoops' street feel.",
+      "timestamp": "01:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "Arcade two-on-two basketball game used to describe the style of Double Dribble.",
+      "timestamp": "01:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "National Basketball Association",
+      "kind": "event_or_term",
+      "description": "The pro league the hosts say they do not follow closely.",
+      "timestamp": "01:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Basketball_Association",
+          "label": "Wikipedia: National Basketball Association",
+          "source": "wikipedia",
+          "note": "North American professional basketball league"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "Publisher of Hoops, also behind many other NES sports games.",
+      "timestamp": "28:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Basketball",
+      "kind": "game",
+      "description": "Comparison for a basketball game with kid versions of players instead of NBA stars.",
+      "timestamp": "05:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Backyard_Basketball",
+          "label": "Wikipedia: Backyard Basketball",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "Joked about as the neighborhood the playground resembles.",
+      "timestamp": "05:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "Volleyball",
+      "kind": "game",
+      "description": "Earlier NES game with all-girl teams, cited as the only prior sports game featuring girls.",
+      "timestamp": "07:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volleyball_(video_game)",
+          "label": "Wikipedia: Volleyball (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "040-volleyball",
+      "episode_title": "VOLLEYBALL"
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "Early NES football game with a watch mode, like Hoops.",
+      "timestamp": "26:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "NBA 2K22",
+      "kind": "game",
+      "description": "Modern basketball game, used to show how complex basketball games have become.",
+      "timestamp": "16:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_2K22",
+          "label": "Wikipedia: NBA 2K22",
+          "source": "wikipedia",
+          "note": "2021 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Console era whose basketball games sat between NES simplicity and modern complexity.",
+      "timestamp": "16:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 2",
+      "kind": "hardware",
+      "description": "Console era whose basketball games sat between NES simplicity and modern complexity.",
+      "timestamp": "16:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+          "label": "Wikipedia: PlayStation 2",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Bases Loaded",
+      "kind": "game",
+      "description": "Jaleco's NES baseball series, from the same maker as Hoops.",
+      "timestamp": "28:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_(video_game)",
+          "label": "Wikipedia: Bases Loaded (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "106-bases-loaded",
+      "episode_title": "BASES LOADED"
+    },
+    {
+      "name": "Racket Attack",
+      "kind": "game",
+      "description": "Another Jaleco sports game for the NES.",
+      "timestamp": "28:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Racket_Attack",
+          "label": "Wikipedia: Racket Attack",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "130-racket-attack",
+      "episode_title": "RACKET ATTACK"
+    },
+    {
+      "name": "Moero!! series",
+      "kind": "event_or_term",
+      "description": "The Japanese umbrella name for Jaleco's sports games, which Hoops belonged to as Moero!! Junior Basket.",
+      "timestamp": "28:34",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Moero!!_Junior_Basket",
+          "label": "Moero!! Junior Basket (StrategyWiki)",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Moero!!_Jaleco_Collection",
+          "label": "Moero!! Jaleco Collection (TCRF)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "EA Sports",
+      "kind": "company",
+      "description": "Cited as the sports umbrella brand Jaleco's games lacked in North America.",
+      "timestamp": "29:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EA_Sports",
+          "label": "Wikipedia: EA Sports",
+          "source": "wikipedia",
+          "note": "Sports gaming brand of Electronic Arts"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Console whose generic sports titles the hosts compare a Jaleco Sports Presents naming to.",
+      "timestamp": "29:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of must-play NES games, which Hoops was judged for.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "NFL Street",
+      "kind": "game",
+      "description": "Sean's favorite street-style sports game, praised for amateur aesthetic.",
+      "timestamp": "30:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NFL_Street",
+          "label": "Wikipedia: NFL Street",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA Street",
+      "kind": "game",
+      "description": "Recommended instead of Hoops as the far better street basketball game.",
+      "timestamp": "32:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Street",
+          "label": "Wikipedia: NBA Street",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Running joke about the show's Zelda 2 opinions and a bet.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "eBay",
+      "kind": "company",
+      "description": "Where the host jokes listeners should sell their copies of games the hosts pan.",
+      "timestamp": "33:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EBay",
+          "label": "Wikipedia: EBay",
+          "source": "wikipedia",
+          "note": "American multinational e-commerce corporation"
+        }
+      ]
+    },
+    {
+      "name": "Twitch",
+      "kind": "website_or_article",
+      "description": "Streaming site where the hosts joked about running a playground basketball tournament.",
+      "timestamp": "27:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twitch_(service)",
+          "label": "Wikipedia: Twitch (service)",
+          "source": "wikipedia",
+          "note": "American live-streaming platform"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Social network where listeners are told to follow the show and Mike.",
+      "timestamp": "34:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    }
+  ]
+}

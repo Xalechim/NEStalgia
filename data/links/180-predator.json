@@ -1,0 +1,596 @@
+{
+  "episode": 180,
+  "title": "180 - Predator",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "f6f3532aeed9",
+  "items": [
+    {
+      "name": "Predator",
+      "kind": "game",
+      "description": "The NES game based on the 1987 film, starring Arnold Schwarzenegger as Dutch Schaefer.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_(video_game)",
+          "label": "Wikipedia: Predator (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/predator/",
+          "label": "Predator - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Predator_(NES)",
+          "label": "Predator (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Predator%20%28USA%29_text.pdf",
+          "label": "Predator (USA) NES manual text",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Predator",
+      "kind": "film_tv_music",
+      "description": "The 1987 action movie the game is based on, which Mike had never seen.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_(film)",
+          "label": "Wikipedia: Predator (film)",
+          "source": "wikipedia",
+          "note": "1987 film by John McTiernan"
+        }
+      ]
+    },
+    {
+      "name": "Arnold Schwarzenegger",
+      "kind": "person",
+      "description": "Star of Predator; his name is the biggest text on every page of the manual.",
+      "timestamp": "00:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+          "label": "Wikipedia: Arnold Schwarzenegger",
+          "source": "wikipedia",
+          "note": "Austrian and American bodybuilder, actor and politician (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Dutch Schaefer",
+      "kind": "other",
+      "description": "Schwarzenegger's character in Predator, which the hosts keep misremembering.",
+      "timestamp": "05:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dutch_Schaefer",
+          "label": "Wikipedia: Dutch Schaefer",
+          "source": "wikipedia",
+          "note": "Fictional character featured in the Predator and Alien vs. Predator franchises"
+        }
+      ]
+    },
+    {
+      "name": "Predator (creature)",
+      "kind": "event_or_term",
+      "description": "The alien hunter of the franchise, who fights Dutch in the film and game.",
+      "timestamp": "00:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_(fictional_species)",
+          "label": "Wikipedia: Predator (fictional species)",
+          "source": "wikipedia",
+          "note": "Predator franchise fictional extraterrestrial species"
+        }
+      ]
+    },
+    {
+      "name": "Aliens vs. Predator",
+      "kind": "other",
+      "description": "The crossover franchise Mike knows the Predator from.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alien_vs._Predator",
+          "label": "Wikipedia: Alien vs. Predator",
+          "source": "wikipedia",
+          "note": "Science fiction action horror franchise"
+        }
+      ]
+    },
+    {
+      "name": "Alien",
+      "kind": "film_tv_music",
+      "description": "The 1979 film that influenced Metroid and Contra, mentioned for having only one creature.",
+      "timestamp": "03:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alien_(film)",
+          "label": "Wikipedia: Alien (film)",
+          "source": "wikipedia",
+          "note": "1979 film by Ridley Scott"
+        }
+      ]
+    },
+    {
+      "name": "Aliens",
+      "kind": "film_tv_music",
+      "description": "The sequel where the twist is that there are many aliens.",
+      "timestamp": "03:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aliens_(film)",
+          "label": "Wikipedia: Aliens (film)",
+          "source": "wikipedia",
+          "note": "1986 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Nintendo game heavily influenced by Alien.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Run-and-gun NES game influenced by Alien; Joe says to play it instead of Predator.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Friday the 13th",
+      "kind": "game",
+      "description": "NES game compared to Predator; Jason was scary while the Predator is not.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_the_13th_(1989_video_game)",
+          "label": "Wikipedia: Friday the 13th (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "161-friday-the-13th",
+      "episode_title": "Friday the 13th"
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "game",
+      "description": "Mike recalls renting the first Spider-Man game and having the movie's ending spoiled.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man_(2000_video_game)",
+          "label": "Wikipedia: Spider-Man (2000 video game)",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "film_tv_music",
+      "description": "The 2002 movie whose Green Goblin ending was spoiled by the game.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)",
+          "label": "Wikipedia: Spider-Man (2002 film)",
+          "source": "wikipedia",
+          "note": "2002 film by Sam Raimi"
+        }
+      ]
+    },
+    {
+      "name": "Minecraft",
+      "kind": "game",
+      "description": "Joked about as the game's cave-digging, destructible environments.",
+      "timestamp": "02:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minecraft",
+          "label": "Wikipedia: Minecraft",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Aliens vs. Predator (1999)",
+      "kind": "game",
+      "description": "The 1999 PC first-person shooter with thermal vision that Sean was thinking of.",
+      "timestamp": "44:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aliens_Versus_Predator_(1999_video_game)",
+          "label": "Wikipedia: Aliens Versus Predator (1999 video game)",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1127/",
+          "label": "Aliens Versus Predator - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Aliens_versus_Predator",
+          "label": "Aliens versus Predator - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid",
+      "kind": "film_tv_music",
+      "description": "Joked that the film should have billed Ralph Macchio more prominently.",
+      "timestamp": "09:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid",
+          "label": "Wikipedia: The Karate Kid",
+          "source": "wikipedia",
+          "note": "1984 film by John Avildsen"
+        }
+      ],
+      "episode_key": "082-the-karate-kid",
+      "episode_title": "THE KARATE KID"
+    },
+    {
+      "name": "Ralph Macchio",
+      "kind": "person",
+      "description": "Star of The Karate Kid, joked about as not getting top billing.",
+      "timestamp": "09:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ralph_Macchio",
+          "label": "Wikipedia: Ralph Macchio",
+          "source": "wikipedia",
+          "note": "American actor (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Predator (MSX)",
+      "kind": "game",
+      "description": "The MSX version of Predator, where weapons are not limited to one at a time.",
+      "timestamp": "36:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_(video_game)",
+          "label": "Wikipedia: Predator (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://avp.fandom.com/wiki/Predator_(1987_video_game)",
+          "label": "Predator (1987 video game) - AVP Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Legacy of the Wizard",
+      "kind": "game",
+      "description": "Another NES game with unintimidating enemies, compared to Predator.",
+      "timestamp": "32:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Legacy_of_the_Wizard",
+          "label": "Wikipedia: Legacy of the Wizard",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Addams Family",
+      "kind": "film_tv_music",
+      "description": "Joked that any movie, even the Addams Family, could get this template game.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Addams_Family_(1991_film)",
+          "label": "Wikipedia: The Addams Family (1991 film)",
+          "source": "wikipedia",
+          "note": "1991 film by Barry Sonnenfeld"
+        }
+      ]
+    },
+    {
+      "name": "The Terminal",
+      "kind": "film_tv_music",
+      "description": "Joke film for an imagined NES game with an airport antagonist.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Terminal",
+          "label": "Wikipedia: The Terminal",
+          "source": "wikipedia",
+          "note": "2004 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Predator 2",
+      "kind": "game",
+      "description": "The 1992 Genesis game of Predator 2 with an odd 45 degree overhead view.",
+      "timestamp": "41:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_2_(1992_video_game)",
+          "label": "Wikipedia: Predator 2 (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/6174",
+          "label": "Predator 2 - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Predator 2",
+      "kind": "film_tv_music",
+      "description": "The 1990 movie sequel that the Genesis game adapts.",
+      "timestamp": "41:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_2",
+          "label": "Wikipedia: Predator 2",
+          "source": "wikipedia",
+          "note": "1990 film by Stephen Hopkins"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "The console that Predator 2 came out on in 1992.",
+      "timestamp": "41:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Isometric video game graphics",
+      "kind": "event_or_term",
+      "description": "The 45 degree angle view that Predator 2 tries to use.",
+      "timestamp": "41:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Isometric_video_game_graphics",
+          "label": "Wikipedia: Isometric video game graphics",
+          "source": "wikipedia",
+          "note": "Type of video game graphics"
+        }
+      ]
+    },
+    {
+      "name": "Predator: Concrete Jungle",
+      "kind": "game",
+      "description": "2005 PlayStation 2 game where you control the Predator.",
+      "timestamp": "43:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator%3A_Concrete_Jungle",
+          "label": "Wikipedia: Predator: Concrete Jungle",
+          "source": "wikipedia",
+          "note": "2005 action video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/18760",
+          "label": "Predator: Concrete Jungle - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 2",
+      "kind": "hardware",
+      "description": "Console for Predator: Concrete Jungle.",
+      "timestamp": "43:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+          "label": "Wikipedia: PlayStation 2",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Predators",
+      "kind": "game",
+      "description": "2010 mobile game with a clan and pay to win structure.",
+      "timestamp": "43:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predators_(video_game)",
+          "label": "Wikipedia: Predators (video game)",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/96457/predators/",
+          "label": "Predators - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Clash of Clans",
+      "kind": "game",
+      "description": "The pay to win mobile game the Predators game resembles.",
+      "timestamp": "43:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clash_of_Clans",
+          "label": "Wikipedia: Clash of Clans",
+          "source": "wikipedia",
+          "note": "Mobile strategy game"
+        }
+      ]
+    },
+    {
+      "name": "Mortal Kombat X",
+      "kind": "game",
+      "description": "Fighting game in which the Predator appears as a guest character.",
+      "timestamp": "45:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mortal_Kombat_X",
+          "label": "Wikipedia: Mortal Kombat X",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Injustice: Gods Among Us",
+      "kind": "game",
+      "description": "Fighting game the hosts think had the Ninja Turtles as one character.",
+      "timestamp": "45:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Injustice%3A_Gods_Among_Us",
+          "label": "Wikipedia: Injustice: Gods Among Us",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "other",
+      "description": "Guest characters in a fighting game, played as all four at once.",
+      "timestamp": "45:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Predator: Hunting Grounds",
+      "kind": "game",
+      "description": "2020 asymmetrical multiplayer shooter on PS4, pitting a fire team against the Predator.",
+      "timestamp": "46:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator%3A_Hunting_Grounds",
+          "label": "Wikipedia: Predator: Hunting Grounds",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        },
+        {
+          "url": "https://www.playstation.com/en-us/games/predator-hunting-grounds-ps4/",
+          "label": "Predator: Hunting Grounds - PlayStation",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Console that Predator: Hunting Grounds came out on.",
+      "timestamp": "46:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Evolve",
+      "kind": "game",
+      "description": "The earlier big asymmetrical multiplayer hunting game.",
+      "timestamp": "47:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Evolve_(video_game)",
+          "label": "Wikipedia: Evolve (video game)",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's running list of must-play NES games, voted on each episode.",
+      "timestamp": "47:11",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Taboo: The Sixth Sense",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "49:48",
+      "links": [],
+      "episode_key": "181-taboo-the-sixth-sense",
+      "episode_title": "Taboo: The Sixth Sense"
+    },
+    {
+      "name": "Samus Aran",
+      "kind": "other",
+      "description": "Joked that people mistake Samus for Metroid, as with Dutch and Predator.",
+      "timestamp": "49:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Samus_Aran",
+          "label": "Wikipedia: Samus Aran",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    }
+  ]
+}

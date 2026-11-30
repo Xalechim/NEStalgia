@@ -1,0 +1,503 @@
+{
+  "episode": 151,
+  "title": "151 - Skate or Die",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ae2e36e26bd4",
+  "items": [
+    {
+      "name": "Skate or Die",
+      "kind": "game",
+      "description": "The episode's game: five skateboarding events, from freestyle half pipe to pool joust, ported to the NES by Konami.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die!",
+          "label": "Wikipedia: Skate or Die!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587621-skate-or-die",
+          "label": "Skate or Die for NES - GameFAQs",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/details/nes-manual-archive",
+          "label": "NES Manual Archive (includes Skate or Die manual)",
+          "source": "reference"
+        },
+        {
+          "url": "https://nes.fandom.com/wiki/Skate_or_Die",
+          "label": "Skate or Die - NES Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Arts",
+      "kind": "company",
+      "description": "Publisher of the original Skate or Die, its first game made by full-time in-house developers.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Arts",
+          "label": "Wikipedia: Electronic Arts",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Ported Skate or Die to the NES, which is why EA's name barely appears on the game.",
+      "timestamp": "01:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "An earlier NES game the hosts cite as proof the Seal of Quality guarantees nothing.",
+      "timestamp": "02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Mass Effect",
+      "kind": "game",
+      "description": "Mentioned as a famous game associated with EA, which published but did not develop it.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_(video_game)",
+          "label": "Wikipedia: Mass Effect (video game)",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "X Games",
+      "kind": "event_or_term",
+      "description": "Extreme sports competition the hosts compare to the game's five events.",
+      "timestamp": "02:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_Games",
+          "label": "Wikipedia: X Games",
+          "source": "wikipedia",
+          "note": "Extreme sports tournament"
+        }
+      ]
+    },
+    {
+      "name": "Rocket Power",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon cartoon where empty swimming pools are always skateable.",
+      "timestamp": "04:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocket_Power",
+          "label": "Wikipedia: Rocket Power",
+          "source": "wikipedia",
+          "note": "American animated sports television series"
+        }
+      ]
+    },
+    {
+      "name": "Town & Country Surf Designs: Wood & Water Rage",
+      "kind": "game",
+      "description": "The previous NES skateboarding and surfing game, used as a jank comparison.",
+      "timestamp": "04:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Town_%26_Country_Surf_Designs%3A_Wood_%26_Water_Rage",
+          "label": "Wikipedia: Town & Country Surf Designs: Wood & Water Rage",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "094-town-country-surf-designs-wood-and-water-rage",
+      "episode_title": "TOWN & COUNTRY SURF DESIGNS: WOOD AND WATER RAGE"
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Mentioned as an earlier game with a town-style menu hub similar to Skate or Die's skate shop.",
+      "timestamp": "05:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "World of Warcraft",
+      "kind": "game",
+      "description": "Joked about when the manual mentions signing in, as if this were a game as a service.",
+      "timestamp": "07:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_of_Warcraft",
+          "label": "Wikipedia: World of Warcraft",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "Epyx game whose ice skating event the hosts say barely worked, compared with Skate or Die.",
+      "timestamp": "16:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "073-winter-games",
+      "episode_title": "WINTER GAMES"
+    },
+    {
+      "name": "Epyx",
+      "kind": "company",
+      "description": "Sports game maker whose success EA wanted to copy, and whose programmers left for EA.",
+      "timestamp": "16:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Epyx",
+          "label": "Wikipedia: Epyx",
+          "source": "wikipedia",
+          "note": "Defunct video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk's Pro Skater",
+      "kind": "game",
+      "description": "The skateboarding series the hosts compare the freestyle half pipe event to.",
+      "timestamp": "20:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk's_Pro_Skater",
+          "label": "Wikipedia: Tony Hawk's Pro Skater",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo handheld that received two Skate or Die spinoffs.",
+      "timestamp": "20:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Bones Brigade Video Show",
+      "kind": "film_tv_music",
+      "description": "Skateboarding video series the hosts imagine as an unlockable reward (the transcript says Bales video).",
+      "timestamp": "25:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bones_Brigade_Video_Show",
+          "label": "Wikipedia: The Bones Brigade Video Show",
+          "source": "wikipedia",
+          "note": "1984 skateboarding video"
+        }
+      ]
+    },
+    {
+      "name": "Mad Catz",
+      "kind": "company",
+      "description": "Third-party controller maker, joked about as the controller you give a friend.",
+      "timestamp": "26:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Catz",
+          "label": "Wikipedia: Mad Catz",
+          "source": "wikipedia",
+          "note": "Chinese interactive entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Trip Hawkins",
+      "kind": "person",
+      "description": "Founder of Electronic Arts, who hired Epyx programmers to build sports games.",
+      "timestamp": "29:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trip_Hawkins",
+          "label": "Wikipedia: Trip Hawkins",
+          "source": "wikipedia",
+          "note": "American businessman (born 1953)"
+        }
+      ]
+    },
+    {
+      "name": "Atari Lynx",
+      "kind": "hardware",
+      "description": "Handheld console project begun at Epyx; Epyx staff quit when it was handed to Atari.",
+      "timestamp": "30:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Lynx",
+          "label": "Wikipedia: Atari Lynx",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Atari Corporation",
+      "kind": "company",
+      "description": "The company that Epyx brought in to manufacture and market the Lynx.",
+      "timestamp": "30:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Corporation",
+          "label": "Wikipedia: Atari Corporation",
+          "source": "wikipedia",
+          "note": "Former American manufacturer of home game consoles and home computers"
+        },
+        {
+          "url": "https://www.filfre.net/2018/10/whither-the-software-artist-or-how-trip-hawkins-learned-to-stop-worrying-and-love-the-consoles/",
+          "label": "Whither the Software Artist? - The Digital Antiquarian",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Don Traeger",
+      "kind": "person",
+      "description": "Producer of Skate or Die, who said he was inspired by the arcade game 720 degrees.",
+      "timestamp": "30:37",
+      "links": [
+        {
+          "url": "https://archive.org/details/arcade_720",
+          "label": "720 (Atari Games) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "720°",
+      "kind": "game",
+      "description": "Atari's 1986 skateboarding arcade game, which says 'Skate or die' aloud and inspired the title.",
+      "timestamp": "30:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/720%C2%B0",
+          "label": "Wikipedia: 720°",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ski or Die",
+      "kind": "game",
+      "description": "The winter-themed follow-up to Skate or Die.",
+      "timestamp": "31:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ski_or_Die",
+          "label": "Wikipedia: Ski or Die",
+          "source": "wikipedia",
+          "note": "1990 winter sport video game"
+        },
+        {
+          "url": "https://archive.org/details/SkateOrDie2TheSearchForDoubleTroubleNESHiResScans",
+          "label": "Skate Or Die 2 NES manual scans",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "444-ski-or-die",
+      "episode_title": "Ski or Die"
+    },
+    {
+      "name": "Skate or Die 2: The Search for Double Trouble",
+      "kind": "game",
+      "description": "The NES sequel, an adventure-style game very different from the original, coming up on the show.",
+      "timestamp": "32:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die_2%3A_The_Search_for_Double_Trouble",
+          "label": "Wikipedia: Skate or Die 2: The Search for Double Trouble",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "373-skate-or-die-2-the-search-for-double-trouble",
+      "episode_title": "Skate or Die 2: The Search for Double Trouble"
+    },
+    {
+      "name": "Skate or Die: Bad 'n Rad",
+      "kind": "game",
+      "description": "Game Boy action platformer in which a skater rescues Miss Ariel from Lord Rad.",
+      "timestamp": "32:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die%3A_Bad_'N_Rad",
+          "label": "Wikipedia: Skate or Die: Bad 'N Rad",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://archive.org/details/skate-or-die-bad-n-rad-game-manual",
+          "label": "Skate Or Die: Bad 'N Rad manual",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Skate or Die: Tour de Thrash",
+      "kind": "game",
+      "description": "Game Boy follow-up more like the original; the hosts read it as 'Toward the Thrash'.",
+      "timestamp": "33:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die%3A_Tour_de_Thrash",
+          "label": "Wikipedia: Skate or Die: Tour de Thrash",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Santa Cruz Skateboards",
+      "kind": "company",
+      "description": "Skateboard brand Wikipedia says sponsored Tour de Thrash, which the hosts could not confirm.",
+      "timestamp": "34:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NHS%2C_Inc.",
+          "label": "Wikipedia: NHS, Inc.",
+          "source": "wikipedia",
+          "note": "American sports equipment distribution company"
+        }
+      ]
+    },
+    {
+      "name": "Cancelled Skate or Die reboot (2002)",
+      "kind": "website_or_article",
+      "description": "Cancelled 3D reboot planned for Xbox and PS2 under EA, which the host mentioned linking in show notes.",
+      "timestamp": "34:23",
+      "links": [
+        {
+          "url": "https://www.unseen64.net/2017/06/20/skate-die-reboot-xbox-ps2-cancelled/",
+          "label": "Skate or Die Reboot [Xbox, PS2 - Cancelled] - Unseen64",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Skate (video game series)",
+      "kind": "game",
+      "description": "EA's modern skateboarding series, which the hosts wonder about when discussing a reboot.",
+      "timestamp": "34:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_(series)",
+          "label": "Wikipedia: Skate (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's recurring vote on whether a game is still essential; Skate or Die was voted not essential.",
+      "timestamp": "34:53",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Suggested jokingly as a better Christmas game, along with Duck Hunt.",
+      "timestamp": "37:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Suggested jokingly as a better Christmas game.",
+      "timestamp": "37:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Superman",
+      "kind": "game",
+      "description": "Subject of next week's New Year's Day episode, the NES Superman game.",
+      "timestamp": "40:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman_(1987_video_game)",
+          "label": "Wikipedia: Superman (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "152-superman",
+      "episode_title": "Superman"
+    }
+  ]
+}

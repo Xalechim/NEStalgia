@@ -1,0 +1,533 @@
+{
+  "episode": 150,
+  "title": "150 - Robowarrior",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "4ab99457b9ab",
+  "items": [
+    {
+      "name": "RoboWarrior",
+      "kind": "game",
+      "description": "The episode's game, a Hudson Soft top-down bomb-and-maze adventure starring Zed, released in Japan as Bomber King.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboWarrior",
+          "label": "Wikipedia: RoboWarrior",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/robowarrior/",
+          "label": "Bomberman Series Introduction / RoboWarrior - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/nes/robowarrior",
+          "label": "RoboWarrior - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/RoboWarrior",
+          "label": "RoboWarrior - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Bomberman",
+      "kind": "game",
+      "description": "The Hudson Soft series the hosts say RoboWarrior belongs to; the original came out in Japan in 1985.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman",
+          "label": "Wikipedia: Bomberman",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "155-bomberman",
+      "episode_title": "BOMBERMAN"
+    },
+    {
+      "name": "Bomber King",
+      "kind": "game",
+      "description": "The Japanese Famicom title of RoboWarrior, which uses the same art as Bomberman.",
+      "timestamp": "00:48",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/RoboWarrior",
+          "label": "RoboWarrior - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "The developer behind both Bomberman and RoboWarrior.",
+      "timestamp": "00:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Pulp Fiction",
+      "kind": "film_tv_music",
+      "description": "The 1994 film behind the joke line \"Zed's dead, baby.\"",
+      "timestamp": "01:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+          "label": "Wikipedia: Pulp Fiction",
+          "source": "wikipedia",
+          "note": "1994 film by Quentin Tarantino"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "Compared to the game's manual backstory, which starts in the middle of the story.",
+      "timestamp": "02:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+          "label": "Wikipedia: Star Wars (film)",
+          "source": "wikipedia",
+          "note": "1977 film by George Lucas"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared for its top-down look, bombs that reveal passages, and open-ended exploration.",
+      "timestamp": "09:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Ganon",
+      "kind": "other",
+      "description": "The final villain of Zelda, used to explain that game's flexible path versus RoboWarrior's linear levels.",
+      "timestamp": "17:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ganon",
+          "label": "Wikipedia: Ganon",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Minecraft",
+      "kind": "game",
+      "description": "Compared to widening bombed passages the way you widen a mine.",
+      "timestamp": "21:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minecraft",
+          "label": "Wikipedia: Minecraft",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "A Super Nintendo game some RoboWarrior levels reminded one host of.",
+      "timestamp": "25:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as the example of the first NES game that felt like a good video game.",
+      "timestamp": "25:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Contrasted with RoboWarrior: power-ups here are not required to progress like in Metroid.",
+      "timestamp": "30:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Dark cave levels without Flash compared to RoboWarrior's dark underground without a candle.",
+      "timestamp": "31:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Metroidvania",
+      "kind": "event_or_term",
+      "description": "Genre term for games gated by found items, used for the lamp power-up in the dark level.",
+      "timestamp": "32:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroidvania",
+          "label": "Wikipedia: Metroidvania",
+          "source": "wikipedia",
+          "note": "Video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "Genre the hosts say inspired the flash and crossfire power-ups.",
+      "timestamp": "32:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Zanac",
+      "kind": "game",
+      "description": "A shmup with a screen-clearing power-up like RoboWarrior's flash.",
+      "timestamp": "32:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanac",
+          "label": "Wikipedia: Zanac",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "078-zanac",
+      "episode_title": "ZANAC"
+    },
+    {
+      "name": "GameShark",
+      "kind": "hardware",
+      "description": "Cheat device whose codes were found on Cheat Code Central.",
+      "timestamp": "37:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameShark",
+          "label": "Wikipedia: GameShark",
+          "source": "wikipedia",
+          "note": "Brand of video game cheating devices"
+        }
+      ]
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "Cheat cartridge the hosts wonder could change RAM addresses.",
+      "timestamp": "38:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk's Pro Skater",
+      "kind": "game",
+      "description": "The hosts recall its pause-and-hold-L cheat codes.",
+      "timestamp": "38:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk's_Pro_Skater",
+          "label": "Wikipedia: Tony Hawk's Pro Skater",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Famicom Bomber King theme song option",
+      "kind": "event_or_term",
+      "description": "Hidden theme song with lyrics, unlockable in Japan and left in NES code but inaccessible without a RAM change.",
+      "timestamp": "38:18",
+      "links": [
+        {
+          "url": "https://www.tcrf.net/RoboWarrior",
+          "label": "RoboWarrior - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Blaster Master",
+      "kind": "game",
+      "description": "Sunsoft NES game RoboWarrior resembles, and already on the Essential Games List.",
+      "timestamp": "41:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blaster_Master",
+          "label": "Wikipedia: Blaster Master",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "135-blaster-master",
+      "episode_title": "BLASTER MASTER"
+    },
+    {
+      "name": "Blaster Master Boy",
+      "kind": "game",
+      "description": "Game Boy game, called Bomber King Scenario 2 in Japan and Blaster Master Jr. in Europe.",
+      "timestamp": "41:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blaster_Master_Boy",
+          "label": "Wikipedia: Blaster Master Boy",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/blaster-master-boy/",
+          "label": "Blaster Master Boy - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo handheld that got Blaster Master Jr.",
+      "timestamp": "41:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Saturn Bomberman",
+      "kind": "game",
+      "description": "The Sega Saturn Bomberman with up to ten-player multiplayer.",
+      "timestamp": "42:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saturn_Bomberman",
+          "label": "Wikipedia: Saturn Bomberman",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "Console that had the ten-player Bomberman.",
+      "timestamp": "42:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's running list of essential NES games the hosts vote on.",
+      "timestamp": "42:27",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Ten Yard Fight",
+      "kind": "game",
+      "description": "Joked to be the hosts' favorite game, the NES football game.",
+      "timestamp": "51:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Skate or Die!",
+      "kind": "game",
+      "description": "The next episode's game, episode 151.",
+      "timestamp": "52:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die!",
+          "label": "Wikipedia: Skate or Die!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "151-skate-or-die",
+      "episode_title": "Skate or Die"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "game",
+      "description": "The hosts joke about getting a copy signed by Kevin Eastman for Christmas.",
+      "timestamp": "52:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(NES_video_game)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Kevin Eastman",
+      "kind": "person",
+      "description": "Co-creator of the Teenage Mutant Ninja Turtles.",
+      "timestamp": "52:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kevin_Eastman",
+          "label": "Wikipedia: Kevin Eastman",
+          "source": "wikipedia",
+          "note": "American comic book artist and writer"
+        }
+      ]
+    },
+    {
+      "name": "Peter Laird",
+      "kind": "person",
+      "description": "The other co-creator of the Teenage Mutant Ninja Turtles.",
+      "timestamp": "52:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Laird",
+          "label": "Wikipedia: Peter Laird",
+          "source": "wikipedia",
+          "note": "American comic book artist (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "The Queen's Gambit",
+      "kind": "film_tv_music",
+      "description": "Hit Netflix chess show that made chess sets sell out.",
+      "timestamp": "48:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Queen's_Gambit_(miniseries)",
+          "label": "Wikipedia: The Queen's Gambit (miniseries)",
+          "source": "wikipedia",
+          "note": "2020 American television miniseries"
+        }
+      ]
+    },
+    {
+      "name": "Christopher Nolan",
+      "kind": "person",
+      "description": "Director joked about as being against streaming and loving film.",
+      "timestamp": "50:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+          "label": "Wikipedia: Christopher Nolan",
+          "source": "wikipedia",
+          "note": "British and American filmmaker (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Netflix",
+      "kind": "company",
+      "description": "Streaming service the hosts joke about making an NES show for.",
+      "timestamp": "49:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Netflix",
+          "label": "Wikipedia: Netflix",
+          "source": "wikipedia",
+          "note": "American video streaming service"
+        }
+      ]
+    },
+    {
+      "name": "Chex",
+      "kind": "other",
+      "description": "General Mills cereal used in the check pun.",
+      "timestamp": "48:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chex",
+          "label": "Wikipedia: Chex",
+          "source": "wikipedia",
+          "note": "General Mills breakfast cereal"
+        }
+      ]
+    }
+  ]
+}

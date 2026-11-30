@@ -1,0 +1,503 @@
+{
+  "episode": 167,
+  "title": "167 - John Elway's Quarterback",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "51ccd20853e3",
+  "items": [
+    {
+      "name": "John Elway's Quarterback",
+      "kind": "game",
+      "description": "The NES football game this episode covers, developed by Rare and published by Tradewest in 1989.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Elway's_Quarterback",
+          "label": "Wikipedia: John Elway's Quarterback",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8017?s=platform",
+          "label": "John Elway's Quarterback - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/John%20Elway%27s%20Quarterback%20%28USA%29_text.pdf",
+          "label": "John Elway's Quarterback NES manual",
+          "source": "reference"
+        },
+        {
+          "url": "https://takeontheneslibrary.com/tag/elway/",
+          "label": "Take on the NES Library: Elway",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Quarterback (arcade game)",
+      "kind": "game",
+      "description": "The 1987 arcade original, with a spring-loaded joystick for throwing and kicking, before Elway's name was added.",
+      "timestamp": "14:17",
+      "links": [
+        {
+          "url": "https://arcade-museum.com/Videogame/quarterback",
+          "label": "Quarterback - Museum of the Game",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "John Elway",
+      "kind": "person",
+      "description": "The Hall of Fame quarterback whose name is on the game; later a Broncos executive and steakhouse owner.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Elway",
+          "label": "Wikipedia: John Elway",
+          "source": "wikipedia",
+          "note": "American football player and executive (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "The NES football game the hosts keep comparing to, with its scrolling receiver cursor and limited plays.",
+      "timestamp": "06:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8021/",
+          "label": "Tecmo Bowl - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The developer of this NES version, which surprised the hosts given the weak presentation.",
+      "timestamp": "33:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Tradewest",
+      "kind": "company",
+      "description": "The publisher of the NES version.",
+      "timestamp": "33:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tradewest",
+          "label": "Wikipedia: Tradewest",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Denver Broncos",
+      "kind": "team_or_league",
+      "description": "John Elway's NFL team as a player and later as an executive.",
+      "timestamp": "29:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Denver_Broncos",
+          "label": "Wikipedia: Denver Broncos",
+          "source": "wikipedia",
+          "note": "NFL team in Denver, Colorado"
+        }
+      ]
+    },
+    {
+      "name": "San Diego Chargers",
+      "kind": "team_or_league",
+      "description": "The team one host picked in the game, now relocated to Los Angeles.",
+      "timestamp": "05:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/San_Diego_Chargers",
+          "label": "Wikipedia: San Diego Chargers",
+          "source": "wikipedia",
+          "note": "American football team (1961–2017)"
+        }
+      ]
+    },
+    {
+      "name": "New York Jets",
+      "kind": "team_or_league",
+      "description": "A New York team one host dislikes, mentioned when picking a team.",
+      "timestamp": "05:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Jets",
+          "label": "Wikipedia: New York Jets",
+          "source": "wikipedia",
+          "note": "NFL team in East Rutherford, New Jersey"
+        }
+      ]
+    },
+    {
+      "name": "New York Giants",
+      "kind": "team_or_league",
+      "description": "The other New York team, mentioned when picking a team.",
+      "timestamp": "05:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Giants",
+          "label": "Wikipedia: New York Giants",
+          "source": "wikipedia",
+          "note": "NFL team in East Rutherford, New Jersey"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "The team the hosts say you can unlock with the Konami code.",
+      "timestamp": "05:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "Konami Code",
+      "kind": "event_or_term",
+      "description": "The famous button sequence the hosts mention for unlocking Buffalo.",
+      "timestamp": "05:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami_Code",
+          "label": "Wikipedia: Konami Code",
+          "source": "wikipedia",
+          "note": "Cheat code, originally for Konami games"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "The children's show whose one-two-three counting the hosts joke about in the team selection.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "An earlier NES football game with a vertical field, compared to this one.",
+      "timestamp": "06:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "The EA football franchise, mentioned when imagining a mouse-aimed passing system.",
+      "timestamp": "17:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console that introduced a mouse accessory, after the NES era.",
+      "timestamp": "17:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the show covers, whose D-pad limited this game's passing controls.",
+      "timestamp": "15:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Hash marks",
+      "kind": "event_or_term",
+      "description": "Football field lines the hosts discuss when explaining the title screen's sideways ball.",
+      "timestamp": "02:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hash_mark_(sports)",
+          "label": "Wikipedia: Hash mark (sports)",
+          "source": "wikipedia",
+          "note": "Distance marker in ice hockey and gridiron football"
+        }
+      ]
+    },
+    {
+      "name": "Lateral pass",
+      "kind": "event_or_term",
+      "description": "A sideways football pass, discussed as an explanation for the title screen ball.",
+      "timestamp": "01:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lateral_pass",
+          "label": "Wikipedia: Lateral pass",
+          "source": "wikipedia",
+          "note": "Type of short pass in football"
+        }
+      ]
+    },
+    {
+      "name": "Music City Miracle",
+      "kind": "event_or_term",
+      "description": "The 1999 Tennessee play where a lateral looked like a forward pass.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Music_City_Miracle",
+          "label": "Wikipedia: Music City Miracle",
+          "source": "wikipedia",
+          "note": "2000 event in American football"
+        }
+      ]
+    },
+    {
+      "name": "Super Bowl",
+      "kind": "event_or_term",
+      "description": "The NFL championship game, joked about regarding halftime shows.",
+      "timestamp": "24:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl",
+          "label": "Wikipedia: Super Bowl",
+          "source": "wikipedia",
+          "note": "National Football League championship game"
+        }
+      ]
+    },
+    {
+      "name": "SpongeBob SquarePants",
+      "kind": "film_tv_music",
+      "description": "The cartoon referenced in a joke about Super Bowl halftime shows.",
+      "timestamp": "24:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+          "label": "Wikipedia: SpongeBob SquarePants",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Peyton Manning",
+      "kind": "person",
+      "description": "The quarterback who won a Super Bowl for the Broncos under Elway's front office.",
+      "timestamp": "30:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peyton_Manning",
+          "label": "Wikipedia: Peyton Manning",
+          "source": "wikipedia",
+          "note": "American football player (born 1976)"
+        }
+      ]
+    },
+    {
+      "name": "Michael Jordan's Steak House",
+      "kind": "company",
+      "description": "A steakhouse the hosts mention in Grand Central Terminal in New York.",
+      "timestamp": "37:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan's_Steak_House",
+          "label": "Wikipedia: Michael Jordan's Steak House",
+          "source": "wikipedia",
+          "note": "American restaurant group"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Referenced for a popular video series about winning by doing nothing.",
+      "timestamp": "27:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        },
+        {
+          "url": "https://kotaku.com/winning-mario-party-9-by-doing-absolutely-nothing-5904412",
+          "label": "Winning Mario Party 9 by doing absolutely nothing",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre the hosts compare to, since you can dodge without shooting.",
+      "timestamp": "28:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Gaming Monthly",
+      "kind": "website_or_article",
+      "description": "The magazine the hosts say might mention a nonexistent Quarterback 2.",
+      "timestamp": "28:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly",
+          "label": "Wikipedia: Electronic Gaming Monthly",
+          "source": "wikipedia",
+          "note": "American video game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Kung-Fu Heroes",
+      "kind": "game",
+      "description": "Next week's NES game, which the hosts guess is a sequel to Kung Fu.",
+      "timestamp": "37:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chinese_Hero_(video_game)",
+          "label": "Wikipedia: Chinese Hero (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "168-kung-fu-heroes",
+      "episode_title": "Kung-Fu Heroes"
+    },
+    {
+      "name": "Kung-Fu Master",
+      "kind": "game",
+      "description": "The game the hosts wonder if Kung Fu Heroes follows up on.",
+      "timestamp": "37:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Kung_Fu_Heroes",
+          "label": "Kung-Fu Heroes - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Kung_Fu_Heroes",
+          "label": "Kung Fu Heroes - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Jimmy Fallon",
+      "kind": "person",
+      "description": "Late-night host the hosts joke has listened to the show after being teased.",
+      "timestamp": "38:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jimmy_Fallon",
+          "label": "Wikipedia: Jimmy Fallon",
+          "source": "wikipedia",
+          "note": "American comedian and television host (born 1974)"
+        }
+      ]
+    },
+    {
+      "name": "David Spade",
+      "kind": "person",
+      "description": "Comedian who also criticized Jimmy Fallon, per a host.",
+      "timestamp": "38:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Spade",
+          "label": "Wikipedia: David Spade",
+          "source": "wikipedia",
+          "note": "American comedian and actor (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Where listeners were told to reach the show.",
+      "timestamp": "39:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

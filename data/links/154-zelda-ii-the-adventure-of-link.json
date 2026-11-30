@@ -1,0 +1,561 @@
+{
+  "episode": 154,
+  "title": "154 - Zelda II: The Adventure of Link",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e02dbb804608",
+  "items": [
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "The episode's main game, a side-scrolling action RPG sequel that the hosts debate as a Zelda black sheep.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/nes/zelda-ii-the-adventure-of-link",
+          "label": "Zelda II: The Adventure of Link - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Zelda_II:_The_Adventure_of_Link",
+          "label": "Zelda II: The Adventure of Link - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/zelda-ii-the-adventure-of-link/3030-16241/",
+          "label": "Zelda II: The Adventure of Link - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "The original NES game, covered in an earlier episode, that Zelda II is compared against throughout.",
+      "timestamp": "00:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Famicom Disk System",
+      "kind": "hardware",
+      "description": "The Japanese add-on where Zelda II first released in 1987, nearly two years before North America.",
+      "timestamp": "03:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Producer of Zelda II who came up with the side-scrolling idea and later called the game a failure.",
+      "timestamp": "04:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        },
+        {
+          "url": "https://gamesradar.com/we-could-have-done-more-zelda-ii-miyamoto-says",
+          "label": "'We could have done more with Zelda II,' Miyamoto says - GamesRadar",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Takashi Tezuka",
+      "kind": "person",
+      "description": "Zelda 1 designer who was not involved in Zelda II; also credited for Super Mario Bros. jump mechanics.",
+      "timestamp": "04:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Takashi_Tezuka",
+          "label": "Wikipedia: Takashi Tezuka",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Koji Kondo",
+      "kind": "person",
+      "description": "Composer of the other Zelda games who did not compose Zelda II.",
+      "timestamp": "04:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koji_Kondo",
+          "label": "Wikipedia: Koji Kondo",
+          "source": "wikipedia",
+          "note": "Japanese musician (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Tadashi Sugiyama",
+      "kind": "person",
+      "description": "Director of Zelda II, quoted in an interview about development and difficulty.",
+      "timestamp": "04:36",
+      "links": [
+        {
+          "url": "https://www.zeldadungeon.net/?p=15371",
+          "label": "An Interview with the Director of Zelda II - Zelda Dungeon",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Mentioned in a half-remembered story about a company giving a kid money.",
+      "timestamp": "08:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "The Legend of Zelda: A Link to the Past",
+      "kind": "game",
+      "description": "Miyamoto calls it the real sequel to the first Zelda.",
+      "timestamp": "10:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past",
+          "label": "Wikipedia: The Legend of Zelda: A Link to the Past",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used to note Tezuka, not Miyamoto, handled the jump mechanics.",
+      "timestamp": "11:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Ganon",
+      "kind": "other",
+      "description": "The Zelda villain whose followers want Link's blood to resurrect him.",
+      "timestamp": "12:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ganon",
+          "label": "Wikipedia: Ganon",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "The title screen crawl reminded the hosts of Star Wars episode openings.",
+      "timestamp": "13:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars",
+          "label": "Wikipedia: Star Wars",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Another 1988 NES sequel with side quests and talkative NPCs that the hosts compare to Zelda II.",
+      "timestamp": "15:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10125/castlevania-ii-simons-quest",
+          "label": "Castlevania II: Simon's Quest - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "The overworld map and towns felt like a JRPG to the hosts.",
+      "timestamp": "18:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Another game the host approached fresh, without expecting a repeat of the original.",
+      "timestamp": "20:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "kind": "game",
+      "description": "Zelda game one host has barely touched; later compared with Dark Link and ranked among better Zelda games.",
+      "timestamp": "20:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
+          "label": "Wikipedia: The Legend of Zelda: Ocarina of Time",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto: Vice City",
+      "kind": "game",
+      "description": "Recalled as another game that revisits an earlier game's location, Liberty City, in winter.",
+      "timestamp": "34:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto%3A_Vice_City",
+          "label": "Wikipedia: Grand Theft Auto: Vice City",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Gold and Silver",
+      "kind": "game",
+      "description": "Example of a sequel that revisits the earlier game's region.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+          "label": "Wikipedia: Pokémon Gold and Silver",
+          "source": "wikipedia",
+          "note": "1999 video games"
+        }
+      ]
+    },
+    {
+      "name": "Super Metroid",
+      "kind": "game",
+      "description": "Example of Nintendo revisiting the original Metroid's map.",
+      "timestamp": "35:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Metroid",
+          "label": "Wikipedia: Super Metroid",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "The NES original whose map reappears in Super Metroid and whose design the hosts praise.",
+      "timestamp": "35:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Dragon Quest",
+      "kind": "game",
+      "description": "Early Japanese RPG whose experience system predates Zelda II's, per the hosts.",
+      "timestamp": "55:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rambo",
+      "kind": "game",
+      "description": "NES game with a similar kill-to-get-stronger system.",
+      "timestamp": "59:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1987_video_game)",
+          "label": "Wikipedia: Rambo (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "102-rambo",
+      "episode_title": "RAMBO"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Its select-screen weapon choice and color changes resemble Zelda II's magic menu.",
+      "timestamp": "1:03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "StrategyWiki",
+      "kind": "website_or_article",
+      "description": "Site with Zelda II palace maps the host cites when discussing linear dungeons.",
+      "timestamp": "1:11:09",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Zelda_II:_The_Adventure_of_Link",
+          "label": "Zelda II: The Adventure of Link - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "A game the hosts dislike, cited as an example of nonsensical maze design.",
+      "timestamp": "1:12:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/13356/deadly-towers/",
+          "label": "Deadly Towers - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "The Zelda II palace theme appears in it as a temple stage track.",
+      "timestamp": "1:33:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Used as a joke example of a literal sequel with more mazes.",
+      "timestamp": "1:35:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Call of Duty",
+      "kind": "game",
+      "description": "Example of a formulaic modern sequel franchise.",
+      "timestamp": "1:39:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call_of_Duty",
+          "label": "Wikipedia: Call of Duty",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Yoshiaki Koizumi",
+      "kind": "person",
+      "description": "Nintendo director who gave an interview about wanting to remake Zelda II in 3D.",
+      "timestamp": "1:41:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshiaki_Koizumi",
+          "label": "Wikipedia: Yoshiaki Koizumi",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1968)"
+        },
+        {
+          "url": "https://iwataasks.nintendo.com/interviews/3ds/zelda-ocarina-of-time/1/1",
+          "label": "Iwata Asks: Ocarina of Time 3D",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "Game directed by Koizumi.",
+      "timestamp": "1:41:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Called almost a remake of the original Zelda and ranked among the best Zelda games.",
+      "timestamp": "1:43:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "NES Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, voted on at the end of each episode.",
+      "timestamp": "1:43:38",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Episode 50 game the host liked and compares to Zelda II as an action RPG.",
+      "timestamp": "1:49:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/rygar-nes/",
+          "label": "Rygar (NES) - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "The Legend of Zelda: Majora's Mask",
+      "kind": "game",
+      "description": "Named among better Zelda games than Zelda II.",
+      "timestamp": "1:51:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora's_Mask",
+          "label": "Wikipedia: The Legend of Zelda: Majora's Mask",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Twilight Princess",
+      "kind": "game",
+      "description": "Named among better Zelda games than Zelda II.",
+      "timestamp": "1:51:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Twilight_Princess",
+          "label": "Wikipedia: The Legend of Zelda: Twilight Princess",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    }
+  ]
+}

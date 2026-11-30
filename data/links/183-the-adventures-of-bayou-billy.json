@@ -1,0 +1,698 @@
+{
+  "episode": 183,
+  "title": "183 - The Adventures of Bayou Billy",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "79eac966986b",
+  "items": [
+    {
+      "name": "The Adventures of Bayou Billy",
+      "kind": "game",
+      "description": "The episode's main game: Konami's beat-em-up, light gun and driving hybrid set in Louisiana.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Bayou_Billy",
+          "label": "Wikipedia: The Adventures of Bayou Billy",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/the-adventures-of-bayou-billy/",
+          "label": "Hardcore Gaming 101: The Adventures of Bayou Billy",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8760/",
+          "label": "MobyGames: The Adventures of Bayou Billy",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Adventures_of_Bayou_Billy",
+          "label": "StrategyWiki: Adventures of Bayou Billy",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Crocodile Dundee",
+      "kind": "film_tv_music",
+      "description": "The 1986 film the hosts think the game's hat-and-knife hero and cover art imitate.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crocodile_Dundee",
+          "label": "Wikipedia: Crocodile Dundee",
+          "source": "wikipedia",
+          "note": "1986 film by Peter Faiman"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "The Japanese developer and publisher of Bayou Billy.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Console maker whose release scheduling the hosts wonder about for Zapper games.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Konami series that pulled the 'it was all a movie' twist; also imagined as a beat-em-up.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as the classic example of the villain-captures-the-princess plot.",
+      "timestamp": "02:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Taken",
+      "kind": "film_tv_music",
+      "description": "2008 action movie cited as the modern kidnapping-plot trope.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taken_(film)",
+          "label": "Wikipedia: Taken (film)",
+          "source": "wikipedia",
+          "note": "2008 film by Pierre Morel"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Compared as a game with a similar trope but real plot turns.",
+      "timestamp": "05:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Mario villain joked about as never reminding you of his captive at each level's end.",
+      "timestamp": "06:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "John Wick",
+      "kind": "film_tv_music",
+      "description": "Keanu Reeves revenge movie compared to the kidnapping trope; hosts joke about a game version.",
+      "timestamp": "07:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Wick_(film)",
+          "label": "Wikipedia: John Wick (film)",
+          "source": "wikipedia",
+          "note": "2014 American film directed by Chad Stahelski"
+        }
+      ]
+    },
+    {
+      "name": "Shadow the Hedgehog",
+      "kind": "game",
+      "description": "Mature-toned Sonic spinoff joked about as a model for an edgy Mario.",
+      "timestamp": "07:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadow_the_Hedgehog_(video_game)",
+          "label": "Wikipedia: Shadow the Hedgehog (video game)",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Adventure 2",
+      "kind": "game",
+      "description": "Game where Shadow's scientist love interest Maria appears.",
+      "timestamp": "07:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Adventure_2",
+          "label": "Wikipedia: Sonic Adventure 2",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sleeping Dogs",
+      "kind": "game",
+      "description": "Open-world crime game name-checked for a gritty Mario idea.",
+      "timestamp": "08:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sleeping_Dogs_(video_game)",
+          "label": "Wikipedia: Sleeping Dogs (video game)",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Open-world crime series used in the gritty Mario joke.",
+      "timestamp": "08:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "Used in the joke about an open-world mature Mario.",
+      "timestamp": "08:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "NES driving game the hosts compare Bayou Billy's driving stages to.",
+      "timestamp": "08:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "The beat-em-up the hosts use as the standard; on the Essential Games List.",
+      "timestamp": "12:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Operation Wolf",
+      "kind": "game",
+      "description": "Taito light gun game covered the week before, also playable with a controller.",
+      "timestamp": "12:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_Wolf",
+          "label": "Wikipedia: Operation Wolf",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "182-operation-wolf",
+      "episode_title": "Operation Wolf"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Nintendo's light gun, used in Bayou Billy's shooting stages.",
+      "timestamp": "26:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Developer of Operation Wolf, mentioned alongside Konami's Zapper game.",
+      "timestamp": "26:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Freedom Force",
+      "kind": "game",
+      "description": "Earlier NES light gun game Joe was trying to remember and voted essential.",
+      "timestamp": "28:52",
+      "links": [],
+      "episode_key": "098-freedom-force",
+      "episode_title": "FREEDOM FORCE"
+    },
+    {
+      "name": "Golgo 13",
+      "kind": "game",
+      "description": "NES game with mixed gameplay styles, used as a comparison.",
+      "timestamp": "37:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Halo",
+      "kind": "game",
+      "description": "Series used in a comparison of a tacked-on Kinect portion.",
+      "timestamp": "38:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo_(franchise)",
+          "label": "Wikipedia: Halo (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Kinect",
+      "kind": "hardware",
+      "description": "Xbox motion sensor compared to the added Zapper stages.",
+      "timestamp": "38:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kinect",
+          "label": "Wikipedia: Kinect",
+          "source": "wikipedia",
+          "note": "Motion-sensing input device for the Xbox 360 and Xbox One"
+        }
+      ]
+    },
+    {
+      "name": "Ratchet & Clank",
+      "kind": "game",
+      "description": "Series Joe cites for mixing gameplay styles within one game.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank",
+          "label": "Wikipedia: Ratchet & Clank",
+          "source": "wikipedia",
+          "note": "Series of platform video games"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us",
+      "kind": "game",
+      "description": "Cited for making players value limited ammo.",
+      "timestamp": "20:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)",
+          "label": "Wikipedia: The Last of Us (video game)",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Meat Boy",
+      "kind": "game",
+      "description": "Compared to the idea of a game showing all your deaths.",
+      "timestamp": "53:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Meat_Boy",
+          "label": "Wikipedia: Super Meat Boy",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Gold",
+      "kind": "game",
+      "description": "Joe listened to the Ice Path music in this game as a kid.",
+      "timestamp": "57:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+          "label": "Wikipedia: Pokémon Gold and Silver",
+          "source": "wikipedia",
+          "note": "1999 video games"
+        }
+      ]
+    },
+    {
+      "name": "Bubble Bobble",
+      "kind": "game",
+      "description": "Earlier NES game with notable speech/voice synthesis comparison.",
+      "timestamp": "54:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubble_Bobble",
+          "label": "Wikipedia: Bubble Bobble",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "136-bubble-bobble",
+      "episode_title": "BUBBLE BOBBLE"
+    },
+    {
+      "name": "Intellivoice",
+      "kind": "hardware",
+      "description": "Voice synthesis add-on for the Intellivision console.",
+      "timestamp": "54:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivoice",
+          "label": "Wikipedia: Intellivoice",
+          "source": "wikipedia",
+          "note": "Voice synthesizer adapter for the Intellivision video game system"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "Mattel console that the Intellivoice plugged into.",
+      "timestamp": "54:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "BurgerTime",
+      "kind": "game",
+      "description": "Game joked about when discussing Intellivoice and smells.",
+      "timestamp": "55:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "Mad City",
+      "kind": "game",
+      "description": "The Japanese Famicom version of Bayou Billy, easier and with four endings.",
+      "timestamp": "59:29",
+      "links": [
+        {
+          "url": "https://tcrf.net/The_Adventures_of_Bayou_Billy/Regional_Differences",
+          "label": "TCRF: Bayou Billy Regional Differences",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 2 (Japanese original)",
+      "kind": "game",
+      "description": "The original Japanese sequel not released in America, cited as a difficulty example.",
+      "timestamp": "1:00:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.%3A_The_Lost_Levels",
+          "label": "Wikipedia: Super Mario Bros.: The Lost Levels",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Archie Comics",
+      "kind": "company",
+      "description": "Publisher of the Adventures of Bayou Billy comic series.",
+      "timestamp": "1:04:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Archie_Comics",
+          "label": "Wikipedia: Archie Comics",
+          "source": "wikipedia",
+          "note": "American comic book publisher"
+        },
+        {
+          "url": "https://thegww.com/two-staple-gold-bayou-billy-1/",
+          "label": "Two Staple Gold: Adventures of Bayou Billy #1",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog (Archie Comics)",
+      "kind": "other",
+      "description": "Archie's Sonic comic, which came after the Bayou Billy comic.",
+      "timestamp": "1:04:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(Archie_Comics)",
+          "label": "Wikipedia: Sonic the Hedgehog (Archie Comics)",
+          "source": "wikipedia",
+          "note": "Comic book series"
+        }
+      ]
+    },
+    {
+      "name": "Captain N: The Game Master",
+      "kind": "film_tv_music",
+      "description": "Animated series with an episode featuring Bayou Billy.",
+      "timestamp": "1:04:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_N%3A_The_Game_Master",
+          "label": "Wikipedia: Captain N: The Game Master",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "How's Bayou",
+      "kind": "film_tv_music",
+      "description": "Captain N episode where Mother Brain and Dr. Wily send a robot cat after Captain N in Bayou Billy's world.",
+      "timestamp": "1:04:58",
+      "links": [
+        {
+          "url": "https://captainn.fandom.com/wiki/Bayou_Billy",
+          "label": "Captain N Wiki: Bayou Billy",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Mother Brain",
+      "kind": "other",
+      "description": "Metroid villain who schemes in the Captain N Bayou Billy episode.",
+      "timestamp": "1:05:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mother_Brain",
+          "label": "Wikipedia: Mother Brain",
+          "source": "wikipedia",
+          "note": "Video game villain"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Wily",
+      "kind": "other",
+      "description": "Mega Man villain who builds the robot cat in the Captain N episode.",
+      "timestamp": "1:05:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Mega_Man_characters",
+          "label": "Wikipedia: List of Mega Man characters",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Ready Player One",
+      "kind": "film_tv_music",
+      "description": "Novel joked about as a word-salad of video game references.",
+      "timestamp": "1:06:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ready_Player_One",
+          "label": "Wikipedia: Ready Player One",
+          "source": "wikipedia",
+          "note": "2011 science fiction novel by Ernest Cline"
+        }
+      ]
+    },
+    {
+      "name": "A Way Out",
+      "kind": "game",
+      "description": "Co-op game Joe cited as mediocre parts forming a good whole.",
+      "timestamp": "1:07:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Way_Out",
+          "label": "Wikipedia: A Way Out",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Renegade",
+      "kind": "game",
+      "description": "First NES beat-em-up the hosts played.",
+      "timestamp": "1:11:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Renegade_(video_game)",
+          "label": "Wikipedia: Renegade (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "091-renegade",
+      "episode_title": "RENEGADE"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Named among companies that know how to make games.",
+      "timestamp": "1:11:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "New Orleans",
+      "kind": "other",
+      "description": "The real city where the game is set and where the hosts joke they researched.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Orleans",
+          "label": "Wikipedia: New Orleans",
+          "source": "wikipedia",
+          "note": "Consolidated city-parish in Louisiana, US"
+        }
+      ]
+    },
+    {
+      "name": "Bourbon Street",
+      "kind": "other",
+      "description": "New Orleans street Sean joked about for fights.",
+      "timestamp": "58:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bourbon_Street",
+          "label": "Wikipedia: Bourbon Street",
+          "source": "wikipedia",
+          "note": "Historic street in the French Quarter of New Orleans"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's running list of essential NES games, voted on each episode.",
+      "timestamp": "1:06:35",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

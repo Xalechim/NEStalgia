@@ -1,0 +1,374 @@
+{
+  "episode": 168,
+  "title": "168 - Kung-Fu Heroes",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ff78e2c6b5c3",
+  "items": [
+    {
+      "name": "Kung-Fu Heroes",
+      "kind": "game",
+      "description": "This episode's game: a one-screen NES action game by Culture Brain with heroes Jackie and Lee.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chinese_Hero_(video_game)",
+          "label": "Wikipedia: Chinese Hero (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-6101/",
+          "label": "Kung-Fu Heroes - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Kung-Fu%20Heroes%20%28USA%29_text.pdf",
+          "label": "Kung-Fu Heroes (USA) manual - Internet Archive",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Kung_Fu_Heroes",
+          "label": "Kung Fu Heroes - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Culture Brain",
+      "kind": "company",
+      "description": "The studio behind Kung-Fu Heroes, which the hosts wonder how it used Mario-like sounds.",
+      "timestamp": "05:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Culture_Brain",
+          "label": "Wikipedia: Culture Brain",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Companies/Culture_Brain_Inc",
+          "label": "Culture Brain Inc - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Chinese Hero",
+      "kind": "game",
+      "description": "The 1984 arcade original of Kung-Fu Heroes, which prompted a joke about a Chinese food sandwich.",
+      "timestamp": "21:46",
+      "links": [
+        {
+          "url": "https://arcade-museum.com/Videogame/chinese-hero",
+          "label": "Chinese Hero - Museum of the Game",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "The earlier NES game simply called Kung Fu, whose sounds the hosts thought they heard.",
+      "timestamp": "01:20",
+      "links": [],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Jackie Chan",
+      "kind": "person",
+      "description": "Martial arts actor; the hosts think hero Jackie is a nod to him.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackie_Chan",
+          "label": "Wikipedia: Jackie Chan",
+          "source": "wikipedia",
+          "note": "Hong Kong martial artist and actor (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Bruce Lee",
+      "kind": "person",
+      "description": "Martial arts legend; hero Lee is a likely reference to him.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bruce_Lee",
+          "label": "Wikipedia: Bruce Lee",
+          "source": "wikipedia",
+          "note": "Martial artist and actor (1940–1973)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The hosts hear its sounds, fireballs, warp rooms and block power-ups echoed in Kung-Fu Heroes.",
+      "timestamp": "05:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Mentioned in a joke about early games having even shorter names.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Asteroids",
+      "kind": "game",
+      "description": "Used as an example when debating whether single-screen shooters count as run and gun games.",
+      "timestamp": "03:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Asteroids_(video_game)",
+          "label": "Wikipedia: Asteroids (video game)",
+          "source": "wikipedia",
+          "note": "1979 video game"
+        }
+      ]
+    },
+    {
+      "name": "Beat 'em up",
+      "kind": "event_or_term",
+      "description": "The genre the hosts debate whether Kung-Fu Heroes belongs to.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beat_'em_up",
+          "label": "Wikipedia: Beat 'em up",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Bomberman",
+      "kind": "game",
+      "description": "Compared to the game's block layout, where you must choose which blocks to blow up.",
+      "timestamp": "09:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman",
+          "label": "Wikipedia: Bomberman",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "155-bomberman",
+      "episode_title": "BOMBERMAN"
+    },
+    {
+      "name": "Donkey Kong 64",
+      "kind": "game",
+      "description": "A joking tangent after talk of Donkey Kong's karate chop.",
+      "timestamp": "23:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_64",
+          "label": "Wikipedia: Donkey Kong 64",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Debated as having many bad games after Donkey Kong 64 was criticized.",
+      "timestamp": "23:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Hitman",
+      "kind": "game",
+      "description": "Offered as a popular game with a generic name.",
+      "timestamp": "00:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hitman_(franchise)",
+          "label": "Wikipedia: Hitman (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Golf Story",
+      "kind": "game",
+      "description": "Another generically named game, mentioned as what one host has been playing.",
+      "timestamp": "00:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golf_Story",
+          "label": "Wikipedia: Golf Story",
+          "source": "wikipedia",
+          "note": "2017 role-playing sports adventure video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts III",
+      "kind": "game",
+      "description": "Joked about as a game name that is far from generic.",
+      "timestamp": "00:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_III",
+          "label": "Wikipedia: Kingdom Hearts III",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "One of the original games in the hosts' jank folder.",
+      "timestamp": "27:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Cited with Super Mario Bros. as games people actually remember from childhood.",
+      "timestamp": "29:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Marble Madness",
+      "kind": "game",
+      "description": "Next week's episode.",
+      "timestamp": "30:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marble_Madness",
+          "label": "Wikipedia: Marble Madness",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "169-marble-madness",
+      "episode_title": "Marble Madness"
+    },
+    {
+      "name": "Parsec",
+      "kind": "website_or_article",
+      "description": "The remote play app the hosts propose for online multiplayer.",
+      "timestamp": "26:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parsec_(software)",
+          "label": "Wikipedia: Parsec (software)",
+          "source": "wikipedia",
+          "note": "Remote desktop application"
+        },
+        {
+          "url": "https://parsec.app/",
+          "label": "Parsec",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Parallels Desktop",
+      "kind": "other",
+      "description": "Mistaken for Parsec; software for running Windows on a Mac.",
+      "timestamp": "26:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parallels_Desktop_for_Mac",
+          "label": "Wikipedia: Parallels Desktop for Mac",
+          "source": "wikipedia",
+          "note": "Virtual machine software for Mac"
+        }
+      ]
+    },
+    {
+      "name": "Taco Bell",
+      "kind": "company",
+      "description": "Named in a joke about a Chinese hero burrito crossover.",
+      "timestamp": "22:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taco_Bell",
+          "label": "Wikipedia: Taco Bell",
+          "source": "wikipedia",
+          "note": "American fast-food chain"
+        }
+      ]
+    },
+    {
+      "name": "Panda Express",
+      "kind": "company",
+      "description": "Crossover joke partner for Taco Bell.",
+      "timestamp": "22:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Panda_Express",
+          "label": "Wikipedia: Panda Express",
+          "source": "wikipedia",
+          "note": "American fast food restaurant chain"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's ongoing vote on which games are essential; Kung-Fu Heroes did not make it.",
+      "timestamp": "26:52",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

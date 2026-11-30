@@ -1,0 +1,532 @@
+{
+  "episode": 156,
+  "title": "156 - Sesame Street 123",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "7ad992f4d109",
+  "items": [
+    {
+      "name": "Sesame Street 1 2 3",
+      "kind": "game",
+      "description": "The episode's game: a two-in-one NES cartridge with Ernie's Magic Shapes and Astro Grover.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Sesame%20Street%20123%20%28USA%29_text.pdf",
+          "label": "Sesame Street 123 NES manual",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Sesame_Street:_123",
+          "label": "StrategyWiki: Sesame Street: 123",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/sesame-street-1-2-3/3030-40563/",
+          "label": "Giant Bomb: Sesame Street 1 2 3",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "The long-running children's TV show the game is based on.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "The Muppet Show",
+      "kind": "film_tv_music",
+      "description": "Joe and Mike debate whether it shares a universe with Sesame Street.",
+      "timestamp": "02:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Muppet_Show",
+          "label": "Wikipedia: The Muppet Show",
+          "source": "wikipedia",
+          "note": "1976–1981 American-British variety television series"
+        }
+      ]
+    },
+    {
+      "name": "Kermit the Frog",
+      "kind": "other",
+      "description": "Joe says Kermit links the Muppet Show and Sesame Street universes.",
+      "timestamp": "02:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kermit_the_Frog",
+          "label": "Wikipedia: Kermit the Frog",
+          "source": "wikipedia",
+          "note": "Muppet character"
+        }
+      ]
+    },
+    {
+      "name": "Big Bird",
+      "kind": "other",
+      "description": "Sesame Street character; Sam jokes about Big Bird's whereabouts.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Bird",
+          "label": "Wikipedia: Big Bird",
+          "source": "wikipedia",
+          "note": "Sesame Street character"
+        }
+      ]
+    },
+    {
+      "name": "Bert and Ernie",
+      "kind": "other",
+      "description": "Sesame Street duo; Sam remembers the rubber ducky and saxophone song.",
+      "timestamp": "01:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bert_and_Ernie",
+          "label": "Wikipedia: Bert and Ernie",
+          "source": "wikipedia",
+          "note": "Sesame Street characters"
+        }
+      ]
+    },
+    {
+      "name": "Elmo",
+      "kind": "other",
+      "description": "Sesame Street character Sam recalls, along with his pet worm.",
+      "timestamp": "01:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elmo",
+          "label": "Wikipedia: Elmo",
+          "source": "wikipedia",
+          "note": "Muppet character on Sesame Street"
+        }
+      ]
+    },
+    {
+      "name": "Oscar the Grouch",
+      "kind": "other",
+      "description": "Grouchy trash-can dweller the hosts imagine as the star of a Bethesda-style RPG quest.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Oscar_the_Grouch",
+          "label": "Wikipedia: Oscar the Grouch",
+          "source": "wikipedia",
+          "note": "Muppet character on the television program Sesame Street"
+        }
+      ]
+    },
+    {
+      "name": "Grover",
+      "kind": "other",
+      "description": "The blue Sesame Street monster who stars in Astro Grover.",
+      "timestamp": "22:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grover",
+          "label": "Wikipedia: Grover",
+          "source": "wikipedia",
+          "note": "Sesame Street character"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The developer of this game, also known for Donkey Kong Country and Banjo-Kazooie.",
+      "timestamp": "31:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "A famous later Rare game, mentioned as the same developer.",
+      "timestamp": "31:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Banjo-Kazooie",
+      "kind": "game",
+      "description": "Another famous Rare game mentioned alongside Donkey Kong Country.",
+      "timestamp": "31:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
+          "label": "Wikipedia: Banjo-Kazooie",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Sea of Thieves",
+      "kind": "game",
+      "description": "A modern Rare pirate game, though the hosts doubt the original team made it.",
+      "timestamp": "31:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sea_of_Thieves",
+          "label": "Wikipedia: Sea of Thieves",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "An early Rare NES game the hosts joke about.",
+      "timestamp": "31:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Sesame Street ABC",
+      "kind": "game",
+      "description": "The companion NES Sesame Street game the hosts promise to cover in a later episode.",
+      "timestamp": "25:48",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Sesame%20Street%20ABC%20%26%20123%20%28USA%29_text.pdf",
+          "label": "Sesame Street ABC & 123 NES manual",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "222-sesame-street-abc",
+      "episode_title": "SESAME STREET ABC"
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Nintendo console the hosts imagine a modern Sesame Street game on.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Wii Balance Board",
+      "kind": "hardware",
+      "description": "Fitness board accessory joked about for a Sesame Street Wii game.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Balance_Board",
+          "label": "Wikipedia: Wii Balance Board",
+          "source": "wikipedia",
+          "note": "Accessory for the Wii and Wii U"
+        }
+      ]
+    },
+    {
+      "name": "Bethesda Softworks",
+      "kind": "company",
+      "description": "The hosts imagine a Bethesda-style Sesame Street RPG.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bethesda_Softworks",
+          "label": "Wikipedia: Bethesda Softworks",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Fallout 3",
+      "kind": "game",
+      "description": "Cited for its dialogue style where the world pauses on a character's face.",
+      "timestamp": "03:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_3",
+          "label": "Wikipedia: Fallout 3",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls IV: Oblivion",
+      "kind": "game",
+      "description": "Cited alongside Fallout 3 for awkward dialogue-tree cinematics.",
+      "timestamp": "03:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_IV%3A_Oblivion",
+          "label": "Wikipedia: The Elder Scrolls IV: Oblivion",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Marvel Cinematic Universe",
+      "kind": "film_tv_music",
+      "description": "Used as a comparison for Disney's attention to a Muppet universe.",
+      "timestamp": "02:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe",
+          "label": "Wikipedia: Marvel Cinematic Universe",
+          "source": "wikipedia",
+          "note": "American superhero media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Rick and Morty",
+      "kind": "film_tv_music",
+      "description": "The alien 'show me what you got' scene reminded a host of this show.",
+      "timestamp": "23:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_and_Morty",
+          "label": "Wikipedia: Rick and Morty",
+          "source": "wikipedia",
+          "note": "American adult animated science fiction sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Joke secret ending about Sora's Keyblade belonging to Riku.",
+      "timestamp": "31:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Mentioned in a joke about not wanting it on the Essential Games List.",
+      "timestamp": "36:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid",
+          "label": "Wikipedia: Metroid",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Spy vs. Spy",
+      "kind": "game",
+      "description": "An essential-list game whose graphics the hosts say are worse than this one.",
+      "timestamp": "35:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_vs._Spy_(1984_video_game)",
+          "label": "Wikipedia: Spy vs. Spy (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "132-spy-vs-spy",
+      "episode_title": "SPY VS SPY"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared on graphics: the hosts say this game looks better.",
+      "timestamp": "35:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Used to joke about needing a perfect game to avoid wrong answers.",
+      "timestamp": "20:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Star Soldier",
+      "kind": "game",
+      "description": "Next week's game, the first shmup of 1989.",
+      "timestamp": "39:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Soldier",
+          "label": "Wikipedia: Star Soldier",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "157-star-soldier",
+      "episode_title": "STAR SOLDIER"
+    },
+    {
+      "name": "Adventure Island",
+      "kind": "game",
+      "description": "A future episode joked about as not out yet.",
+      "timestamp": "40:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_(video_game)",
+          "label": "Wikipedia: Adventure Island (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "113-adventure-island",
+      "episode_title": "Adventure Island"
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "The earlier game also rated not applicable on the Essential Games List.",
+      "timestamp": "34:57",
+      "links": [],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games, voted on each episode.",
+      "timestamp": "33:08",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Konami Code",
+      "kind": "event_or_term",
+      "description": "Joked about when Joe mentions up, up, down, down, left, right.",
+      "timestamp": "12:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami_Code",
+          "label": "Wikipedia: Konami Code",
+          "source": "wikipedia",
+          "note": "Cheat code, originally for Konami games"
+        }
+      ]
+    },
+    {
+      "name": "Rotary dial",
+      "kind": "hardware",
+      "description": "The hosts explain how to dial a rotary phone to teach kids about numbers.",
+      "timestamp": "34:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rotary_dial",
+          "label": "Wikipedia: Rotary dial",
+          "source": "wikipedia",
+          "note": "Device for sending telephone numbers"
+        }
+      ]
+    },
+    {
+      "name": "iPhone",
+      "kind": "hardware",
+      "description": "Mentioned while the hosts joke about explaining phones to children.",
+      "timestamp": "34:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IPhone",
+          "label": "Wikipedia: IPhone",
+          "source": "wikipedia",
+          "note": "Line of smartphones by Apple"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Joe's console cleaning disc analogy involves putting a disc in a PlayStation.",
+      "timestamp": "37:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Alphabet City",
+      "kind": "event_or_term",
+      "description": "Manhattan neighborhood joked about as the location of Sesame Street.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alphabet_City%2C_Manhattan",
+          "label": "Wikipedia: Alphabet City, Manhattan",
+          "source": "wikipedia",
+          "note": "Neighborhood in New York City"
+        }
+      ]
+    }
+  ]
+}

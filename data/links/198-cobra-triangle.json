@@ -1,0 +1,325 @@
+{
+  "episode": 198,
+  "title": "198 - Cobra Triangle",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ae57670b4bc1",
+  "items": [
+    {
+      "name": "Cobra Triangle",
+      "kind": "game",
+      "description": "The episode's game: Rare's 1989 NES boat game mixing racing, rescues and boss fights across 25 stages.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Triangle",
+          "label": "Wikipedia: Cobra Triangle",
+          "source": "wikipedia",
+          "note": "1989 NES game"
+        },
+        {
+          "url": "https://mobygames.com/game/8427/cobra-triangle/?s=platform",
+          "label": "Cobra Triangle - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Cobra_Triangle",
+          "label": "Cobra Triangle - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Cobra%20Triangle%20%28USA%29_text.pdf",
+          "label": "Cobra Triangle US manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "Rare's earlier isometric racer; the hosts say Cobra Triangle is basically the same game on water.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "097-r-c-pro-am",
+      "episode_title": "R.C. PRO-AM"
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The British developer behind both Cobra Triangle and R.C. Pro-Am.",
+      "timestamp": "29:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shooter whose pick-a-power-up bar inspired Cobra Triangle's pod system.",
+      "timestamp": "13:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Lifeforce",
+      "kind": "game",
+      "description": "Konami's Gradius-style shooter, cited for the same power-up system.",
+      "timestamp": "13:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "An earlier episode's game, compared for its randomly rolled character stats.",
+      "timestamp": "17:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition_(video_game)",
+          "label": "Wikipedia: Nobunaga's Ambition (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Used as an analogy for how bosses hand out experience versus fixed level-ups.",
+      "timestamp": "25:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
+          "label": "Wikipedia: Kingdom Hearts (video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts II",
+      "kind": "game",
+      "description": "Its boss rewards give set stat boosts instead of experience, unlike the first game.",
+      "timestamp": "26:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_II",
+          "label": "Wikipedia: Kingdom Hearts II",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bermuda Triangle",
+      "kind": "event_or_term",
+      "description": "The region of ocean the hosts joked the title might reference.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bermuda_Triangle",
+          "label": "Wikipedia: Bermuda Triangle",
+          "source": "wikipedia",
+          "note": "Urban legend based on a region in North Atlantic"
+        }
+      ]
+    },
+    {
+      "name": "Loch Ness Monster",
+      "kind": "other",
+      "description": "The first boss and the creature on the game's cover.",
+      "timestamp": "28:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Loch_Ness_Monster",
+          "label": "Wikipedia: Loch Ness Monster",
+          "source": "wikipedia",
+          "note": "Mythical creature in Scottish folklore"
+        }
+      ]
+    },
+    {
+      "name": "Cobra Command",
+      "kind": "game",
+      "description": "A military game the hosts guessed the title might be related to.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Command_(1988_video_game)",
+          "label": "Wikipedia: Cobra Command (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "137-cobra-command",
+      "episode_title": "Cobra Command"
+    },
+    {
+      "name": "Jaws",
+      "kind": "film_tv_music",
+      "description": "The giant shark final boss is compared to the shark in this film.",
+      "timestamp": "52:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+          "label": "Wikipedia: Jaws (film)",
+          "source": "wikipedia",
+          "note": "1975 film by Steven Spielberg"
+        }
+      ],
+      "episode_key": "081-jaws",
+      "episode_title": "JAWS"
+    },
+    {
+      "name": "Diddy Kong Racing",
+      "kind": "game",
+      "description": "Rare's N64 racer, called a spiritual successor mixing Cobra Triangle and R.C. Pro-Am ideas.",
+      "timestamp": "57:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diddy_Kong_Racing",
+          "label": "Wikipedia: Diddy Kong Racing",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        },
+        {
+          "url": "https://timeextension.com/features/the-making-of-diddy-kong-racing-the-game-that-overtook-mario-kart",
+          "label": "The Making of Diddy Kong Racing - Time Extension",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "The console Diddy Kong Racing was released on.",
+      "timestamp": "57:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Rare Replay",
+      "kind": "game",
+      "description": "Xbox compilation of about 30 Rare games that includes Cobra Triangle.",
+      "timestamp": "59:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_Replay",
+          "label": "Wikipedia: Rare Replay",
+          "source": "wikipedia",
+          "note": "2015 video game compilation"
+        }
+      ]
+    },
+    {
+      "name": "Xbox Game Pass",
+      "kind": "other",
+      "description": "Subscription service that carries the Rare Replay games.",
+      "timestamp": "59:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_Game_Pass",
+          "label": "Wikipedia: Xbox Game Pass",
+          "source": "wikipedia",
+          "note": "Video game subscription service by Microsoft"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect 3",
+      "kind": "game",
+      "description": "Used as an example of players disliking an ending.",
+      "timestamp": "1:04:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_3",
+          "label": "Wikipedia: Mass Effect 3",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun",
+      "kind": "game",
+      "description": "Sean recommended this NES game as a play-it pick despite lower essential votes.",
+      "timestamp": "1:08:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun_(1987_video_game)",
+          "label": "Wikipedia: Top Gun (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "086-top-gun",
+      "episode_title": "TOP GUN"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, where Cobra Triangle was voted on.",
+      "timestamp": "1:00:16",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Named as an obvious pick for the Essential Games List.",
+      "timestamp": "1:09:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    }
+  ]
+}

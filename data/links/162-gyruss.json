@@ -1,0 +1,637 @@
+{
+  "episode": 162,
+  "title": "162 - Gyruss",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "85420ee933ce",
+  "items": [
+    {
+      "name": "Gyruss",
+      "kind": "game",
+      "description": "The episode's game: Konami's tube-shooter where you orbit the screen's edge, here the Ultra Games NES remake with added bosses.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gyruss",
+          "label": "Wikipedia: Gyruss",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/gyruss/",
+          "label": "Gyruss - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Gyruss_(NES)",
+          "label": "Gyruss (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-18885/",
+          "label": "Gyruss - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "The legendary shmup developer behind Gyruss, Gradius and Life Force; Ultra Games was its US label.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Ultra Games",
+      "kind": "company",
+      "description": "Konami's North American publishing label that released the NES version of Gyruss.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultra_Games",
+          "label": "Wikipedia: Ultra Games",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "Konami NES shmup mentioned as a likely Essential Games List game.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami's classic side-scrolling shmup, a candidate for the Essential Games List.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "Konami NES shooter that was briefly on the Essential Games List.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stinger_(1983_video_game)",
+          "label": "Wikipedia: Stinger (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Genghis Khan",
+      "kind": "person",
+      "description": "The Mongol conqueror the manual makes the leader of the alien Gyrisons.",
+      "timestamp": "04:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genghis_Khan",
+          "label": "Wikipedia: Genghis Khan",
+          "source": "wikipedia",
+          "note": "Khan of the Mongol Empire from 1206 to 1227"
+        }
+      ]
+    },
+    {
+      "name": "Tempest",
+      "kind": "game",
+      "description": "Atari's vector arcade shooter, compared to Gyruss for its around-the-rim play.",
+      "timestamp": "07:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tempest_(video_game)",
+          "label": "Wikipedia: Tempest (video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rail shooter",
+      "kind": "event_or_term",
+      "description": "Genre of on-rails 3D shooters, which Gyruss resembles at first glance.",
+      "timestamp": "08:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rail_shooter",
+          "label": "Wikipedia: Rail shooter",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil",
+      "kind": "game",
+      "description": "Survival horror series used to compare tank controls with absolute directional controls.",
+      "timestamp": "12:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil",
+          "label": "Wikipedia: Resident Evil",
+          "source": "wikipedia",
+          "note": "Japanese horror game series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Friday the 13th",
+      "kind": "game",
+      "description": "The NES horror game, mentioned as old-school survival horror.",
+      "timestamp": "12:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_the_13th_(1989_video_game)",
+          "label": "Wikipedia: Friday the 13th (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "161-friday-the-13th",
+      "episode_title": "Friday the 13th"
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "NES paddle game that shipped with a dial controller, suggested as ideal for Gyruss.",
+      "timestamp": "14:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "Toccata and Fugue in D minor",
+      "kind": "film_tv_music",
+      "description": "Bach organ piece used as the Gyruss theme and in the intro.",
+      "timestamp": "20:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toccata_and_Fugue_in_D_minor%2C_BWV_565",
+          "label": "Wikipedia: Toccata and Fugue in D minor, BWV 565",
+          "source": "wikipedia",
+          "note": "Organ music by Johann Sebastian Bach"
+        }
+      ]
+    },
+    {
+      "name": "Bionic Commando",
+      "kind": "game",
+      "description": "Capcom NES game, used as an example where longer levels suit the game.",
+      "timestamp": "24:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bionic_Commando_(1988_video_game)",
+          "label": "Wikipedia: Bionic Commando (1988 video game)",
+          "source": "wikipedia",
+          "note": "Platform game"
+        }
+      ],
+      "episode_key": "141-bionic-commando",
+      "episode_title": "Bionic Commando"
+    },
+    {
+      "name": "Majora's Mask",
+      "kind": "game",
+      "description": "Zelda game where the moon is evil, joked about regarding Gyruss's evil sun.",
+      "timestamp": "30:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora's_Mask",
+          "label": "Wikipedia: The Legend of Zelda: Majora's Mask",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned for repeated re-buys and unlockable Japan version in ports.",
+      "timestamp": "31:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Notoriously hard Capcom game, compared to Gyruss's late difficulty.",
+      "timestamp": "38:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Yoshiki Okamoto",
+      "kind": "person",
+      "description": "Designer of Gyruss, fired by Konami over pay disputes, then joined Capcom.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshiki_Okamoto",
+          "label": "Wikipedia: Yoshiki Okamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1961)"
+        },
+        {
+          "url": "https://www.timeextension.com/features/interview-konami-legends-reveal-the-secrets-of-the-arcade-hit-factory",
+          "label": "Konami legends reveal the secrets of the arcade hit factory - Time Extension",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Rival company Okamoto joined, where he made 1942 and produced Street Fighter II.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shmup Okamoto made after leaving Konami.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Fighting game Okamoto produced at Capcom.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hideo Kojima",
+      "kind": "person",
+      "description": "Metal Gear creator, joked about as comparable to Okamoto's story.",
+      "timestamp": "41:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+          "label": "Wikipedia: Hideo Kojima",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Contra: Legacy of War",
+      "kind": "game",
+      "description": "PlayStation game in which Gyruss is an unlockable hidden extra.",
+      "timestamp": "41:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra%3A_Legacy_of_War",
+          "label": "Wikipedia: Contra: Legacy of War",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Console that got a Gyruss port hidden inside Contra: Legacy of War.",
+      "timestamp": "41:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Version of Gyruss with a Konami-code retro mode and three extra warps.",
+      "timestamp": "42:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Konami Code",
+      "kind": "event_or_term",
+      "description": "Famous cheat code that unlocks the retro mode in the GBA version.",
+      "timestamp": "42:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami_Code",
+          "label": "Wikipedia: Konami Code",
+          "source": "wikipedia",
+          "note": "Cheat code, originally for Konami games"
+        }
+      ]
+    },
+    {
+      "name": "Xbox Live Arcade",
+      "kind": "hardware",
+      "description": "Download-only Xbox 360 service where Gyruss got an updated-graphics release.",
+      "timestamp": "43:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_Live_Arcade",
+          "label": "Wikipedia: Xbox Live Arcade",
+          "source": "wikipedia",
+          "note": "Digital video game download service"
+        }
+      ]
+    },
+    {
+      "name": "Xbox 360",
+      "kind": "hardware",
+      "description": "Console that hosted the downloadable Gyruss release.",
+      "timestamp": "43:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_360",
+          "label": "Wikipedia: Xbox 360",
+          "source": "wikipedia",
+          "note": "Microsoft video game console"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Famous arcade game compared to Gyruss for how well known it already is.",
+      "timestamp": "48:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Galaga",
+      "kind": "game",
+      "description": "Arcade shooter Gyruss was likened to (Tempest meets Galaga).",
+      "timestamp": "28:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Famous arcade game compared with Gyruss.",
+      "timestamp": "48:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Essential Games List NES game Sean compares Gyruss to for simple raw fun.",
+      "timestamp": "49:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "R.O.B. NES game joked about as a bronze Play It.",
+      "timestamp": "51:22",
+      "links": [],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "Q*bert",
+      "kind": "game",
+      "description": "Next game of the week, an arcade classic.",
+      "timestamp": "52:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Q*bert",
+          "label": "Wikipedia: Q*bert",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "163-q-bert",
+      "episode_title": "Q*Bert"
+    },
+    {
+      "name": "Mystery Quest",
+      "kind": "game",
+      "description": "Upcoming NES game the hosts guess will be a surprise.",
+      "timestamp": "52:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mystery_Quest_(video_game)",
+          "label": "Wikipedia: Mystery Quest (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "179-mystery-quest",
+      "episode_title": "Mystery Quest"
+    },
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "NES light-gun adventure compared to Mystery Quest as a one-of-a-kind game.",
+      "timestamp": "52:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "025-gumshoe",
+      "episode_title": "GUMSHOE"
+    },
+    {
+      "name": "Tecmo",
+      "kind": "company",
+      "description": "Developer of the NES game coming up in the following weeks.",
+      "timestamp": "52:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo",
+          "label": "Wikipedia: Tecmo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Ultima III: Exodus",
+      "kind": "game",
+      "description": "The upcoming real RPG on the show's schedule.",
+      "timestamp": "52:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_III%3A_Exodus",
+          "label": "Wikipedia: Ultima III: Exodus",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Philly Phanatic",
+      "kind": "other",
+      "description": "Phillies mascot, joked about in the sign-off.",
+      "timestamp": "53:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phillie_Phanatic",
+          "label": "Wikipedia: Phillie Phanatic",
+          "source": "wikipedia",
+          "note": "Mascot of the Philadelphia Phillies"
+        }
+      ]
+    },
+    {
+      "name": "itch.io",
+      "kind": "website_or_article",
+      "description": "Site hosting the NEStalgia Game Jam, where listeners make NES-style games.",
+      "timestamp": "55:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Itch.io",
+          "label": "Wikipedia: Itch.io",
+          "source": "wikipedia",
+          "note": "Website for distributing games"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Game Jam",
+      "kind": "event_or_term",
+      "description": "Listener game jam to make NES-style games, March 19 to 28.",
+      "timestamp": "54:09",
+      "links": [],
+      "episode_key": "s005-nestalgia-game-jam",
+      "episode_title": "NEStalgia Game Jam"
+    },
+    {
+      "name": "NES Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

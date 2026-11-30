@@ -1,0 +1,450 @@
+{
+  "episode": 184,
+  "title": "184 - Airwolf",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1c27f0346836",
+  "items": [
+    {
+      "name": "Airwolf",
+      "kind": "game",
+      "description": "The episode's game, Acclaim's first-person helicopter combat game based on the TV show.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Airwolf_(video_game)",
+          "label": "Wikipedia: Airwolf (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://strategywiki.org:443/wiki/Airwolf",
+          "label": "StrategyWiki: Airwolf",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/220912/airwolf/",
+          "label": "MobyGames: Airwolf (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/airwolf",
+          "label": "NES Guide: Airwolf",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Airwolf",
+      "kind": "film_tv_music",
+      "description": "The 1980s TV series about a supersonic helicopter that the game is based on.",
+      "timestamp": "00:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Airwolf",
+          "label": "Wikipedia: Airwolf",
+          "source": "wikipedia",
+          "note": "American action military drama television series (1984–1987)"
+        },
+        {
+          "url": "https://tvtropes.org/pmwiki/pmwiki.php/Series/AirWolf",
+          "label": "TV Tropes: Airwolf",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Jan-Michael Vincent",
+      "kind": "person",
+      "description": "Star of the Airwolf TV show, whose later troubled life Mike stumbled across while researching.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jan-Michael_Vincent",
+          "label": "Wikipedia: Jan-Michael Vincent",
+          "source": "wikipedia",
+          "note": "American actor (1944–2019)"
+        }
+      ]
+    },
+    {
+      "name": "Airwolf theme music",
+      "kind": "film_tv_music",
+      "description": "The show's synth theme by Sylvester Levay, which the hosts wished the game used better.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sylvester_Levay",
+          "label": "Wikipedia: Sylvester Levay",
+          "source": "wikipedia",
+          "note": "Musical artist"
+        },
+        {
+          "url": "https://www.denofgeek.com/tv/an-appreciation-of-airwolf-and-its-awesome-theme-music/",
+          "label": "An Appreciation of Airwolf and Its Awesome Theme Music",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "film_tv_music",
+      "description": "Another 1980s show with a heroic vehicle, compared to Airwolf.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider",
+          "label": "Wikipedia: Knight Rider",
+          "source": "wikipedia",
+          "note": "American entertainment franchise"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "An early run-and-gun game from the series, referenced for how one rescued prisoner stands for a whole camp.",
+      "timestamp": "04:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "Earlier NES helicopter shooter covered on the show.",
+      "timestamp": "05:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Classic spaceship shooter, named as a cooler vehicle than a helicopter.",
+      "timestamp": "05:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Top Gun",
+      "kind": "game",
+      "description": "NES aircraft combat game with a first-person view that the hosts say handles flight better.",
+      "timestamp": "05:45",
+      "links": [],
+      "episode_key": "086-top-gun",
+      "episode_title": "TOP GUN"
+    },
+    {
+      "name": "Flappy Bird",
+      "kind": "game",
+      "description": "The helicopter-style one-button browser game the rescue sections resemble.",
+      "timestamp": "23:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flappy_Bird",
+          "label": "Wikipedia: Flappy Bird",
+          "source": "wikipedia",
+          "note": "2013 mobile game"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "Publisher who commissioned an NES-specific Airwolf instead of porting the arcade game.",
+      "timestamp": "38:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Airwolf (arcade)",
+      "kind": "game",
+      "description": "The 1987 arcade helicopter shooter, similar to Tiger-Heli, which came before the NES game.",
+      "timestamp": "38:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Airwolf_(video_game)",
+          "label": "Wikipedia: Airwolf (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.arcade-history.com/game/51/",
+          "label": "Arcade History: Airwolf",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Airwolf II",
+      "kind": "game",
+      "description": "A 1980s computer game sequel to the Elite Airwolf games, unrelated to the NES version.",
+      "timestamp": "39:53",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/55718/airwolf-2/ip-rights-licensing/",
+          "label": "MobyGames: Airwolf 2",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Amstrad CPC",
+      "kind": "hardware",
+      "description": "European home computer that Airwolf II was released on.",
+      "timestamp": "39:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amstrad_CPC",
+          "label": "Wikipedia: Amstrad CPC",
+          "source": "wikipedia",
+          "note": "Home computers produced by Amstrad"
+        }
+      ]
+    },
+    {
+      "name": "ZX Spectrum",
+      "kind": "hardware",
+      "description": "British home computer that also got Airwolf II.",
+      "timestamp": "40:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ZX_Spectrum",
+          "label": "Wikipedia: ZX Spectrum",
+          "source": "wikipedia",
+          "note": "1982 home computer"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer among the platforms for the older Airwolf games.",
+      "timestamp": "41:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Elite Systems",
+      "kind": "company",
+      "description": "British publisher of the earlier Airwolf computer games.",
+      "timestamp": "43:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elite_Systems",
+          "label": "Wikipedia: Elite Systems",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Airwolf II (TV episode)",
+      "kind": "film_tv_music",
+      "description": "The show's own episode titled Airwolf II, about a second, faster helicopter.",
+      "timestamp": "41:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Airwolf",
+          "label": "Wikipedia: Airwolf",
+          "source": "wikipedia",
+          "note": "American action military drama television series (1984–1987)"
+        }
+      ]
+    },
+    {
+      "name": "Super Airwolf / Cross Fire",
+      "kind": "game",
+      "description": "The Mega Drive shooter released in Japan as Super Airwolf and in the US as Cross Fire.",
+      "timestamp": "44:16",
+      "links": [
+        {
+          "url": "https://www.segaretro.org/T-29023",
+          "label": "Sega Retro: Super Airwolf",
+          "source": "reference"
+        },
+        {
+          "url": "https://segaretro.org/29016",
+          "label": "Sega Retro: Cross Fire",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Known as the Mega Drive in Japan; home of Super Airwolf and Cross Fire.",
+      "timestamp": "44:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Top-down run-and-gun game that Cross Fire's on-foot sections resemble.",
+      "timestamp": "45:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Rick and Morty",
+      "kind": "film_tv_music",
+      "description": "Animated show whose Interdimensional Cable gag made Jan-Michael Vincent a joke.",
+      "timestamp": "37:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_and_Morty",
+          "label": "Wikipedia: Rick and Morty",
+          "source": "wikipedia",
+          "note": "American adult animated science fiction sitcom"
+        },
+        {
+          "url": "https://theblast.com/342176/rick-sanchez-a-self-defecating-narration-in-season-six-rick-and-morty/",
+          "label": "Rick and Morty Interdimensional Cable narrations",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla",
+      "kind": "film_tv_music",
+      "description": "Franchise used in Mike's analogy about a licensed game that disappoints fans.",
+      "timestamp": "47:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(franchise)",
+          "label": "Wikipedia: Godzilla (franchise)",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games; Airwolf was voted off.",
+      "timestamp": "45:38",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "The Adventures of Bayou Billy",
+      "kind": "game",
+      "description": "Another June 1989 NES release, covered just before Airwolf.",
+      "timestamp": "50:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Bayou_Billy",
+          "label": "Wikipedia: The Adventures of Bayou Billy",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "183-the-adventures-of-bayou-billy",
+      "episode_title": "The Adventures of Bayou Billy"
+    },
+    {
+      "name": "California Games",
+      "kind": "game",
+      "description": "Next week's game.",
+      "timestamp": "50:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/California_Games",
+          "label": "Wikipedia: California Games",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "185-california-games",
+      "episode_title": "California Games"
+    },
+    {
+      "name": "Summer Games",
+      "kind": "game",
+      "description": "Earlier Epyx sports game, part of the winter-summer-California joke.",
+      "timestamp": "50:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Summer_Games_(video_game)",
+          "label": "Wikipedia: Summer Games (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "Earlier Epyx sports game, part of the winter-summer-California joke.",
+      "timestamp": "50:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "073-winter-games",
+      "episode_title": "WINTER GAMES"
+    }
+  ]
+}
