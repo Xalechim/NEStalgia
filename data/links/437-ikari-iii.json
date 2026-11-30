@@ -1,0 +1,394 @@
+{
+  "episode": 437,
+  "title": "437 - Ikari III",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1cf4c8abfa54",
+  "items": [
+    {
+      "name": "Ikari III: The Rescue",
+      "kind": "game",
+      "description": "The episode's game: a top-down brawler where the Ikari soldiers have no guns and fight with punches and kicks.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_III%3A_The_Rescue",
+          "label": "Wikipedia: Ikari III: The Rescue",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/ikari-iii-the-rescue/",
+          "label": "Ikari III: The Rescue - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/nes/ikari-iii-the-rescue",
+          "label": "Ikari III: The Rescue - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/details/ikari-iii-the-rescue-nes-hiresscans",
+          "label": "Ikari III manual scans - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "The first game in the trilogy, a top-down run-and-gun with vehicles like the tank.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Ikari%20Warriors%20%28USA%29_text.pdf",
+          "label": "Ikari Warriors NES manual (text)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Ikari Warriors II: Victory Road",
+      "kind": "game",
+      "description": "The sci-fi, RPG-flavored sequel, also known as Victory Road, which the hosts see as a misstep.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Victory_Road_(video_game)",
+          "label": "Wikipedia: Victory Road (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/ikari-warriors-ii-victory-road/amp/",
+          "label": "Ikari Warriors II: Victory Road - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "099-ikari-warriors-ii-victory-road",
+      "episode_title": "IKARI WARRIORS II: VICTORY ROAD"
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "The developer and publisher behind the Ikari series.",
+      "timestamp": "12:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Guerrilla War",
+      "kind": "game",
+      "description": "Another SNK run-and-gun military game from 1989 that the hosts covered earlier.",
+      "timestamp": "15:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guerrilla_War_(video_game)",
+          "label": "Wikipedia: Guerrilla War (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1617",
+          "label": "Guerrilla War - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "187-guerilla-war",
+      "episode_title": "Guerilla War"
+    },
+    {
+      "name": "P.O.W.: Prisoners of War",
+      "kind": "game",
+      "description": "SNK's military brawler, also covered earlier on the show.",
+      "timestamp": "15:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/P.O.W.%3A_Prisoners_of_War",
+          "label": "Wikipedia: P.O.W.: Prisoners of War",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/p-o-w-prisoners-of-war/",
+          "label": "P.O.W.: Prisoners of War - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Used as the example of a series going back to its roots, even more than the original.",
+      "timestamp": "02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon III: The Sacred Stones",
+      "kind": "game",
+      "description": "Another third entry that regressed from its sequel, discussed earlier on the show.",
+      "timestamp": "09:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_III%3A_The_Sacred_Stones",
+          "label": "Wikipedia: Double Dragon III: The Sacred Stones",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "434-double-dragon-iii-the-sacred-stones",
+      "episode_title": "Double Dragon III: The Sacred Stones"
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "Compared to the Ikari III cyborg ninja boss and the Kojima-like plot.",
+      "timestamp": "07:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear",
+          "label": "Wikipedia: Metal Gear",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Hideo Kojima",
+      "kind": "person",
+      "description": "The game designer whose style the hosts say the plot resembles.",
+      "timestamp": "06:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+          "label": "Wikipedia: Hideo Kojima",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil 4",
+      "kind": "game",
+      "description": "Hosts jokingly compare the ninja boss and the escorted girl to this game.",
+      "timestamp": "07:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_4",
+          "label": "Wikipedia: Resident Evil 4",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pragmata",
+      "kind": "game",
+      "description": "Capcom game with a child companion who cannot be hurt, joked about as borrowed from Ikari III.",
+      "timestamp": "13:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pragmata",
+          "label": "Wikipedia: Pragmata",
+          "source": "wikipedia",
+          "note": "2026 video game"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Joked about as stealing ideas from Ikari III and other games.",
+      "timestamp": "13:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "King of Fighters",
+      "kind": "game",
+      "description": "SNK fighting series where Ralph and Clark, the arcade Ikari heroes, still appear.",
+      "timestamp": "12:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_King_of_Fighters",
+          "label": "Wikipedia: The King of Fighters",
+          "source": "wikipedia",
+          "note": "Fighting video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Metal Slug",
+      "kind": "game",
+      "description": "SNK run-and-gun series that also features Ralph and Clark.",
+      "timestamp": "12:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Slug",
+          "label": "Wikipedia: Metal Slug",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "V for Vendetta",
+      "kind": "film_tv_music",
+      "description": "Compared to the anonymous Crime Ghost organization.",
+      "timestamp": "06:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/V_for_Vendetta_(film)",
+          "label": "Wikipedia: V for Vendetta (film)",
+          "source": "wikipedia",
+          "note": "2005 film by James McTeigue"
+        }
+      ]
+    },
+    {
+      "name": "21 Jump Street",
+      "kind": "film_tv_music",
+      "description": "The TV show behind the joke about finding the dealers and infiltrating the supply.",
+      "timestamp": "08:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/21_Jump_Street",
+          "label": "Wikipedia: 21 Jump Street",
+          "source": "wikipedia",
+          "note": "American police procedural television series (1987–1991)"
+        }
+      ]
+    },
+    {
+      "name": "The Untouchables",
+      "kind": "film_tv_music",
+      "description": "Film with the baby stroller scene, compared to the girl who follows you.",
+      "timestamp": "13:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Untouchables_(film)",
+          "label": "Wikipedia: The Untouchables (film)",
+          "source": "wikipedia",
+          "note": "1987 American film by Brian De Palma"
+        }
+      ],
+      "episode_key": "429-the-untouchables",
+      "episode_title": "The Untouchables"
+    },
+    {
+      "name": "Xbox Live Arcade",
+      "kind": "other",
+      "description": "Microsoft's download service where an Ikari 4 could have appeared around 2009.",
+      "timestamp": "14:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_Live_Arcade",
+          "label": "Wikipedia: Xbox Live Arcade",
+          "source": "wikipedia",
+          "note": "Digital video game download service"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island 3",
+      "kind": "game",
+      "description": "A future threequel episode, speculated to be about a caveman eating fruit again.",
+      "timestamp": "23:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_3",
+          "label": "Wikipedia: Adventure Island 3",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ],
+      "episode_key": "113-adventure-island",
+      "episode_title": "Adventure Island"
+    },
+    {
+      "name": "Ninja Gaiden III: The Ancient Ship of Doom",
+      "kind": "game",
+      "description": "Upcoming episode 481, a third entry whose subtitle the hosts joke about.",
+      "timestamp": "23:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_III%3A_The_Ancient_Ship_of_Doom",
+          "label": "Wikipedia: Ninja Gaiden III: The Ancient Ship of Doom",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Adventures of Lolo 3",
+      "kind": "game",
+      "description": "The episode after Ninja Gaiden 3, another third entry coming soon.",
+      "timestamp": "23:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo_3",
+          "label": "Wikipedia: Adventures of Lolo 3",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bases Loaded 3",
+      "kind": "game",
+      "description": "The third of three threes in a row coming up.",
+      "timestamp": "23:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_3",
+          "label": "Wikipedia: Bases Loaded 3",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "106-bases-loaded",
+      "episode_title": "BASES LOADED"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games, which gets the vote each episode.",
+      "timestamp": "20:46",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

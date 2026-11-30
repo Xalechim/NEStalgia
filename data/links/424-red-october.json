@@ -1,0 +1,524 @@
+{
+  "episode": 424,
+  "title": "424 - Red October",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "3b638052efbf",
+  "items": [
+    {
+      "name": "The Hunt for Red October (NES game)",
+      "kind": "game",
+      "description": "This episode's game: a 1991 NES submarine shmup-style adaptation of the movie, ending in a platforming stage.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(console_game)",
+          "label": "Wikipedia: The Hunt for Red October (console game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/15103",
+          "label": "The Hunt for Red October - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/The_Hunt_for_Red_October_(NES)",
+          "label": "The Hunt for Red October (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Hunt%20for%20Red%20October%2C%20The%20%28USA%29_text.pdf",
+          "label": "NES manual (text) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Hunt for Red October (film)",
+      "kind": "film_tv_music",
+      "description": "The 1990 submarine thriller the game is based on, with Sean Connery and Alec Baldwin.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hunt_for_Red_October_(film)",
+          "label": "Wikipedia: The Hunt for Red October (film)",
+          "source": "wikipedia",
+          "note": "1990 film directed by John McTiernan"
+        }
+      ]
+    },
+    {
+      "name": "The Hunt for Red October (novel)",
+      "kind": "other",
+      "description": "Tom Clancy's first novel, which the movie and game are based on.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hunt_for_Red_October",
+          "label": "Wikipedia: The Hunt for Red October",
+          "source": "wikipedia",
+          "note": "1984 thriller novel by Tom Clancy"
+        }
+      ]
+    },
+    {
+      "name": "Tom Clancy",
+      "kind": "person",
+      "description": "Author of the source novel, whose name later headlined many military video games.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Clancy",
+          "label": "Wikipedia: Tom Clancy",
+          "source": "wikipedia",
+          "note": "American author (1947–2013)"
+        }
+      ]
+    },
+    {
+      "name": "Platoon",
+      "kind": "game",
+      "description": "An earlier serious war movie turned NES game, compared with this one for seriousness.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Platoon_(1988_video_game)",
+          "label": "Wikipedia: Platoon (1988 video game)",
+          "source": "wikipedia",
+          "note": "Action video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1615/",
+          "label": "Platoon - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "148-platoon",
+      "episode_title": "Platoon"
+    },
+    {
+      "name": "Jack Ryan",
+      "kind": "other",
+      "description": "Tom Clancy's recurring CIA analyst character, joked about as someone to phone for info.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jack_Ryan_(character)",
+          "label": "Wikipedia: Jack Ryan (character)",
+          "source": "wikipedia",
+          "note": "Fictional character created by author Tom Clancy"
+        }
+      ]
+    },
+    {
+      "name": "Tom Clancy's Ghost Recon",
+      "kind": "game",
+      "description": "Tom Clancy military shooter series the hosts say is coming up later.",
+      "timestamp": "02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Clancy's_Ghost_Recon",
+          "label": "Wikipedia: Tom Clancy's Ghost Recon",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Go",
+      "kind": "game",
+      "description": "Compared to the box's Join the Hunt tagline, as if everyone hunted the Red October on phones.",
+      "timestamp": "02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Go",
+          "label": "Wikipedia: Pokémon Go",
+          "source": "wikipedia",
+          "note": "2016 mobile game"
+        }
+      ]
+    },
+    {
+      "name": "Tom Clancy's Splinter Cell",
+      "kind": "game",
+      "description": "Stealth-adjacent Tom Clancy game series the hosts have played.",
+      "timestamp": "02:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Clancy's_Splinter_Cell",
+          "label": "Wikipedia: Tom Clancy's Splinter Cell",
+          "source": "wikipedia",
+          "note": "Stealth video game series"
+        }
+      ]
+    },
+    {
+      "name": "Tom Clancy's Rainbow Six Siege",
+      "kind": "game",
+      "description": "Tactical shooter one host played when it was new.",
+      "timestamp": "03:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Clancy's_Rainbow_Six_Siege",
+          "label": "Wikipedia: Tom Clancy's Rainbow Six Siege",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "Stealth series the host assumed Splinter Cell was the answer to.",
+      "timestamp": "04:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear",
+          "label": "Wikipedia: Metal Gear",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Stephen King",
+      "kind": "person",
+      "description": "Horror author used to describe Clancy as a spy-military thriller counterpart.",
+      "timestamp": "04:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stephen_King",
+          "label": "Wikipedia: Stephen King",
+          "source": "wikipedia",
+          "note": "American author (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Dean Koontz",
+      "kind": "person",
+      "description": "Thriller author offered as a better comparison for Clancy.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dean_Koontz",
+          "label": "Wikipedia: Dean Koontz",
+          "source": "wikipedia",
+          "note": "American writer and screenwriter (born 1945)"
+        }
+      ]
+    },
+    {
+      "name": "Sean Connery",
+      "kind": "person",
+      "description": "Plays Marco Ramius in the film; the hosts joke about him throughout.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sean_Connery",
+          "label": "Wikipedia: Sean Connery",
+          "source": "wikipedia",
+          "note": "Scottish actor and producer (1930–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Alec Baldwin",
+      "kind": "person",
+      "description": "Plays Jack Ryan in the film; discussed as a once-prolific actor.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alec_Baldwin",
+          "label": "Wikipedia: Alec Baldwin",
+          "source": "wikipedia",
+          "note": "American actor (born 1958)"
+        }
+      ]
+    },
+    {
+      "name": "The Cat in the Hat (film)",
+      "kind": "film_tv_music",
+      "description": "Joked about as a possible peak of Alec Baldwin's career.",
+      "timestamp": "06:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Cat_in_the_Hat_(2003_film)",
+          "label": "Wikipedia: The Cat in the Hat (2003 film)",
+          "source": "wikipedia",
+          "note": "Film by Bo Welch"
+        }
+      ]
+    },
+    {
+      "name": "30 Rock",
+      "kind": "film_tv_music",
+      "description": "Sitcom in which Alec Baldwin starred as a comedic actor.",
+      "timestamp": "06:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/30_Rock",
+          "label": "Wikipedia: 30 Rock",
+          "source": "wikipedia",
+          "note": "American television sitcom (2006–2013)"
+        }
+      ]
+    },
+    {
+      "name": "Silent Service",
+      "kind": "game",
+      "description": "Earlier NES submarine simulator the hosts covered, source of their submarine knowledge.",
+      "timestamp": "07:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Service_(video_game)",
+          "label": "Wikipedia: Silent Service (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1812",
+          "label": "Silent Service - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "248-silent-service",
+      "episode_title": "Silent Service"
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre the hosts debate whether the game belongs to.",
+      "timestamp": "08:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Classic shmup; the hosts compare the Vic Viper to the Red October.",
+      "timestamp": "22:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Golgo 13: Top Secret Episode",
+      "kind": "game",
+      "description": "NES spy game with mixed play styles, played with a sniper rifle at a retro games fest.",
+      "timestamp": "25:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10244",
+          "label": "Golgo 13: Top Secret Episode - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "115-golgo-13-top-secret-episode",
+      "episode_title": "GOLGO 13: TOP SECRET EPISODE"
+    },
+    {
+      "name": "Long Island Retro Gaming Expo",
+      "kind": "event_or_term",
+      "description": "Convention where the hosts played Golgo 13 with a sniper rifle.",
+      "timestamp": "25:00",
+      "links": [
+        {
+          "url": "https://www.cradleofaviation.org/plan_your_visit/event_calendar.html/event/2024/08/11/long-island-retro-gaming-expo",
+          "label": "Long Island Retro Gaming Expo - Cradle of Aviation",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Platformer that ends in a shmup, called the reverse of this game's structure.",
+      "timestamp": "25:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10072/kid-icarus/specs/nes/",
+          "label": "Kid Icarus - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Paramount Pictures",
+      "kind": "company",
+      "description": "Studio behind the film; its mountain logo appears in the game's intro.",
+      "timestamp": "27:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paramount_Pictures",
+          "label": "Wikipedia: Paramount Pictures",
+          "source": "wikipedia",
+          "note": "American film and distribution company"
+        }
+      ]
+    },
+    {
+      "name": "Warner Bros.",
+      "kind": "company",
+      "description": "Studio whose logo the hosts would like to see on the NES.",
+      "timestamp": "28:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Warner_Bros.",
+          "label": "Wikipedia: Warner Bros.",
+          "source": "wikipedia",
+          "note": "Brand and corporate history article"
+        }
+      ]
+    },
+    {
+      "name": "MGM lion (Leo the Lion)",
+      "kind": "event_or_term",
+      "description": "The MGM mascot, discussed as a real lion versus a painted logo.",
+      "timestamp": "28:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leo_the_Lion_(MGM)",
+          "label": "Wikipedia: Leo the Lion (MGM)",
+          "source": "wikipedia",
+          "note": "Mascot of Metro-Goldwyn-Mayer"
+        }
+      ]
+    },
+    {
+      "name": "Columbia Pictures",
+      "kind": "company",
+      "description": "Studio whose Torch Lady logo is said to be a painting.",
+      "timestamp": "29:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Columbia_Pictures",
+          "label": "Wikipedia: Columbia Pictures",
+          "source": "wikipedia",
+          "note": "American film production and distribution company"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The game's graphics are said to look close to SNES quality.",
+      "timestamp": "31:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Referenced as the regular platformer the final stage resembles.",
+      "timestamp": "30:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "007: Agent Under Fire",
+      "kind": "game",
+      "description": "PS2 James Bond game used in a joke about who you play when in a car.",
+      "timestamp": "31:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond_007%3A_Agent_Under_Fire",
+          "label": "Wikipedia: James Bond 007: Agent Under Fire",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "James Bond",
+      "kind": "other",
+      "description": "Spy character Sean Connery famously played, used to describe the player role.",
+      "timestamp": "21:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones and the Last Crusade",
+      "kind": "film_tv_music",
+      "description": "1989 film with Sean Connery, used to place the movie's release year.",
+      "timestamp": "38:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade",
+          "label": "Wikipedia: Indiana Jones and the Last Crusade",
+          "source": "wikipedia",
+          "note": "1989 film by Steven Spielberg"
+        }
+      ],
+      "episode_key": "449-indiana-jones-and-the-last-crusade",
+      "episode_title": "Indiana Jones and the Last Crusade"
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Earlier movie-based NES game where the film's actors did not take part.",
+      "timestamp": "37:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_(1989_video_game)",
+          "label": "Wikipedia: Back to the Future (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    }
+  ]
+}

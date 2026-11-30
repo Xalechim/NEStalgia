@@ -1,0 +1,429 @@
+{
+  "episode": 431,
+  "title": "431 - Zombie Nation",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e1323943df53",
+  "items": [
+    {
+      "name": "Zombie Nation",
+      "kind": "game",
+      "description": "The episode's game: a 1990 side-scrolling shoot 'em up where you play a giant floating samurai head fighting a zombified America.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zombie_Nation_(video_game)",
+          "label": "Wikipedia: Zombie Nation (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/zombie-nation/",
+          "label": "Zombie Nation - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/zombie-nation",
+          "label": "Zombie Nation - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Zombie%20Nation%20%28USA%29_text.pdf",
+          "label": "Zombie Nation (USA) manual text - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Statue of Liberty",
+      "kind": "other",
+      "description": "Zombified into a snake-haired, Medusa-like boss of the first stage who fires a beam from her torch.",
+      "timestamp": "02:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+          "label": "Wikipedia: Statue of Liberty",
+          "source": "wikipedia",
+          "note": "Colossal sculpture in New York Harbor"
+        }
+      ]
+    },
+    {
+      "name": "Paul Bunyan",
+      "kind": "other",
+      "description": "The legendary American lumberjack that online fans believe is the axe-throwing boss of stage two.",
+      "timestamp": "18:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Bunyan",
+          "label": "Wikipedia: Paul Bunyan",
+          "source": "wikipedia",
+          "note": "Giant lumberjack in American folklore"
+        }
+      ]
+    },
+    {
+      "name": "Tengu",
+      "kind": "event_or_term",
+      "description": "The Japanese folklore mask that the original Japanese game's floating head was instead of a samurai.",
+      "timestamp": "09:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tengu",
+          "label": "Wikipedia: Tengu",
+          "source": "wikipedia",
+          "note": "Type of legendary creature found in Japanese folk religion"
+        }
+      ]
+    },
+    {
+      "name": "Kaze",
+      "kind": "company",
+      "description": "The Japanese developer of Zombie Nation, founded around the time of the game's Japanese release.",
+      "timestamp": "06:19",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Companies/KAZe_Co_Ltd",
+          "label": "KAZe Co Ltd - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Japanese game company where the head of development at Kaze previously worked as a composer.",
+      "timestamp": "07:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Zombies Ate My Neighbors",
+      "kind": "game",
+      "description": "Super Nintendo game that one host expected Zombie Nation to resemble.",
+      "timestamp": "01:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zombies_Ate_My_Neighbors",
+          "label": "Wikipedia: Zombies Ate My Neighbors",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla",
+      "kind": "film_tv_music",
+      "description": "Used as a comparison: the severed head crossing the Pacific to wreck America is called a reverse Godzilla.",
+      "timestamp": "04:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla",
+          "label": "Wikipedia: Godzilla",
+          "source": "wikipedia",
+          "note": "Fictional monster, or kaiju"
+        }
+      ]
+    },
+    {
+      "name": "Metallica",
+      "kind": "film_tv_music",
+      "description": "Metal band the hosts joked would suit as a soundtrack to the game's metal look.",
+      "timestamp": "05:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metallica",
+          "label": "Wikipedia: Metallica",
+          "source": "wikipedia",
+          "note": "American heavy metal band"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre of Zombie Nation, known as a shmup, which one host dislikes.",
+      "timestamp": "04:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Konami Code",
+      "kind": "event_or_term",
+      "description": "Famous button sequence that, oddly, refills your life bar in this non-Konami game.",
+      "timestamp": "16:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami_Code",
+          "label": "Wikipedia: Konami Code",
+          "source": "wikipedia",
+          "note": "Cheat code, originally for Konami games"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "PlayStation series where one host first learned the Konami Code.",
+      "timestamp": "16:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Publisher of the Konami Code, which also left video games for a while to make pachinko machines.",
+      "timestamp": "16:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Medusa",
+      "kind": "other",
+      "description": "Greek myth figure the zombified Statue of Liberty resembles, with snake hair.",
+      "timestamp": "17:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Medusa",
+          "label": "Wikipedia: Medusa",
+          "source": "wikipedia",
+          "note": "Female monster in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Zeus",
+      "kind": "other",
+      "description": "Greek god one host guessed as the stage two boss.",
+      "timestamp": "18:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zeus",
+          "label": "Wikipedia: Zeus",
+          "source": "wikipedia",
+          "note": "Greek god of the sky and king of the gods"
+        }
+      ]
+    },
+    {
+      "name": "Star Tropics",
+      "kind": "game",
+      "description": "NES game compared as another Japanese-made take on an American setting.",
+      "timestamp": "19:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/StarTropics",
+          "label": "Wikipedia: StarTropics",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "415-startropics",
+      "episode_title": "StarTropics"
+    },
+    {
+      "name": "Uncharted",
+      "kind": "game",
+      "description": "Series the hosts used as an example of chapter select that continues playing from the chosen chapter.",
+      "timestamp": "24:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uncharted",
+          "label": "Wikipedia: Uncharted",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Series known for letting you pick any stage first, compared to this game's stage select.",
+      "timestamp": "23:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Pachinko",
+      "kind": "event_or_term",
+      "description": "Japanese gambling machines that Kaze later specialized in, along with pinball.",
+      "timestamp": "25:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pachinko",
+          "label": "Wikipedia: Pachinko",
+          "source": "wikipedia",
+          "note": "Japanese arcade gambling game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "Konami series joked about in relation to Konami's pachinko pivot.",
+      "timestamp": "25:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear",
+          "label": "Wikipedia: Metal Gear",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        },
+        {
+          "url": "https://www.gematsu.com/2021/07/abarenbo-tengu-zombie-nation-announced-for-switch-pc",
+          "label": "Abarenbo Tengu & Zombie Nation announced for Switch, PC - Gematsu",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console that received the 2021 rerelease of the game.",
+      "timestamp": "25:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Choaniki",
+      "kind": "game",
+      "description": "Absurd, grotesque shmup series named as a spiritual cousin to Zombie Nation.",
+      "timestamp": "27:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cho_Aniki",
+          "label": "Wikipedia: Cho Aniki",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Katamari Damacy",
+      "kind": "game",
+      "description": "Strange game with a crazy plot and equally weird gameplay, contrasted with Zombie Nation.",
+      "timestamp": "30:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Katamari_Damacy",
+          "label": "Wikipedia: Katamari Damacy",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Undertale",
+      "kind": "game",
+      "description": "Indie game cited alongside Katamari as celebrating weirdness.",
+      "timestamp": "30:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Undertale",
+          "label": "Wikipedia: Undertale",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island II",
+      "kind": "game",
+      "description": "Next week's episode.",
+      "timestamp": "31:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_II",
+          "label": "Wikipedia: Adventure Island II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "432-adventure-island-ii",
+      "episode_title": "Adventure Island II"
+    },
+    {
+      "name": "Stadium Events",
+      "kind": "game",
+      "description": "Rare NES game used as the price benchmark for expensive cartridges.",
+      "timestamp": "24:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "069-stadium-events",
+      "episode_title": "STADIUM EVENTS"
+    },
+    {
+      "name": "Snake",
+      "kind": "game",
+      "description": "The mobile game compared to the movement of the final boss's segments.",
+      "timestamp": "21:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snake_(video_game_genre)",
+          "label": "Wikipedia: Snake (video game genre)",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "The Walking Dead",
+      "kind": "film_tv_music",
+      "description": "Zombie series referenced for typical survivor camps in outbreak stories.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Walking_Dead_(TV_series)",
+          "label": "Wikipedia: The Walking Dead (TV series)",
+          "source": "wikipedia",
+          "note": "American post-apocalyptic drama television series (2010–2022)"
+        }
+      ]
+    }
+  ]
+}

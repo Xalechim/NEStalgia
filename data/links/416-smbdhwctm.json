@@ -1,0 +1,651 @@
+{
+  "episode": 416,
+  "title": "416 - SMBDHWCTM",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "37223cf017f0",
+  "items": [
+    {
+      "name": "Super Mario Bros. / Duck Hunt / World Class Track Meet",
+      "kind": "game",
+      "description": "The three-in-one pack-in cartridge for the NES Power Set, this episode's game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/19070/super-mario-bros-duck-hunt-world-class-track-meet/",
+          "label": "MobyGames: SMB / Duck Hunt / World Class Track Meet",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-19967/",
+          "label": "Giant Bomb: SMB / Duck Hunt / WCTM",
+          "source": "reference"
+        },
+        {
+          "url": "https://themushroomkingdom.net/games/smbdhwctm",
+          "label": "The Mushroom Kingdom: SMB + Duck Hunt + WCTM",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned as covered now three times on the show and as an essential game.",
+      "timestamp": "00:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Zapper game the hosts still play on a CRT; the second game on the cart.",
+      "timestamp": "00:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "World Class Track Meet",
+      "kind": "game",
+      "description": "The Power Pad track game, third part of the compilation.",
+      "timestamp": "00:00",
+      "links": [],
+      "episode_key": "112-world-class-track-meet",
+      "episode_title": "WORLD CLASS TRACK MEET"
+    },
+    {
+      "name": "Stadium Events",
+      "kind": "game",
+      "description": "Original Bandai release of World Class Track Meet, pulled and now worth a fortune.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://tcrf.net/Family_Fun_Fitness:_Stadium_Events",
+          "label": "The Cutting Room Floor: Stadium Events",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "069-stadium-events",
+      "episode_title": "STADIUM EVENTS"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun included in both the action set and power set.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "Floor mat controller, formerly the Family Fun Fitness pad, included in the Power Set.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console whose bundles are compared.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Robot accessory in the deluxe set; the hosts tried to play with one at an expo.",
+      "timestamp": "05:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "R.O.B. game that came in the deluxe set.",
+      "timestamp": "04:55",
+      "links": [],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "Kinect",
+      "kind": "hardware",
+      "description": "Xbox motion sensor, used as a comparison for the Power Pad.",
+      "timestamp": "04:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kinect",
+          "label": "Wikipedia: Kinect",
+          "source": "wikipedia",
+          "note": "Motion-sensing input device for the Xbox 360 and Xbox One"
+        }
+      ]
+    },
+    {
+      "name": "Just Dance",
+      "kind": "game",
+      "description": "Mentioned alongside Kinect and Gears of War as a console bundle.",
+      "timestamp": "04:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Just_Dance_(video_game)",
+          "label": "Wikipedia: Just Dance (video game)",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gears of War",
+      "kind": "game",
+      "description": "Mentioned as a console bundle game.",
+      "timestamp": "04:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gears_of_War",
+          "label": "Wikipedia: Gears of War",
+          "source": "wikipedia",
+          "note": "Third-person shooter video game series"
+        }
+      ]
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Suggested as a pack-in; it was bundled with the Game Boy.",
+      "timestamp": "07:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that came packed with Tetris.",
+      "timestamp": "08:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "NES Satellite",
+      "kind": "hardware",
+      "description": "Wireless four-player adapter included in the Sports Set.",
+      "timestamp": "09:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        },
+        {
+          "url": "https://nintendo.fandom.com/wiki/NES_Satellite",
+          "label": "Nintendo Wiki: NES Satellite",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo World Cup",
+      "kind": "game",
+      "description": "Next week's compilation partner, a sports game.",
+      "timestamp": "09:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_World_Cup",
+          "label": "Wikipedia: Nintendo World Cup",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "412-nintendo-world-cup",
+      "episode_title": "Nintendo World Cup"
+    },
+    {
+      "name": "Super Spike V'Ball",
+      "kind": "game",
+      "description": "Volleyball game paired with World Cup in next week's episode.",
+      "timestamp": "09:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/V'Ball",
+          "label": "Wikipedia: V'Ball",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "274-super-spike-vball",
+      "episode_title": "Super Spike VBall"
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Console the host bought only after a Spider-Man bundle.",
+      "timestamp": "12:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 5",
+      "kind": "hardware",
+      "description": "Console the host bought only after a Spider-Man 2 bundle.",
+      "timestamp": "12:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+          "label": "Wikipedia: PlayStation 5",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch 2",
+      "kind": "hardware",
+      "description": "Console compared on price with the Power Set.",
+      "timestamp": "04:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+          "label": "Wikipedia: Nintendo Switch 2",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Astro's Playroom",
+      "kind": "game",
+      "description": "Digital game packed in with the PS5.",
+      "timestamp": "13:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Astro's_Playroom",
+          "label": "Wikipedia: Astro's Playroom",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "Xbox",
+      "kind": "hardware",
+      "description": "Original Xbox, bundled with Sega GT 2002 and Jet Set Radio Future.",
+      "timestamp": "13:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_(console)",
+          "label": "Wikipedia: Xbox (console)",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega GT 2002",
+      "kind": "game",
+      "description": "Racing game in the Xbox combo pack.",
+      "timestamp": "13:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_GT_2002",
+          "label": "Wikipedia: Sega GT 2002",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jet Set Radio Future",
+      "kind": "game",
+      "description": "Sega game in the same Xbox combo pack.",
+      "timestamp": "13:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jet_Set_Radio_Future",
+          "label": "Wikipedia: Jet Set Radio Future",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 2",
+      "kind": "hardware",
+      "description": "Console that came with Gran Turismo for one host.",
+      "timestamp": "14:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+          "label": "Wikipedia: PlayStation 2",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Gran Turismo",
+      "kind": "game",
+      "description": "Racing game packed in with a host's PS2.",
+      "timestamp": "14:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_(1997_video_game)",
+          "label": "Wikipedia: Gran Turismo (1997 video game)",
+          "source": "wikipedia",
+          "note": "1997 sim racing video game"
+        }
+      ]
+    },
+    {
+      "name": "Killzone",
+      "kind": "game",
+      "description": "Game joked about as the Halo killer.",
+      "timestamp": "15:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Killzone_(video_game)",
+          "label": "Wikipedia: Killzone (video game)",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Halo",
+      "kind": "game",
+      "description": "Xbox shooter; a host finished it, disliking the Warthog level.",
+      "timestamp": "15:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo%3A_Combat_Evolved",
+          "label": "Wikipedia: Halo: Combat Evolved",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Nintendo console celebrating its 20th anniversary, boosted by Wii Sports.",
+      "timestamp": "16:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Wii Sports",
+      "kind": "game",
+      "description": "Pack-in that boosted Wii sales.",
+      "timestamp": "16:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Sports",
+          "label": "Wikipedia: Wii Sports",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Sunshine",
+      "kind": "game",
+      "description": "GameCube game joked about for the retirement home crowd.",
+      "timestamp": "17:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Sunshine",
+          "label": "Wikipedia: Super Mario Sunshine",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Silent Hill: Shattered Memories",
+      "kind": "game",
+      "description": "Wii game a host bought the Wii to play.",
+      "timestamp": "17:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Hill%3A_Shattered_Memories",
+          "label": "Wikipedia: Silent Hill: Shattered Memories",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Color TV-Game",
+      "kind": "hardware",
+      "description": "Nintendo's first plug-and-play consoles, TV Color 6 and 15.",
+      "timestamp": "17:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Color_TV-Game",
+          "label": "Wikipedia: Color TV-Game",
+          "source": "wikipedia",
+          "note": "Video game console series by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Sharp Nintendo Television",
+      "kind": "hardware",
+      "description": "A Sharp CRT TV with an NES built in.",
+      "timestamp": "21:08",
+      "links": [
+        {
+          "url": "https://www.gametechwiki.com/w/index.php/C1_NES_TV",
+          "label": "Game Tech Wiki: C1 NES TV",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Famicom Naizou TV SF1",
+      "kind": "hardware",
+      "description": "Sharp's Super Nintendo TV follow-up with a built-in console.",
+      "timestamp": "21:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Famicom_Naizou_TV_SF1",
+          "label": "Wikipedia: Super Famicom Naizou TV SF1",
+          "source": "wikipedia",
+          "note": "Television set by Sharp"
+        },
+        {
+          "url": "https://www.gametechwiki.com/w/index.php/SF-1_SNES_TV",
+          "label": "Game Tech Wiki: SF-1 SNES TV",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "R2-D2 Xbox 360",
+      "kind": "hardware",
+      "description": "Limited-edition Star Wars Xbox 360 with a gold controller.",
+      "timestamp": "23:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_360",
+          "label": "Wikipedia: Xbox 360",
+          "source": "wikipedia",
+          "note": "Microsoft video game console"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Color",
+      "kind": "hardware",
+      "description": "Handheld in atomic purple translucent color.",
+      "timestamp": "24:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+          "label": "Wikipedia: Game Boy Color",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld in an Arctic Freeze translucent color.",
+      "timestamp": "24:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 3",
+      "kind": "hardware",
+      "description": "Original version praised for backwards compatibility over the slim.",
+      "timestamp": "24:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3",
+          "label": "Wikipedia: PlayStation 3",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Soulcalibur II",
+      "kind": "game",
+      "description": "Fighting game joked about with a SpongeBob controller.",
+      "timestamp": "26:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soulcalibur_II",
+          "label": "Wikipedia: Soulcalibur II",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tetris Worlds",
+      "kind": "game",
+      "description": "Mediocre Tetris game in a strange Xbox combo pack.",
+      "timestamp": "27:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_Worlds",
+          "label": "Wikipedia: Tetris Worlds",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars: The Clone Wars",
+      "kind": "game",
+      "description": "Game paired with Tetris Worlds in the Xbox combo pack.",
+      "timestamp": "27:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_The_Clone_Wars_(video_game)",
+          "label": "Wikipedia: Star Wars: The Clone Wars (video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars: Knights of the Old Republic",
+      "kind": "game",
+      "description": "Xbox game a host once called his favorite of all time.",
+      "timestamp": "29:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Knights_of_the_Old_Republic",
+          "label": "Wikipedia: Star Wars: Knights of the Old Republic",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "episode": 430,
+  "title": "430 - Wayne Gretzky",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ae19a2ee8023",
+  "items": [
+    {
+      "name": "Wayne Gretzky Hockey",
+      "kind": "game",
+      "description": "The episode's game: a top-down NES hockey game from Bethesda and THQ with a confusing menu and awkward player switching.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky_Hockey",
+          "label": "Wikipedia: Wayne Gretzky Hockey",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/12089",
+          "label": "Wayne Gretzky Hockey - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Wayne_Gretzky_Hockey_(NES)",
+          "label": "Wayne Gretzky Hockey (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/wd/3030-15229",
+          "label": "Wayne Gretzky Hockey - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Gretzky",
+      "kind": "person",
+      "description": "Hockey legend the game is named after, praised as the greatest of all time.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+          "label": "Wikipedia: Wayne Gretzky",
+          "source": "wikipedia",
+          "note": "Canadian ice hockey player and coach (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Sabres",
+      "kind": "team_or_league",
+      "description": "Sean's team, then in the 2026 playoffs and a top franchise until 2011.",
+      "timestamp": "00:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Sabres",
+          "label": "Wikipedia: Buffalo Sabres",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Buffalo, New York"
+        }
+      ]
+    },
+    {
+      "name": "Boston Bruins",
+      "kind": "team_or_league",
+      "description": "The Sabres' first-round playoff opponent at recording time.",
+      "timestamp": "00:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boston_Bruins",
+          "label": "Wikipedia: Boston Bruins",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Boston, Massachusetts"
+        }
+      ]
+    },
+    {
+      "name": "Los Angeles Kings",
+      "kind": "team_or_league",
+      "description": "Gretzky's team in 1991 and the team shown in the manual screenshot.",
+      "timestamp": "02:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Kings",
+          "label": "Wikipedia: Los Angeles Kings",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Los Angeles, California"
+        }
+      ]
+    },
+    {
+      "name": "Mario Lemieux",
+      "kind": "person",
+      "description": "Star player who is in the game's roster.",
+      "timestamp": "02:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Lemieux",
+          "label": "Wikipedia: Mario Lemieux",
+          "source": "wikipedia",
+          "note": "Canadian ice hockey player (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Randy Burridge",
+      "kind": "person",
+      "description": "Player the hosts note is included in the game.",
+      "timestamp": "02:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Randy_Burridge",
+          "label": "Wikipedia: Randy Burridge",
+          "source": "wikipedia",
+          "note": "Canadian ice hockey player (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "NHLPA",
+      "kind": "company",
+      "description": "Players' union whose licensing explains the odd roster.",
+      "timestamp": "03:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Hockey_League_Players'_Association",
+          "label": "Wikipedia: National Hockey League Players' Association",
+          "source": "wikipedia",
+          "note": "North American labour union"
+        }
+      ]
+    },
+    {
+      "name": "New York Rangers",
+      "kind": "team_or_league",
+      "description": "Team missing from the game, where Gretzky later played.",
+      "timestamp": "03:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Rangers",
+          "label": "Wikipedia: New York Rangers",
+          "source": "wikipedia",
+          "note": "National Hockey League team in New York City"
+        }
+      ]
+    },
+    {
+      "name": "Phoenix Coyotes",
+      "kind": "team_or_league",
+      "description": "Team Gretzky once coached.",
+      "timestamp": "03:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arizona_Coyotes",
+          "label": "Wikipedia: Arizona Coyotes",
+          "source": "wikipedia",
+          "note": "Inactive ice hockey team in Arizona, US"
+        }
+      ]
+    },
+    {
+      "name": "Michael Jordan",
+      "kind": "person",
+      "description": "Basketball great compared to Gretzky in GOAT debates.",
+      "timestamp": "04:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+          "label": "Wikipedia: Michael Jordan",
+          "source": "wikipedia",
+          "note": "American basketball player and businessman (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Babe Ruth",
+      "kind": "person",
+      "description": "Baseball legend named among the GOAT comparisons.",
+      "timestamp": "04:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Babe_Ruth",
+          "label": "Wikipedia: Babe Ruth",
+          "source": "wikipedia",
+          "note": "American baseball player (1895–1948)"
+        }
+      ]
+    },
+    {
+      "name": "Ken Griffey Jr.",
+      "kind": "person",
+      "description": "Baseball star the hosts say was the best of the era.",
+      "timestamp": "04:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ken_Griffey_Jr.",
+          "label": "Wikipedia: Ken Griffey Jr.",
+          "source": "wikipedia",
+          "note": "American baseball player (born 1969)"
+        }
+      ]
+    },
+    {
+      "name": "Edmonton Oilers",
+      "kind": "team_or_league",
+      "description": "Gretzky's earlier team before the trade.",
+      "timestamp": "05:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Edmonton_Oilers",
+          "label": "Wikipedia: Edmonton Oilers",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Edmonton, Alberta"
+        }
+      ]
+    },
+    {
+      "name": "Bethesda Softworks",
+      "kind": "company",
+      "description": "Developer of the game, later famous for The Elder Scrolls and Fallout.",
+      "timestamp": "05:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bethesda_Softworks",
+          "label": "Wikipedia: Bethesda Softworks",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls",
+      "kind": "game",
+      "description": "Bethesda's famous RPG series.",
+      "timestamp": "06:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls",
+          "label": "Wikipedia: The Elder Scrolls",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Gretzky's 3D Hockey",
+      "kind": "game",
+      "description": "Arcade and N64 hockey game from Midway that Sean loves.",
+      "timestamp": "06:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey",
+          "label": "Wikipedia: Wayne Gretzky's 3D Hockey",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/31867/wayne-gretzkys-3d-hockey/releases/n64",
+          "label": "Wayne Gretzky's 3D Hockey - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Midway Games",
+      "kind": "company",
+      "description": "Company that took over the later Gretzky games.",
+      "timestamp": "06:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Midway_Games",
+          "label": "Wikipedia: Midway Games",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "THQ",
+      "kind": "company",
+      "description": "Publisher of the NES game.",
+      "timestamp": "06:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/THQ",
+          "label": "Wikipedia: THQ",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Peter Pan and the Pirates",
+      "kind": "game",
+      "description": "THQ's first NES game, covered earlier on the show.",
+      "timestamp": "06:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_and_the_Pirates_(video_game)",
+          "label": "Wikipedia: Peter Pan and the Pirates (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fallout 3",
+      "kind": "game",
+      "description": "Bethesda game featuring its bombed-out Bethesda office.",
+      "timestamp": "07:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_3",
+          "label": "Wikipedia: Fallout 3",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Skyrim",
+      "kind": "game",
+      "description": "Bethesda open-world RPG mentioned as a meme.",
+      "timestamp": "07:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Starfield",
+      "kind": "game",
+      "description": "Bethesda's open-world space RPG.",
+      "timestamp": "07:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Starfield_(video_game)",
+          "label": "Wikipedia: Starfield (video game)",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bethesda, Maryland",
+      "kind": "other",
+      "description": "The Maryland town that gave Bethesda Softworks its name.",
+      "timestamp": "07:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bethesda%2C_Maryland",
+          "label": "Wikipedia: Bethesda, Maryland",
+          "source": "wikipedia",
+          "note": "Census-designated place in Maryland, United States"
+        }
+      ]
+    },
+    {
+      "name": "Ice Hockey",
+      "kind": "game",
+      "description": "Earlier NES hockey game that auto-switches to the puck carrier.",
+      "timestamp": "10:24",
+      "links": [],
+      "episode_key": "096-ice-hockey",
+      "episode_title": "ICE HOCKEY"
+    },
+    {
+      "name": "Blades of Steel",
+      "kind": "game",
+      "description": "Konami's NES hockey game, a better comparison for Gretzky Hockey.",
+      "timestamp": "15:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blades_of_Steel",
+          "label": "Wikipedia: Blades of Steel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Blades_of_Steel_(NES)",
+          "label": "Blades of Steel (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://puckjunk.com/2018/12/27/10-things-you-should-know-about-blades-of-steel/",
+          "label": "10 Things You Should Know About Blades of Steel",
+          "source": "other"
+        }
+      ],
+      "episode_key": "144-blades-of-steel",
+      "episode_title": "BLADES OF STEEL"
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "Arcade basketball game compared for its player-switching formula.",
+      "timestamp": "14:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Funko Pop",
+      "kind": "other",
+      "description": "Collectible vinyl figures; a Gretzky Oilers figure is discussed.",
+      "timestamp": "23:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Funko",
+          "label": "Wikipedia: Funko",
+          "source": "wikipedia",
+          "note": "American toy company"
+        }
+      ]
+    },
+    {
+      "name": "Gotcha: The Sport!",
+      "kind": "game",
+      "description": "Rare NES paintball game mentioned as a pricey five-screw cart.",
+      "timestamp": "22:53",
+      "links": [],
+      "episode_key": "080-gotcha-the-sport",
+      "episode_title": "GOTCHA! THE SPORT!"
+    },
+    {
+      "name": "Electronic Arts",
+      "kind": "company",
+      "description": "Publisher that worked with Bethesda on Gridiron and Madden.",
+      "timestamp": "24:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Arts",
+          "label": "Wikipedia: Electronic Arts",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Gridiron!",
+      "kind": "game",
+      "description": "1986 Bethesda football game credited as an early physics-based sports sim.",
+      "timestamp": "24:33",
+      "links": [
+        {
+          "url": "https://kotaku.com/before-elder-scrolls-bethesda-helped-create-madden-5816920",
+          "label": "Before Elder Scrolls, Bethesda helped create Madden - Kotaku",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "John Madden Football",
+      "kind": "game",
+      "description": "EA football game Bethesda helped develop and later sued over.",
+      "timestamp": "24:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer of Blades of Steel.",
+      "timestamp": "25:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "1983 Stanley Cup Finals",
+      "kind": "event_or_term",
+      "description": "Series whose photo inspired the Blades of Steel box art.",
+      "timestamp": "25:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1983_Stanley_Cup_Final",
+          "label": "Wikipedia: 1983 Stanley Cup Final",
+          "source": "wikipedia",
+          "note": "1983 ice hockey championship series"
+        }
+      ]
+    },
+    {
+      "name": "Stanley Cup playoffs",
+      "kind": "event_or_term",
+      "description": "The NHL postseason in progress during recording.",
+      "timestamp": "26:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stanley_Cup_playoffs",
+          "label": "Wikipedia: Stanley Cup playoffs",
+          "source": "wikipedia",
+          "note": "Elimination tournament in the National Hockey League"
+        }
+      ]
+    },
+    {
+      "name": "New York Mets",
+      "kind": "team_or_league",
+      "description": "Baseball team on an 11-game losing streak during recording.",
+      "timestamp": "28:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Mets",
+          "label": "Wikipedia: New York Mets",
+          "source": "wikipedia",
+          "note": "Major League Baseball franchise"
+        }
+      ]
+    },
+    {
+      "name": "Nolan McLean",
+      "kind": "person",
+      "description": "Mets starting pitcher with a no-hitter going early in the recording.",
+      "timestamp": "28:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nolan_McLean",
+          "label": "Wikipedia: Nolan McLean",
+          "source": "wikipedia",
+          "note": "American baseball player (born 2001)"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto III",
+      "kind": "game",
+      "description": "Used in an analogy about adjusting backwards after better games.",
+      "timestamp": "30:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_III",
+          "label": "Wikipedia: Grand Theft Auto III",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 2",
+      "kind": "hardware",
+      "description": "Console used in the Grand Theft Auto III analogy.",
+      "timestamp": "30:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+          "label": "Wikipedia: PlayStation 2",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the show covers; three-screw versus five-screw carts discussed.",
+      "timestamp": "21:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2018/01/random_counting_the_screws_in_nes_cartridges_is_a_big_deal_for_collectors",
+          "label": "Counting the screws in NES cartridges - Nintendo Life",
+          "source": "other"
+        },
+        {
+          "url": "https://blog.pricecharting.com/2017/11/5-screw-nintendo-nes-game-guide-list.html",
+          "label": "5 Screw NES Game Guide - PriceCharting",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on which NES games are essential.",
+      "timestamp": "26:36",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

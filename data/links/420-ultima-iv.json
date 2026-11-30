@@ -1,0 +1,631 @@
+{
+  "episode": 420,
+  "title": "420 - Ultima IV",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "2b1d57f08ab0",
+  "items": [
+    {
+      "name": "Ultima: Quest of the Avatar",
+      "kind": "game",
+      "description": "The episode's game: an open-world RPG about mastering eight virtues, ported from the 1985 computer original.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_IV%3A_Quest_of_the_Avatar",
+          "label": "Wikipedia: Ultima IV: Quest of the Avatar",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/ultima-iv-quest-of-the-avatar/",
+          "label": "Ultima IV: Quest Of The Avatar - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/884/ultima-iv-quest-of-the-avatar/",
+          "label": "Ultima IV: Quest of the Avatar - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Ultima_IV:_Quest_of_the_Avatar_(NES)/Table_of_Contents",
+          "label": "Ultima IV (NES) - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Book of Lore",
+      "kind": "other",
+      "description": "The NES game's 64-page manual, which the box calls a hintbook.",
+      "timestamp": "00:56",
+      "links": [
+        {
+          "url": "https://wiki.ultimacodex.com/wiki/NES_Ultima_IV_manual",
+          "label": "NES Ultima IV manual - Ultima Codex",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Book of Mystic Wisdom",
+      "kind": "other",
+      "description": "The original computer release's manual, written like a holy book for Lord British's world.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://archive.org/download/Ultima_4_spellbook/Ultima_4_spellbook.pdf",
+          "label": "Ultima 4 spellbook (Book of Mystic Wisdom) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Lord British",
+      "kind": "person",
+      "description": "The ruler of Britannia, whom you can attack; also the in-game persona of Richard Garriott.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://www.cbr.com/ultima-online-lord-british-assassination/",
+          "label": "Ultima Online Lord British assassination - CBR",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Richard Garriott",
+      "kind": "person",
+      "description": "Series creator, said to be the only person to have beaten the game when it shipped.",
+      "timestamp": "52:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Richard_Garriott",
+          "label": "Wikipedia: Richard Garriott",
+          "source": "wikipedia",
+          "note": "American video game developer, entrepreneur and space tourist (born 1961)"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/richard-garriott-interview/",
+          "label": "Richard Garriott Interview - Hardcore Gaming 101",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Dungeons & Dragons",
+      "kind": "other",
+      "description": "Compared to the lore-heavy rulebooks and modules and the tabletop world-building.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+          "label": "Wikipedia: Dungeons & Dragons",
+          "source": "wikipedia",
+          "note": "Fantasy role-playing game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Example of a game that took months without a guide.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Example of an epic game easy to play in short sessions.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Punch-Out!!",
+      "kind": "game",
+      "description": "Example of an easily digestible NES game, with Mike Tyson at the end.",
+      "timestamp": "04:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls III: Morrowind",
+      "kind": "game",
+      "description": "Its census-office character creation echoes Ultima IV's ethical test.",
+      "timestamp": "10:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_III%3A_Morrowind",
+          "label": "Wikipedia: The Elder Scrolls III: Morrowind",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Age",
+      "kind": "game",
+      "description": "Series cited for starting in different places depending on your origin.",
+      "timestamp": "10:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Age%3A_Origins",
+          "label": "Wikipedia: Dragon Age: Origins",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Joke comparison: challenging Professor Oak at the start, like attacking Lord British.",
+      "timestamp": "15:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "The NES RPG whose look Ultima IV's graphics are compared to.",
+      "timestamp": "21:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "NES RPG Ultima IV is designed to resemble; also had a stairs button.",
+      "timestamp": "21:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "206-dragon-warrior",
+      "episode_title": "Dragon Warrior"
+    },
+    {
+      "name": "Ultima III: Exodus",
+      "kind": "game",
+      "description": "The previous NES episode; its real-time tactical combat is similar.",
+      "timestamp": "24:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_III%3A_Exodus",
+          "label": "Wikipedia: Ultima III: Exodus",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Ultima_III:_Exodus",
+          "label": "Ultima III: Exodus - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Grid-based tactical combat comparison.",
+      "timestamp": "25:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy Tactics",
+      "kind": "game",
+      "description": "Example where turn-based tactical battles work thanks to well-designed arenas.",
+      "timestamp": "27:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_Tactics",
+          "label": "Wikipedia: Final Fantasy Tactics",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Swords and Serpents",
+      "kind": "game",
+      "description": "Recent NES episode with first-person dungeons, compared to Ultima IV's.",
+      "timestamp": "41:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Swords_and_Serpents",
+          "label": "Wikipedia: Swords and Serpents",
+          "source": "wikipedia",
+          "note": "1990 role-playing video game"
+        }
+      ],
+      "episode_key": "352-swords-and-serpents",
+      "episode_title": "Swords and Serpents"
+    },
+    {
+      "name": "BioShock",
+      "kind": "game",
+      "description": "Cited for a binary good-or-evil morality choice about the Little Sisters.",
+      "timestamp": "46:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BioShock",
+          "label": "Wikipedia: BioShock",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fallout",
+      "kind": "game",
+      "description": "CRPG series possibly inspired by Ultima IV dropping the big bad.",
+      "timestamp": "47:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+          "label": "Wikipedia: Fallout (video game)",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls: Arena",
+      "kind": "game",
+      "description": "Bethesda RPG that followed Ultima's scope and open-endedness.",
+      "timestamp": "47:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls%3A_Arena",
+          "label": "Wikipedia: The Elder Scrolls: Arena",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls II: Daggerfall",
+      "kind": "game",
+      "description": "Bethesda RPG that followed Ultima's scope and open-endedness.",
+      "timestamp": "47:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_II%3A_Daggerfall",
+          "label": "Wikipedia: The Elder Scrolls II: Daggerfall",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Great Stygian Abyss",
+      "kind": "event_or_term",
+      "description": "The final dungeon where you prove your understanding of the virtues; the answer is infinity.",
+      "timestamp": "48:50",
+      "links": [
+        {
+          "url": "https://www.hardcoregaming101.net/ultima-i-first-age-of-darkness/",
+          "label": "Ultima I - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Ultima I: The First Age of Darkness",
+      "kind": "game",
+      "description": "The 1981 original, which even had space combat.",
+      "timestamp": "52:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_I%3A_The_First_Age_of_Darkness",
+          "label": "Wikipedia: Ultima I: The First Age of Darkness",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ultima II: The Revenge of the Enchantress",
+      "kind": "game",
+      "description": "Second game, built around time travel.",
+      "timestamp": "52:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_II%3A_The_Revenge_of_the_Enchantress",
+          "label": "Wikipedia: Ultima II: The Revenge of the Enchantress",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/__trashed-3/",
+          "label": "Ultima V: Warriors of Destiny - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Ultima V: Warriors of Destiny",
+      "kind": "game",
+      "description": "Introduced NPC daily schedules; coming to the NES.",
+      "timestamp": "53:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_V%3A_Warriors_of_Destiny",
+          "label": "Wikipedia: Ultima V: Warriors of Destiny",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shenmue",
+      "kind": "game",
+      "description": "Joked about as not being first with NPC schedules.",
+      "timestamp": "53:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shenmue",
+          "label": "Wikipedia: Shenmue",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Fable",
+      "kind": "game",
+      "description": "Joked about regarding flirting and romance with NPCs.",
+      "timestamp": "54:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fable_(2027_video_game)",
+          "label": "Wikipedia: Fable (2027 video game)",
+          "source": "wikipedia",
+          "note": "Upcoming video game"
+        }
+      ]
+    },
+    {
+      "name": "Ultima VI: The False Prophet",
+      "kind": "game",
+      "description": "Added more object manipulation.",
+      "timestamp": "55:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_VI%3A_The_False_Prophet",
+          "label": "Wikipedia: Ultima VI: The False Prophet",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Déjà Vu",
+      "kind": "game",
+      "description": "Another game where you could flush toilets.",
+      "timestamp": "55:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(video_game)",
+          "label": "Wikipedia: Déjà Vu (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/ultima-vii-the-black-gate/amp/",
+          "label": "Ultima VII: The Black Gate - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Ultima VII: The Black Gate",
+      "kind": "game",
+      "description": "Mouse-driven 1992 entry with graphical pop-up interfaces.",
+      "timestamp": "55:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_VII%3A_The_Black_Gate",
+          "label": "Wikipedia: Ultima VII: The Black Gate",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Windows",
+      "kind": "other",
+      "description": "Joke about Windows-style interfaces and Bill Gates.",
+      "timestamp": "56:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft_Windows",
+          "label": "Wikipedia: Microsoft Windows",
+          "source": "wikipedia",
+          "note": "Computer operating system"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Computer Mike wanted before retro PC prices rose.",
+      "timestamp": "57:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "VIC-20",
+      "kind": "hardware",
+      "description": "Simpler older computer for programming rather than games.",
+      "timestamp": "58:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/VIC-20",
+          "label": "Wikipedia: VIC-20",
+          "source": "wikipedia",
+          "note": "1981 home computer by Commodore"
+        },
+        {
+          "url": "https://www.pcgamer.com/ultima-online-stories/",
+          "label": "Ultima Online stories - PC Gamer",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ultima Online",
+      "kind": "game",
+      "description": "MMO where Lord British was killed in the beta.",
+      "timestamp": "58:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_Online",
+          "label": "Wikipedia: Ultima Online",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ultima Underworld",
+      "kind": "game",
+      "description": "Spin-off seen as an early immersive sim.",
+      "timestamp": "58:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_Underworld%3A_The_Stygian_Abyss",
+          "label": "Wikipedia: Ultima Underworld: The Stygian Abyss",
+          "source": "wikipedia",
+          "note": "1992 first-person role-playing video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest III HD-2D Remake",
+      "kind": "game",
+      "description": "Mike's current Switch game, with an optional help marker.",
+      "timestamp": "1:04:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_III",
+          "label": "Wikipedia: Dragon Quest III",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "Early NES game compared against Ultima IV's value.",
+      "timestamp": "1:05:55",
+      "links": [],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Early NES game compared against Ultima IV's value.",
+      "timestamp": "1:05:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Short early NES game contrasted with Ultima IV's scale.",
+      "timestamp": "1:05:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Advanced Dungeons & Dragons: Heroes of the Lance",
+      "kind": "game",
+      "description": "The first game of 1991, covered after the best of 1990.",
+      "timestamp": "1:11:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Advanced_Dungeons_%26_Dragons%3A_Heroes_of_the_Lance",
+          "label": "Wikipedia: Advanced Dungeons & Dragons: Heroes of the Lance",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "421-advanced-dungeons-and-dragons-heroes-of-the-lance",
+      "episode_title": "Advanced Dungeons and Dragons: Heroes of the Lance"
+    }
+  ]
+}

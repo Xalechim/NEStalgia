@@ -1,0 +1,464 @@
+{
+  "episode": 427,
+  "title": "427 - Peter Pan",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e89359188058",
+  "items": [
+    {
+      "name": "Fox's Peter Pan & the Pirates: The Revenge of Captain Hook",
+      "kind": "game",
+      "description": "The NES game this episode covers, based on Fox's animated series and published by THQ in 1991.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_and_the_Pirates_(video_game)",
+          "label": "Wikipedia: Peter Pan and the Pirates (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/34494/foxs-peter-pan-the-pirates-the-revenge-of-captain-hook/",
+          "label": "MobyGames: The Revenge of Captain Hook",
+          "source": "reference"
+        },
+        {
+          "url": "https://almarsguides.com/retro/walkthroughs/nes/Games/FoxsPeterPanthePiratesTheRevengeofCaptainHook/",
+          "label": "Almar's Guides walkthrough",
+          "source": "other"
+        },
+        {
+          "url": "https://thesplintering.com/2023/04/24/retro-video-game-review-foxs-peter-pan-amp-the-pirates-the-revenge-of-captain-hook-nintendo-nes",
+          "label": "The Splintering retro review",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Peter Pan and the Pirates (TV series)",
+      "kind": "film_tv_music",
+      "description": "The 1990 Fox Kids cartoon the game is based on, which Disney objected to.",
+      "timestamp": "00:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_%26_the_Pirates",
+          "label": "Wikipedia: Peter Pan & the Pirates",
+          "source": "wikipedia",
+          "note": "1990 American television series"
+        }
+      ]
+    },
+    {
+      "name": "Fox",
+      "kind": "company",
+      "description": "The studio behind the animated series the game adapts.",
+      "timestamp": "00:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fox_Broadcasting_Company",
+          "label": "Wikipedia: Fox Broadcasting Company",
+          "source": "wikipedia",
+          "note": "American commercial broadcast television network"
+        }
+      ]
+    },
+    {
+      "name": "Fox Kids",
+      "kind": "company",
+      "description": "Fox's children's programming block; Disney bought Fox Kids Worldwide in 2001 and so ended up owning the show.",
+      "timestamp": "40:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fox_Kids",
+          "label": "Wikipedia: Fox Kids",
+          "source": "wikipedia",
+          "note": "Children's programming division of Fox"
+        }
+      ]
+    },
+    {
+      "name": "THQ",
+      "kind": "company",
+      "description": "The publisher of this game, its first release, later known for licensed and WWE games.",
+      "timestamp": "18:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/THQ",
+          "label": "Wikipedia: THQ",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Ed Bogas",
+      "kind": "person",
+      "description": "Composer of the game's thin-sounding soundtrack.",
+      "timestamp": "42:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ed_Bogas",
+          "label": "Wikipedia: Ed Bogas",
+          "source": "wikipedia",
+          "note": "American musician and composer (born 1942)"
+        },
+        {
+          "url": "https://pixelatedarcade.com/people/ed-bogas",
+          "label": "Ed Bogas on Pixelated Arcade",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Jeff Lefferts",
+      "kind": "person",
+      "description": "Credited with the game's sound programming; the transcript spells it Leffert.",
+      "timestamp": "42:42",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/person/7353/jeff-a-lefferts/",
+          "label": "Jeff A. Lefferts on MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tim Curry",
+      "kind": "person",
+      "description": "The actor who voiced Captain Hook in the animated series.",
+      "timestamp": "35:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tim_Curry",
+          "label": "Wikipedia: Tim Curry",
+          "source": "wikipedia",
+          "note": "British actor (1946–2026)"
+        }
+      ]
+    },
+    {
+      "name": "Hook",
+      "kind": "film_tv_music",
+      "description": "Spielberg's 1991 film with Robin Williams as a grown-up Peter Pan, released the same year as the game.",
+      "timestamp": "35:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hook_(film)",
+          "label": "Wikipedia: Hook (film)",
+          "source": "wikipedia",
+          "note": "1991 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Peter Pan (1953 film)",
+      "kind": "film_tv_music",
+      "description": "Disney's animated version, which the show has no connection to.",
+      "timestamp": "02:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_(1953_film)",
+          "label": "Wikipedia: Peter Pan (1953 film)",
+          "source": "wikipedia",
+          "note": "Animated Disney film"
+        }
+      ]
+    },
+    {
+      "name": "Peter Pan",
+      "kind": "other",
+      "description": "The J. M. Barrie character, originally a stage play and book, popular in school productions.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_(play_and_novel)",
+          "label": "Wikipedia: Peter Pan (play and novel)",
+          "source": "wikipedia",
+          "note": "1904 play and 1911 novel by J. M. Barrie"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "The hosts know Disney's Peter Pan mostly through its Neverland level.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
+          "label": "Wikipedia: Kingdom Hearts (video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts Birth by Sleep",
+      "kind": "game",
+      "description": "The Kingdom Hearts game where you explore Neverland proper, with great music.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_Birth_by_Sleep",
+          "label": "Wikipedia: Kingdom Hearts Birth by Sleep",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Organization XIII",
+      "kind": "event_or_term",
+      "description": "The Kingdom Hearts villain group whose Nobodies get names with an added X, as joked about with Captain Hook.",
+      "timestamp": "32:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Kingdom_Hearts_characters",
+          "label": "Wikipedia: List of Kingdom Hearts characters",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Tetsuya Nomura",
+      "kind": "person",
+      "description": "Kingdom Hearts director, jokingly sent the Captain Hook Nobody name.",
+      "timestamp": "33:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetsuya_Nomura",
+          "label": "Wikipedia: Tetsuya Nomura",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Compared to its raccoon tail flight and its chiptune music.",
+      "timestamp": "21:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "The hosts say the game could have run on this console with stick figures.",
+      "timestamp": "39:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Game & Watch",
+      "kind": "hardware",
+      "description": "Nintendo's handheld line, compared to the game's thin soundtrack.",
+      "timestamp": "42:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_%26_Watch",
+          "label": "Wikipedia: Game & Watch",
+          "source": "wikipedia",
+          "note": "Series of handheld electronic games by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Disney Vault",
+      "kind": "event_or_term",
+      "description": "Disney's practice of limited-time releases, which the show is effectively buried in.",
+      "timestamp": "40:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Disney_Vault",
+          "label": "Wikipedia: Disney Vault",
+          "source": "wikipedia",
+          "note": "Disney marketing term"
+        }
+      ]
+    },
+    {
+      "name": "Disney+",
+      "kind": "website_or_article",
+      "description": "Disney's streaming service, where the series is not available.",
+      "timestamp": "40:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Disney%2B",
+          "label": "Wikipedia: Disney+",
+          "source": "wikipedia",
+          "note": "American video streaming service"
+        }
+      ]
+    },
+    {
+      "name": "Nickelodeon",
+      "kind": "company",
+      "description": "THQ later made many Nickelodeon-licensed games.",
+      "timestamp": "18:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nickelodeon",
+          "label": "Wikipedia: Nickelodeon",
+          "source": "wikipedia",
+          "note": "American children's pay television channel"
+        }
+      ]
+    },
+    {
+      "name": "SpongeBob SquarePants",
+      "kind": "film_tv_music",
+      "description": "One of the secondary licenses THQ later made games for.",
+      "timestamp": "19:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+          "label": "Wikipedia: SpongeBob SquarePants",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Avatar: The Last Airbender",
+      "kind": "film_tv_music",
+      "description": "Another THQ license, with PS2-era games.",
+      "timestamp": "19:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Avatar%3A_The_Last_Airbender",
+          "label": "Wikipedia: Avatar: The Last Airbender",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Saints Row",
+      "kind": "game",
+      "description": "THQ franchise mentioned as a later highlight.",
+      "timestamp": "34:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saints_Row",
+          "label": "Wikipedia: Saints Row",
+          "source": "wikipedia",
+          "note": "Action-adventure video game series"
+        }
+      ]
+    },
+    {
+      "name": "Red Faction",
+      "kind": "game",
+      "description": "THQ franchise mentioned as a later highlight.",
+      "timestamp": "34:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Faction",
+          "label": "Wikipedia: Red Faction",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Destroy All Humans!",
+      "kind": "game",
+      "description": "THQ franchise mentioned as a later highlight.",
+      "timestamp": "34:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Destroy_All_Humans!",
+          "label": "Wikipedia: Destroy All Humans!",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Steven Spielberg",
+      "kind": "person",
+      "description": "Director of Hook, credited for its emotional nostalgia.",
+      "timestamp": "37:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+          "label": "Wikipedia: Steven Spielberg",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "John Williams",
+      "kind": "person",
+      "description": "Composed the music for Hook.",
+      "timestamp": "37:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Williams",
+          "label": "Wikipedia: John Williams",
+          "source": "wikipedia",
+          "note": "American composer and conductor (born 1932)"
+        }
+      ]
+    },
+    {
+      "name": "Robin Williams",
+      "kind": "person",
+      "description": "Played the grown-up Peter Pan in Hook.",
+      "timestamp": "36:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robin_Williams",
+          "label": "Wikipedia: Robin Williams",
+          "source": "wikipedia",
+          "note": "American actor and comedian (1951–2014)"
+        }
+      ]
+    },
+    {
+      "name": "Home Alone 2: Lost in New York",
+      "kind": "film_tv_music",
+      "description": "Tim Curry played the hotel concierge in this film.",
+      "timestamp": "35:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Home_Alone_2%3A_Lost_in_New_York",
+          "label": "Wikipedia: Home Alone 2: Lost in New York",
+          "source": "wikipedia",
+          "note": "1992 film by Chris Columbus"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's Essential Games List and its vote on whether this game is essential.",
+      "timestamp": "37:35",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

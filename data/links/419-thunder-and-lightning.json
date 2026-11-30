@@ -1,0 +1,354 @@
+{
+  "episode": 419,
+  "title": "419 - Thunder and Lightning",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "fd023471e272",
+  "items": [
+    {
+      "name": "Thunder & Lightning",
+      "kind": "game",
+      "description": "This episode's NES Breakout-style game starring Mr. Chin, with power-ups and hazards across 30 stages.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.giantbomb.com/games/3030-9327/",
+          "label": "Thunder & Lightning - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Thunder_%26_Lightning_(NES)",
+          "label": "Thunder & Lightning (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/thunder-and-lightning",
+          "label": "Thunder and Lightning - NES Guide",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Mr. Chin's Gourmet Paradise",
+      "kind": "game",
+      "description": "The earlier Game Boy puzzle platformer starring Mr. Chin, which the hosts say is nothing like this game.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://www.giantbomb.com/games/3030-3886/",
+          "label": "Mr. Chin's Gourmet Paradise - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "The Taito Breakout successor that added power-ups, and the game Thunder & Lightning is compared to.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "Breakout",
+      "kind": "game",
+      "description": "The Atari paddle-and-brick arcade game the hosts call single-player Pong.",
+      "timestamp": "01:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
+          "label": "Wikipedia: Breakout (video game)",
+          "source": "wikipedia",
+          "note": "1976 action video game"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "The classic paddle game the hosts compare Breakout to.",
+      "timestamp": "02:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tetris Effect",
+      "kind": "game",
+      "description": "Compared to Thunder & Lightning as an enhancement of a classic game, and as the model for an ultimate Breakout game.",
+      "timestamp": "04:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris_Effect",
+          "label": "Wikipedia: Tetris Effect",
+          "source": "wikipedia",
+          "note": "2018 puzzle video game"
+        }
+      ]
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Mentioned when describing the Turtle level as a reverse Tetris.",
+      "timestamp": "18:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Se7en",
+      "kind": "film_tv_music",
+      "description": "The 1995 film the hosts joke about while discussing seven deadly sins and regret.",
+      "timestamp": "05:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Seven_(1995_film)",
+          "label": "Wikipedia: Seven (1995 film)",
+          "source": "wikipedia",
+          "note": "1995 film by David Fincher"
+        }
+      ]
+    },
+    {
+      "name": "Scooby-Doo",
+      "kind": "film_tv_music",
+      "description": "Used as a comparison for the odd mix of Mr. Chin and the Thunder Warrior.",
+      "timestamp": "07:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scooby-Doo",
+          "label": "Wikipedia: Scooby-Doo",
+          "source": "wikipedia",
+          "note": "Warner Bros. media franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Texas Chain Saw Massacre",
+      "kind": "film_tv_music",
+      "description": "The horror film in the hosts' imagined Scooby-Doo crossover.",
+      "timestamp": "07:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Texas_Chain_Saw_Massacre",
+          "label": "Wikipedia: The Texas Chain Saw Massacre",
+          "source": "wikipedia",
+          "note": "1974 film by Tobe Hooper"
+        }
+      ]
+    },
+    {
+      "name": "Terrifier",
+      "kind": "film_tv_music",
+      "description": "A violent horror film series raised as proof audiences want extreme on-screen violence.",
+      "timestamp": "07:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Terrifier_(film_series)",
+          "label": "Wikipedia: Terrifier (film series)",
+          "source": "wikipedia",
+          "note": "Horror media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Hostel",
+      "kind": "film_tv_music",
+      "description": "The 2005 horror film cited as an example of shock for its own sake.",
+      "timestamp": "08:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hostel_(2005_film)",
+          "label": "Wikipedia: Hostel (2005 film)",
+          "source": "wikipedia",
+          "note": "Film by Eli Roth"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Used in an analogy about throwing a grenade in a football game, as missiles break Breakout's rules.",
+      "timestamp": "14:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Tool-assisted speedrun",
+      "kind": "event_or_term",
+      "description": "The hosts guess any speedrun of this game would be TAS, a run made with frame-by-frame tools.",
+      "timestamp": "22:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tool-assisted_speedrun",
+          "label": "Wikipedia: Tool-assisted speedrun",
+          "source": "wikipedia",
+          "note": "Video game technique"
+        }
+      ]
+    },
+    {
+      "name": "Ms. Pac-Man",
+      "kind": "game",
+      "description": "Its between-level cutscenes are the model for the story scenes the hosts wished this game had.",
+      "timestamp": "27:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ms._Pac-Man",
+          "label": "Wikipedia: Ms. Pac-Man",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Thunder & Lightning 2 / Block Carnival",
+      "kind": "game",
+      "description": "The arcade sequel, also known as Block Carnival, which the hosts watched in a long play video.",
+      "timestamp": "29:29",
+      "links": [
+        {
+          "url": "https://arcade-museum.com/Videogame/block-carnival",
+          "label": "Block Carnival - Arcade Museum",
+          "source": "other"
+        },
+        {
+          "url": "https://arcade-museum.com/Videogame/thunder-lightning-2",
+          "label": "Thunder & Lightning 2 - Arcade Museum",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Flappy Bird",
+      "kind": "game",
+      "description": "Compared as addictive but not a great game.",
+      "timestamp": "35:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flappy_Bird",
+          "label": "Wikipedia: Flappy Bird",
+          "source": "wikipedia",
+          "note": "2013 mobile game"
+        }
+      ]
+    },
+    {
+      "name": "Rez",
+      "kind": "game",
+      "description": "Its creator is proposed as the person to make a Breakout game where music is created as you break blocks.",
+      "timestamp": "35:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rez_(video_game)",
+          "label": "Wikipedia: Rez (video game)",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "MIDI",
+      "kind": "event_or_term",
+      "description": "The file format the hosts joke about pronouncing, in a music-driven Breakout idea.",
+      "timestamp": "36:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MIDI",
+          "label": "Wikipedia: MIDI",
+          "source": "wikipedia",
+          "note": "Connection standard for electronic musical instruments"
+        }
+      ]
+    },
+    {
+      "name": "Arkanoid: Revenge of Doh",
+      "kind": "game",
+      "description": "Found by Mike as the Arkanoid game people consider the ultimate Breakout-style game; it came to Famicom, not NES.",
+      "timestamp": "37:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid%3A_Revenge_of_Doh",
+          "label": "Wikipedia: Arkanoid: Revenge of Doh",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Arkanoid:_Revenge_of_Doh",
+          "label": "Arkanoid: Revenge of Doh - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese version of the NES, where Revenge of Doh was released.",
+      "timestamp": "37:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Ultima IV: Quest of the Avatar",
+      "kind": "game",
+      "description": "The next game teased for the show's upcoming episode.",
+      "timestamp": "38:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_IV%3A_Quest_of_the_Avatar",
+          "label": "Wikipedia: Ultima IV: Quest of the Avatar",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "420-ultima-quest-of-the-avatar",
+      "episode_title": "Ultima: Quest of the Avatar"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list where each game gets a vote on whether it is essential.",
+      "timestamp": "33:15",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

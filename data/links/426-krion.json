@@ -1,0 +1,460 @@
+{
+  "episode": 426,
+  "title": "426 - Krion",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ce1114b1ff2b",
+  "items": [
+    {
+      "name": "The Krion Conquest",
+      "kind": "game",
+      "description": "The episode's game: Vic Tokai's Mega Man-style NES shooter starring the witch Francesca.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Krion_Conquest",
+          "label": "Wikipedia: The Krion Conquest",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/the-krion-conquest/",
+          "label": "The Krion Conquest - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-16783/",
+          "label": "The Krion Conquest - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Krion%20Conquest%2C%20The%20%28USA%29_text.pdf",
+          "label": "The Krion Conquest manual - Internet Archive",
+          "source": "reference"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Magical Kids Doropie",
+      "kind": "game",
+      "description": "The Japanese original of the game, based on The Wizard of Oz, with easier difficulty and cutscenes.",
+      "timestamp": "07:06",
+      "links": [
+        {
+          "url": "https://www.destructoid.com/obscure-video-games-magical-doropie/",
+          "label": "Obscure Video Games: Magical Doropie - Destructoid",
+          "source": "other"
+        },
+        {
+          "url": "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/MagicalDoropie",
+          "label": "Magical Doropie - TV Tropes",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "The Capcom series this game closely copies, from sprites to health and death effects.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Mega Man's creator, which surprisingly never sued over this clone.",
+      "timestamp": "02:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "The Wizard of Oz",
+      "kind": "film_tv_music",
+      "description": "The L. Frank Baum story the Japanese original is based on; Doropie is Dorothy.",
+      "timestamp": "07:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Wonderful_Wizard_of_Oz",
+          "label": "Wikipedia: The Wonderful Wizard of Oz",
+          "source": "wikipedia",
+          "note": "1900 children's novel by L. Frank Baum"
+        }
+      ]
+    },
+    {
+      "name": "Tin Man",
+      "kind": "other",
+      "description": "The Wizard of Oz character the hosts joke you fight as a robot in the original.",
+      "timestamp": "07:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tin_Woodman",
+          "label": "Wikipedia: Tin Woodman",
+          "source": "wikipedia",
+          "note": "Character from Oz series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Source of the directional lift platforms compared to the broom.",
+      "timestamp": "21:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Directional Lift",
+      "kind": "event_or_term",
+      "description": "The arrow platforms in Super Mario Bros. 3 that move where you press.",
+      "timestamp": "23:55",
+      "links": [
+        {
+          "url": "https://mariowiki.com/Directional_Lift",
+          "label": "Directional Lift - Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Maker",
+      "kind": "game",
+      "description": "Where the hosts recall seeing arrow platforms more often.",
+      "timestamp": "21:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker",
+          "label": "Wikipedia: Super Mario Maker",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "G.I. Joe",
+      "kind": "game",
+      "description": "Previous episode's game, whose jetpack controls are compared to the broom.",
+      "timestamp": "21:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/G.I._Joe%3A_A_Real_American_Hero_(video_game)",
+          "label": "Wikipedia: G.I. Joe: A Real American Hero (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man 4",
+      "kind": "game",
+      "description": "Charge shot debuted here; the hosts joke Capcom took it from this game.",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_4",
+          "label": "Wikipedia: Mega Man 4",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Mega Man 3",
+      "kind": "game",
+      "description": "Source of Proto Man, compared to the Francesca clone boss.",
+      "timestamp": "32:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_3",
+          "label": "Wikipedia: Mega Man 3",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "394-mega-man-3",
+      "episode_title": "Mega Man 3"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Had a Dark Link clone boss before this game's Francesca clone.",
+      "timestamp": "31:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Its act structure and cutscenes inspired the Japanese version's presentation.",
+      "timestamp": "39:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Magic Knight Rayearth",
+      "kind": "film_tv_music",
+      "description": "Anime about magical girls piloting mechs, released a few years later.",
+      "timestamp": "42:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Knight_Rayearth",
+          "label": "Wikipedia: Magic Knight Rayearth",
+          "source": "wikipedia",
+          "note": "Japanese manga series by Clamp and its adaptations"
+        }
+      ]
+    },
+    {
+      "name": "Sakura Wars",
+      "kind": "game",
+      "description": "Sega series where women with magical abilities use mechs against demons.",
+      "timestamp": "42:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sakura_Wars",
+          "label": "Wikipedia: Sakura Wars",
+          "source": "wikipedia",
+          "note": "Japanese video game and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Aura Battler Dunbine",
+      "kind": "film_tv_music",
+      "description": "Anime about aura-powered mechs, cited as another magical mecha example.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aura_Battler_Dunbine",
+          "label": "Wikipedia: Aura Battler Dunbine",
+          "source": "wikipedia",
+          "note": "Japanese anime television series"
+        }
+      ]
+    },
+    {
+      "name": "Sailor Moon",
+      "kind": "film_tv_music",
+      "description": "Magical girl anime about to become huge when this game came out.",
+      "timestamp": "40:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sailor_Moon",
+          "label": "Wikipedia: Sailor Moon",
+          "source": "wikipedia",
+          "note": "Japanese manga series by Naoko Takeuchi"
+        }
+      ]
+    },
+    {
+      "name": "Magical girl",
+      "kind": "event_or_term",
+      "description": "The anime archetype of heroines with magical powers and costume changes.",
+      "timestamp": "40:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magical_girl",
+          "label": "Wikipedia: Magical girl",
+          "source": "wikipedia",
+          "note": "Genre of Japanese media"
+        }
+      ]
+    },
+    {
+      "name": "Lara Croft",
+      "kind": "other",
+      "description": "Tomb Raider heroine mentioned as a later female game protagonist.",
+      "timestamp": "41:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lara_Croft",
+          "label": "Wikipedia: Lara Croft",
+          "source": "wikipedia",
+          "note": "Fictional protagonist of Tomb Raider"
+        }
+      ]
+    },
+    {
+      "name": "God of War Ragnarök",
+      "kind": "game",
+      "description": "Example for why a chapter select shouldn't exist at release.",
+      "timestamp": "38:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/God_of_War_Ragnar%C3%B6k",
+          "label": "Wikipedia: God of War Ragnarök",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power Pad",
+      "kind": "hardware",
+      "description": "Accessory one host used to play the game.",
+      "timestamp": "33:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Nuzlocke",
+      "kind": "event_or_term",
+      "description": "Self-imposed Pokemon challenge, used to say the lack of continues isn't a deliberate challenge.",
+      "timestamp": "36:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nuzlocke",
+          "label": "Wikipedia: Nuzlocke",
+          "source": "wikipedia",
+          "note": "Fan-created challenge for the Pokémon franchise"
+        }
+      ]
+    },
+    {
+      "name": "Peter Pan and the Pirates",
+      "kind": "game",
+      "description": "Next episode's game, on the Essential Games List, based on a Fox Kids cartoon.",
+      "timestamp": "49:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_and_the_Pirates_(video_game)",
+          "label": "Wikipedia: Peter Pan and the Pirates (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/34494/foxs-peter-pan-the-pirates-the-revenge-of-captain-hook/",
+          "label": "Fox's Peter Pan & the Pirates - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Peter Pan and the Pirates (TV series)",
+      "kind": "film_tv_music",
+      "description": "The 65-episode Fox Kids cartoon the next game is based on.",
+      "timestamp": "49:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Pan_%26_the_Pirates",
+          "label": "Wikipedia: Peter Pan & the Pirates",
+          "source": "wikipedia",
+          "note": "1990 American television series"
+        }
+      ]
+    },
+    {
+      "name": "Fox Kids",
+      "kind": "company",
+      "description": "The TV block that aired the Peter Pan and the Pirates cartoon.",
+      "timestamp": "49:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fox_Kids",
+          "label": "Wikipedia: Fox Kids",
+          "source": "wikipedia",
+          "note": "Children's programming division of Fox"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games the hosts vote on.",
+      "timestamp": "44:47",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Polymarket",
+      "kind": "website_or_article",
+      "description": "Prediction market joked about as a subject for a future movie.",
+      "timestamp": "34:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Polymarket",
+          "label": "Wikipedia: Polymarket",
+          "source": "wikipedia",
+          "note": "American cryptocurrency-based prediction market"
+        }
+      ]
+    },
+    {
+      "name": "Kalshi",
+      "kind": "website_or_article",
+      "description": "Prediction market joked about alongside Polymarket.",
+      "timestamp": "34:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kalshi",
+          "label": "Wikipedia: Kalshi",
+          "source": "wikipedia",
+          "note": "American online prediction gambling company"
+        }
+      ]
+    }
+  ]
+}

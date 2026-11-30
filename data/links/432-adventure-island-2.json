@@ -1,0 +1,440 @@
+{
+  "episode": 432,
+  "title": "432 - Adventure Island 2",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a8dbc3b2bfc5",
+  "items": [
+    {
+      "name": "Adventure Island II",
+      "kind": "game",
+      "description": "The episode's main game: Master Higgins's 1991 NES sequel with dinosaur companions and an overworld map.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_II",
+          "label": "Wikipedia: Adventure Island II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.nintendolife.com/games/nes/adventure_island_ii",
+          "label": "Adventure Island II - Nintendo Life",
+          "source": "other"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Adventure_Island",
+          "label": "Adventure Island - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island",
+      "kind": "game",
+      "description": "The first NES game, last episode recorded before the pandemic; compared throughout.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_(video_game)",
+          "label": "Wikipedia: Adventure Island (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Adventure_Island",
+          "label": "Adventure Island - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/details/AdventureIslandNESHiResScans/Adventure%20Island%20-%20Manual%20%28Clearscan%29/page/n9/mode/2up",
+          "label": "Adventure Island (NES) manual scans",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "113-adventure-island",
+      "episode_title": "Adventure Island"
+    },
+    {
+      "name": "Takahashi Meijin",
+      "kind": "person",
+      "description": "Hudson Soft's famous spokesman who could press a button 16 times in a second; inspired Master Higgins.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Takahashi_Meijin",
+          "label": "Wikipedia: Takahashi Meijin",
+          "source": "wikipedia",
+          "note": "Japanese businessman"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2022/05/random-at-63-takahashi-meijin-still-boasts-a-ludicrously-quick-trigger-finger",
+          "label": "Takahashi Meijin still boasts a quick trigger finger - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Developer and publisher of the Adventure Island series.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "COVID-19 pandemic",
+      "kind": "event_or_term",
+      "description": "The hosts joke about it, since the first Adventure Island episode was the last recorded before it.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+          "label": "Wikipedia: COVID-19 pandemic",
+          "source": "wikipedia",
+          "note": "Pandemic caused by SARS-CoV-2"
+        }
+      ]
+    },
+    {
+      "name": "Survivor",
+      "kind": "film_tv_music",
+      "description": "TV reality show joked about with the 39 days, 18 people, one survivor line.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+          "label": "Wikipedia: Survivor (American TV series)",
+          "source": "wikipedia",
+          "note": "American reality television series"
+        }
+      ]
+    },
+    {
+      "name": "Jeff Probst",
+      "kind": "person",
+      "description": "Host of Survivor, joked about as appearing in the game.",
+      "timestamp": "05:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeff_Probst",
+          "label": "Wikipedia: Jeff Probst",
+          "source": "wikipedia",
+          "note": "American television host (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Platformer the hosts keep comparing Adventure Island II against.",
+      "timestamp": "04:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Compared for speed and its timer; covered in a past April Fools episode.",
+      "timestamp": "04:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Yoshi",
+      "kind": "other",
+      "description": "Mario's dinosaur companion, compared to Adventure Island II's dinosaurs.",
+      "timestamp": "07:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshi",
+          "label": "Wikipedia: Yoshi",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario World",
+      "kind": "game",
+      "description": "SNES game, out in Japan at the time; its Yoshi and cape resemble the dinosaurs and pteranodon.",
+      "timestamp": "07:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_World",
+          "label": "Wikipedia: Super Mario World",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pteranodon",
+      "kind": "event_or_term",
+      "description": "The flying dinosaur companion, which lets you skip over most of a stage.",
+      "timestamp": "10:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pteranodon",
+          "label": "Wikipedia: Pteranodon",
+          "source": "wikipedia",
+          "note": "Genus of pterosaur of the Late Cretaceous"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "NES game with similar skip-the-level issues and slopes.",
+      "timestamp": "11:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Kirby's Dream Land",
+      "kind": "game",
+      "description": "Game Boy game Joe loved as a kid; has a similar end-of-stage bonus mechanic.",
+      "timestamp": "26:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby's_Dream_Land",
+          "label": "Wikipedia: Kirby's Dream Land",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "Cheat device used with a code to unlock Adventure Island II's debug menu.",
+      "timestamp": "22:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        },
+        {
+          "url": "https://almarsguides.com/Retro/Walkthroughs/NES/Games/AdventureIslandII/GameGenie/DebugModeCodes/",
+          "label": "Adventure Island II Game Genie debug mode codes - Almar's Guides",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Konami Code",
+      "kind": "event_or_term",
+      "description": "Famous cheat code the hosts contrast with the game's world select code.",
+      "timestamp": "21:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami_Code",
+          "label": "Wikipedia: Konami Code",
+          "source": "wikipedia",
+          "note": "Cheat code, originally for Konami games"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Series joked about for its long cheat codes.",
+      "timestamp": "21:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Wonder Boy",
+      "kind": "game",
+      "description": "Sega arcade game the original Adventure Island was meant to port.",
+      "timestamp": "28:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonder_Boy_(video_game)",
+          "label": "Wikipedia: Wonder Boy (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/wonder-boy/",
+          "label": "Wonder Boy - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Wonder Boy in Monster Land",
+      "kind": "game",
+      "description": "Wonder Boy sequel with RPG elements, a different direction from Adventure Island.",
+      "timestamp": "28:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonder_Boy_in_Monster_Land",
+          "label": "Wikipedia: Wonder Boy in Monster Land",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wonder Boy III: The Dragon's Trap",
+      "kind": "game",
+      "description": "Third Wonder Boy game with RPG and exploration elements.",
+      "timestamp": "29:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonder_Boy_III%3A_The_Dragon's_Trap",
+          "label": "Wikipedia: Wonder Boy III: The Dragon's Trap",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega",
+      "kind": "company",
+      "description": "Publisher of the Wonder Boy series.",
+      "timestamp": "28:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega",
+          "label": "Wikipedia: Sega",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man 2",
+      "kind": "game",
+      "description": "A sequel that kept doing the original thing, like Adventure Island II.",
+      "timestamp": "33:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_2",
+          "label": "Wikipedia: Mega Man 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "190-mega-man-2",
+      "episode_title": "MEGA MAN 2"
+    },
+    {
+      "name": "Ninja Gaiden II: The Dark Sword of Chaos",
+      "kind": "game",
+      "description": "Another NES sequel that kept the original formula.",
+      "timestamp": "33:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_II%3A_The_Dark_Sword_of_Chaos",
+          "label": "Wikipedia: Ninja Gaiden II: The Dark Sword of Chaos",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "308-ninja-gaiden-ii-the-dark-sword-of-chaos",
+      "episode_title": "Ninja Gaiden II: The Dark Sword of Chaos"
+    },
+    {
+      "name": "Wayne Gretzky Hockey",
+      "kind": "game",
+      "description": "An episode Mike missed.",
+      "timestamp": "30:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky_Hockey",
+          "label": "Wikipedia: Wayne Gretzky Hockey",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "430-wayne-gretzky-hockey",
+      "episode_title": "Wayne Gretzky Hockey"
+    },
+    {
+      "name": "Zombie Nation",
+      "kind": "game",
+      "description": "The previous episode, which Mike missed.",
+      "timestamp": "30:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zombie_Nation_(video_game)",
+          "label": "Wikipedia: Zombie Nation (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "431-zombie-nation",
+      "episode_title": "Zombie Nation"
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "Menu-based strategy game asked about when discussing missed episodes.",
+      "timestamp": "30:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition",
+          "label": "Wikipedia: Nobunaga's Ambition",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, voted on at the end.",
+      "timestamp": "29:12",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

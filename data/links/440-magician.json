@@ -1,0 +1,269 @@
+{
+  "episode": 440,
+  "title": "440 - Magician",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "781eb953a4ea",
+  "items": [
+    {
+      "name": "Magician",
+      "kind": "game",
+      "description": "The episode's game: a 1991 side-scrolling action RPG where Paul builds spells from phonemes to defeat Abadon.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magician_(video_game)",
+          "label": "Wikipedia: Magician (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://tcrf.net/Magician_(NES)",
+          "label": "Magician (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/magician",
+          "label": "Magician - NES Guide",
+          "source": "reference"
+        },
+        {
+          "url": "https://mail.nesworld.com/manuals/magician.txt",
+          "label": "Magician manual text",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Eurocom Entertainment Software",
+      "kind": "company",
+      "description": "British studio that developed Magician as its very first game, reportedly working out of a barn.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eurocom",
+          "label": "Wikipedia: Eurocom",
+          "source": "wikipedia",
+          "note": "British video game developer (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Taxan",
+      "kind": "company",
+      "description": "Publisher of Magician, which was one of the last games it released.",
+      "timestamp": "40:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taxan",
+          "label": "Wikipedia: Taxan",
+          "source": "wikipedia",
+          "note": "Japanese video game brand"
+        }
+      ]
+    },
+    {
+      "name": "Chris Shrigley",
+      "kind": "person",
+      "description": "Original Eurocom developer who released Magician's source code for educational use in 2012.",
+      "timestamp": "53:30",
+      "links": [
+        {
+          "url": "https://shrigley.com/?p=2",
+          "label": "Source Code Archive - Chris Shrigley",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Faxanadu",
+      "kind": "game",
+      "description": "Side-scrolling action RPG the hosts compare Magician to.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Faxanadu",
+          "label": "Wikipedia: Faxanadu",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "207-faxanadu",
+      "episode_title": "Faxanadu"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Side-scrolling action game compared with Faxanadu and Magician.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Eternal Darkness: Sanity's Requiem",
+      "kind": "game",
+      "description": "GameCube game with a similar phoneme-based spell system, sanity meter and shields.",
+      "timestamp": "19:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eternal_Darkness",
+          "label": "Wikipedia: Eternal Darkness",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island II",
+      "kind": "game",
+      "description": "Recent NES side-scroller with a hunger system where you must keep eating.",
+      "timestamp": "25:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_II",
+          "label": "Wikipedia: Adventure Island II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "432-adventure-island-ii",
+      "episode_title": "Adventure Island II"
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "Cheat device mentioned as a way to give yourself every powerful spell.",
+      "timestamp": "17:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        }
+      ]
+    },
+    {
+      "name": "Skyrim",
+      "kind": "game",
+      "description": "Open-world RPG the hosts cite as a model for creative use of spells.",
+      "timestamp": "33:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Baldur's Gate",
+      "kind": "game",
+      "description": "RPG cited for letting players use spells creatively in quests.",
+      "timestamp": "34:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldur's_Gate_(video_game)",
+          "label": "Wikipedia: Baldur's Gate (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ikari III: The Rescue",
+      "kind": "game",
+      "description": "NES game referenced when joking that Magician abandoned guns for projectile spells.",
+      "timestamp": "42:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_III%3A_The_Rescue",
+          "label": "Wikipedia: Ikari III: The Rescue",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "437-ikari-iii-the-rescue",
+      "episode_title": "Ikari III: The Rescue"
+    },
+    {
+      "name": "PlayStation 5",
+      "kind": "hardware",
+      "description": "Console the host cites as part of how video games have evolved since the NES.",
+      "timestamp": "24:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+          "label": "Wikipedia: PlayStation 5",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Apple Inc.",
+      "kind": "company",
+      "description": "Famously started in a garage, compared to Eurocom's barn.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_Inc.",
+          "label": "Wikipedia: Apple Inc.",
+          "source": "wikipedia",
+          "note": "American multinational technology company"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the show covers; Magician has a battery save with limited saves.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Spotify",
+      "kind": "company",
+      "description": "Platform where listeners can leave comments on episodes.",
+      "timestamp": "58:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spotify",
+          "label": "Wikipedia: Spotify",
+          "source": "wikipedia",
+          "note": "Swedish audio streaming service"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list, to which the hosts decide not to add Magician.",
+      "timestamp": "54:18",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

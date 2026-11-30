@@ -1,0 +1,556 @@
+{
+  "episode": 434,
+  "title": "434 - Double Dragon III",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a8846097a5c5",
+  "items": [
+    {
+      "name": "Double Dragon III: The Sacred Stones",
+      "kind": "game",
+      "description": "The episode's game: the NES beat-em-up where Billy and Jimmy hunt sacred stones after Marion is kidnapped.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_III%3A_The_Sacred_Stones",
+          "label": "Wikipedia: Double Dragon III: The Sacred Stones",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/double-dragon-iii-nes/",
+          "label": "Hardcore Gaming 101: Double Dragon III (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/72001/",
+          "label": "MobyGames: Double Dragon III: The Sacred Stones",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Double_Dragon_III:_The_Sacred_Stones",
+          "label": "The Cutting Room Floor: Double Dragon III",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "The original game; has dedicated punch and kick buttons and a Billy-versus-Jimmy two-player ending.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Double Dragon II: The Revenge",
+      "kind": "game",
+      "description": "The previous game, which Double Dragon III picks up after; has lives and no dedicated kick button.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_II%3A_The_Revenge",
+          "label": "Wikipedia: Double Dragon II: The Revenge",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon (franchise)",
+      "kind": "other",
+      "description": "The beat-em-up series the hosts survey, from the arcade original to the 2023 entry.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon",
+          "label": "Wikipedia: Double Dragon",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games list",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games; both earlier Double Dragons are on it, this one is not.",
+      "timestamp": "00:41",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Technos Japan",
+      "kind": "company",
+      "description": "Developer of the NES game and the franchise; went bankrupt in 1996.",
+      "timestamp": "06:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Techn%C5%8Ds_Japan",
+          "label": "Wikipedia: Technōs Japan",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "North American publisher, which overproduced the game and left 500,000 copies unsold.",
+      "timestamp": "06:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Bimmy typo",
+      "kind": "event_or_term",
+      "description": "The two-player intro misspells Billy as Bimmy, a famous typo later referenced in the series.",
+      "timestamp": "04:54",
+      "links": [
+        {
+          "url": "https://www.nintendolife.com/games/nes/double_dragon_iii_the_sacred_stones/review",
+          "label": "Nintendo Life review (mentions the Bimmy typo)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon 3: The Rosetta Stone (arcade)",
+      "kind": "game",
+      "description": "The arcade original, built by another team, with a pay-to-upgrade shop.",
+      "timestamp": "06:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_3%3A_The_Rosetta_Stone",
+          "label": "Wikipedia: Double Dragon 3: The Rosetta Stone",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/double-dragon-3-arcade/",
+          "label": "Hardcore Gaming 101: Double Dragon 3 (Arcade)",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1841/",
+          "label": "MobyGames: Double Dragon 3: The Rosetta Stone",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rosetta Stone",
+      "kind": "event_or_term",
+      "description": "The artifact the arcade and Famicom versions chase, replaced by sacred stones in the NES version.",
+      "timestamp": "06:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rosetta_Stone",
+          "label": "Wikipedia: Rosetta Stone",
+          "source": "wikipedia",
+          "note": "Egyptian stele with three versions of a 196 BC decree"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "The franchise whose NES game one host beat as a kid.",
+      "timestamp": "02:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Example of a game you play for the story.",
+      "timestamp": "02:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Cited as an NES game that managed cinematic storytelling.",
+      "timestamp": "22:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "The fighting game the hosts say feels more globetrotting despite single-screen stages.",
+      "timestamp": "23:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Chun-Li",
+      "kind": "person",
+      "description": "Street Fighter character whose kick the spin kick resembles.",
+      "timestamp": "11:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chun-Li",
+          "label": "Wikipedia: Chun-Li",
+          "source": "wikipedia",
+          "note": "Street Fighter character"
+        }
+      ]
+    },
+    {
+      "name": "Final Fight",
+      "kind": "game",
+      "description": "Capcom's 1989 beat-em-up that made Double Dragon look dated.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fight",
+          "label": "Wikipedia: Final Fight",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Maker of Final Fight and Street Fighter.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console where Final Fight later arrived.",
+      "timestamp": "35:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console where Final Fight later arrived.",
+      "timestamp": "35:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VI",
+      "kind": "game",
+      "description": "Game with Sabin's input-based Blitz moves, discussed as a fighting-game RPG idea.",
+      "timestamp": "36:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VI",
+          "label": "Wikipedia: Final Fantasy VI",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter 6",
+      "kind": "game",
+      "description": "Has a fighting-game RPG mode.",
+      "timestamp": "36:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_6",
+          "label": "Wikipedia: Street Fighter 6",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil 9",
+      "kind": "game",
+      "description": "Joked about when imagining multiple endings.",
+      "timestamp": "28:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_Requiem",
+          "label": "Wikipedia: Resident Evil Requiem",
+          "source": "wikipedia",
+          "note": "2026 video game"
+        }
+      ]
+    },
+    {
+      "name": "Winners Don't Use Drugs",
+      "kind": "event_or_term",
+      "description": "FBI anti-drug screen on arcade machines, seen in the arcade game's video.",
+      "timestamp": "37:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winners_Don't_Use_Drugs",
+          "label": "Wikipedia: Winners Don't Use Drugs",
+          "source": "wikipedia",
+          "note": "American anti-drug slogan"
+        },
+        {
+          "url": "https://inverse.com/article/5193-how-the-f-b-i-made-winners-don-t-use-drugs-the-arcade-motto-of-the-90s",
+          "label": "How the F.B.I. Made 'Winners Don't Use Drugs' the Arcade Motto of the '90s",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "William S. Sessions",
+      "kind": "person",
+      "description": "FBI director whose name appeared on the arcade anti-drug screen.",
+      "timestamp": "37:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/William_S._Sessions",
+          "label": "Wikipedia: William S. Sessions",
+          "source": "wikipedia",
+          "note": "American judge (1930–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Super Double Dragon",
+      "kind": "game",
+      "description": "Next Double Dragon on the SNES, coming in 1992.",
+      "timestamp": "38:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Double_Dragon",
+          "label": "Wikipedia: Super Double Dragon",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon 4",
+      "kind": "game",
+      "description": "2017 sequel from Arc System Works, poorly reviewed.",
+      "timestamp": "38:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_IV",
+          "label": "Wikipedia: Double Dragon IV",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Double Dragon (Neo Geo)",
+      "kind": "game",
+      "description": "1995 Neo Geo fighting game spinoff.",
+      "timestamp": "38:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(1995_video_game)",
+          "label": "Wikipedia: Double Dragon (1995 video game)",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Arc System Works",
+      "kind": "company",
+      "description": "Acquired Million in 2015 and made Double Dragon 4.",
+      "timestamp": "38:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arc_System_Works",
+          "label": "Wikipedia: Arc System Works",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon Gaiden: Rise of the Dragons",
+      "kind": "game",
+      "description": "2023 entry that was better reviewed.",
+      "timestamp": "38:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_Gaiden%3A_Rise_of_the_Dragons",
+          "label": "Wikipedia: Double Dragon Gaiden: Rise of the Dragons",
+          "source": "wikipedia",
+          "note": "2023 beat 'em up video game"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Franchise mentioned as successfully changing its formula.",
+      "timestamp": "42:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Battletoads & Double Dragon",
+      "kind": "game",
+      "description": "Upcoming NES crossover the hosts have not played yet.",
+      "timestamp": "42:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battletoads%2FDouble_Dragon",
+          "label": "Wikipedia: Battletoads/Double Dragon",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Battletoads",
+      "kind": "game",
+      "description": "Game the hosts have not covered on the podcast yet.",
+      "timestamp": "42:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)",
+          "label": "Wikipedia: Battletoads (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Flying Warriors",
+      "kind": "game",
+      "description": "Next episode's game, which the hosts guess about.",
+      "timestamp": "43:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flying_Warriors",
+          "label": "Wikipedia: Flying Warriors",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "435-flying-warriors",
+      "episode_title": "Flying Warriors"
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "The show's Patreon, patreon.com/nostalgia, with free posts.",
+      "timestamp": "43:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Streets of Rage",
+      "kind": "game",
+      "description": "Another beat-em-up that out-competes Double Dragon.",
+      "timestamp": "41:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Streets_of_Rage",
+          "label": "Wikipedia: Streets of Rage",
+          "source": "wikipedia",
+          "note": "Video game series by Sega"
+        }
+      ]
+    },
+    {
+      "name": "Cleopatra",
+      "kind": "person",
+      "description": "The Famicom version's final boss; Princess Noiram in the NES version.",
+      "timestamp": "27:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cleopatra",
+          "label": "Wikipedia: Cleopatra",
+          "source": "wikipedia",
+          "note": "Pharaoh of Egypt from 51 to 30 BC"
+        }
+      ]
+    }
+  ]
+}
