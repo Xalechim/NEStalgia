@@ -1,0 +1,667 @@
+{
+  "episode": 89,
+  "title": "089 - Wizards & Warriors",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ec9c3226425b",
+  "items": [
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "Today's game: Kuros the Night Warrior explores Elrond to rescue a princess from the wizard Malkil.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/wizards-and-warriors/",
+          "label": "Hardcore Gaming 101: Wizards & Warriors",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Wizards%20%26%20Warriors%20%28USA%29_text.pdf",
+          "label": "Wizards & Warriors manual (archive.org)",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Wizards_%26_Warriors",
+          "label": "The Cutting Room Floor: Wizards & Warriors",
+          "source": "reference"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The British developer of Wizards & Warriors, working on graph paper at this stage.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "The publisher of Wizards & Warriors.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "David Wise",
+      "kind": "person",
+      "description": "Composer of the game's famous theme, later known for Donkey Kong Country.",
+      "timestamp": "06:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Wise_(composer)",
+          "label": "Wikipedia: David Wise (composer)",
+          "source": "wikipedia",
+          "note": "English video game composer"
+        },
+        {
+          "url": "https://ocremix.org/remix/OCR01034",
+          "label": "OC ReMix: Wise Wizards, Old Warriors",
+          "source": "other"
+        },
+        {
+          "url": "https://www.nintendojo.com/features/interviews/interview-david-wise/3",
+          "label": "Interview: David Wise (Nintendojo)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "The only other Rare game the hosts had played so far, and a controversial Essential pick.",
+      "timestamp": "01:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Banjo-Kazooie",
+      "kind": "game",
+      "description": "Rare classic, listed among its later games and collectathons.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
+          "label": "Wikipedia: Banjo-Kazooie",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "GoldenEye 007",
+      "kind": "game",
+      "description": "Rare's Nintendo 64 shooter.",
+      "timestamp": "01:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GoldenEye_007",
+          "label": "Wikipedia: GoldenEye 007",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Perfect Dark Zero",
+      "kind": "game",
+      "description": "Rare's Xbox 360 prequel, joked about with a wrong title.",
+      "timestamp": "01:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Perfect_Dark_Zero",
+          "label": "Wikipedia: Perfect Dark Zero",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Battletoads",
+      "kind": "game",
+      "description": "Rare's NES brawler, named in the list of its games.",
+      "timestamp": "01:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battletoads_(1991_video_game)",
+          "label": "Wikipedia: Battletoads (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Killer Instinct",
+      "kind": "game",
+      "description": "Rare fighting game franchise.",
+      "timestamp": "01:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Killer_Instinct",
+          "label": "Wikipedia: Killer Instinct",
+          "source": "wikipedia",
+          "note": "Series of fighting video games"
+        }
+      ]
+    },
+    {
+      "name": "Conker's Bad Fur Day",
+      "kind": "game",
+      "description": "Rare's mature Nintendo 64 platformer, joked about as 'Worser Fur Day'.",
+      "timestamp": "01:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Conker's_Bad_Fur_Day",
+          "label": "Wikipedia: Conker's Bad Fur Day",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Nintendo also mapped its levels on graph paper.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Another Nintendo game designed on graph paper.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Nintendo game also designed on graph paper.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "An earlier NES game Mike says this one reminded him of in vibe.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Twisted Metal: Black",
+      "kind": "game",
+      "description": "Its manual, styled like psych ward records, was Sean's example of an in-world manual.",
+      "timestamp": "07:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twisted_Metal%3A_Black",
+          "label": "Wikipedia: Twisted Metal: Black",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "An example of a collectathon, and of losing coins when you die.",
+      "timestamp": "14:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Diddy Kong Racing",
+      "kind": "game",
+      "description": "Another Rare title known for collecting.",
+      "timestamp": "14:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diddy_Kong_Racing",
+          "label": "Wikipedia: Diddy Kong Racing",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "The game that popularized collectathons.",
+      "timestamp": "15:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Compared to the game's vertical climbing sections.",
+      "timestamp": "23:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "The Last of Us",
+      "kind": "game",
+      "description": "Example of a game that respawns you right after dying.",
+      "timestamp": "25:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us",
+          "label": "Wikipedia: The Last of Us",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Used as a model of checkpoint and continue punishment.",
+      "timestamp": "27:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Roguelike",
+      "kind": "event_or_term",
+      "description": "Genre of procedurally generated games where deaths feel less repetitive.",
+      "timestamp": "29:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roguelike",
+          "label": "Wikipedia: Roguelike",
+          "source": "wikipedia",
+          "note": "Subgenre of role-playing video games"
+        }
+      ]
+    },
+    {
+      "name": "The Binding of Isaac",
+      "kind": "game",
+      "description": "Example of a roguelike with unlocks.",
+      "timestamp": "30:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac_(video_game)",
+          "label": "Wikipedia: The Binding of Isaac (video game)",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Streets of Rogue",
+      "kind": "game",
+      "description": "A roguelike Sean recently played.",
+      "timestamp": "30:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Streets_of_Rogue",
+          "label": "Wikipedia: Streets of Rogue",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Imagined as a Zelda sequel with unlockable chest items.",
+      "timestamp": "30:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Its horror-movie bosses are compared to this game's bosses.",
+      "timestamp": "39:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "Mike compares the castle climb to a slippery level in this game.",
+      "timestamp": "47:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gandalf",
+      "kind": "person",
+      "description": "Malkil resembles this wizard from The Lord of the Rings.",
+      "timestamp": "48:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gandalf",
+          "label": "Wikipedia: Gandalf",
+          "source": "wikipedia",
+          "note": "Fictional character created by J. R. R. Tolkien"
+        }
+      ]
+    },
+    {
+      "name": "Ganondorf",
+      "kind": "person",
+      "description": "Malkil's teleporting is compared to this Zelda villain.",
+      "timestamp": "49:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ganon",
+          "label": "Wikipedia: Ganon",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Dungeons & Dragons",
+      "kind": "game",
+      "description": "The power-up names have an archaic D&D feel.",
+      "timestamp": "36:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+          "label": "Wikipedia: Dungeons & Dragons",
+          "source": "wikipedia",
+          "note": "Fantasy role-playing game"
+        }
+      ]
+    },
+    {
+      "name": "Ironsword: Wizards & Warriors II",
+      "kind": "game",
+      "description": "The 1989 NES sequel.",
+      "timestamp": "57:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ironsword%3A_Wizards_%26_Warriors_II",
+          "label": "Wikipedia: Ironsword: Wizards & Warriors II",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "243-ironsword-wizards-warriors-ii",
+      "episode_title": "Ironsword: Wizards & Warriors II"
+    },
+    {
+      "name": "Wizards & Warriors III: Kuros: Visions of Power",
+      "kind": "game",
+      "description": "The 1992 NES sequel.",
+      "timestamp": "57:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors_III%3A_Kuros%3A_Visions_of_Power",
+          "label": "Wikipedia: Wizards & Warriors III: Kuros: Visions of Power",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizards & Warriors X: The Fortress of Fear",
+      "kind": "game",
+      "description": "The 1990 Game Boy entry in the series.",
+      "timestamp": "58:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors_X%3A_The_Fortress_of_Fear",
+          "label": "Wikipedia: Wizards & Warriors X: The Fortress of Fear",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizards & Warriors Worlds of Power",
+      "kind": "other",
+      "description": "Scholastic chapter book based on the game, with upside-down hints.",
+      "timestamp": "59:07",
+      "links": [
+        {
+          "url": "https://openlibrary.org/books/OL21565645M",
+          "label": "Wizards & Warriors (Worlds of Power) on Open Library",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "OverClocked ReMix",
+      "kind": "website_or_article",
+      "description": "Fan remix site where Wise was interviewed about the theme.",
+      "timestamp": "53:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/OverClocked_ReMix",
+          "label": "Wikipedia: OverClocked ReMix",
+          "source": "wikipedia",
+          "note": "Video game music community, founded 1999"
+        }
+      ]
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "Cheat device that lets you access the cut map item.",
+      "timestamp": "51:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "Series Wise is best known for scoring.",
+      "timestamp": "06:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Wizards & Warriors 3 came out one year after the SNES release.",
+      "timestamp": "57:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "One of the 1987 games to remember for the best-of episode.",
+      "timestamp": "1:07:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Elevator Action",
+      "kind": "game",
+      "description": "Another 1987 game mentioned for the best-of episode.",
+      "timestamp": "1:07:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action",
+          "label": "Wikipedia: Elevator Action",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "055-elevator-action",
+      "episode_title": "ELEVATOR ACTION"
+    },
+    {
+      "name": "Alpha Mission",
+      "kind": "game",
+      "description": "1987 shmup mentioned for the best-of episode.",
+      "timestamp": "1:07:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alpha_Mission",
+          "label": "Wikipedia: Alpha Mission",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "074-alpha-mission",
+      "episode_title": "ALPHA MISSION"
+    },
+    {
+      "name": "Great Eagles",
+      "kind": "event_or_term",
+      "description": "The famous 'why not just fly the eagles' argument from The Lord of the Rings.",
+      "timestamp": "46:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eagles_in_Middle-earth",
+          "label": "Wikipedia: Eagles in Middle-earth",
+          "source": "wikipedia",
+          "note": "Animal from J. R. R. Tolkien's legendarium"
+        }
+      ]
+    }
+  ]
+}

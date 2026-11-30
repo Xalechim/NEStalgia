@@ -1,0 +1,582 @@
+{
+  "episode": 59,
+  "title": "059 - The 3-D Battles of Worldrunner",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "89858beeb293",
+  "items": [
+    {
+      "name": "The 3-D Battles of WorldRunner",
+      "kind": "game",
+      "description": "The episode's game: Square's 1987 pseudo-3D runner with optional red and blue glasses mode, published in North America by Acclaim.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_3-D_Battles_of_WorldRunner",
+          "label": "Wikipedia: The 3-D Battles of WorldRunner",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/3-D_WorldRunner",
+          "label": "3-D WorldRunner - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/wd/3030-1532/",
+          "label": "3-D WorldRunner - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Square",
+      "kind": "company",
+      "description": "The developer, then struggling, before it merged with Enix; the hosts joke about the Square Enix name.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_(video_game_company)",
+          "label": "Wikipedia: Square (video game company)",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Square Enix",
+      "kind": "company",
+      "description": "The modern merged company the hosts discuss and debate the pronunciation of.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_Enix",
+          "label": "Wikipedia: Square Enix",
+          "source": "wikipedia",
+          "note": "Japanese entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Enix",
+      "kind": "company",
+      "description": "Square's later merger partner, which the hosts say was failing at the time.",
+      "timestamp": "00:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Enix",
+          "label": "Wikipedia: Enix",
+          "source": "wikipedia",
+          "note": "Japanese video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Space Harrier",
+      "kind": "game",
+      "description": "Sega's arcade shooter that the hosts say WorldRunner's boss fights copy.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Harrier",
+          "label": "Wikipedia: Space Harrier",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball",
+      "kind": "film_tv_music",
+      "description": "Goku's Kamehameha wave comes up while describing the game's shots.",
+      "timestamp": "01:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball",
+          "label": "Wikipedia: Dragon Ball",
+          "source": "wikipedia",
+          "note": "Japanese media franchise created by Akira Toriyama"
+        }
+      ]
+    },
+    {
+      "name": "Windows 95",
+      "kind": "other",
+      "description": "Mike's lost memory of a 3D red and blue glasses dinosaur museum game on this system.",
+      "timestamp": "05:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Windows_95",
+          "label": "Wikipedia: Windows 95",
+          "source": "wikipedia",
+          "note": "1995 Microsoft operating system version"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "The planets' checkered ground resembles Sonic's special bonus stages.",
+      "timestamp": "11:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Sonic the Hedgehog 3",
+      "kind": "game",
+      "description": "The hosts say its bonus stage seems inspired by WorldRunner's ground.",
+      "timestamp": "11:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_3",
+          "label": "Wikipedia: Sonic the Hedgehog 3",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Chrome Dinosaur Game",
+      "kind": "other",
+      "description": "The offline browser T-Rex jumping game compared to WorldRunner's gameplay.",
+      "timestamp": "15:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dinosaur_Game",
+          "label": "Wikipedia: Dinosaur Game",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Job Simulator",
+      "kind": "game",
+      "description": "A launch-era VR game used to imagine future podcasts looking back at early VR.",
+      "timestamp": "17:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Job_Simulator",
+          "label": "Wikipedia: Job Simulator",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "Published the game in North America since Square was too small to do it.",
+      "timestamp": "18:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Hironobu Sakaguchi",
+      "kind": "person",
+      "description": "Square's Final Fantasy creator who worked on this game.",
+      "timestamp": "18:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi",
+          "label": "Wikipedia: Hironobu Sakaguchi",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Square's famous RPG series, directed by Sakaguchi, which this game's team went on to make.",
+      "timestamp": "18:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "A PS1-era entry Sakaguchi produced.",
+      "timestamp": "19:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Used as a comparison for how a producer relates to a director.",
+      "timestamp": "19:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Nobuo Uematsu",
+      "kind": "person",
+      "description": "Final Fantasy composer who scored this game; on leave from illness at recording time.",
+      "timestamp": "20:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobuo_Uematsu",
+          "label": "Wikipedia: Nobuo Uematsu",
+          "source": "wikipedia",
+          "note": "Japanese composer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Nasir Gebelli",
+      "kind": "person",
+      "description": "The Iranian-American programmer of the game, also known for Final Fantasy I to III and Secret of Mana.",
+      "timestamp": "23:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nasir_Gebelli",
+          "label": "Wikipedia: Nasir Gebelli",
+          "source": "wikipedia",
+          "note": "American video game designer (born 1957)"
+        },
+        {
+          "url": "https://www.mobygames.com/person/82501/",
+          "label": "Nasir Gebelli - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://timeextension.com/news/2024/12/the-elusive-programming-genius-behind-final-fantasy-and-secret-of-mana-breaks-his-decades-long-silence",
+          "label": "The Elusive Programming Genius Behind Final Fantasy Breaks His Silence - Time Extension",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Secret of Mana",
+      "kind": "game",
+      "description": "Another game Gebelli programmed.",
+      "timestamp": "23:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Secret_of_Mana",
+          "label": "Wikipedia: Secret of Mana",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "One of the computers Gebelli programmed games for before Square.",
+      "timestamp": "23:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Tobidase Daisakusen Part 2",
+      "kind": "game",
+      "description": "The Famicom-only sequel, whose Japanese name the hosts attempt to pronounce.",
+      "timestamp": "27:00",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Tobidase_Daisakusen",
+          "label": "Tobidase Daisakusen - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Famicom Disk System",
+      "kind": "hardware",
+      "description": "Disk-based add-on where the original game appeared and where the anti-piracy trick worked.",
+      "timestamp": "29:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Chocobo Racing",
+      "kind": "game",
+      "description": "PS1 racer where Jumpin' Jack is the final secret character.",
+      "timestamp": "31:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chocobo_Racing",
+          "label": "Wikipedia: Chocobo Racing",
+          "source": "wikipedia",
+          "note": "1999 racing video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "The console of Chocobo Racing, where Jack returns.",
+      "timestamp": "31:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Clu Clu Land",
+      "kind": "game",
+      "description": "Episode 3's game, whose Bubbles is also an obscure unlockable character.",
+      "timestamp": "31:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clu_Clu_Land",
+          "label": "Wikipedia: Clu Clu Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "003-clu-clu-land",
+      "episode_title": "CLU CLU LAND"
+    },
+    {
+      "name": "Donkey Kong: King of Swing",
+      "kind": "game",
+      "description": "Game with Bubbles from Clu Clu Land as an unlockable character.",
+      "timestamp": "32:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DK_King_of_Swing",
+          "label": "Wikipedia: DK King of Swing",
+          "source": "wikipedia",
+          "note": "2005 puzzle-platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Where the hosts wish Bubbles and a Mega Man echo fighter would appear.",
+      "timestamp": "32:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "The coming NES series the hosts joke about as an echo fighter.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Last week's episode; Wall Master is compared to Hand Man.",
+      "timestamp": "34:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Referenced for coins, mushrooms, flash animations and fireballs from pipes.",
+      "timestamp": "35:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Newgrounds",
+      "kind": "website_or_article",
+      "description": "Site famous for flash animations, including Mario mushroom jokes.",
+      "timestamp": "35:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Newgrounds",
+          "label": "Wikipedia: Newgrounds",
+          "source": "wikipedia",
+          "note": "American entertainment website"
+        }
+      ]
+    },
+    {
+      "name": "Rise of the Mushroom Kingdom",
+      "kind": "film_tv_music",
+      "description": "Four-part flash animation series with Mario characters that the hosts recommend.",
+      "timestamp": "35:39",
+      "links": [
+        {
+          "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/WebAnimation/RiseOfTheMushroomKingdom",
+          "label": "Rise of the Mushroom Kingdom - TV Tropes",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "The cactus enemy there reminds the hosts of the worms.",
+      "timestamp": "38:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on whether each game is essential.",
+      "timestamp": "38:32",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Wii Music",
+      "kind": "game",
+      "description": "Miyamoto's 2008 music game and its infamous E3 press conference demo.",
+      "timestamp": "44:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Music",
+          "label": "Wikipedia: Wii Music",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        },
+        {
+          "url": "https://www.gamespot.com/news/e3-2008-miyamoto-conducts-wii-music-confirms-pikmin-6194394",
+          "label": "E3 2008: Miyamoto conducts Wii Music - GameSpot",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "E3",
+      "kind": "event_or_term",
+      "description": "The 2008 press conference where Wii Music was shown.",
+      "timestamp": "44:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E3",
+          "label": "Wikipedia: E3",
+          "source": "wikipedia",
+          "note": "American video game industry event (1995–2021)"
+        }
+      ]
+    },
+    {
+      "name": "Assassin's Creed Odyssey",
+      "kind": "game",
+      "description": "Used as an example in the discussion of scoring games out of 10.",
+      "timestamp": "46:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Odyssey",
+          "label": "Wikipedia: Assassin's Creed Odyssey",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Bros.",
+      "kind": "game",
+      "description": "Fireballs coming out of pipes are mentioned from this game.",
+      "timestamp": "47:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Bros.",
+          "label": "Wikipedia: Mario Bros.",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "022-mario-bros",
+      "episode_title": "MARIO BROS."
+    }
+  ]
+}

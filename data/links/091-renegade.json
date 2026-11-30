@@ -1,0 +1,567 @@
+{
+  "episode": 91,
+  "title": "091 - Renegade",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "55e811fa1ccc",
+  "items": [
+    {
+      "name": "Renegade",
+      "kind": "game",
+      "description": "This episode's game, the NES port of Technos's subway brawler, Americanized from the Japanese original.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Renegade_(video_game)",
+          "label": "Wikipedia: Renegade (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Renegade",
+          "label": "Renegade / Nekketsu Kouha Kunio-kun - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/15682/renegade/releases/",
+          "label": "Renegade - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Renegade_(NES)",
+          "label": "Renegade (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nekketsu Kōha Kunio-kun",
+      "kind": "game",
+      "description": "The Japanese arcade original that Renegade was reskinned from, starring Kunio.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Nekketsu_K%C5%8Dha_Kunio_Kun",
+          "label": "Nekketsu Kōha Kunio-kun - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Warriors",
+      "kind": "film_tv_music",
+      "description": "The 1979 gang film the hosts say Renegade's subway setting and box art evoke.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Warriors_(film)",
+          "label": "Wikipedia: The Warriors (film)",
+          "source": "wikipedia",
+          "note": "1979 American action thriller film by Walter Hill"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Turtles in Time",
+      "kind": "game",
+      "description": "Sean's example of a great beat-em-up, used to explain the genre.",
+      "timestamp": "03:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles: Turtles in Time",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Beat 'em up",
+      "kind": "event_or_term",
+      "description": "The genre Renegade belongs to, discussed as the first beat-em-up on the show.",
+      "timestamp": "03:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beat_'em_up",
+          "label": "Wikipedia: Beat 'em up",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "An earlier NES fighting game the hosts say could have been a beat-em-up.",
+      "timestamp": "04:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Karnov",
+      "kind": "game",
+      "description": "The previous episode's game, which has a similar two-controller trick for player two.",
+      "timestamp": "08:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karnov",
+          "label": "Wikipedia: Karnov",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "090-karnov",
+      "episode_title": "KARNOV"
+    },
+    {
+      "name": "Section-Z",
+      "kind": "game",
+      "description": "NES shooter where A and B fire in opposite directions, compared to Renegade's mirrored attacks.",
+      "timestamp": "09:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Smash TV",
+      "kind": "game",
+      "description": "Twin-stick shooter cited as the kind of game where direction-based controls make sense.",
+      "timestamp": "11:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Smash_TV",
+          "label": "Wikipedia: Smash TV",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "NES light-gun game joked about for enemies that always get back up.",
+      "timestamp": "16:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "Earlier NES game with grapple choices, contrasted with Renegade's simple grapples.",
+      "timestamp": "16:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Space Jam",
+      "kind": "film_tv_music",
+      "description": "1996 film the hosts keep joking about, here for punches with stretching arms.",
+      "timestamp": "18:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Jam",
+          "label": "Wikipedia: Space Jam",
+          "source": "wikipedia",
+          "note": "1996 film by Joe Pytka"
+        }
+      ]
+    },
+    {
+      "name": "Mike Tyson's Punch-Out!!",
+      "kind": "game",
+      "description": "Joe jokes he has been using Renegade to train for it.",
+      "timestamp": "19:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ],
+      "episode_key": "076-mike-tysons-punch-out",
+      "episode_title": "MIKE TYSON'S PUNCH-OUT"
+    },
+    {
+      "name": "Bob's Burgers",
+      "kind": "film_tv_music",
+      "description": "Animated show whose Linda Belcher the stage three female enemies resemble.",
+      "timestamp": "23:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bob's_Burgers",
+          "label": "Wikipedia: Bob's Burgers",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Watch Dogs 3",
+      "kind": "game",
+      "description": "Joked about as having ripped off Renegade's nameless characters with lives outside the game.",
+      "timestamp": "26:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Watch_Dogs%3A_Legion",
+          "label": "Wikipedia: Watch Dogs: Legion",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Link is joked to have better awareness of dungeons than the hero has of the building maze.",
+      "timestamp": "27:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Compared for sending you back far after dying, unlike Renegade's final-room respawn.",
+      "timestamp": "29:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Drive",
+      "kind": "film_tv_music",
+      "description": "The 2011 film joked to be the story Renegade secretly remakes; Mike corrects the year.",
+      "timestamp": "33:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Drive_(2011_film)",
+          "label": "Wikipedia: Drive (2011 film)",
+          "source": "wikipedia",
+          "note": "American action drama film by Nicolas Winding Refn"
+        }
+      ]
+    },
+    {
+      "name": "Bosozoku",
+      "kind": "event_or_term",
+      "description": "Japanese motorcycle subculture that the original arcade game's second-stage enemies represented.",
+      "timestamp": "35:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/B%C5%8Ds%C5%8Dzoku",
+          "label": "Wikipedia: Bōsōzoku",
+          "source": "wikipedia",
+          "note": "Japanese youth subculture"
+        }
+      ]
+    },
+    {
+      "name": "Sukeban",
+      "kind": "event_or_term",
+      "description": "Japanese term for a delinquent girl or girl-gang boss, behind the third-stage women.",
+      "timestamp": "36:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sukeban",
+          "label": "Wikipedia: Sukeban",
+          "source": "wikipedia",
+          "note": "Japanese term meaning \"girl boss\" or \"delinquent girl\""
+        }
+      ]
+    },
+    {
+      "name": "Yakuza",
+      "kind": "event_or_term",
+      "description": "Japanese organized crime, the final enemies in the arcade original.",
+      "timestamp": "36:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yakuza",
+          "label": "Wikipedia: Yakuza",
+          "source": "wikipedia",
+          "note": "Members of organized crime syndicates in Japan"
+        }
+      ]
+    },
+    {
+      "name": "Kunio-kun series",
+      "kind": "game",
+      "description": "Technos's Japanese franchise starring Kunio, which began with Renegade's original and includes River City Ransom.",
+      "timestamp": "37:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_(video_game_series)",
+          "label": "Wikipedia: River City (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Franchises/Kunio_Kun",
+          "label": "Kunio Kun - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "River City Ransom",
+      "kind": "game",
+      "description": "NES brawler that is part of the Kunio-kun franchise, coming up later on the show.",
+      "timestamp": "38:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Ransom",
+          "label": "Wikipedia: River City Ransom",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/river-city-ransom/61-6608/",
+          "label": "River City Ransom - Giant Bomb",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "264-river-city-ransom",
+      "episode_title": "River City Ransom"
+    },
+    {
+      "name": "River City Girls",
+      "kind": "game",
+      "description": "Recent game that is also part of the Kunio-kun franchise.",
+      "timestamp": "38:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Girls",
+          "label": "Wikipedia: River City Girls",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Arcade Archives Renegade",
+      "kind": "game",
+      "description": "Hamster's June 2018 Switch port with both the US and Japanese arcade versions, at $7.99.",
+      "timestamp": "38:28",
+      "links": [
+        {
+          "url": "https://www.nintendolife.com/reviews/switch-eshop/arcade_archives_renegade",
+          "label": "Arcade Archives Renegade review - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Hamster Corporation",
+      "kind": "company",
+      "description": "Publisher of the Arcade Archives Switch ports, including Renegade.",
+      "timestamp": "38:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hamster_Corporation",
+          "label": "Wikipedia: Hamster Corporation",
+          "source": "wikipedia",
+          "note": "Japanese video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console where the Japanese arcade Renegade is first available in the West.",
+      "timestamp": "38:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Target: Renegade",
+      "kind": "game",
+      "description": "1990 NES sequel, a more traditional scrolling beat-em-up the hosts will cover later.",
+      "timestamp": "39:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Target%3A_Renegade",
+          "label": "Wikipedia: Target: Renegade",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://Www.giantbomb.com/target-renegade/3030-9769/",
+          "label": "Target: Renegade - Giant Bomb",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "290-target-renegade",
+      "episode_title": "Target: Renegade"
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Publisher of Target Renegade, discussed in a mix-up over who made which game.",
+      "timestamp": "39:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Technōs Japan",
+      "kind": "company",
+      "description": "Developer of the original Renegade arcade game and the Kunio-kun series.",
+      "timestamp": "39:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Techn%C5%8Ds_Japan",
+          "label": "Wikipedia: Technōs Japan",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Company briefly guessed in the mix-up over who made Renegade.",
+      "timestamp": "39:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Renegade III: The Final Chapter",
+      "kind": "game",
+      "description": "Third Renegade game, released on MSX and Commodore 64 with a time-travel plot.",
+      "timestamp": "40:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Renegade_III%3A_The_Final_Chapter",
+          "label": "Wikipedia: Renegade III: The Final Chapter",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Dodge Ball",
+      "kind": "game",
+      "description": "NES game that is part of the Kunio-kun franchise in Japan.",
+      "timestamp": "41:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Dodge_Ball_(1987_video_game)",
+          "label": "Wikipedia: Super Dodge Ball (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "201-super-dodge-ball",
+      "episode_title": "Super Dodge Ball"
+    },
+    {
+      "name": "Nintendo World Cup",
+      "kind": "game",
+      "description": "NES soccer game that is also a Kunio-kun title in Japan.",
+      "timestamp": "41:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_World_Cup",
+          "label": "Wikipedia: Nintendo World Cup",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "412-nintendo-world-cup",
+      "episode_title": "Nintendo World Cup"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "42:04",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Next week's game.",
+      "timestamp": "47:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    }
+  ]
+}

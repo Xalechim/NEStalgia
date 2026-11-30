@@ -1,0 +1,520 @@
+{
+  "episode": 63,
+  "title": "063 - Raid on Bungeling Bay",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "6e26cb8de611",
+  "items": [
+    {
+      "name": "Raid on Bungeling Bay",
+      "kind": "game",
+      "description": "This episode's game: fly a helicopter off a carrier and bomb the Bungeling Empire's factories in real time.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Raid%20on%20Bungeling%20Bay%20%28USA%29_text.pdf",
+          "label": "Raid on Bungeling Bay (USA) manual (Internet Archive)",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Raid_on_Bungeling_Bay_(NES)",
+          "label": "Raid on Bungeling Bay (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/raid-on-bungeling-bay/3030-15577/releases/",
+          "label": "Raid on Bungeling Bay - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Lode Runner",
+      "kind": "game",
+      "description": "Last week's game, joked to share a universe with this one, with a lone thief collecting gold.",
+      "timestamp": "00:28",
+      "links": [],
+      "episode_key": "062-lode-runner",
+      "episode_title": "LODE RUNNER"
+    },
+    {
+      "name": "Will Wright",
+      "kind": "person",
+      "description": "Designer of Raid on Bungeling Bay, who went on to create SimCity and The Sims.",
+      "timestamp": "02:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Will_Wright_(game_designer)",
+          "label": "Wikipedia: Will Wright (game designer)",
+          "source": "wikipedia",
+          "note": "American video game designer and entrepreneur (born 1960)"
+        },
+        {
+          "url": "https://www.gamedeveloper.com/game-platforms/gdc-2011-wright-talks-i-raid-on-bungeling-bay-i-origins",
+          "label": "GDC 2011: Wright Talks Raid On Bungeling Bay Origins",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "SimCity",
+      "kind": "game",
+      "description": "Wright's city-building game, which grew out of the map editor he built for this game.",
+      "timestamp": "02:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimCity",
+          "label": "Wikipedia: SimCity",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Sims",
+      "kind": "game",
+      "description": "Wright's later life-simulation game, listed among his famous works.",
+      "timestamp": "02:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Sims",
+          "label": "Wikipedia: The Sims",
+          "source": "wikipedia",
+          "note": "Series of video games"
+        }
+      ]
+    },
+    {
+      "name": "Spore",
+      "kind": "game",
+      "description": "Wright's ambitious evolution game, which the hosts see as where his escalating scope ended.",
+      "timestamp": "02:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spore_(2008_video_game)",
+          "label": "Wikipedia: Spore (2008 video game)",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Peter Molyneux",
+      "kind": "person",
+      "description": "British designer the hosts confuse with Wright, joking about his big promises and unfinished ideas.",
+      "timestamp": "02:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peter_Molyneux",
+          "label": "Wikipedia: Peter Molyneux",
+          "source": "wikipedia",
+          "note": "English video game designer and game programmer"
+        }
+      ]
+    },
+    {
+      "name": "Curiosity: What's Inside the Cube?",
+      "kind": "game",
+      "description": "Molyneux's Curiosity cube-clicking experiment, where one player eventually taps the last cube.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Curiosity%3A_What's_Inside_the_Cube%3F",
+          "label": "Wikipedia: Curiosity: What's Inside the Cube?",
+          "source": "wikipedia",
+          "note": "Experimental video game"
+        }
+      ]
+    },
+    {
+      "name": "Xbox 360",
+      "kind": "hardware",
+      "description": "Microsoft console the hosts joke about blaming on Molyneux.",
+      "timestamp": "03:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_360",
+          "label": "Wikipedia: Xbox 360",
+          "source": "wikipedia",
+          "note": "Microsoft video game console"
+        }
+      ]
+    },
+    {
+      "name": "SimAnt",
+      "kind": "game",
+      "description": "Wright's ant colony simulation, mentioned among his many Sim games.",
+      "timestamp": "04:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimAnt",
+          "label": "Wikipedia: SimAnt",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "SimCopter",
+      "kind": "game",
+      "description": "Maxis helicopter game, mentioned among the Sim series.",
+      "timestamp": "04:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimCopter",
+          "label": "Wikipedia: SimCopter",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "SimCity came to this console at its early launch, after the NES version was shelved.",
+      "timestamp": "04:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer where Raid on Bungeling Bay was first released in 1984.",
+      "timestamp": "05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Developer of the NES port of Raid on Bungeling Bay.",
+      "timestamp": "05:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Broderbund",
+      "kind": "company",
+      "description": "Publisher of the game in North America and of the Lode Runner series.",
+      "timestamp": "01:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Broderbund",
+          "label": "Wikipedia: Broderbund",
+          "source": "wikipedia",
+          "note": "American software company"
+        }
+      ]
+    },
+    {
+      "name": "Doug Smith",
+      "kind": "person",
+      "description": "Designer of Lode Runner, which the hosts discuss alongside Wright.",
+      "timestamp": "04:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Douglas_E._Smith",
+          "label": "Wikipedia: Douglas E. Smith",
+          "source": "wikipedia",
+          "note": "American video game programmer (1960–2014)"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Miyamoto's one-world-keeps-going idea is compared with this game's real-time simulation.",
+      "timestamp": "11:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Creator of Zelda, cited for his idea of a world that exists independently of the player.",
+      "timestamp": "11:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Earlier NES game with a tank, brought up in a discussion of tank-style controls.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Asteroids",
+      "kind": "game",
+      "description": "Classic arcade game whose rotate-and-thrust controls resemble the helicopter's.",
+      "timestamp": "15:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Asteroids_(video_game)",
+          "label": "Wikipedia: Asteroids (video game)",
+          "source": "wikipedia",
+          "note": "1979 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nine Inch Nails",
+      "kind": "film_tv_music",
+      "description": "Band compared to the game's harsh, peaking sound effects.",
+      "timestamp": "17:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nine_Inch_Nails",
+          "label": "Wikipedia: Nine Inch Nails",
+          "source": "wikipedia",
+          "note": "American industrial rock band"
+        }
+      ]
+    },
+    {
+      "name": "Pandemic",
+      "kind": "game",
+      "description": "Cooperative board game the hosts compare to bad luck in a single run.",
+      "timestamp": "20:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pandemic_(board_game)",
+          "label": "Wikipedia: Pandemic (board game)",
+          "source": "wikipedia",
+          "note": "Crisis-themed cooperative strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Used as an example: Miyamoto's work would not get a pass just for the creator.",
+      "timestamp": "28:12",
+      "links": [],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games, which the hosts vote on each episode.",
+      "timestamp": "28:12",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "SimCity (NES prototype)",
+      "kind": "other",
+      "description": "Unreleased NES port of SimCity, later found and preserved as a prototype.",
+      "timestamp": "29:59",
+      "links": [
+        {
+          "url": "https://gamehistory.org/simcity/",
+          "label": "Recovering Nintendo's Lost SimCity for the NES",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Sonic and Tails used as an analogy for a second player in a helicopter game.",
+      "timestamp": "22:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shooter that the hosts say the first screen resembled.",
+      "timestamp": "32:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Luftrausers",
+      "kind": "game",
+      "description": "Indie dogfighting game with a single customizable plane, the closest modern match the hosts know.",
+      "timestamp": "34:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luftrausers",
+          "label": "Wikipedia: Luftrausers",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shooter the hosts imagine crossing with this game; Gradius II is also mentioned.",
+      "timestamp": "35:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Gradius II",
+      "kind": "game",
+      "description": "Sequel named when imagining upgrades and boss fights in a Bungeling Bay follow-up.",
+      "timestamp": "35:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius_II",
+          "label": "Wikipedia: Gradius II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ring King",
+      "kind": "game",
+      "description": "Next week's game, a boxing title.",
+      "timestamp": "37:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ring_King",
+          "label": "Wikipedia: Ring King",
+          "source": "wikipedia",
+          "note": "1985 boxing video game"
+        }
+      ],
+      "episode_key": "064-ring-king",
+      "episode_title": "RING KING"
+    },
+    {
+      "name": "Rockstar Games",
+      "kind": "company",
+      "description": "Cited as a company taking a huge share of today's game industry money.",
+      "timestamp": "26:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rockstar_Games",
+          "label": "Wikipedia: Rockstar Games",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Named with Sony and Microsoft as one of the giants of today's industry.",
+      "timestamp": "26:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Sony",
+      "kind": "company",
+      "description": "Named with Nintendo and Microsoft as an industry giant.",
+      "timestamp": "26:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
+          "label": "Wikipedia: Sony Interactive Entertainment",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft",
+      "kind": "company",
+      "description": "Named with Nintendo and Sony as an industry giant.",
+      "timestamp": "26:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft",
+          "label": "Wikipedia: Microsoft",
+          "source": "wikipedia",
+          "note": "American multinational technology conglomerate"
+        }
+      ]
+    }
+  ]
+}

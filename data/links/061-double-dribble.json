@@ -1,0 +1,454 @@
+{
+  "episode": 61,
+  "title": "061 - Double Dribble",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "5c2152728b74",
+  "items": [
+    {
+      "name": "Double Dribble (NES)",
+      "kind": "game",
+      "description": "The episode's game: Konami's five-on-five basketball game, the first basketball title on the NES.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587239-double-dribble",
+          "label": "Double Dribble for NES - GameFAQs",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer and publisher of Double Dribble, also behind Track & Field.",
+      "timestamp": "01:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Track & Field",
+      "kind": "game",
+      "description": "Konami's earlier sports game, released April 1987, which the hosts liked.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+          "label": "Wikipedia: Track & Field (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "042-track-field",
+      "episode_title": "TRACK & FIELD"
+    },
+    {
+      "name": "Nirvanna the Band the Show",
+      "kind": "film_tv_music",
+      "description": "Canadian comedy web series whose video mentions Double Dribble; where one host first heard of the game.",
+      "timestamp": "02:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nirvanna_the_Band_the_Show",
+          "label": "Wikipedia: Nirvanna the Band the Show",
+          "source": "wikipedia",
+          "note": "Canadian television series"
+        },
+        {
+          "url": "https://tvtropes.org/pmwiki/pmwiki.php/WebVideo/NirvanaTheBandTheShow",
+          "label": "Nirvana the Band the Show - TV Tropes",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble arcade version",
+      "kind": "game",
+      "description": "The 1986 arcade original, with timed play that charged credits when you were behind.",
+      "timestamp": "03:09",
+      "links": [
+        {
+          "url": "https://konami.fandom.com/wiki/Double_Dribble",
+          "label": "Double Dribble - Konami Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Where the hosts learned about the corner three-pointer exploit.",
+      "timestamp": "08:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Family Guy",
+      "kind": "film_tv_music",
+      "description": "The show used Double Dribble footage, including the corner three trick, taken from a YouTube video.",
+      "timestamp": "09:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Family_Guy",
+          "label": "Wikipedia: Family Guy",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        },
+        {
+          "url": "https://www.gamespot.com/articles/family-guy-used-nes-game-footage-from-youtube-then/1100-6440033/",
+          "label": "Family Guy Used NES Game Footage From YouTube - GameSpot",
+          "source": "other"
+        },
+        {
+          "url": "https://torrentfreak.com/fox-stole-a-game-clip-used-it-in-family-guy-dmcad-the-original-160520/",
+          "label": "Fox 'Stole' a Game Clip - TorrentFreak",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "Over-the-top arcade basketball game, compared with Double Dribble's dunk cut scenes.",
+      "timestamp": "06:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Baseball (NES)",
+      "kind": "game",
+      "description": "Earlier NES sports game, which used letters instead of licensed team names.",
+      "timestamp": "07:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Volleyball (NES)",
+      "kind": "game",
+      "description": "Earlier NES team sport game the hosts found worst at player selection.",
+      "timestamp": "11:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Volleyball_(video_game)",
+          "label": "Wikipedia: Volleyball (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Soccer (NES)",
+      "kind": "game",
+      "description": "Earlier NES game the hosts consider the most polished team sport game, with a halftime show.",
+      "timestamp": "11:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soccer_(1985_video_game)",
+          "label": "Wikipedia: Soccer (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tennis (NES)",
+      "kind": "game",
+      "description": "Earlier NES sports game, which had no halftime show.",
+      "timestamp": "18:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tennis_(1984_video_game)",
+          "label": "Wikipedia: Tennis (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "NES Golf",
+      "kind": "game",
+      "description": "Early NES golf game, cited as another worth playing despite better later versions.",
+      "timestamp": "30:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golf_(1984_video_game)",
+          "label": "Wikipedia: Golf (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Famicom Disk System",
+      "kind": "hardware",
+      "description": "Nintendo's Japanese disk add-on, where Double Dribble came out as Exciting Basket.",
+      "timestamp": "19:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "The 16-bit console that got Double Dribble: The Playoff Edition.",
+      "timestamp": "21:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble: The Playoff Edition",
+      "kind": "game",
+      "description": "The 1994 Genesis sequel that supports eight players with a multi-tap.",
+      "timestamp": "21:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble%3A_The_Playoff_Edition",
+          "label": "Wikipedia: Double Dribble: The Playoff Edition",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/6662/double-dribble-the-playoff-edition/",
+          "label": "Double Dribble: The Playoff Edition - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "WWF Royal Rumble",
+      "kind": "game",
+      "description": "Wrestling game one host recalls for letting eight players share the ring.",
+      "timestamp": "21:53",
+      "links": [
+        {
+          "url": "https://gamefaqs.gamespot.com/iphone/989664-double-dribble-fastbreak",
+          "label": "Double Dribble Fastbreak - GameFAQs",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nassau Veterans Memorial Coliseum",
+      "kind": "other",
+      "description": "Long Island arena that the game's intro stadium reminded a host of.",
+      "timestamp": "24:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nassau_Coliseum",
+          "label": "Wikipedia: Nassau Coliseum",
+          "source": "wikipedia",
+          "note": "Multi-purpose indoor arena in Uniondale, New York, U.S."
+        }
+      ]
+    },
+    {
+      "name": "NBA 2K19",
+      "kind": "game",
+      "description": "Annual basketball series, discussed for its year-based naming.",
+      "timestamp": "25:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_2K19",
+          "label": "Wikipedia: NBA 2K19",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Traveling (basketball)",
+      "kind": "event_or_term",
+      "description": "The violation of walking with the ball, compared with double dribbling.",
+      "timestamp": "26:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Traveling_(basketball)",
+          "label": "Wikipedia: Traveling (basketball)",
+          "source": "wikipedia",
+          "note": "Violation of the rules of basketball"
+        }
+      ]
+    },
+    {
+      "name": "Double dribble (basketball)",
+      "kind": "event_or_term",
+      "description": "The foul the game is named after, dribbling again after holding the ball.",
+      "timestamp": "06:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dribbling",
+          "label": "Wikipedia: Dribbling",
+          "source": "wikipedia",
+          "note": "Offense technique in multiple sports"
+        }
+      ]
+    },
+    {
+      "name": "Shot clock",
+      "kind": "event_or_term",
+      "description": "The 24-second rule the hosts wondered about.",
+      "timestamp": "12:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shot_clock",
+          "label": "Wikipedia: Shot clock",
+          "source": "wikipedia",
+          "note": "Clock used for pace of play in sports"
+        }
+      ]
+    },
+    {
+      "name": "Three-point field goal",
+      "kind": "event_or_term",
+      "description": "The shot at the heart of the game's corner exploit.",
+      "timestamp": "04:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Three-point_field_goal",
+          "label": "Wikipedia: Three-point field goal",
+          "source": "wikipedia",
+          "note": "Basketball field goal made from beyond the designated three-point line (arc)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Essential Games List member named by the hosts.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Essential Games List member named by the hosts.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Essential Games List member named by the hosts.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Essential Games List member named by the hosts.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Cold War",
+      "kind": "event_or_term",
+      "description": "Era cited to explain the intro's American flag.",
+      "timestamp": "24:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cold_War",
+          "label": "Wikipedia: Cold War",
+          "source": "wikipedia",
+          "note": "1947–1991 geopolitical rivalry between US and USSR"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "The hosts joke about buying Nintendo to make new NES games.",
+      "timestamp": "33:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "episode": 84,
+  "title": "084 - Star Force",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "20efad6a7e75",
+  "items": [
+    {
+      "name": "Star Force",
+      "kind": "game",
+      "description": "The episode's game: Tecmo's bare-bones 1987 vertical shmup, an arcade port from 1984.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Force",
+          "label": "Wikipedia: Star Force",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Star_Force",
+          "label": "Star Force - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://shmups.wiki/library/Star_Force",
+          "label": "Star Force - Shmups Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo",
+      "kind": "company",
+      "description": "Developer and publisher of Star Force, which began as a building-maintenance company.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo",
+          "label": "Wikipedia: Tecmo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        },
+        {
+          "url": "https://giantbomb.com/tecmo/65-485/",
+          "label": "Tecmo - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Koei Tecmo",
+      "kind": "company",
+      "description": "The company Tecmo is part of today after Koei acquired it.",
+      "timestamp": "03:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koei_Tecmo",
+          "label": "Wikipedia: Koei Tecmo",
+          "source": "wikipedia",
+          "note": "Japanese entertainment holding company"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Possibly developed the Famicom port of Star Force.",
+      "timestamp": "03:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Square (Square Enix)",
+      "kind": "company",
+      "description": "Nearly bought Tecmo before Koei did.",
+      "timestamp": "03:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_Enix",
+          "label": "Wikipedia: Square Enix",
+          "source": "wikipedia",
+          "note": "Japanese entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Innovative Tecmo game the hosts contrast with Star Force.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Tecmo series the hosts name among its best-known games.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden",
+          "label": "Wikipedia: Ninja Gaiden",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Dead or Alive",
+      "kind": "game",
+      "description": "Tecmo fighting series known today.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dead_or_Alive_(franchise)",
+          "label": "Wikipedia: Dead or Alive (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Deception",
+      "kind": "game",
+      "description": "Tecmo series listed among its known titles.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deception_(video_game_series)",
+          "label": "Wikipedia: Deception (video game series)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fatal Frame",
+      "kind": "game",
+      "description": "Tecmo horror series mentioned among its games.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fatal_Frame",
+          "label": "Wikipedia: Fatal Frame",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "Tecmo's football game, coming up later in the show's order.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Compared to Tecmo: it also started as a card company.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man Star Force",
+      "kind": "game",
+      "description": "DS series that dominates searches for Star Force or Megaforce.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_Star_Force",
+          "label": "Wikipedia: Mega Man Star Force",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/29932/",
+          "label": "Mega Man Star Force: Pegasus - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld the hosts guessed the Mega Man Star Force games were on (they are actually DS).",
+      "timestamp": "04:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars: Dark Forces",
+      "kind": "game",
+      "description": "Star Wars game that shows up when searching Star Force.",
+      "timestamp": "01:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Dark_Forces",
+          "label": "Wikipedia: Star Wars: Dark Forces",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars Jedi: Fallen Order",
+      "kind": "game",
+      "description": "Recent Star Wars game mentioned as proof Star Wars games are good again.",
+      "timestamp": "01:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_Jedi%3A_Fallen_Order",
+          "label": "Wikipedia: Star Wars Jedi: Fallen Order",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars: The Force Awakens",
+      "kind": "film_tv_music",
+      "description": "Star Wars film that tops searches for Star Force.",
+      "timestamp": "01:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_The_Force_Awakens",
+          "label": "Wikipedia: Star Wars: The Force Awakens",
+          "source": "wikipedia",
+          "note": "2015 film by J. J. Abrams"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars (film)",
+      "kind": "film_tv_music",
+      "description": "The 1977 original, referenced as the old movies we always have.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+          "label": "Wikipedia: Star Wars (film)",
+          "source": "wikipedia",
+          "note": "1977 film by George Lucas"
+        }
+      ]
+    },
+    {
+      "name": "Star Voyager",
+      "kind": "game",
+      "description": "Earlier NES game with a Star Wars and Star Trek-style name, covered previously.",
+      "timestamp": "07:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Voyager",
+          "label": "Wikipedia: Star Voyager",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "070-star-voyager",
+      "episode_title": "STAR VOYAGER"
+    },
+    {
+      "name": "Star Trek: Voyager",
+      "kind": "film_tv_music",
+      "description": "TV show the hosts say Star Voyager's name evokes.",
+      "timestamp": "07:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Trek%3A_Voyager",
+          "label": "Wikipedia: Star Trek: Voyager",
+          "source": "wikipedia",
+          "note": "1995 American science fiction television series"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Earlier bare-bones shmup the hosts compare to Star Force.",
+      "timestamp": "06:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "1985 Capcom shooter that already let you shoot behind you.",
+      "timestamp": "11:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/section-z/",
+          "label": "Section Z - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre (shmup) Star Force belongs to.",
+      "timestamp": "04:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Game Maker",
+      "kind": "other",
+      "description": "Hobbyist game-making tool the hosts say can make games with more content.",
+      "timestamp": "07:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameMaker",
+          "label": "Wikipedia: GameMaker",
+          "source": "wikipedia",
+          "note": "Game creation system"
+        }
+      ]
+    },
+    {
+      "name": "Thanos",
+      "kind": "person",
+      "description": "Marvel villain used to illustrate the original meaning of awesome.",
+      "timestamp": "14:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thanos",
+          "label": "Wikipedia: Thanos",
+          "source": "wikipedia",
+          "note": "Marvel Comics supervillain"
+        }
+      ]
+    },
+    {
+      "name": "Doctor Strange",
+      "kind": "film_tv_music",
+      "description": "Compared: the endless loop ending resembles the end of Doctor Strange.",
+      "timestamp": "18:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)",
+          "label": "Wikipedia: Doctor Strange (2016 film)",
+          "source": "wikipedia",
+          "note": "Marvel Studios film"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect 3",
+      "kind": "game",
+      "description": "Joked about as having a similarly tricky ending.",
+      "timestamp": "18:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_3",
+          "label": "Wikipedia: Mass Effect 3",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kid Niki: Radical Ninja",
+      "kind": "game",
+      "description": "Previous episode's game, which the hosts keep joking about.",
+      "timestamp": "21:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Niki%3A_Radical_Ninja",
+          "label": "Wikipedia: Kid Niki: Radical Ninja",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "083-kid-niki-radical-ninja",
+      "episode_title": "KID NIKI: RADICAL NINJA"
+    },
+    {
+      "name": "Cleopatra",
+      "kind": "person",
+      "description": "Her face appears as a secret million-point bonus in Star Force.",
+      "timestamp": "21:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cleopatra",
+          "label": "Wikipedia: Cleopatra",
+          "source": "wikipedia",
+          "note": "Pharaoh of Egypt from 51 to 30 BC"
+        }
+      ]
+    },
+    {
+      "name": "Assassin's Creed Origins",
+      "kind": "game",
+      "description": "Game set in Egypt, joked about alongside Greek-Egyptian ties.",
+      "timestamp": "22:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Origins",
+          "label": "Wikipedia: Assassin's Creed Origins",
+          "source": "wikipedia",
+          "note": "2017 action-adventure game"
+        }
+      ]
+    },
+    {
+      "name": "Assassin's Creed Odyssey",
+      "kind": "game",
+      "description": "Greece-set follow-up to Origins, mentioned in the same joke.",
+      "timestamp": "22:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Assassin's_Creed_Odyssey",
+          "label": "Wikipedia: Assassin's Creed Odyssey",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Star Force: Jikūreki no Himitsu",
+      "kind": "game",
+      "description": "1986 Famicom sequel mixing shmup, adventure and time travel; Japan only.",
+      "timestamp": "23:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Star_Force%3A_Jik%C5%ABreki_no_Himitsu",
+          "label": "Wikipedia: Super Star Force: Jikūreki no Himitsu",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Super_Star_Force",
+          "label": "Super Star Force - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/super-star-force/3030-41199/releases/",
+          "label": "Super Star Force - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Final Star Force",
+      "kind": "game",
+      "description": "1992 arcade-only sequel with extra power-ups and PvP.",
+      "timestamp": "26:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Star_Force",
+          "label": "Wikipedia: Final Star Force",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.arcade-history.com/game/844/",
+          "label": "Final Star Force - Arcade History",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "Compared to Super Star Force for its time-travel idea.",
+      "timestamp": "31:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts III",
+      "kind": "game",
+      "description": "Joked about in the post show as a long-awaited game.",
+      "timestamp": "34:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_III",
+          "label": "Wikipedia: Kingdom Hearts III",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Pitfall",
+      "kind": "game",
+      "description": "Next episode's game.",
+      "timestamp": "32:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Pitfall",
+          "label": "Wikipedia: Super Pitfall",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "085-super-pitfall",
+      "episode_title": "SUPER PITFALL"
+    },
+    {
+      "name": "Pitfall!",
+      "kind": "game",
+      "description": "Atari 2600 game that Super Pitfall follows.",
+      "timestamp": "32:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pitfall!",
+          "label": "Wikipedia: Pitfall!",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Pac-Man",
+      "kind": "game",
+      "description": "Used as an example of a sequel whose Super name promises more.",
+      "timestamp": "32:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Pac-Man",
+          "label": "Wikipedia: Super Pac-Man",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on which NES games are essential.",
+      "timestamp": "27:56",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

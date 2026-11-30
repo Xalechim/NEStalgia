@@ -1,0 +1,526 @@
+{
+  "episode": 97,
+  "title": "097 - R.C. Pro-Am",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a2bbb61370f0",
+  "items": [
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "The episode's game: a Rare racing game where you drive a remote-controlled truck on isometric tracks.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/R.C._Pro-Am",
+          "label": "R.C. Pro-Am - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/R_C_Pro_Am",
+          "label": "R.C. Pro-Am - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/R.C._Pro-Am",
+          "label": "R.C. Pro-Am - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "Earlier NES racer the hosts contrast with R.C. Pro-Am's viewpoint.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "077-rad-racer",
+      "episode_title": "RAD RACER"
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "Earlier NES motorcycle game that the hosts debate counting as a racing game.",
+      "timestamp": "01:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Earlier NES game where you must slow down for turns, compared to R.C. Pro-Am's handling.",
+      "timestamp": "01:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "Earlier Rare NES game, a past Essential vote the hosts jokingly avoid discussing.",
+      "timestamp": "01:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "Developer of R.C. Pro-Am, Slalom and Wizards & Warriors, now owned by Microsoft.",
+      "timestamp": "25:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "Rare's earlier NES game, whose music the hosts prefer to R.C. Pro-Am's.",
+      "timestamp": "25:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "David Wise",
+      "kind": "person",
+      "description": "Composer on many Rare NES games, including R.C. Pro-Am.",
+      "timestamp": "33:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Wise_(composer)",
+          "label": "Wikipedia: David Wise (composer)",
+          "source": "wikipedia",
+          "note": "English video game composer"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Fun Club News issue 5",
+      "kind": "website_or_article",
+      "description": "Feb/March 1988 issue with R.C. Pro-Am as its cover story and a coming-soon section.",
+      "timestamp": "26:05",
+      "links": [
+        {
+          "url": "https://archive.org/details/NintendoFunClubNews5FebMar1988R.C.ProAm",
+          "label": "Nintendo Fun Club News, Feb/Mar 1988 (issue 5)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "RC Cola",
+      "kind": "other",
+      "description": "Cola brand that shares the RC initials, which the hosts joke about.",
+      "timestamp": "27:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RC_Cola",
+          "label": "Wikipedia: RC Cola",
+          "source": "wikipedia",
+          "note": "American carbonated cola beverage"
+        }
+      ]
+    },
+    {
+      "name": "Return of Donkey Kong",
+      "kind": "game",
+      "description": "Announced but apparently never released NES game listed in Fun Club News's coming-soon section.",
+      "timestamp": "28:15",
+      "links": [
+        {
+          "url": "https://mariowiki.com/Return_of_Donkey_Kong",
+          "label": "Return of Donkey Kong - Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Arcade original in which Donkey Kong holds Pauline captive.",
+      "timestamp": "28:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "Sequel in which Donkey Kong gets locked in a cage.",
+      "timestamp": "28:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "Math-themed Donkey Kong Jr. spinoff the hosts joke about.",
+      "timestamp": "28:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Donkey Kong 3",
+      "kind": "game",
+      "description": "Game where you play Stanley the Bugman instead of Donkey Kong.",
+      "timestamp": "28:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+          "label": "Wikipedia: Donkey Kong 3",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "020-donkey-kong-3",
+      "episode_title": "DONKEY KONG 3"
+    },
+    {
+      "name": "Donkey Kong Classics",
+      "kind": "game",
+      "description": "NES compilation the hosts wonder whether the announcement referred to.",
+      "timestamp": "29:41",
+      "links": [],
+      "episode_key": "123-donkey-kong-classics",
+      "episode_title": "DONKEY KONG CLASSICS"
+    },
+    {
+      "name": "Mother 3",
+      "kind": "game",
+      "description": "Game shown as Earthbound 64 in Nintendo Power, which was long delayed.",
+      "timestamp": "31:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mother_3",
+          "label": "Wikipedia: Mother 3",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Space World",
+      "kind": "event_or_term",
+      "description": "Nintendo's trade show where Earthbound 64 was demoed, likened to E3.",
+      "timestamp": "31:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Space_World",
+          "label": "Wikipedia: Nintendo Space World",
+          "source": "wikipedia",
+          "note": "Trade show"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's magazine that previewed games that never shipped.",
+      "timestamp": "31:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Super R.C. Pro-Am",
+      "kind": "game",
+      "description": "Black-and-white Game Boy version of the game.",
+      "timestamp": "35:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_R.C._Pro-Am",
+          "label": "Wikipedia: Super R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "R.C. Pro-Am II",
+      "kind": "game",
+      "description": "1992 NES sequel with four-player multiplayer, covered in a later episode.",
+      "timestamp": "35:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am_II",
+          "label": "Wikipedia: R.C. Pro-Am II",
+          "source": "wikipedia",
+          "note": "1992 racing video game"
+        }
+      ]
+    },
+    {
+      "name": "NES Four Score",
+      "kind": "hardware",
+      "description": "Multitap accessory for four-player NES games, mentioned for the sequel.",
+      "timestamp": "35:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart",
+      "kind": "game",
+      "description": "Racing series the hosts use as the model for a great kart racer.",
+      "timestamp": "12:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart",
+          "label": "Wikipedia: Mario Kart",
+          "source": "wikipedia",
+          "note": "Video game series by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Crash Team Racing",
+      "kind": "game",
+      "description": "Kart racer mentioned when discussing speed boosts.",
+      "timestamp": "24:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Team_Racing",
+          "label": "Wikipedia: Crash Team Racing",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cars",
+      "kind": "film_tv_music",
+      "description": "Pixar film whose red hero says he is speed, a joke about red cars.",
+      "timestamp": "03:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cars_(film)",
+          "label": "Wikipedia: Cars (film)",
+          "source": "wikipedia",
+          "note": "2006 film by John Lasseter"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil",
+      "kind": "game",
+      "description": "Series known for tank controls, compared to the car's steering.",
+      "timestamp": "03:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)",
+          "label": "Wikipedia: Resident Evil (1996 video game)",
+          "source": "wikipedia",
+          "note": "Survival horror game"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Earlier 1988 NES game voted Essential.",
+      "timestamp": "43:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Gunsmoke",
+      "kind": "game",
+      "description": "Earlier NES game the hosts called a golden play-it.",
+      "timestamp": "43:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+          "label": "Wikipedia: Gun.Smoke",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "093-gun-smoke",
+      "episode_title": "GUN.SMOKE"
+    },
+    {
+      "name": "Karnov",
+      "kind": "game",
+      "description": "Earlier NES game the hosts called not great.",
+      "timestamp": "44:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karnov",
+          "label": "Wikipedia: Karnov",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "090-karnov",
+      "episode_title": "KARNOV"
+    },
+    {
+      "name": "Renegade",
+      "kind": "game",
+      "description": "Earlier NES game the hosts have nothing against.",
+      "timestamp": "44:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Renegade_(video_game)",
+          "label": "Wikipedia: Renegade (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "091-renegade",
+      "episode_title": "RENEGADE"
+    },
+    {
+      "name": "Ice Hockey",
+      "kind": "game",
+      "description": "Earlier NES game the hosts have nothing against.",
+      "timestamp": "44:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Hockey_(1988_video_game)",
+          "label": "Wikipedia: Ice Hockey (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "096-ice-hockey",
+      "episode_title": "ICE HOCKEY"
+    },
+    {
+      "name": "Town & Country Surf Designs: Wood & Water Rage",
+      "kind": "game",
+      "description": "NES game Joe holds something against.",
+      "timestamp": "44:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Town_%26_Country_Surf_Designs%3A_Wood_%26_Water_Rage",
+          "label": "Wikipedia: Town & Country Surf Designs: Wood & Water Rage",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "094-town-country-surf-designs-wood-and-water-rage",
+      "episode_title": "TOWN & COUNTRY SURF DESIGNS: WOOD AND WATER RAGE"
+    },
+    {
+      "name": "Freedom Force",
+      "kind": "game",
+      "description": "Next episode's game, a Zapper shooter that needs a CRT TV.",
+      "timestamp": "45:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freedom_Force_(1988_video_game)",
+          "label": "Wikipedia: Freedom Force (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "098-freedom-force",
+      "episode_title": "FREEDOM FORCE"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "Light gun needed for Freedom Force, which only works on a CRT.",
+      "timestamp": "45:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    }
+  ]
+}

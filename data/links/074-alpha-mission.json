@@ -1,0 +1,442 @@
+{
+  "episode": 74,
+  "title": "074 - Alpha Mission",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "706e9e506222",
+  "items": [
+    {
+      "name": "Alpha Mission",
+      "kind": "game",
+      "description": "The episode's game: SNK's vertical shmup, known in Japan as ASO: Armored Scrum Object.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alpha_Mission",
+          "label": "Wikipedia: Alpha Mission",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/ASO:_Armored_Scrum_Object",
+          "label": "StrategyWiki: ASO: Armored Scrum Object",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Alpha_Mission_(NES)",
+          "label": "The Cutting Room Floor: Alpha Mission (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Alpha%20Mission%20%28USA%29_text.pdf",
+          "label": "Alpha Mission (USA) manual text, Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "The game's developer, who the hosts say is 0 for 3 so far after Athena and Ikari Warriors.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "SNK's earlier NES game, covered in an earlier episode that was mostly about sequels and spinoffs.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "SNK's overhead run-and-gun with tanks, compared to Commando; one host liked it.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Capcom vs. SNK",
+      "kind": "game",
+      "description": "Crossover fighting game series between the two companies.",
+      "timestamp": "01:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom_vs._SNK%3A_Millennium_Fight_2000",
+          "label": "Wikipedia: Capcom vs. SNK: Millennium Fight 2000",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Nintendo's crossover fighter, mentioned while joking about an all-stars royale game.",
+      "timestamp": "02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation All-Stars Battle Royale",
+      "kind": "game",
+      "description": "Sony's Smash-style crossover fighter, which the hosts called awful.",
+      "timestamp": "02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_All-Stars_Battle_Royale",
+          "label": "Wikipedia: PlayStation All-Stars Battle Royale",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Ring",
+      "kind": "film_tv_music",
+      "description": "The horror movie whose cursed tape opened the episode's joking intro.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Ring_(2002_film)",
+          "label": "Wikipedia: The Ring (2002 film)",
+          "source": "wikipedia",
+          "note": "2002 film directed by Gore Verbinski"
+        }
+      ]
+    },
+    {
+      "name": "Friday the 13th",
+      "kind": "game",
+      "description": "Horror franchise whose NES game is still to come in the series.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_the_13th_(1989_video_game)",
+          "label": "Wikipedia: Friday the 13th (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "161-friday-the-13th",
+      "episode_title": "Friday the 13th"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as an example of NES games having a story in the manual.",
+      "timestamp": "06:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Hogan's Alley",
+      "kind": "game",
+      "description": "Zapper game whose manual says you are training for the FBI.",
+      "timestamp": "06:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hogan's_Alley_(video_game)",
+          "label": "Wikipedia: Hogan's Alley (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "008-hogans-alley",
+      "episode_title": "HOGAN'S ALLEY"
+    },
+    {
+      "name": "Banjo-Kazooie",
+      "kind": "game",
+      "description": "Joked about for its shark that appears in the water.",
+      "timestamp": "05:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
+          "label": "Wikipedia: Banjo-Kazooie",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shmup with a power-up select bar, compared favorably to Alpha Mission.",
+      "timestamp": "16:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shmup with a dodge-flip button, compared to Alpha Mission.",
+      "timestamp": "14:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Brought up as a game that ends, thanks to its kill screen.",
+      "timestamp": "19:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Alpha Mission II",
+      "kind": "game",
+      "description": "The Neo Geo sequel, released in 1991, available on PS4.",
+      "timestamp": "30:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alpha_Mission_II",
+          "label": "Wikipedia: Alpha Mission II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-22631/",
+          "label": "Giant Bomb: Alpha Mission II",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Neo Geo",
+      "kind": "hardware",
+      "description": "SNK's arcade and home system where the sequel appeared, with expensive cartridges.",
+      "timestamp": "30:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neo_Geo",
+          "label": "Wikipedia: Neo Geo",
+          "source": "wikipedia",
+          "note": "Arcade system and home video game console"
+        },
+        {
+          "url": "https://www.snk-corp.co.jp/us/press/2019/061401/",
+          "label": "SNK press release: SNK 40th Anniversary Collection",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "SNK 40th Anniversary Collection",
+      "kind": "game",
+      "description": "Compilation where Alpha Mission can be played today.",
+      "timestamp": "30:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK_40th_Anniversary_Collection",
+          "label": "Wikipedia: SNK 40th Anniversary Collection",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Frank Cifaldi",
+      "kind": "person",
+      "description": "Video game preservationist who leads the team behind these collections.",
+      "timestamp": "31:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frank_Cifaldi",
+          "label": "Wikipedia: Frank Cifaldi",
+          "source": "wikipedia",
+          "note": "Video game historian (born 1982)"
+        },
+        {
+          "url": "https://gamehistory.org/?p=23",
+          "label": "Frank Cifaldi, Video Game History Foundation",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Video Game History Foundation",
+      "kind": "company",
+      "description": "Cifaldi's nonprofit that archives video game history.",
+      "timestamp": "31:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Video_Game_History_Foundation",
+          "label": "Wikipedia: Video Game History Foundation",
+          "source": "wikipedia",
+          "note": "Non-profit foundation"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man Legacy Collection",
+      "kind": "game",
+      "description": "The original Mega Man collection from the same team.",
+      "timestamp": "31:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_Legacy_Collection",
+          "label": "Wikipedia: Mega Man Legacy Collection",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sonic Mega Collection",
+      "kind": "game",
+      "description": "GameCube compilation that included Sonic comic covers.",
+      "timestamp": "32:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Mega_Collection",
+          "label": "Wikipedia: Sonic Mega Collection",
+          "source": "wikipedia",
+          "note": "2002 video game compilation"
+        }
+      ]
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Capcom shooter that Ikari Warriors is compared to.",
+      "timestamp": "38:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "TwinBee",
+      "kind": "game",
+      "description": "Konami shmup whose bosses each had a gimmick, unlike Alpha Mission's.",
+      "timestamp": "37:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TwinBee",
+          "label": "Wikipedia: TwinBee",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Karate Champ",
+      "kind": "game",
+      "description": "Data East fighting game one host dislikes, joked about as mac and cheese.",
+      "timestamp": "36:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+          "label": "Wikipedia: Karate Champ",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "036-karate-champ",
+      "episode_title": "KARATE CHAMP"
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "film_tv_music",
+      "description": "1984 movie; the joke is that 1988 NES baseball is haunted but absent from it.",
+      "timestamp": "41:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters",
+          "label": "Wikipedia: Ghostbusters",
+          "source": "wikipedia",
+          "note": "1984 American film"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "The 1985 NES game joked about as haunted.",
+      "timestamp": "41:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    }
+  ]
+}

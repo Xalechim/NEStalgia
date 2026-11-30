@@ -1,0 +1,633 @@
+{
+  "episode": 56,
+  "title": "056 - The Legend Of Kage",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "92153659ebef",
+  "items": [
+    {
+      "name": "The Legend of Kage",
+      "kind": "game",
+      "description": "This episode's game: Taito's ninja action title, an arcade game first, about rescuing Princess Kiri.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Kage",
+          "label": "Wikipedia: The Legend of Kage",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/legend-of-kage-the/",
+          "label": "Legend of Kage, The - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/legend-of-kage",
+          "label": "Legend of Kage - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/The_Legend_of_Kage",
+          "label": "The Legend of Kage - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "The arcade company that developed and published the game, and a frequent target of the hosts' complaints.",
+      "timestamp": "01:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Micronics",
+      "kind": "company",
+      "description": "The studio behind several earlier Taito NES ports, absent from this one.",
+      "timestamp": "01:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Micronics",
+          "label": "Wikipedia: Micronics",
+          "source": "wikipedia",
+          "note": "American computer company"
+        }
+      ]
+    },
+    {
+      "name": "Yoshi",
+      "kind": "game",
+      "description": "The villain Yoshi shares a name with the green dinosaur from Super Mario World.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshi",
+          "label": "Wikipedia: Yoshi",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Joked about as a sequel set in a later era than the game's feudal Japan.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario World",
+      "kind": "game",
+      "description": "The game where the dinosaur Yoshi debuted, referenced in the Yoshi joke.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_World",
+          "label": "Wikipedia: Super Mario World",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "An earlier episode's game where the kidnapping happens the next day, compared to Kage's seamless re-kidnapping.",
+      "timestamp": "03:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "025-gumshoe",
+      "episode_title": "GUMSHOE"
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Compared to Kage because its heroine is kidnapped again at the end.",
+      "timestamp": "03:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Burger Time",
+      "kind": "game",
+      "description": "Sean's earlier nightmare theory about the overworked chef; also called a fan favorite that left the hosts cold.",
+      "timestamp": "04:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "The Witcher 3",
+      "kind": "game",
+      "description": "Joked about because the game's forest trees look so good.",
+      "timestamp": "04:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Witcher_3%3A_Wild_Hunt",
+          "label": "Wikipedia: The Witcher 3: Wild Hunt",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Kid",
+      "kind": "game",
+      "description": "An earlier NES game whose varied level objectives, including Guerrilla Warfare, resemble Kage's; Sean prefers it.",
+      "timestamp": "07:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja-Kid",
+          "label": "Wikipedia: Ninja-Kid",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://tcrf.net/Ninja_Kid",
+          "label": "Ninja Kid - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "031-ninja-kid",
+      "episode_title": "NINJA KID"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "An earlier episode where Mike's friend Mark played; also mentioned for the Best of 87 ranking.",
+      "timestamp": "12:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Galaga",
+      "kind": "game",
+      "description": "Arcade game Joe would pick over a Legend of Kage cabinet.",
+      "timestamp": "13:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Solomon's Key",
+      "kind": "game",
+      "description": "An earlier episode's game the hosts noted was an arcade port, not designed for home console.",
+      "timestamp": "14:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solomon's_Key",
+          "label": "Wikipedia: Solomon's Key",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "052-solomons-key",
+      "episode_title": "SOLOMON’S KEY"
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Guessed as the last game reviewed that was designed for the home console.",
+      "timestamp": "14:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "An earlier episode's game that the hosts remembered was an arcade game first.",
+      "timestamp": "14:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Elevator Action",
+      "kind": "game",
+      "description": "Another Taito arcade port that did not impress the hosts.",
+      "timestamp": "15:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action",
+          "label": "Wikipedia: Elevator Action",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "055-elevator-action",
+      "episode_title": "ELEVATOR ACTION"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Arcade developer whose NES games the hosts like, contrasted with Taito.",
+      "timestamp": "16:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Arcade developer whose NES ports the hosts like, contrasted with Taito.",
+      "timestamp": "16:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Example of the early-80s arcade style, and a game that never came to the NES in this era.",
+      "timestamp": "16:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Capcom arcade game that could work as a console experience because it is long.",
+      "timestamp": "16:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami shooter cited as offering lots of player choice.",
+      "timestamp": "17:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The simple arcade loop of Kage reminded Mike of it.",
+      "timestamp": "18:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "The Legend of Kage (2006 remake)",
+      "kind": "game",
+      "description": "The revised 2006 version of the game with new playable characters Ayami and Ganin and a giant cobra boss.",
+      "timestamp": "21:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito_Legends_Power-Up",
+          "label": "Wikipedia: Taito Legends Power-Up",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-18339/",
+          "label": "Taito Legends Power Up - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "SNK game the hosts briefly mixed up with Taito's output; also got a 2006 remake.",
+      "timestamp": "22:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "The company that actually made Athena.",
+      "timestamp": "22:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Kage 2",
+      "kind": "game",
+      "description": "The 2008 Nintendo DS sequel, localized in North America by Square Enix.",
+      "timestamp": "23:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Kage_2",
+          "label": "Wikipedia: The Legend of Kage 2",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        },
+        {
+          "url": "https://www.nintendoworldreport.com/review/17052/the-legend-of-kage-2-nintendo-ds",
+          "label": "The Legend of Kage 2 review - Nintendo World Report",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo DS",
+      "kind": "hardware",
+      "description": "The handheld that got the 2008 sequel.",
+      "timestamp": "23:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+          "label": "Wikipedia: Nintendo DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Square Enix",
+      "kind": "company",
+      "description": "Taito's parent company, which published the sequel in North America.",
+      "timestamp": "23:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_Enix",
+          "label": "Wikipedia: Square Enix",
+          "source": "wikipedia",
+          "note": "Japanese entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "NES Classic Edition",
+      "kind": "hardware",
+      "description": "One of the many ways the hosts say they play NES games.",
+      "timestamp": "26:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Classic_Edition",
+          "label": "Wikipedia: NES Classic Edition",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Another console the hosts play NES games on, via NES on Switch.",
+      "timestamp": "26:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Breath of the Wild",
+      "kind": "game",
+      "description": "Joked about as a favorite game that Kage can't dethrone.",
+      "timestamp": "28:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid",
+      "kind": "film_tv_music",
+      "description": "1984 movie that has an upcoming NES game; the hosts plan to watch movies before movie-based episodes.",
+      "timestamp": "29:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid",
+          "label": "Wikipedia: The Karate Kid",
+          "source": "wikipedia",
+          "note": "1984 film by John Avildsen"
+        }
+      ],
+      "episode_key": "082-the-karate-kid",
+      "episode_title": "THE KARATE KID"
+    },
+    {
+      "name": "CinemaSins",
+      "kind": "website_or_article",
+      "description": "YouTube channel of movie plot-hole videos that the hosts joke about avoiding.",
+      "timestamp": "30:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CinemaSins",
+          "label": "Wikipedia: CinemaSins",
+          "source": "wikipedia",
+          "note": "YouTube video producers"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "Ninja franchise Joe names when asked for ninja movies.",
+      "timestamp": "30:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "The Lego Ninjago Movie",
+      "kind": "film_tv_music",
+      "description": "Ninja movie suggested during the joke segment.",
+      "timestamp": "30:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lego_Ninjago_Movie",
+          "label": "Wikipedia: The Lego Ninjago Movie",
+          "source": "wikipedia",
+          "note": "2017 animated film"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+      "kind": "film_tv_music",
+      "description": "1991 turtles sequel featuring Vanilla Ice.",
+      "timestamp": "30:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_II%3A_The_Secret_of_the_Ooze",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles II: The Secret of the Ooze",
+          "source": "wikipedia",
+          "note": "1991 film by Michael Pressman"
+        }
+      ]
+    },
+    {
+      "name": "Vanilla Ice",
+      "kind": "person",
+      "description": "Rapper who appears in Secret of the Ooze and performed the Go Ninja Go rap.",
+      "timestamp": "31:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vanilla_Ice",
+          "label": "Wikipedia: Vanilla Ice",
+          "source": "wikipedia",
+          "note": "American rapper (born 1967)"
+        }
+      ]
+    },
+    {
+      "name": "Squarespace",
+      "kind": "company",
+      "description": "Website builder joked about as a podcast ad read, then confused with Square Enix.",
+      "timestamp": "31:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Squarespace",
+          "label": "Wikipedia: Squarespace",
+          "source": "wikipedia",
+          "note": "American SaaS-based web hosting platform"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "24:12",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

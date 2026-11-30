@@ -1,0 +1,603 @@
+{
+  "episode": 69,
+  "title": "069 - Stadium Events",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "f85acdfbecf9",
+  "items": [
+    {
+      "name": "Stadium Events",
+      "kind": "game",
+      "description": "The main game, a Power Pad track-and-field title from Bandai that is now one of the rarest NES games.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/19066",
+          "label": "Stadium Events - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Family_Fun_Fitness:_Stadium_Events",
+          "label": "Family Fun Fitness: Stadium Events - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Stadium%20Events%20%28USA%29_text.pdf",
+          "label": "Stadium Events (USA) manual text - archive.org",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "The floor mat controller the game needs, which the hosts could not get working.",
+      "timestamp": "01:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        },
+        {
+          "url": "https://www.giantbomb.com/power-pad/3015-2753/games/",
+          "label": "Power Pad games - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Family Fun Fitness",
+      "kind": "hardware",
+      "description": "Bandai's original name for the Power Pad, which Nintendo later bought and rebranded.",
+      "timestamp": "01:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Athletic World",
+      "kind": "game",
+      "description": "Earlier Power Pad game the hosts played, compared to Stadium Events for its events and humor.",
+      "timestamp": "01:59",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Franchises/Family_Trainer",
+          "label": "Family Trainer - Giant Bomb",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "046-athletic-world",
+      "episode_title": "ATHLETIC WORLD"
+    },
+    {
+      "name": "Track & Field",
+      "kind": "game",
+      "description": "Button-mashing Konami Olympic game the hosts compare Stadium Events to.",
+      "timestamp": "04:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+          "label": "Wikipedia: Track & Field (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "042-track-field",
+      "episode_title": "TRACK & FIELD"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Game the hosts say they warm up for, as a joke about their routine.",
+      "timestamp": "06:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "Another game the host jokes about doing a warm-up routine for.",
+      "timestamp": "06:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Arcade fighting game mentioned in a joke about players tapping buttons to warm up.",
+      "timestamp": "06:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kinko's",
+      "kind": "company",
+      "description": "Copy shop where the hosts joke players would scan their score sheets.",
+      "timestamp": "08:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FedEx_Office",
+          "label": "Wikipedia: FedEx Office",
+          "source": "wikipedia",
+          "note": "American office retail chain"
+        }
+      ]
+    },
+    {
+      "name": "House of Leaves",
+      "kind": "film_tv_music",
+      "description": "Experimental novel the host compares the manual's odd booklet format to.",
+      "timestamp": "09:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/House_of_Leaves",
+          "label": "Wikipedia: House of Leaves",
+          "source": "wikipedia",
+          "note": "2000 novel by Mark Z. Danielewski"
+        }
+      ]
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "Rhythm game series a host was devoted to, including playing along to leaked videos.",
+      "timestamp": "03:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+          "label": "Wikipedia: Guitar Hero",
+          "source": "wikipedia",
+          "note": "Series of rhythm video games"
+        }
+      ]
+    },
+    {
+      "name": "Guitar Hero Encore: Rocks the 80s",
+      "kind": "game",
+      "description": "Guitar Hero release leaked early on YouTube, which a host played along with before launch.",
+      "timestamp": "03:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero_Encore%3A_Rocks_the_80s",
+          "label": "Wikipedia: Guitar Hero Encore: Rocks the 80s",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Xbox Live",
+      "kind": "other",
+      "description": "Microsoft's online service, where a host ranked in the top 100 on the Guitar Hero leaderboards.",
+      "timestamp": "03:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_network",
+          "label": "Wikipedia: Xbox network",
+          "source": "wikipedia",
+          "note": "Online multiplayer gaming and digital media delivery service by Microsoft"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as a comparison for common NES games, and for the record sealed copy sale.",
+      "timestamp": "19:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.gamesradar.com/a-sealed-nes-copy-of-super-mario-bros-just-sold-for-over-dollar100000/",
+          "label": "Sealed Super Mario Bros. sells for $100,000",
+          "source": "other"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Power Glove",
+      "kind": "hardware",
+      "description": "Nintendo's glove controller, cited as another peripheral that sold despite poor quality.",
+      "timestamp": "20:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Glove",
+          "label": "Wikipedia: Power Glove",
+          "source": "wikipedia",
+          "note": "Controller accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "Sears",
+      "kind": "company",
+      "description": "Retailer whose liquidation sale gave a collector a stash of sealed NES games.",
+      "timestamp": "22:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sears",
+          "label": "Wikipedia: Sears",
+          "source": "wikipedia",
+          "note": "Department store chain in the United States"
+        }
+      ]
+    },
+    {
+      "name": "World Class Track Meet",
+      "kind": "game",
+      "description": "Nintendo's rebranded re-release of Stadium Events, sold with the Power Pad after buying the rights.",
+      "timestamp": "23:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://kotaku.com/games/world-class-track-meet",
+          "label": "World Class Track Meet - Kotaku",
+          "source": "other"
+        }
+      ],
+      "episode_key": "112-world-class-track-meet",
+      "episode_title": "WORLD CLASS TRACK MEET"
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "Japanese toy company that made the Family Fun Fitness mat and Stadium Events.",
+      "timestamp": "23:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Bought the Family Fun Fitness mat and remarketed it as the Power Pad.",
+      "timestamp": "23:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "E.T. the Extra-Terrestrial",
+      "kind": "game",
+      "description": "Atari game whose supposed burial in Arizona was a myth that turned out to be true.",
+      "timestamp": "23:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_video_game_burial",
+          "label": "Wikipedia: Atari video game burial",
+          "source": "wikipedia",
+          "note": "1983 burial of unsold video games"
+        }
+      ]
+    },
+    {
+      "name": "Library of Congress",
+      "kind": "other",
+      "description": "Institution mentioned as having some involvement in video game preservation.",
+      "timestamp": "29:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Library_of_Congress",
+          "label": "Wikipedia: Library of Congress",
+          "source": "wikipedia",
+          "note": "US Congress research library"
+        }
+      ]
+    },
+    {
+      "name": "Frank Cifaldi",
+      "kind": "person",
+      "description": "Game preservationist working to upload prototypes and rare games without keeping them.",
+      "timestamp": "29:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frank_Cifaldi",
+          "label": "Wikipedia: Frank Cifaldi",
+          "source": "wikipedia",
+          "note": "Video game historian (born 1982)"
+        }
+      ]
+    },
+    {
+      "name": "The Amazing Spider-Man",
+      "kind": "other",
+      "description": "Comic series; issue number one is expensive as a first issue, compared to rare games.",
+      "timestamp": "31:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man",
+          "label": "Wikipedia: The Amazing Spider-Man",
+          "source": "wikipedia",
+          "note": "Comic book series"
+        }
+      ]
+    },
+    {
+      "name": "Image Comics",
+      "kind": "company",
+      "description": "Publisher of The Walking Dead, mentioned when discussing comic number-one issues and value.",
+      "timestamp": "31:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Image_Comics",
+          "label": "Wikipedia: Image Comics",
+          "source": "wikipedia",
+          "note": "American comic book publisher"
+        }
+      ]
+    },
+    {
+      "name": "The Walking Dead",
+      "kind": "film_tv_music",
+      "description": "Image comic series whose number one issue is valuable though not especially rare.",
+      "timestamp": "31:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Walking_Dead_(comic_book)",
+          "label": "Wikipedia: The Walking Dead (comic book)",
+          "source": "wikipedia",
+          "note": "Comic book series"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo World Championships",
+      "kind": "event_or_term",
+      "description": "Rare competition cartridges that come close to Stadium Events in value.",
+      "timestamp": "32:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_World_Championships",
+          "label": "Wikipedia: Nintendo World Championships",
+          "source": "wikipedia",
+          "note": "Esports event"
+        }
+      ]
+    },
+    {
+      "name": "Mickey Mantle",
+      "kind": "person",
+      "description": "Baseball star whose rookie card is valued for the player, not scarcity.",
+      "timestamp": "32:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Mantle",
+          "label": "Wikipedia: Mickey Mantle",
+          "source": "wikipedia",
+          "note": "American baseball player (1931–1995)"
+        }
+      ]
+    },
+    {
+      "name": "Action Comics #1",
+      "kind": "other",
+      "description": "First appearance of Superman, used as the model for a future sealed game value.",
+      "timestamp": "33:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Action_Comics_1",
+          "label": "Wikipedia: Action Comics 1",
+          "source": "wikipedia",
+          "note": "Comic book"
+        }
+      ]
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "SNES RPG the host says sells for around $80, a normal retro price.",
+      "timestamp": "34:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon Trading Card Game",
+      "kind": "game",
+      "description": "Card collecting the host says started his whole collection.",
+      "timestamp": "27:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Trading_Card_Game",
+          "label": "Wikipedia: Pokémon Trading Card Game",
+          "source": "wikipedia",
+          "note": "Collectible card game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Campus Challenge",
+      "kind": "event_or_term",
+      "description": "Rare college tournament cartridge that sells for high prices.",
+      "timestamp": "36:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Campus_Challenge",
+          "label": "Wikipedia: Nintendo Campus Challenge",
+          "source": "wikipedia",
+          "note": "Video game competition by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Quest",
+      "kind": "film_tv_music",
+      "description": "Documentary about two guys trying to collect every NES game in 30 days.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Quest",
+          "label": "Wikipedia: Nintendo Quest",
+          "source": "wikipedia",
+          "note": "2015 film"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2015/06/movie_review_behind_nintendo_quests_game_collecting_theres_a_surprisingly_human_story",
+          "label": "Movie review: Nintendo Quest - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "event_or_term",
+      "description": "The show's ongoing vote on which NES games are essential.",
+      "timestamp": "38:49",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "Earlier NES game the hosts joke they never want to repeat as an Essential vote.",
+      "timestamp": "39:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Eliud Kipchoge",
+      "kind": "person",
+      "description": "Marathoner who ran 2:01, referenced in a joke about humanly possible times.",
+      "timestamp": "41:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eliud_Kipchoge",
+          "label": "Wikipedia: Eliud Kipchoge",
+          "source": "wikipedia",
+          "note": "Kenyan long-distance runner (born 1984)"
+        }
+      ]
+    },
+    {
+      "name": "Barack Obama",
+      "kind": "person",
+      "description": "Named as a joke future guest on the podcast.",
+      "timestamp": "42:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barack_Obama",
+          "label": "Wikipedia: Barack Obama",
+          "source": "wikipedia",
+          "note": "President of the United States from 2009 to 2017"
+        }
+      ]
+    },
+    {
+      "name": "George Washington Carver",
+      "kind": "person",
+      "description": "Scientist named in a joke about future guests, known for peanut work.",
+      "timestamp": "42:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+          "label": "Wikipedia: George Washington Carver",
+          "source": "wikipedia",
+          "note": "American botanist and inventor (1864–1943)"
+        }
+      ]
+    },
+    {
+      "name": "Marie Curie",
+      "kind": "person",
+      "description": "Scientist named in a joke about future podcast guests.",
+      "timestamp": "43:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marie_Curie",
+          "label": "Wikipedia: Marie Curie",
+          "source": "wikipedia",
+          "note": "Polish-French physicist and chemist (1867–1934)"
+        }
+      ]
+    },
+    {
+      "name": "Snoop Dogg",
+      "kind": "person",
+      "description": "Rapper named in the closing joke as a future guest.",
+      "timestamp": "43:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snoop_Dogg",
+          "label": "Wikipedia: Snoop Dogg",
+          "source": "wikipedia",
+          "note": "American rapper (born 1971)"
+        }
+      ]
+    }
+  ]
+}

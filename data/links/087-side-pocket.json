@@ -1,0 +1,570 @@
+{
+  "episode": 87,
+  "title": "087 - Side Pocket",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "394010c501ea",
+  "items": [
+    {
+      "name": "Side Pocket",
+      "kind": "game",
+      "description": "The episode's main game: Data East's NES billiards game from 1987.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Side_Pocket",
+          "label": "Wikipedia: Side Pocket",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/side-pocket/3030-2042/",
+          "label": "Side Pocket - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Side%20Pocket%20%28USA%29_text.pdf",
+          "label": "Side Pocket (USA) NES manual",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.gamesdatabase.org/game/nintendo-nes/side-pocket",
+          "label": "Side Pocket - Games Database",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Lunar Pool",
+      "kind": "game",
+      "description": "The previous billiards game on the NES, used as the comparison throughout.",
+      "timestamp": "06:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_Pool",
+          "label": "Wikipedia: Lunar Pool",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "075-lunar-pool",
+      "episode_title": "LUNAR POOL"
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer of Side Pocket.",
+      "timestamp": "06:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Side Pocket (Game Boy)",
+      "kind": "game",
+      "description": "Game Boy port with single-player nine-ball.",
+      "timestamp": "38:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Side_Pocket",
+          "label": "Wikipedia: Side Pocket",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Side Pocket (Super NES)",
+      "kind": "game",
+      "description": "SNES version based on Pocket Gal Deluxe, with five locations and 19 trick shots.",
+      "timestamp": "39:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Side_Pocket",
+          "label": "Wikipedia: Side Pocket",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/profile/gamer_152/blog/right-on-cue-an-analysis-of-side-pocket-snes/274205/",
+          "label": "Right on Cue: an analysis of Side Pocket (SNES)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Pocket Gal",
+      "kind": "game",
+      "description": "Japan-only arcade spin-off of Side Pocket in which women strip as you sink balls.",
+      "timestamp": "41:18",
+      "links": [
+        {
+          "url": "https://www.giantbomb.com/pocket-gal/3030-83493/",
+          "label": "Pocket Gal - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Minnesota Fats: Pool Legend",
+      "kind": "game",
+      "description": "Side Pocket 2, with more pool games and a story mode with FMV on the Sega Saturn.",
+      "timestamp": "43:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minnesota_Fats%3A_Pool_Legend",
+          "label": "Wikipedia: Minnesota Fats: Pool Legend",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        },
+        {
+          "url": "https://segaretro.org/Minnesota_Fats:_Pool_Legend_(Saturn)",
+          "label": "Minnesota Fats: Pool Legend (Saturn) - Sega Retro",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Side Pocket 3",
+      "kind": "game",
+      "description": "Japan-only Saturn and PlayStation sequel with a 3D polygon view.",
+      "timestamp": "45:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Side_Pocket_3",
+          "label": "Wikipedia: Side Pocket 3",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Minnesota Fats",
+      "kind": "person",
+      "description": "Real pool hustler Rudolph Wanderone, who took the name from The Hustler.",
+      "timestamp": "25:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rudolf_Wanderone",
+          "label": "Wikipedia: Rudolf Wanderone",
+          "source": "wikipedia",
+          "note": "American pool player (1913–1996)"
+        }
+      ]
+    },
+    {
+      "name": "The Hustler",
+      "kind": "film_tv_music",
+      "description": "1961 Paul Newman billiards film in which Jackie Gleason plays Minnesota Fats.",
+      "timestamp": "24:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Hustler",
+          "label": "Wikipedia: The Hustler",
+          "source": "wikipedia",
+          "note": "1961 gambling film by Robert Rossen"
+        }
+      ]
+    },
+    {
+      "name": "The Color of Money",
+      "kind": "film_tv_music",
+      "description": "Scorsese's pool film with Paul Newman and Tom Cruise.",
+      "timestamp": "24:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Color_of_Money",
+          "label": "Wikipedia: The Color of Money",
+          "source": "wikipedia",
+          "note": "1986 drama film by Martin Scorsese"
+        }
+      ]
+    },
+    {
+      "name": "Paul Newman",
+      "kind": "person",
+      "description": "Actor in The Hustler and The Color of Money.",
+      "timestamp": "24:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Newman",
+          "label": "Wikipedia: Paul Newman",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (1925–2008)"
+        }
+      ]
+    },
+    {
+      "name": "Jackie Gleason",
+      "kind": "person",
+      "description": "Actor who played Minnesota Fats in The Hustler.",
+      "timestamp": "24:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackie_Gleason",
+          "label": "Wikipedia: Jackie Gleason",
+          "source": "wikipedia",
+          "note": "American comedian and actor (1916–1987)"
+        }
+      ]
+    },
+    {
+      "name": "Willie Mosconi",
+      "kind": "person",
+      "description": "Pool champion and Minnesota Fats' rival.",
+      "timestamp": "54:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Willie_Mosconi",
+          "label": "Wikipedia: Willie Mosconi",
+          "source": "wikipedia",
+          "note": "American pool player (1913–1993)"
+        }
+      ]
+    },
+    {
+      "name": "Nine-ball",
+      "kind": "event_or_term",
+      "description": "Pool game where the first to pocket the nine ball wins.",
+      "timestamp": "26:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nine-ball",
+          "label": "Wikipedia: Nine-ball",
+          "source": "wikipedia",
+          "note": "Type of cue sport"
+        }
+      ]
+    },
+    {
+      "name": "Eight-ball",
+      "kind": "event_or_term",
+      "description": "Pool game with solids and stripes, the black eight last.",
+      "timestamp": "36:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eight-ball",
+          "label": "Wikipedia: Eight-ball",
+          "source": "wikipedia",
+          "note": "Pool game popular in much of the world"
+        }
+      ]
+    },
+    {
+      "name": "English (cue sports)",
+      "kind": "event_or_term",
+      "description": "Spin put on a ball, which the manual calls English.",
+      "timestamp": "09:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Glossary_of_cue_sports_terms",
+          "label": "Wikipedia: Glossary of cue sports terms",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Punch-Out!! (Wii)",
+      "kind": "game",
+      "description": "Wii game where Donkey Kong is a hidden opponent, raised in listener mail.",
+      "timestamp": "05:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(2009_video_game)",
+          "label": "Wikipedia: Punch-Out!! (2009 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        },
+        {
+          "url": "https://www.mariowiki.com/Punch-Out!!_(Wii)",
+          "label": "Punch-Out!! (Wii) - Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Character from the Punch-Out!! listener mail.",
+      "timestamp": "05:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(character)",
+          "label": "Wikipedia: Donkey Kong (character)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Jaws (video game)",
+      "kind": "game",
+      "description": "Listener could only reach the final battle with a rapid-fire controller.",
+      "timestamp": "01:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid (video game)",
+      "kind": "game",
+      "description": "Listener called it brutally frustrating.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid_(video_game)",
+          "label": "Wikipedia: The Karate Kid (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox",
+      "kind": "game",
+      "description": "Super Nintendo game with a low frame rate, used as a nostalgia example.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+          "label": "Wikipedia: Star Fox (1993 video game)",
+          "source": "wikipedia",
+          "note": "On-rails shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Zanac",
+      "kind": "game",
+      "description": "Shmup that Gun-Nac and Space Megaforce were updated from.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanac",
+          "label": "Wikipedia: Zanac",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "078-zanac",
+      "episode_title": "ZANAC"
+    },
+    {
+      "name": "Space Megaforce",
+      "kind": "game",
+      "description": "Super Nintendo shooter recommended by a listener.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Megaforce",
+          "label": "Wikipedia: Space Megaforce",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gun-Nac",
+      "kind": "game",
+      "description": "NES shooter a listener called their favorite on the system.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun-Nac",
+          "label": "Wikipedia: Gun-Nac",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Twisted Metal",
+      "kind": "game",
+      "description": "Game one host loved as a kid but found unplayable later.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twisted_Metal_(1995_video_game)",
+          "label": "Wikipedia: Twisted Metal (1995 video game)",
+          "source": "wikipedia",
+          "note": "Vehicular combat game"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Football series used as a comparison for skill-based controls.",
+      "timestamp": "23:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "Console with the FMV Minnesota Fats game.",
+      "timestamp": "44:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Console that also got Side Pocket 3, called PSX.",
+      "timestamp": "45:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Pocket Card Jockey",
+      "kind": "game",
+      "description": "Game Freak 3DS game mixing horse racing and solitaire.",
+      "timestamp": "50:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pocket_Card_Jockey",
+          "label": "Wikipedia: Pocket Card Jockey",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        },
+        {
+          "url": "https://www.gameinformer.com/b/news/archive/2016/03/03/game-freaks-pocket-card-jockey-blends-solitaire-horse-racing-and-animal-husbandry.aspx",
+          "label": "Game Freak's Pocket Card Jockey - Game Informer",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Family Matters",
+      "kind": "film_tv_music",
+      "description": "Sitcom with a pool-hustling episode.",
+      "timestamp": "56:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Family_Matters",
+          "label": "Wikipedia: Family Matters",
+          "source": "wikipedia",
+          "note": "American television sitcom (1989–1998)"
+        }
+      ]
+    },
+    {
+      "name": "The Fresh Prince of Bel-Air",
+      "kind": "film_tv_music",
+      "description": "Sitcom with a near-identical pool-hustling plot.",
+      "timestamp": "56:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air",
+          "label": "Wikipedia: The Fresh Prince of Bel-Air",
+          "source": "wikipedia",
+          "note": "American television sitcom (1990–1996)"
+        }
+      ]
+    },
+    {
+      "name": "Drake & Josh",
+      "kind": "film_tv_music",
+      "description": "Show with a similar pool hustle episode.",
+      "timestamp": "57:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Drake_%26_Josh",
+          "label": "Wikipedia: Drake & Josh",
+          "source": "wikipedia",
+          "note": "American teen sitcom (2004-2007)"
+        }
+      ]
+    },
+    {
+      "name": "James Avery",
+      "kind": "person",
+      "description": "Actor who played Uncle Phil and voiced Shredder.",
+      "timestamp": "58:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Avery",
+          "label": "Wikipedia: James Avery",
+          "source": "wikipedia",
+          "note": "American actor (1945–2013)"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "The only educational NES game one host could recall.",
+      "timestamp": "37:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console debated as SNES or Super Nintendo.",
+      "timestamp": "04:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console that got Side Pocket 2.",
+      "timestamp": "43:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,677 @@
+{
+  "episode": 85,
+  "title": "085 - Super Pitfall",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "db9f49ae41c9",
+  "items": [
+    {
+      "name": "Super Pitfall",
+      "kind": "game",
+      "description": "The episode's game, a loose Pitfall II remake with hidden items, glitches and a cryptic cave.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Pitfall",
+          "label": "Wikipedia: Super Pitfall",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/super-pitfall/",
+          "label": "Hardcore Gaming 101: Super Pitfall",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/super-pitfall/3030-13716/",
+          "label": "Giant Bomb: Super Pitfall",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Super_Pitfall_(NES)",
+          "label": "The Cutting Room Floor: Super Pitfall (NES)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Pitfall!",
+      "kind": "game",
+      "description": "The original Atari 2600 game by David Crane that the hosts discuss first.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pitfall!",
+          "label": "Wikipedia: Pitfall!",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Prince of Persia",
+      "kind": "game",
+      "description": "Screen-by-screen platformer the hosts compare the original Pitfall and Pitfall: The Mayan Adventure to.",
+      "timestamp": "02:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)",
+          "label": "Wikipedia: Prince of Persia (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Joked about as the 'normal version' of every video game.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared for its variable jump height and falling control, and a reviewer's comparison.",
+      "timestamp": "10:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Dunkin'",
+      "kind": "company",
+      "description": "Coffee chain tied to the 'cup of Joe' joke.",
+      "timestamp": "03:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dunkin'_Donuts",
+          "label": "Wikipedia: Dunkin' Donuts",
+          "source": "wikipedia",
+          "note": "American multinational food company"
+        }
+      ]
+    },
+    {
+      "name": "SCP Foundation",
+      "kind": "event_or_term",
+      "description": "Collaborative fiction project; Joe tells an SCP about a coffee machine that dispenses a liquid cup of Joe.",
+      "timestamp": "03:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SCP_Foundation",
+          "label": "Wikipedia: SCP Foundation",
+          "source": "wikipedia",
+          "note": "Online collaborative writing project"
+        }
+      ]
+    },
+    {
+      "name": "Activision",
+      "kind": "company",
+      "description": "Publisher of Super Pitfall in North America.",
+      "timestamp": "04:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Activision",
+          "label": "Wikipedia: Activision",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "kind": "company",
+      "description": "Another publisher the hosts confuse with Activision.",
+      "timestamp": "04:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acclaim_Entertainment",
+          "label": "Wikipedia: Acclaim Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shooter the hosts think of when recalling Micronics' work.",
+      "timestamp": "05:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Elevator Action",
+      "kind": "game",
+      "description": "Arcade game ported to NES that Sean mixes up with Micronics' catalog.",
+      "timestamp": "05:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action",
+          "label": "Wikipedia: Elevator Action",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "055-elevator-action",
+      "episode_title": "ELEVATOR ACTION"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Capcom arcade game whose NES port the hosts connect with Micronics.",
+      "timestamp": "05:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Maker of the Super Pitfall arcade version.",
+      "timestamp": "06:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Another NES game made by Micronics.",
+      "timestamp": "06:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "Another NES game made by Micronics around 1987.",
+      "timestamp": "06:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Open-world game where getting lost is still fun, unlike Super Pitfall.",
+      "timestamp": "07:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "Similar cave-exploration NES game the hosts played earlier.",
+      "timestamp": "15:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "066-spelunker",
+      "episode_title": "SPELUNKER"
+    },
+    {
+      "name": "Pitfall II: Lost Caverns",
+      "kind": "game",
+      "description": "The Atari game Super Pitfall is a loose remake of, set in caves.",
+      "timestamp": "11:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pitfall_II%3A_Lost_Caverns",
+          "label": "Wikipedia: Pitfall II: Lost Caverns",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Force",
+      "kind": "game",
+      "description": "NES game whose manual hinted at a hidden Medusa worth a million points.",
+      "timestamp": "12:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Force",
+          "label": "Wikipedia: Star Force",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "084-star-force",
+      "episode_title": "STAR FORCE"
+    },
+    {
+      "name": "Metroidvania",
+      "kind": "event_or_term",
+      "description": "Genre term for games gated by items found while exploring.",
+      "timestamp": "22:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroidvania",
+          "label": "Wikipedia: Metroidvania",
+          "source": "wikipedia",
+          "note": "Video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "NES game with a required item from hitting an old woman five times.",
+      "timestamp": "24:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Awesome Games Done Quick",
+      "kind": "event_or_term",
+      "description": "Charity speedrunning marathon where Joe watched a Super Pitfall run.",
+      "timestamp": "27:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Games_Done_Quick",
+          "label": "Wikipedia: Games Done Quick",
+          "source": "wikipedia",
+          "note": "Semiannual video game speedrun charity marathon"
+        }
+      ]
+    },
+    {
+      "name": "Summer Games Done Quick",
+      "kind": "event_or_term",
+      "description": "The summer speedrunning marathon, mentioned alongside AGDQ.",
+      "timestamp": "27:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Games_Done_Quick",
+          "label": "Wikipedia: Games Done Quick",
+          "source": "wikipedia",
+          "note": "Semiannual video game speedrun charity marathon"
+        }
+      ]
+    },
+    {
+      "name": "SteamWorld Dig",
+      "kind": "game",
+      "description": "Digging game with a home base and marketplace, compared to Sean's fix ideas.",
+      "timestamp": "32:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SteamWorld_Dig",
+          "label": "Wikipedia: SteamWorld Dig",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game & Watch Gallery",
+      "kind": "game",
+      "description": "Game Boy collection that includes the octopus game.",
+      "timestamp": "32:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_%26_Watch_Gallery",
+          "label": "Wikipedia: Game & Watch Gallery",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Moai",
+      "kind": "event_or_term",
+      "description": "Easter Island head statues, which appear in the game and in many others.",
+      "timestamp": "33:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moai",
+          "label": "Wikipedia: Moai",
+          "source": "wikipedia",
+          "note": "Monolithic statues on Easter Island"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Series with crushing-room traps like the ones in Super Pitfall.",
+      "timestamp": "33:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Super Pitfall 30th Anniversary Edition",
+      "kind": "other",
+      "description": "A 2016 ROM hack by NES Rocks that redesigns Super Pitfall and runs on real hardware.",
+      "timestamp": "36:16",
+      "links": [
+        {
+          "url": "https://www.nintendolife.com/news/2016/09/super_pitfall_gets_the_fan-made_30th_anniversary_makeover_it_so_badly_needed",
+          "label": "Nintendo Life: Super Pitfall gets a fan-made 30th anniversary makeover",
+          "source": "other"
+        },
+        {
+          "url": "https://www.indieretronews.com/2016/09/super-pitfall-30th-anniversary-edition.html",
+          "label": "Indie Retro News: Super Pitfall 30th Anniversary Edition",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Computer Gaming World",
+      "kind": "website_or_article",
+      "description": "Magazine whose 1987 review called Super Pitfall a Super Mario Bros. rehash.",
+      "timestamp": "41:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_Gaming_World",
+          "label": "Wikipedia: Computer Gaming World",
+          "source": "wikipedia",
+          "note": "American computer game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "NES game whose Mario Pitfall Harry is said to resemble.",
+      "timestamp": "42:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Series with the Blue Luigi alternate costume joke.",
+      "timestamp": "42:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Atlantis no Nazo",
+      "kind": "game",
+      "description": "Sunsoft Famicom game that was to be localized as Super Pitfall 2.",
+      "timestamp": "43:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atlantis_no_Nazo",
+          "label": "Wikipedia: Atlantis no Nazo",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sunsoft",
+      "kind": "company",
+      "description": "Publisher of Atlantis no Nazo.",
+      "timestamp": "43:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sun_Corporation",
+          "label": "Wikipedia: Sun Corporation",
+          "source": "wikipedia",
+          "note": "Japanese electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Pitfall: The Mayan Adventure",
+      "kind": "game",
+      "description": "1994 Super Nintendo Pitfall that plays like Prince of Persia.",
+      "timestamp": "44:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pitfall%3A_The_Mayan_Adventure",
+          "label": "Wikipedia: Pitfall: The Mayan Adventure",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pitfall 3D: Beyond the Jungle",
+      "kind": "game",
+      "description": "PlayStation and Game Boy Color Pitfall game starring Pitfall Harry Jr.",
+      "timestamp": "44:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pitfall_3D%3A_Beyond_the_Jungle",
+          "label": "Wikipedia: Pitfall 3D: Beyond the Jungle",
+          "source": "wikipedia",
+          "note": "1998 platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Tomb Raider",
+      "kind": "game",
+      "description": "Hosts joke Pitfall 3D might be like it.",
+      "timestamp": "44:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tomb_Raider_(1996_video_game)",
+          "label": "Wikipedia: Tomb Raider (1996 video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Console of the original Pitfall.",
+      "timestamp": "44:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Gears of War",
+      "kind": "game",
+      "description": "Game wrongly credited with inventing cover-based shooting.",
+      "timestamp": "45:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gears_of_War",
+          "label": "Wikipedia: Gears of War",
+          "source": "wikipedia",
+          "note": "Third-person shooter video game series"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "Mentioned in a rambling Wikipedia line about Pitfall 3D being less linear.",
+      "timestamp": "47:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pitfall: The Lost Expedition",
+      "kind": "game",
+      "description": "Sixth-generation Pitfall game for GameCube, PS2 and Xbox.",
+      "timestamp": "47:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pitfall%3A_The_Lost_Expedition",
+          "label": "Wikipedia: Pitfall: The Lost Expedition",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Burger Time",
+      "kind": "game",
+      "description": "The hosts' first 'fever dream' game.",
+      "timestamp": "49:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "One of the five games ranked worse than Super Pitfall.",
+      "timestamp": "49:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "073-winter-games",
+      "episode_title": "WINTER GAMES"
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "One of the five games ranked worse than Super Pitfall.",
+      "timestamp": "49:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "One of the five games ranked worse than Super Pitfall.",
+      "timestamp": "49:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    }
+  ]
+}

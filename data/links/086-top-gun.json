@@ -1,0 +1,598 @@
+{
+  "episode": 86,
+  "title": "086 - Top Gun",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "af5c0858833b",
+  "items": [
+    {
+      "name": "Top Gun",
+      "kind": "game",
+      "description": "The NES flight combat game from Konami, the episode's main game.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun_(1987_video_game)",
+          "label": "Wikipedia: Top Gun (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://tcrf.net/Top_Gun_(NES)",
+          "label": "Top Gun (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Top_Gun",
+          "label": "Top Gun - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Top_Gun_(NES)/Table_of_Contents",
+          "label": "Top Gun (NES) - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun: The Second Mission",
+      "kind": "game",
+      "description": "The 1990 sequel, released in Japan as Top Gun: Duel Fighters, adding multiplayer dogfights.",
+      "timestamp": "55:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun%3A_The_Second_Mission",
+          "label": "Wikipedia: Top Gun: The Second Mission",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/9838/top-gun-the-second-mission/",
+          "label": "Top Gun: The Second Mission - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "267-top-gun-the-second-mission",
+      "episode_title": "Top Gun: The Second Mission"
+    },
+    {
+      "name": "Top Gun (film)",
+      "kind": "film_tv_music",
+      "description": "The 1986 Tom Cruise movie the game is based on.",
+      "timestamp": "03:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun",
+          "label": "Wikipedia: Top Gun",
+          "source": "wikipedia",
+          "note": "1986 action drama film by Tony Scott"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "The developer and publisher of the NES Top Gun.",
+      "timestamp": "08:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Tom Cruise",
+      "kind": "person",
+      "description": "The star of Top Gun, whose breakout role came with this movie.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "label": "Wikipedia: Tom Cruise",
+          "source": "wikipedia",
+          "note": "American actor and film producer (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "The Color of Money",
+      "kind": "film_tv_music",
+      "description": "Martin Scorsese film with Paul Newman and Tom Cruise, tied to the Lunar Pool joke.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Color_of_Money",
+          "label": "Wikipedia: The Color of Money",
+          "source": "wikipedia",
+          "note": "1986 drama film by Martin Scorsese"
+        }
+      ]
+    },
+    {
+      "name": "Martin Scorsese",
+      "kind": "person",
+      "description": "Director of The Color of Money.",
+      "timestamp": "06:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Martin_Scorsese",
+          "label": "Wikipedia: Martin Scorsese",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1942)"
+        }
+      ]
+    },
+    {
+      "name": "Paul Newman",
+      "kind": "person",
+      "description": "Actor in The Color of Money, and namesake of Newman's Own lemonade.",
+      "timestamp": "06:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Newman",
+          "label": "Wikipedia: Paul Newman",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (1925–2008)"
+        }
+      ]
+    },
+    {
+      "name": "Lunar Pool",
+      "kind": "game",
+      "description": "NES pool game that featured Tom Cruise's Color of Money tie-in on the cover.",
+      "timestamp": "05:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_Pool",
+          "label": "Wikipedia: Lunar Pool",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "075-lunar-pool",
+      "episode_title": "LUNAR POOL"
+    },
+    {
+      "name": "Danger Zone",
+      "kind": "film_tv_music",
+      "description": "Kenny Loggins' Top Gun anthem, played in the movie's trailer.",
+      "timestamp": "06:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Danger_Zone_(song)",
+          "label": "Wikipedia: Danger Zone (song)",
+          "source": "wikipedia",
+          "note": "1986 single by Kenny Loggins"
+        }
+      ]
+    },
+    {
+      "name": "Need for Speed",
+      "kind": "game",
+      "description": "Racing video game franchise, joked about as connected to Top Gun's famous line.",
+      "timestamp": "03:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Need_for_Speed",
+          "label": "Wikipedia: Need for Speed",
+          "source": "wikipedia",
+          "note": "Racing video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "Another Konami NES game, which the hosts discuss liking.",
+      "timestamp": "08:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Star Voyager",
+      "kind": "game",
+      "description": "Earlier NES first-person space combat game compared to Top Gun.",
+      "timestamp": "11:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Voyager",
+          "label": "Wikipedia: Star Voyager",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "070-star-voyager",
+      "episode_title": "STAR VOYAGER"
+    },
+    {
+      "name": "Zanac",
+      "kind": "game",
+      "description": "Earlier NES shooter mentioned in a listener comment.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanac",
+          "label": "Wikipedia: Zanac",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "078-zanac",
+      "episode_title": "ZANAC"
+    },
+    {
+      "name": "Gun-Nac",
+      "kind": "game",
+      "description": "NES shooter from a listener comment, described as a top five NES game.",
+      "timestamp": "01:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun-Nac",
+          "label": "Wikipedia: Gun-Nac",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Punch-Out!!",
+      "kind": "game",
+      "description": "Listener's favorite game, from a previous episode.",
+      "timestamp": "00:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ]
+    },
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "NES racing game from a listener's story about a missing copy.",
+      "timestamp": "02:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "077-rad-racer",
+      "episode_title": "RAD RACER"
+    },
+    {
+      "name": "Top Gun (1986 video game)",
+      "kind": "game",
+      "description": "The earlier PC Top Gun, a one-on-one dogfight sim with wireframe 3D graphics.",
+      "timestamp": "09:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun_(1986_video_game)",
+          "label": "Wikipedia: Top Gun (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Battlezone",
+      "kind": "game",
+      "description": "Wireframe tank game used to describe the first Top Gun game.",
+      "timestamp": "09:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battlezone_(1980_video_game)",
+          "label": "Wikipedia: Battlezone (1980 video game)",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ]
+    },
+    {
+      "name": "3-D WorldRunner",
+      "kind": "game",
+      "description": "NES pseudo-3D game compared for its illusion of control.",
+      "timestamp": "19:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_3-D_Battles_of_WorldRunner",
+          "label": "Wikipedia: The 3-D Battles of WorldRunner",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Force",
+      "kind": "game",
+      "description": "NES shooter from an earlier episode, used in a shmup comparison.",
+      "timestamp": "32:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Force",
+          "label": "Wikipedia: Star Force",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "084-star-force",
+      "episode_title": "STAR FORCE"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "NES shooter whose varied enemies and power-ups were compared to Top Gun.",
+      "timestamp": "34:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stinger_(1983_video_game)",
+          "label": "Wikipedia: Stinger (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shooter where power-ups build up your ship, used as a comparison.",
+      "timestamp": "34:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Ace Combat",
+      "kind": "game",
+      "description": "Later flight combat series with specific targets to hunt down.",
+      "timestamp": "38:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ace_Combat",
+          "label": "Wikipedia: Ace Combat",
+          "source": "wikipedia",
+          "note": "Flight action video game series"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox 64",
+      "kind": "game",
+      "description": "On-rails 3D shooter that Top Gun reminded one host of.",
+      "timestamp": "1:07:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_64",
+          "label": "Wikipedia: Star Fox 64",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "NES game used as an example of a title that has aged since 1987.",
+      "timestamp": "17:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Raid on Bungeling Bay",
+      "kind": "game",
+      "description": "Game whose growing enemy base inspired a mission design idea.",
+      "timestamp": "37:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        }
+      ],
+      "episode_key": "063-raid-on-bungeling-bay",
+      "episode_title": "RAID ON BUNGELING BAY"
+    },
+    {
+      "name": "Angry Video Game Nerd",
+      "kind": "film_tv_music",
+      "description": "Web series whose Top Gun episode covered the near-impossible landing.",
+      "timestamp": "49:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angry_Video_Game_Nerd",
+          "label": "Wikipedia: Angry Video Game Nerd",
+          "source": "wikipedia",
+          "note": "American retro gaming review comedy web series"
+        }
+      ]
+    },
+    {
+      "name": "Sully Sullenberger",
+      "kind": "person",
+      "description": "Pilot who landed in the Hudson River, brought up during the landing debate.",
+      "timestamp": "45:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sully_Sullenberger",
+          "label": "Wikipedia: Sully Sullenberger",
+          "source": "wikipedia",
+          "note": "American pilot and diplomat (born 1951)"
+        },
+        {
+          "url": "https://cinemassacre.com/top-gun-nes-angry-video-game-nerd-avgn-episode-10/",
+          "label": "AVGN Episode 10: Top Gun",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun: Fire at Will",
+      "kind": "game",
+      "description": "PC and PlayStation sequel featuring James Tolkan from the film.",
+      "timestamp": "56:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun%3A_Fire_at_Will",
+          "label": "Wikipedia: Top Gun: Fire at Will",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        },
+        {
+          "url": "https://www.letsplayindex.com/video/top-gun-nes-playthrough-nintendocomplete-IzyDtrj-11Q",
+          "label": "Top Gun (NES) Playthrough - NintendoComplete",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "James Tolkan",
+      "kind": "person",
+      "description": "Actor who reprised his Top Gun role of Stinger, called Hondo in Fire at Will.",
+      "timestamp": "56:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Tolkan",
+          "label": "Wikipedia: James Tolkan",
+          "source": "wikipedia",
+          "note": "American actor (1931–2026)"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun: Hornet's Nest",
+      "kind": "game",
+      "description": "1998 PC Top Gun game that was poorly received.",
+      "timestamp": "57:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun%3A_Hornet's_Nest",
+          "label": "Wikipedia: Top Gun: Hornet's Nest",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun: Combat Zones",
+      "kind": "game",
+      "description": "PlayStation 2 and Game Boy Advance Top Gun with 36 missions over three eras.",
+      "timestamp": "59:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun%3A_Combat_Zones",
+          "label": "Wikipedia: Top Gun: Combat Zones",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun: Guts and Glory",
+      "kind": "game",
+      "description": "Konami's 1993 Game Boy Top Gun game.",
+      "timestamp": "1:02:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun%3A_Guts_and_Glory",
+          "label": "Wikipedia: Top Gun: Guts and Glory",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Panasonic M2",
+      "kind": "hardware",
+      "description": "Cancelled console for which a Top Gun game was planned.",
+      "timestamp": "1:02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Panasonic_M2",
+          "label": "Wikipedia: Panasonic M2",
+          "source": "wikipedia",
+          "note": "Video game console platform"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong 3",
+      "kind": "game",
+      "description": "Arcade game joked about as comparable to Hornet's Nest.",
+      "timestamp": "57:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+          "label": "Wikipedia: Donkey Kong 3",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "020-donkey-kong-3",
+      "episode_title": "DONKEY KONG 3"
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "NES game that shipped with a special controller, used as a comparison.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "Operation Desert Storm",
+      "kind": "event_or_term",
+      "description": "Persian Gulf conflict covered by an era in Combat Zones.",
+      "timestamp": "1:00:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gulf_War",
+          "label": "Wikipedia: Gulf War",
+          "source": "wikipedia",
+          "note": "1990–1991 conflict in the Middle East"
+        }
+      ]
+    }
+  ]
+}

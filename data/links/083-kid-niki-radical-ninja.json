@@ -1,0 +1,641 @@
+{
+  "episode": 83,
+  "title": "083 - Kid Niki: Radical Ninja",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ef1bf4488138",
+  "items": [
+    {
+      "name": "Kid Niki: Radical Ninja",
+      "kind": "game",
+      "description": "The NES port, published by Data East, of Irem's arcade ninja platformer; this episode's game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Niki%3A_Radical_Ninja",
+          "label": "Wikipedia: Kid Niki: Radical Ninja",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/kid-niki-radical-ninja/",
+          "label": "Hardcore Gaming 101: Kid Niki: Radical Ninja",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/33143",
+          "label": "MobyGames: Kid Niki: Radical Ninja",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Kid_Niki:_Radical_Ninja",
+          "label": "StrategyWiki: Kid Niki: Radical Ninja",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "Developer of the arcade original; the hosts keep mixing up which NES games Irem made.",
+      "timestamp": "02:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Made the NES port of Kid Niki and earlier NES games the hosts recap.",
+      "timestamp": "03:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Irem's NES game, mentioned as one of the few Irem made and as a comparison for endless enemies.",
+      "timestamp": "02:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "Irem made the Japanese version; Broderbund published it on the NES.",
+      "timestamp": "02:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Breakout",
+      "kind": "game",
+      "description": "The brick-breaking game Joe confuses with Breakthrough.",
+      "timestamp": "03:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
+          "label": "Wikipedia: Breakout (video game)",
+          "source": "wikipedia",
+          "note": "1976 action video game"
+        }
+      ]
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "Brick-breaker clone the hosts thought Breakthrough was.",
+      "timestamp": "03:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "BurgerTime",
+      "kind": "game",
+      "description": "Data East arcade-to-NES port the hosts consider fairly good.",
+      "timestamp": "04:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BurgerTime",
+          "label": "Wikipedia: BurgerTime",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "043-burgertime",
+      "episode_title": "BURGERTIME"
+    },
+    {
+      "name": "Karate Champ",
+      "kind": "game",
+      "description": "Data East NES port the hosts found terrible.",
+      "timestamp": "04:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+          "label": "Wikipedia: Karate Champ",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "036-karate-champ",
+      "episode_title": "KARATE CHAMP"
+    },
+    {
+      "name": "Ring King",
+      "kind": "game",
+      "description": "Data East boxing game with a weird cut scene the hosts disliked.",
+      "timestamp": "04:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ring_King",
+          "label": "Wikipedia: Ring King",
+          "source": "wikipedia",
+          "note": "1985 boxing video game"
+        }
+      ],
+      "episode_key": "064-ring-king",
+      "episode_title": "RING KING"
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "Data East wrestling game, called one of the worst NES games they have played.",
+      "timestamp": "04:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Arcade Archives Kid Niki Radical Ninja",
+      "kind": "game",
+      "description": "Hamster's January 2018 Nintendo Switch release of the arcade version, about $7.99.",
+      "timestamp": "04:46",
+      "links": [
+        {
+          "url": "https://www.nintendolife.com/eshop/arcade_archives_kid_niki_radical_ninja",
+          "label": "Nintendo Life: Arcade Archives Kid Niki Radical Ninja",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console that received the Arcade Archives version of the game.",
+      "timestamp": "04:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Hamster Corporation",
+      "kind": "company",
+      "description": "Publisher of the Arcade Archives series on Switch.",
+      "timestamp": "04:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hamster_Corporation",
+          "label": "Wikipedia: Hamster Corporation",
+          "source": "wikipedia",
+          "note": "Japanese video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid",
+      "kind": "game",
+      "description": "The NES game Joe played just before this one, and last week's episode.",
+      "timestamp": "05:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid_(video_game)",
+          "label": "Wikipedia: The Karate Kid (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "082-the-karate-kid",
+      "episode_title": "THE KARATE KID"
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "Similar-looking NES game where you can fly; the hosts rank it lower than Kid Niki.",
+      "timestamp": "06:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "Ninja Kid",
+      "kind": "game",
+      "description": "Bandai NES game from around the same time that Kid Niki resembles.",
+      "timestamp": "06:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Kid",
+          "label": "Wikipedia: Ninja Kid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Ninja_Kid",
+          "label": "Giant Bomb: Ninja Kid",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "031-ninja-kid",
+      "episode_title": "NINJA KID"
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Joe jokingly lumps it in with Chubby Cherub; the others defend it as essential.",
+      "timestamp": "07:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Saved by the Bell",
+      "kind": "film_tv_music",
+      "description": "Sitcom whose 80s-90s slang vibe the game's buzzwords recall.",
+      "timestamp": "00:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saved_by_the_Bell",
+          "label": "Wikipedia: Saved by the Bell",
+          "source": "wikipedia",
+          "note": "American television sitcom (1989–1993)"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "Source of 80s slang like radical and cowabunga.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Fortnite",
+      "kind": "game",
+      "description": "Mentioned as a modern game that might reference dated slang like fleek.",
+      "timestamp": "00:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fortnite",
+          "label": "Wikipedia: Fortnite",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "E3",
+      "kind": "event_or_term",
+      "description": "Trade show where publishers have shown misleading graphics, like the arcade art on this box.",
+      "timestamp": "13:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E3",
+          "label": "Wikipedia: E3",
+          "source": "wikipedia",
+          "note": "American video game industry event (1995–2021)"
+        }
+      ]
+    },
+    {
+      "name": "Watch Dogs",
+      "kind": "game",
+      "description": "Cited as another game shown at E3 with graphics better than the release.",
+      "timestamp": "13:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Watch_Dogs",
+          "label": "Wikipedia: Watch Dogs",
+          "source": "wikipedia",
+          "note": "Series of action-adventure games by Ubisoft"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The hosts' main comparison for platforming, enemy placement, secrets and Goombas.",
+      "timestamp": "13:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Mike Tyson's Punch-Out!!",
+      "kind": "game",
+      "description": "Named as an early rhythm game, in a joke about enemies arriving on a beat.",
+      "timestamp": "14:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ],
+      "episode_key": "076-mike-tysons-punch-out",
+      "episode_title": "MIKE TYSON'S PUNCH-OUT"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared for its projectile sword, unlike Kid Niki's spinning sword.",
+      "timestamp": "16:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "Joe compares the frog enemies' stretchy tongue to the frog's tongue there.",
+      "timestamp": "17:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Goomba",
+      "kind": "other",
+      "description": "Mario's basic walking enemy, compared to Kid Niki's blue enemies.",
+      "timestamp": "18:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goomba",
+          "label": "Wikipedia: Goomba",
+          "source": "wikipedia",
+          "note": "Super Mario character"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Compared for its overworld map giving a sense of place.",
+      "timestamp": "19:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "NES shooter whose bells resemble the bell power-ups here.",
+      "timestamp": "20:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stinger_(1983_video_game)",
+          "label": "Wikipedia: Stinger (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Early Mega Man bosses are compared to Kid Niki's boss design.",
+      "timestamp": "30:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese NES, whose controller microphone unlocks a secret bonus area on the Buddha statue.",
+      "timestamp": "38:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Silent Hills",
+      "kind": "game",
+      "description": "Cancelled game, joked about in connection with the microphone secret.",
+      "timestamp": "38:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/P.T._(video_game)",
+          "label": "Wikipedia: P.T. (video game)",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Used as a yardstick for extreme difficulty.",
+      "timestamp": "40:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "Mario and Bowser end up on the moon, used to joke about finishing off a villain.",
+      "timestamp": "42:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Mario's villain, compared to the Stone Wizard who must be finished off.",
+      "timestamp": "42:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy IX",
+      "kind": "game",
+      "description": "Its Switch and Steam versions restart overworld music after battles, like this pause behavior.",
+      "timestamp": "50:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_IX",
+          "label": "Wikipedia: Final Fantasy IX",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/kaiketsu-yanchamaru-2/",
+          "label": "Hardcore Gaming 101: Kaiketsu Yanchamaru 2",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Said to have had its music-restart issue fixed.",
+      "timestamp": "50:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/kaiketsu-yanchamaru-3/amp/",
+          "label": "Hardcore Gaming 101: Kaiketsu Yanchamaru 3",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Computer Gaming World",
+      "kind": "website_or_article",
+      "description": "Magazine whose 1988 review called it another parade of running, jumping games.",
+      "timestamp": "51:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_Gaming_World",
+          "label": "Wikipedia: Computer Gaming World",
+          "source": "wikipedia",
+          "note": "American computer game magazine"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/ganso-yanchamaru/",
+          "label": "Hardcore Gaming 101: Ganso Yanchamaru",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Kaiketsu Yanchamaru 2: Karakuri Land",
+      "kind": "game",
+      "description": "Japan-only 1991 Famicom sequel to Kid Niki.",
+      "timestamp": "54:24",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

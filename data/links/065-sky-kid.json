@@ -1,0 +1,425 @@
+{
+  "episode": 65,
+  "title": "065 - Sky Kid",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "f9495177f9ec",
+  "items": [
+    {
+      "name": "Sky Kid",
+      "kind": "game",
+      "description": "The episode's game: Namco's 1985 arcade shooter, ported to the NES in 1987 and published by Sunsoft.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sky_Kid",
+          "label": "Wikipedia: Sky Kid",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/16483/sky-kid/releases/",
+          "label": "Sky Kid - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Sky_Kid",
+          "label": "Sky Kid - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.nintendolife.com/games/nes/sky_kid",
+          "label": "Sky Kid - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Developer of Sky Kid and the arcade original.",
+      "timestamp": "01:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Sunsoft",
+      "kind": "company",
+      "description": "Published the NES version of Sky Kid in North America.",
+      "timestamp": "01:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sun_Corporation",
+          "label": "Wikipedia: Sun Corporation",
+          "source": "wikipedia",
+          "note": "Japanese electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Mentioned as an earlier game that already allowed two players at once.",
+      "timestamp": "01:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Used as the comparison for Sky Kid's horizontal shooter style.",
+      "timestamp": "06:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Cut-scene warp pipe used as a comparison for the runway crash.",
+      "timestamp": "05:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Atomic bombs Little Boy and Fat Man",
+      "kind": "event_or_term",
+      "description": "The bomb in the game looks like the WWII atomic bombs.",
+      "timestamp": "08:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Boy",
+          "label": "Wikipedia: Little Boy",
+          "source": "wikipedia",
+          "note": "Atomic bomb dropped on Hiroshima"
+        }
+      ]
+    },
+    {
+      "name": "Manfred von Richthofen (Red Baron)",
+      "kind": "person",
+      "description": "The WWI flying ace who inspired the Sky Kids' Red Baron.",
+      "timestamp": "10:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Manfred_von_Richthofen",
+          "label": "Wikipedia: Manfred von Richthofen",
+          "source": "wikipedia",
+          "note": "German World War I flying ace (1892–1918)"
+        }
+      ]
+    },
+    {
+      "name": "Pour le Mérite (Blue Max)",
+      "kind": "event_or_term",
+      "description": "The Prussian order informally called the Blue Max, which inspired the other Sky Kid.",
+      "timestamp": "11:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pour_le_M%C3%A9rite",
+          "label": "Wikipedia: Pour le Mérite",
+          "source": "wikipedia",
+          "note": "Kingdom of Prussia's highest order of merit"
+        }
+      ]
+    },
+    {
+      "name": "Ace Combat",
+      "kind": "game",
+      "description": "Namco flight series that keeps referencing Sky Kid.",
+      "timestamp": "14:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ace_Combat",
+          "label": "Wikipedia: Ace Combat",
+          "source": "wikipedia",
+          "note": "Flight action video game series"
+        }
+      ]
+    },
+    {
+      "name": "Ace Combat Infinity",
+      "kind": "game",
+      "description": "Included playable 3D models of Sky Kid's arcade aircraft.",
+      "timestamp": "14:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ace_Combat_Infinity",
+          "label": "Wikipedia: Ace Combat Infinity",
+          "source": "wikipedia",
+          "note": "2014 combat flight simulation video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/82544/ace-combat-infinity/",
+          "label": "Ace Combat: Infinity - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Ridge Racer",
+      "kind": "game",
+      "description": "The PSP Ridge Racer games feature a Sky Kid themed car.",
+      "timestamp": "14:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ridge_Racer",
+          "label": "Wikipedia: Ridge Racer",
+          "source": "wikipedia",
+          "note": "Racing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Pontiac Fiero",
+      "kind": "other",
+      "description": "Real car parodied by the Sky Kid themed Ridge Racer car.",
+      "timestamp": "14:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pontiac_Fiero",
+          "label": "Wikipedia: Pontiac Fiero",
+          "source": "wikipedia",
+          "note": "Motor vehicle"
+        }
+      ]
+    },
+    {
+      "name": "Taiko Drum Master",
+      "kind": "game",
+      "description": "Drum game whose Taiko March song includes Sky Kid music.",
+      "timestamp": "14:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taiko%3A_Drum_Master",
+          "label": "Wikipedia: Taiko: Drum Master",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/55119",
+          "label": "Taiko: Drum Master - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Sky Kid's Red Baron and music appear in Smash.",
+      "timestamp": "15:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._for_Nintendo_3DS_and_Wii_U",
+          "label": "Wikipedia: Super Smash Bros. for Nintendo 3DS and Wii U",
+          "source": "wikipedia",
+          "note": "2014 video games"
+        },
+        {
+          "url": "https://www.ssbwiki.com/Namco_Roulette",
+          "label": "Namco Roulette - SmashWiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "His Smash taunt summons the Red Baron; also appears on billboards in Sky Kid.",
+      "timestamp": "16:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Pac-Land",
+      "kind": "game",
+      "description": "Smash stage where the Sky Kid medley can play.",
+      "timestamp": "16:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Land",
+          "label": "Wikipedia: Pac-Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "ShiftyLook",
+      "kind": "website_or_article",
+      "description": "Namco Bandai's webcomic site that hosted the Sky Kid comic.",
+      "timestamp": "17:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ShiftyLook",
+          "label": "Wikipedia: ShiftyLook",
+          "source": "wikipedia",
+          "note": "American webcomic company"
+        },
+        {
+          "url": "https://www.animenewsnetwork.com/press-release/2012-02-23/namco-bandai-games-establishes-shiftylook-to-re-imagine-classic-video-game-character",
+          "label": "Namco Bandai establishes ShiftyLook",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rally-X",
+      "kind": "game",
+      "description": "Its special flag appears in Sky Kid when looping over billboards.",
+      "timestamp": "17:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rally-X",
+          "label": "Wikipedia: Rally-X",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dig Dug",
+      "kind": "game",
+      "description": "Pooka from Dig Dug appears in Sky Kid.",
+      "timestamp": "17:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug",
+          "label": "Wikipedia: Dig Dug",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ace Combat 7: Skies Unknown",
+      "kind": "game",
+      "description": "The latest Ace Combat at the time of recording.",
+      "timestamp": "18:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ace_Combat_7%3A_Skies_Unknown",
+          "label": "Wikipedia: Ace Combat 7: Skies Unknown",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Named as a better game to spend $60 on in 1987.",
+      "timestamp": "20:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Named as a better game to spend $60 on in 1987.",
+      "timestamp": "20:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Named as a better game to spend $60 on in 1987.",
+      "timestamp": "20:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "The next episode's game.",
+      "timestamp": "21:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "066-spelunker",
+      "episode_title": "SPELUNKER"
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "The game after Spelunker.",
+      "timestamp": "21:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    }
+  ]
+}

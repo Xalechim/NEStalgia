@@ -1,0 +1,665 @@
+{
+  "episode": 78,
+  "title": "078 - Zanac",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "dce20d5f3d3c",
+  "items": [
+    {
+      "name": "Zanac",
+      "kind": "game",
+      "description": "The episode's game: Compile's fast vertical shooter with numbered power-ups and an adaptive difficulty system.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zanac",
+          "label": "Wikipedia: Zanac",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/zanac/",
+          "label": "Zanac - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Zanac",
+          "label": "Zanac (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Zanac",
+          "label": "Zanac - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Compile",
+      "kind": "company",
+      "description": "Japanese developer of Zanac, Lunar Pool and later Puyo Puyo; its president also designed Zanac.",
+      "timestamp": "34:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Compile_(company)",
+          "label": "Wikipedia: Compile (company)",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Pony Canyon",
+      "kind": "company",
+      "description": "Japanese publisher of Zanac, mostly known for music and movies rather than video games.",
+      "timestamp": "34:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pony_Canyon",
+          "label": "Wikipedia: Pony Canyon",
+          "source": "wikipedia",
+          "note": "Japanese publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Lunar Pool",
+      "kind": "game",
+      "description": "Compile's earlier NES billiards game with unusual tables, covered in a previous episode.",
+      "timestamp": "34:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_Pool",
+          "label": "Wikipedia: Lunar Pool",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "075-lunar-pool",
+      "episode_title": "LUNAR POOL"
+    },
+    {
+      "name": "Puyo Puyo",
+      "kind": "game",
+      "description": "Compile's later puzzle series that Mike teases the hosts about.",
+      "timestamp": "34:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Puyo_Puyo",
+          "label": "Wikipedia: Puyo Puyo",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "MSX",
+      "kind": "hardware",
+      "description": "The Japanese home computer where Zanac first appeared in 1986.",
+      "timestamp": "35:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MSX",
+          "label": "Wikipedia: MSX",
+          "source": "wikipedia",
+          "note": "Family of standardized home computer architectures released between 1983 and 1992"
+        }
+      ]
+    },
+    {
+      "name": "Masamitsu Niitani (Moo)",
+      "kind": "person",
+      "description": "Compile's president and the designer of Zanac, interviewed about the Famicom port.",
+      "timestamp": "36:43",
+      "links": [
+        {
+          "url": "https://shmups.system11.org/viewtopic.php?p=1287113",
+          "label": "Interview with Moo Niitani, founder of Compile",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Famicom Disk System",
+      "kind": "hardware",
+      "description": "The Japanese disk add-on where Zanac and Guardic also appeared.",
+      "timestamp": "44:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "The Guardian Legend",
+      "kind": "game",
+      "description": "The NES game (Guardic Gaiden) the hosts note has no relation to the hidden message.",
+      "timestamp": "44:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Guardian_Legend",
+          "label": "Wikipedia: The Guardian Legend",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Guardic_Gaiden",
+          "label": "The Guardian Legend - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "176-the-guardian-legend",
+      "episode_title": "The Guardian Legend"
+    },
+    {
+      "name": "Zanac X Zanac",
+      "kind": "game",
+      "description": "The 2001 Japan-only PlayStation compilation that is the series' only sequel, with Zanac Neo.",
+      "timestamp": "48:17",
+      "links": [
+        {
+          "url": "https://www.hardcoregaming101.net/zanac-x-zanac/",
+          "label": "Zanac X Zanac - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Sony's console, home of Zanac X Zanac.",
+      "timestamp": "48:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games that the hosts vote on each episode.",
+      "timestamp": "50:19",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Top-ranked NES shmup that the hosts compare Zanac against.",
+      "timestamp": "26:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius_(video_game)",
+          "label": "Wikipedia: Gradius (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "The Konami shmup (Twinbee in Japan) the hosts compare Zanac to.",
+      "timestamp": "16:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stinger_(1983_video_game)",
+          "label": "Wikipedia: Stinger (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "NES shmup that shoots forward and backward and has diverging paths.",
+      "timestamp": "56:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Alpha Mission",
+      "kind": "game",
+      "description": "Earlier shmup that made you use the ship as a cursor to pick power-ups.",
+      "timestamp": "52:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alpha_Mission",
+          "label": "Wikipedia: Alpha Mission",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "074-alpha-mission",
+      "episode_title": "ALPHA MISSION"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shmup with static sprites that the hosts rank below Zanac.",
+      "timestamp": "15:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Sqoon",
+      "kind": "game",
+      "description": "Earlier NES shmup with fuel and rescuing nine people, criticized for multitasking.",
+      "timestamp": "08:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sqoon",
+          "label": "Wikipedia: Sqoon",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "068-sqoon",
+      "episode_title": "SQOON"
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre (shmup) of Zanac, including vertical scrollers.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Bullet hell",
+      "kind": "event_or_term",
+      "description": "A shmup subgenre filled with enemy bullets; Zanac is a step toward it.",
+      "timestamp": "16:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bullet_hell",
+          "label": "Wikipedia: Bullet hell",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Hosts note Zelda II counts as a Z game since its box lacks 'The Legend of'.",
+      "timestamp": "02:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "The first Zelda, whose box does say 'The Legend of'.",
+      "timestamp": "02:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "The original Metal Gear appeared on the MSX2.",
+      "timestamp": "35:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Master System",
+      "kind": "hardware",
+      "description": "Sega console compared to the MSX for selling better in Europe.",
+      "timestamp": "36:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_System",
+          "label": "Wikipedia: Master System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Square",
+      "kind": "company",
+      "description": "Company run by Sakaguchi, mentioned while discussing company presidents who design games.",
+      "timestamp": "36:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_Enix",
+          "label": "Wikipedia: Square Enix",
+          "source": "wikipedia",
+          "note": "Japanese entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Hironobu Sakaguchi",
+      "kind": "person",
+      "description": "Square's creator, cited as a leader taking direction from his boss.",
+      "timestamp": "36:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi",
+          "label": "Wikipedia: Hironobu Sakaguchi",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as an example of an iconic but repetitive soundtrack.",
+      "timestamp": "41:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Hideo Kojima",
+      "kind": "person",
+      "description": "The designer joked about when a cheat needs a second controller.",
+      "timestamp": "43:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+          "label": "Wikipedia: Hideo Kojima",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon Red and Blue",
+      "kind": "game",
+      "description": "Discussed for the Mew truck and playground rumors.",
+      "timestamp": "46:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+          "label": "Wikipedia: Pokémon Red, Blue, and Yellow",
+          "source": "wikipedia",
+          "note": "1996 video games"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox 64",
+      "kind": "game",
+      "description": "Space shooter with branching paths, compared to Zanac's secret passages.",
+      "timestamp": "04:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_64",
+          "label": "Wikipedia: Star Fox 64",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ratchet & Clank",
+      "kind": "game",
+      "description": "Its Insomniac Museum is likened to Zanac's hidden sound test.",
+      "timestamp": "40:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_(2002_video_game)",
+          "label": "Wikipedia: Ratchet & Clank (2002 video game)",
+          "source": "wikipedia",
+          "note": "Platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Dark Souls",
+      "kind": "game",
+      "description": "Series where some players run past enemies to reach bosses.",
+      "timestamp": "32:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls",
+          "label": "Wikipedia: Dark Souls",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Barney & Friends",
+      "kind": "film_tv_music",
+      "description": "Mentioned in the mac and cheese tangent and a Barney ROM hack.",
+      "timestamp": "1:07:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barney_%26_Friends",
+          "label": "Wikipedia: Barney & Friends",
+          "source": "wikipedia",
+          "note": "American children's television series"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "Expected to be the first NES tie-in game.",
+      "timestamp": "1:09:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Cheetahmen II",
+      "kind": "game",
+      "description": "Famously bad NES game named among the worst.",
+      "timestamp": "1:10:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Action_52",
+          "label": "Wikipedia: Action 52",
+          "source": "wikipedia",
+          "note": "1991 multicart video game compilation"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Jekyll and Mr. Hyde",
+      "kind": "game",
+      "description": "Bad NES game made famous by the Angry Video Game Nerd.",
+      "timestamp": "1:09:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(video_game)",
+          "label": "Wikipedia: Dr. Jekyll and Mr. Hyde (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "174-dr-jekyll-and-mr-hyde",
+      "episode_title": "Dr. Jekyll and Mr. Hyde"
+    },
+    {
+      "name": "Angry Video Game Nerd",
+      "kind": "film_tv_music",
+      "description": "The web series that featured Dr. Jekyll and Mr. Hyde.",
+      "timestamp": "1:09:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angry_Video_Game_Nerd",
+          "label": "Wikipedia: Angry Video Game Nerd",
+          "source": "wikipedia",
+          "note": "American retro gaming review comedy web series"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "SNK platformer the hosts consider one of the worst games they've played.",
+      "timestamp": "1:10:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "Frequently listed among the worst NES games.",
+      "timestamp": "1:10:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Karate Champ",
+      "kind": "game",
+      "description": "One of the worst games the hosts have played so far.",
+      "timestamp": "1:10:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+          "label": "Wikipedia: Karate Champ",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "036-karate-champ",
+      "episode_title": "KARATE CHAMP"
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "One of the worst games the hosts have played so far.",
+      "timestamp": "1:10:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "One of the worst games the hosts have played so far.",
+      "timestamp": "1:10:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "073-winter-games",
+      "episode_title": "WINTER GAMES"
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's robot accessory, dismissed as 'not games'.",
+      "timestamp": "1:10:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "episode": 99,
+  "title": "099 - Ikari Warriors Ii: Victory Road",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "224592865a93",
+  "items": [
+    {
+      "name": "Ikari Warriors II: Victory Road",
+      "kind": "game",
+      "description": "This week's NES game: a vertical run-and-gun sequel with a shop, strafing and a bad intro.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Victory_Road_(video_game)",
+          "label": "Wikipedia: Victory Road (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/ikari-warriors-ii-victory-road/amp/",
+          "label": "Hardcore Gaming 101: Ikari Warriors II: Victory Road",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7124/ikari-warriors-ii-victory-road/specs/",
+          "label": "MobyGames: Ikari Warriors II: Victory Road",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Ikari%20Warriors%20II%20-%20Victory%20Road%20%28USA%29_text.pdf",
+          "label": "NES manual (text), Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "The first game, which the hosts compare favorably to the sequel.",
+      "timestamp": "29:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Ikari III: The Rescue",
+      "kind": "game",
+      "description": "Next Ikari game on the NES, with its Crime Ghost story summarized.",
+      "timestamp": "54:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_III%3A_The_Rescue",
+          "label": "Wikipedia: Ikari III: The Rescue",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "437-ikari-iii-the-rescue",
+      "episode_title": "Ikari III: The Rescue"
+    },
+    {
+      "name": "Micronics",
+      "kind": "company",
+      "description": "The developer behind this poor NES port and many other arcade ports.",
+      "timestamp": "49:45",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Companies/Micronics",
+          "label": "Giant Bomb: Micronics",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "Publisher and arcade developer of Ikari Warriors II.",
+      "timestamp": "50:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Iron Tank",
+      "kind": "game",
+      "description": "SNK's next NES game, episode 109, which SNK developed itself.",
+      "timestamp": "50:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Iron_Tank",
+          "label": "Wikipedia: Iron Tank",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "109-iron-tank",
+      "episode_title": "IRON TANK"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom shooter ported to the NES by Micronics.",
+      "timestamp": "49:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "SNK platformer ported by Micronics.",
+      "timestamp": "49:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Elevator Action",
+      "kind": "game",
+      "description": "Arcade game ported to the NES by Micronics.",
+      "timestamp": "49:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elevator_Action",
+          "label": "Wikipedia: Elevator Action",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "055-elevator-action",
+      "episode_title": "ELEVATOR ACTION"
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "Micronics NES port the hosts found okay.",
+      "timestamp": "50:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Arcade classic ported to NES by Micronics.",
+      "timestamp": "50:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Super Pitfall",
+      "kind": "game",
+      "description": "Micronics NES game remembered as one of the worst the show has covered.",
+      "timestamp": "50:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Pitfall",
+          "label": "Wikipedia: Super Pitfall",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "085-super-pitfall",
+      "episode_title": "SUPER PITFALL"
+    },
+    {
+      "name": "Aliens",
+      "kind": "film_tv_music",
+      "description": "Film the hosts suspect inspired the sequel's alien theme.",
+      "timestamp": "29:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aliens_(film)",
+          "label": "Wikipedia: Aliens (film)",
+          "source": "wikipedia",
+          "note": "1986 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Capcom run-and-gun the first Ikari Warriors was compared to.",
+      "timestamp": "33:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Gun.Smoke",
+      "kind": "game",
+      "description": "Earlier NES game with a similar item-buying system.",
+      "timestamp": "43:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+          "label": "Wikipedia: Gun.Smoke",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "093-gun-smoke",
+      "episode_title": "GUN.SMOKE"
+    },
+    {
+      "name": "Resident Evil 4",
+      "kind": "game",
+      "description": "Its inventory management was joked about as a fix for this game's shop.",
+      "timestamp": "46:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_4",
+          "label": "Wikipedia: Resident Evil 4",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Stack-Up",
+      "kind": "game",
+      "description": "NES game the hosts rank among the worst they have played.",
+      "timestamp": "57:20",
+      "links": [],
+      "episode_key": "013-stack-up",
+      "episode_title": "STACK-UP"
+    },
+    {
+      "name": "Karate Champ",
+      "kind": "game",
+      "description": "NES game grouped with the worst the show has covered.",
+      "timestamp": "57:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karate_Champ",
+          "label": "Wikipedia: Karate Champ",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "036-karate-champ",
+      "episode_title": "KARATE CHAMP"
+    },
+    {
+      "name": "Tag Team Wrestling",
+      "kind": "game",
+      "description": "NES game grouped with the worst the show has covered.",
+      "timestamp": "57:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Wrestling",
+          "label": "Wikipedia: Tag Team Wrestling",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "028-tag-team-wrestling",
+      "episode_title": "TAG TEAM WRESTLING"
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "NES game grouped with the worst the show has covered.",
+      "timestamp": "57:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "Another game named among the worst the show has played.",
+      "timestamp": "57:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "073-winter-games",
+      "episode_title": "WINTER GAMES"
+    },
+    {
+      "name": "Wayne Gretzky",
+      "kind": "person",
+      "description": "Hockey legend who wore number 99, the episode number.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+          "label": "Wikipedia: Wayne Gretzky",
+          "source": "wikipedia",
+          "note": "Canadian ice hockey player and coach (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect 2",
+      "kind": "game",
+      "description": "Sean's pick for top game of the 2010s.",
+      "timestamp": "02:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_2",
+          "label": "Wikipedia: Mass Effect 2",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fallout: New Vegas",
+      "kind": "game",
+      "description": "Sean's pick; praised as one of the best open world games.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout%3A_New_Vegas",
+          "label": "Wikipedia: Fallout: New Vegas",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fallout: New California",
+      "kind": "game",
+      "description": "Fan-made mod for New Vegas released the year before the episode.",
+      "timestamp": "05:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout%3A_New_California",
+          "label": "Wikipedia: Fallout: New California",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        },
+        {
+          "url": "https://www.pcgamer.com/fallout-new-california-mod-launches-beta-after-almost-7-years-in-development",
+          "label": "PC Gamer: New California mod launches beta",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Hotline Miami",
+      "kind": "game",
+      "description": "Sean's pick: a fast, violent top-down shooter with a great soundtrack.",
+      "timestamp": "05:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hotline_Miami",
+          "label": "Wikipedia: Hotline Miami",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Drive",
+      "kind": "film_tv_music",
+      "description": "2011 film that matches Hotline Miami's 80s neon aesthetic.",
+      "timestamp": "06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Drive_(2011_film)",
+          "label": "Wikipedia: Drive (2011 film)",
+          "source": "wikipedia",
+          "note": "American action drama film by Nicolas Winding Refn"
+        }
+      ]
+    },
+    {
+      "name": "The Last of Us",
+      "kind": "game",
+      "description": "Sean's pick for its story and ending.",
+      "timestamp": "06:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_of_Us",
+          "label": "Wikipedia: The Last of Us",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Disco Elysium",
+      "kind": "game",
+      "description": "Sean's pick for game of the year: a detective CRPG in an alternate 1970s.",
+      "timestamp": "08:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Disco_Elysium",
+          "label": "Wikipedia: Disco Elysium",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        },
+        {
+          "url": "https://zaumstudio.com/",
+          "label": "ZA/UM Studio",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Planescape: Torment",
+      "kind": "game",
+      "description": "90s CRPG that Disco Elysium is called a spiritual successor to.",
+      "timestamp": "08:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Planescape%3A_Torment",
+          "label": "Wikipedia: Planescape: Torment",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Skyrim",
+      "kind": "game",
+      "description": "Open world game; Joe's pick, and played on Alexa as a joke.",
+      "timestamp": "15:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Halo: Reach",
+      "kind": "game",
+      "description": "Sam's pick for top five of the decade.",
+      "timestamp": "10:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo%3A_Reach",
+          "label": "Wikipedia: Halo: Reach",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Minecraft",
+      "kind": "game",
+      "description": "Sam's pick and widely seen as the game of the decade.",
+      "timestamp": "10:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minecraft",
+          "label": "Wikipedia: Minecraft",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros. Ultimate",
+      "kind": "game",
+      "description": "Sam's pick, bringing back every character.",
+      "timestamp": "11:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros._Ultimate",
+          "label": "Wikipedia: Super Smash Bros. Ultimate",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Sam's pick, and also the last pick on Mike's list.",
+      "timestamp": "12:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart 8",
+      "kind": "game",
+      "description": "Sam's pick, which sold on both Wii U and Switch.",
+      "timestamp": "12:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+          "label": "Wikipedia: Mario Kart 8",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts Birth by Sleep",
+      "kind": "game",
+      "description": "Joe's pick: a PSP game at peak Kingdom Hearts story complexity.",
+      "timestamp": "12:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_Birth_by_Sleep",
+          "label": "Wikipedia: Kingdom Hearts Birth by Sleep",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon HeartGold and SoulSilver",
+      "kind": "game",
+      "description": "Joe's pick: remakes of Gold and Silver that added the Pokewalker.",
+      "timestamp": "13:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_HeartGold_and_SoulSilver",
+          "label": "Wikipedia: Pokémon HeartGold and SoulSilver",
+          "source": "wikipedia",
+          "note": "2009 video games"
+        }
+      ]
+    },
+    {
+      "name": "What Remains of Edith Finch",
+      "kind": "game",
+      "description": "Joe's pick, a walking simulator told as many mini stories.",
+      "timestamp": "17:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/What_Remains_of_Edith_Finch",
+          "label": "Wikipedia: What Remains of Edith Finch",
+          "source": "wikipedia",
+          "note": "2017 exploration game"
+        }
+      ]
+    },
+    {
+      "name": "Dishonored",
+      "kind": "game",
+      "description": "Joe's pick, a stealth game with teleporting assassin powers.",
+      "timestamp": "19:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dishonored",
+          "label": "Wikipedia: Dishonored",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 3D World",
+      "kind": "game",
+      "description": "Mike's pick, which he prefers to Odyssey.",
+      "timestamp": "19:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_3D_World",
+          "label": "Wikipedia: Super Mario 3D World",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Batman: Arkham City",
+      "kind": "game",
+      "description": "Mike's pick; he restarted it on new game plus right after finishing.",
+      "timestamp": "20:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_City",
+          "label": "Wikipedia: Batman: Arkham City",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Marvel's Spider-Man",
+      "kind": "game",
+      "description": "PS4 game that reminded Mike of Arkham City.",
+      "timestamp": "21:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_(video_game)",
+          "label": "Wikipedia: Marvel's Spider-Man (video game)",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Witcher 3: Wild Hunt",
+      "kind": "game",
+      "description": "Mike's pick, which hooked him despite his dislike of fantasy.",
+      "timestamp": "22:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Witcher_3%3A_Wild_Hunt",
+          "label": "Wikipedia: The Witcher 3: Wild Hunt",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Championship Edition DX",
+      "kind": "game",
+      "description": "Mike's pick as the perfect arcade game of the decade.",
+      "timestamp": "24:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition_DX",
+          "label": "Wikipedia: Pac-Man Championship Edition DX",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-32607/",
+          "label": "Giant Bomb: Pac-Man Championship Edition DX",
+          "source": "reference"
+        }
+      ]
+    }
+  ]
+}

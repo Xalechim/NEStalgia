@@ -1,0 +1,383 @@
+{
+  "episode": 96,
+  "title": "096 - Ice Hockey",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "863d1666d9d9",
+  "items": [
+    {
+      "name": "Ice Hockey",
+      "kind": "game",
+      "description": "Nintendo's 1987 NES hockey game and this episode's subject, with five-skater teams and customizable skater types.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Hockey_(1988_video_game)",
+          "label": "Wikipedia: Ice Hockey (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Ice%20Hockey%20(NES)",
+          "label": "Ice Hockey (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7547/ice-hockey/specs/",
+          "label": "Ice Hockey - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Ice%20Hockey%20%28USA%29_text.pdf",
+          "label": "Ice Hockey (USA) manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Hideki Konno",
+      "kind": "person",
+      "description": "Designer of Ice Hockey who later directed Super Mario Kart, Yoshi's Island and Luigi's Mansion.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideki_Konno",
+          "label": "Wikipedia: Hideki Konno",
+          "source": "wikipedia",
+          "note": "Japanese video game director, designer, and producer"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Kart",
+      "kind": "game",
+      "description": "Racing game later directed by Ice Hockey's designer.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Kart",
+          "label": "Wikipedia: Super Mario Kart",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Yoshi's Island",
+      "kind": "game",
+      "description": "Super Mario World 2: Yoshi's Island, another game directed by the Ice Hockey designer.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshi's_Island",
+          "label": "Wikipedia: Yoshi's Island",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Luigi's Mansion",
+      "kind": "game",
+      "description": "Series also directed by the Ice Hockey designer.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi's_Mansion",
+          "label": "Wikipedia: Luigi's Mansion",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wii Sports",
+      "kind": "game",
+      "description": "Brought up as having the pinnacle of bowling games.",
+      "timestamp": "03:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Sports",
+          "label": "Wikipedia: Wii Sports",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese version of the console, where Sweden was replaced by Japan and controllers were built in.",
+      "timestamp": "07:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Baseball",
+      "kind": "game",
+      "description": "Compared to the game's simple player stats.",
+      "timestamp": "09:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Backyard_Baseball",
+          "label": "Wikipedia: Backyard Baseball",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Mentioned when joking about arguments over detailed player ratings.",
+      "timestamp": "09:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Gretzky's 3D Hockey",
+      "kind": "game",
+      "description": "N64 game where mashing the button delays the faceoff puck drop.",
+      "timestamp": "12:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey",
+          "label": "Wikipedia: Wayne Gretzky's 3D Hockey",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Zamboni",
+      "kind": "other",
+      "description": "The ice resurfacing machine that appears between periods in the game.",
+      "timestamp": "25:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_resurfacer",
+          "label": "Wikipedia: Ice resurfacer",
+          "source": "wikipedia",
+          "note": "Machine used to resurface an ice rink"
+        }
+      ]
+    },
+    {
+      "name": "Icing",
+      "kind": "event_or_term",
+      "description": "The hockey rule the game surprisingly includes.",
+      "timestamp": "05:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Icing_(ice_hockey)",
+          "label": "Wikipedia: Icing (ice hockey)",
+          "source": "wikipedia",
+          "note": "Ice hockey rule"
+        }
+      ]
+    },
+    {
+      "name": "Miracle on Ice",
+      "kind": "event_or_term",
+      "description": "The 1980 US victory over the Soviet Union, invoked for picking USA.",
+      "timestamp": "07:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Miracle_on_Ice",
+          "label": "Wikipedia: Miracle on Ice",
+          "source": "wikipedia",
+          "note": "1980 Olympic ice hockey game"
+        }
+      ]
+    },
+    {
+      "name": "Ty Domi",
+      "kind": "person",
+      "description": "Enforcer-style player compared to the husky slap-shot skaters.",
+      "timestamp": "24:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tie_Domi",
+          "label": "Wikipedia: Tie Domi",
+          "source": "wikipedia",
+          "note": "Canadian-Albanian ice hockey player"
+        }
+      ]
+    },
+    {
+      "name": "Stick Hunter: Exciting Ice Hockey",
+      "kind": "game",
+      "description": "Japan-only Famicom hockey game that is very similar to Ice Hockey.",
+      "timestamp": "31:29",
+      "links": [
+        {
+          "url": "https://mobygames.com/game/nes/stick-hunter-exciting-ice-hockey",
+          "label": "Stick Hunter: Exciting Ice Hockey - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Crash 'n the Boys: Ice Challenge",
+      "kind": "game",
+      "description": "Japan-only Famicom hockey game set in the Renegade universe (Ike Ike! Nekketsu Hockey-bu).",
+      "timestamp": "32:29",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/25124",
+          "label": "Ike Ike! Nekketsu Hockey-bu - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Ike_Ike!_Nekketsu_Hockey_Bu:_Subette_Koronde_Dairantou",
+          "label": "Ike Ike! Nekketsu Hockey Bu - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Renegade",
+      "kind": "game",
+      "description": "Beat-em-up covered earlier; Crash is set in its universe.",
+      "timestamp": "32:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Renegade_(video_game)",
+          "label": "Wikipedia: Renegade (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "091-renegade",
+      "episode_title": "RENEGADE"
+    },
+    {
+      "name": "River City Ransom",
+      "kind": "game",
+      "description": "Related game in the Renegade and Kunio-kun series.",
+      "timestamp": "34:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Ransom",
+          "label": "Wikipedia: River City Ransom",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "264-river-city-ransom",
+      "episode_title": "River City Ransom"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Its pause sound is said to match this game's.",
+      "timestamp": "34:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "IGN Top 100 NES Games",
+      "kind": "website_or_article",
+      "description": "IGN list that ranked Ice Hockey at number 100.",
+      "timestamp": "36:19",
+      "links": [
+        {
+          "url": "https://www.nintendolife.com/guides/top-100-nintendo-games-as-chosen-by-nintendo-life-and-ign",
+          "label": "Top 100 Nintendo games as chosen by Nintendo Life and IGN",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Sabres",
+      "kind": "team_or_league",
+      "description": "Sean's favorite team.",
+      "timestamp": "35:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Sabres",
+          "label": "Wikipedia: Buffalo Sabres",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Buffalo, New York"
+        }
+      ]
+    },
+    {
+      "name": "New Jersey Devils",
+      "kind": "team_or_league",
+      "description": "Sam's favorite team.",
+      "timestamp": "35:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Jersey_Devils",
+          "label": "Wikipedia: New Jersey Devils",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Newark, New Jersey"
+        }
+      ]
+    },
+    {
+      "name": "NHL '94",
+      "kind": "game",
+      "description": "Benchmark for how far hockey games would come.",
+      "timestamp": "26:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NHL_'94",
+          "label": "Wikipedia: NHL '94",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Gretzky",
+      "kind": "person",
+      "description": "Said to be reinventing hockey in 1987.",
+      "timestamp": "38:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky",
+          "label": "Wikipedia: Wayne Gretzky",
+          "source": "wikipedia",
+          "note": "Canadian ice hockey player and coach (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Toronto Maple Leafs",
+      "kind": "team_or_league",
+      "description": "Team Sean jokes about in the closing line.",
+      "timestamp": "38:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toronto_Maple_Leafs",
+          "label": "Wikipedia: Toronto Maple Leafs",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Toronto, Ontario"
+        }
+      ]
+    }
+  ]
+}
