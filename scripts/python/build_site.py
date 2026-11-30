@@ -124,7 +124,7 @@ def render_notes(path):
 def ts_seconds(ts):
     secs = 0
     for part in ts.split(":"):
-        secs = secs * 60 + int(part)
+        secs = secs * 60 + (int(part) if part.isdigit() else 0)
     return secs
 
 

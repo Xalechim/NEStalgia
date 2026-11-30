@@ -375,7 +375,7 @@ def finalize(items, found, searched, ep_titles, log=print, allow_internal=False)
             "name": it["name"],
             "kind": it["kind"] if it["kind"] in KINDS else "other",
             "description": it["context"],
-            "timestamp": it["timestamp"],
+            "timestamp": it["timestamp"] if re.fullmatch(r"\d+(:\d+){1,2}", str(it.get("timestamp", ""))) else "00:00",  # an empty one breaks the site build
             "links": links,
         }
         if ep and ep.get("art"):
