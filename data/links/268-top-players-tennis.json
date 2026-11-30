@@ -1,0 +1,435 @@
+{
+  "episode": 268,
+  "title": "268 - Top Players Tennis",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "2a149bd82e96",
+  "items": [
+    {
+      "name": "Top Players' Tennis",
+      "kind": "game",
+      "description": "This episode's NES game, with a character creator, RPG-style stats and miracle shots.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Players'_Tennis",
+          "label": "Wikipedia: Top Players' Tennis",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10307/top-players-tennis/",
+          "label": "Top Players' Tennis - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Top_Players%27_Tennis",
+          "label": "Top Players' Tennis - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Top%20Players%27%20Tennis%20Featuring%20Chris%20Evert%20%26%20Ivan%20Lendl%20%28USA%29_text.pdf",
+          "label": "Top Players' Tennis manual (archive.org)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Chris Evert",
+      "kind": "person",
+      "description": "Tennis champion who appears on the cover and as a playable character.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chris_Evert",
+          "label": "Wikipedia: Chris Evert",
+          "source": "wikipedia",
+          "note": "American former tennis player (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Ivan Lendl",
+      "kind": "person",
+      "description": "Tennis champion on the cover, ranked world number one for 270 weeks.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ivan_Lendl",
+          "label": "Wikipedia: Ivan Lendl",
+          "source": "wikipedia",
+          "note": "Czech and American tennis player (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Roger Federer",
+      "kind": "person",
+      "description": "Tennis great who later passed Lendl's weeks at number one.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roger_Federer",
+          "label": "Wikipedia: Roger Federer",
+          "source": "wikipedia",
+          "note": "Swiss tennis player (born 1981)"
+        }
+      ]
+    },
+    {
+      "name": "Rafael Nadal",
+      "kind": "person",
+      "description": "Tennis great mentioned alongside Federer and Djokovic.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+          "label": "Wikipedia: Rafael Nadal",
+          "source": "wikipedia",
+          "note": "Spanish tennis player (born 1986)"
+        }
+      ]
+    },
+    {
+      "name": "Novak Djokovic",
+      "kind": "person",
+      "description": "Tennis great who also surpassed Lendl's weeks at number one.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+          "label": "Wikipedia: Novak Djokovic",
+          "source": "wikipedia",
+          "note": "Serbian tennis player (born 1987)"
+        }
+      ]
+    },
+    {
+      "name": "John McEnroe",
+      "kind": "person",
+      "description": "Tennis star the hosts say is better regarded than Lendl, who beat him often.",
+      "timestamp": "02:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_McEnroe",
+          "label": "Wikipedia: John McEnroe",
+          "source": "wikipedia",
+          "note": "American former tennis player (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "Compared to a Sesame Street video game with fake-seeming modes.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "US Open",
+      "kind": "event_or_term",
+      "description": "One of the four Grand Slam tournaments in the game.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/US_Open_(tennis)",
+          "label": "Wikipedia: US Open (tennis)",
+          "source": "wikipedia",
+          "note": "Hard-court tennis tournament"
+        }
+      ]
+    },
+    {
+      "name": "Australian Open",
+      "kind": "event_or_term",
+      "description": "One of the four Grand Slam tournaments in the game.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Australian_Open",
+          "label": "Wikipedia: Australian Open",
+          "source": "wikipedia",
+          "note": "Annual tennis tournament held in Melbourne"
+        }
+      ]
+    },
+    {
+      "name": "Wimbledon",
+      "kind": "event_or_term",
+      "description": "One of the four Grand Slam tournaments in the game.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+          "label": "Wikipedia: Wimbledon Championships",
+          "source": "wikipedia",
+          "note": "Annual tennis tournament held in London"
+        }
+      ]
+    },
+    {
+      "name": "French Open",
+      "kind": "event_or_term",
+      "description": "One of the four Grand Slam tournaments in the game.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/French_Open",
+          "label": "Wikipedia: French Open",
+          "source": "wikipedia",
+          "note": "Annual tennis tournament held in Paris"
+        }
+      ]
+    },
+    {
+      "name": "Grand Slam",
+      "kind": "event_or_term",
+      "description": "The goal of the game: winning all four major tournaments.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)",
+          "label": "Wikipedia: Grand Slam (tennis)",
+          "source": "wikipedia",
+          "note": "Tennis term for winning all four major championships"
+        }
+      ]
+    },
+    {
+      "name": "Fallout",
+      "kind": "game",
+      "description": "Compared to the miracle stat, luck and traits, with everything made of clay.",
+      "timestamp": "04:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_(franchise)",
+          "label": "Wikipedia: Fallout (franchise)",
+          "source": "wikipedia",
+          "note": "Video game seriеs"
+        }
+      ]
+    },
+    {
+      "name": "Rock 'n Ball",
+      "kind": "game",
+      "description": "The previous NES game covered, referenced for its soccer and hockey jokes and as less Pong-like.",
+      "timestamp": "07:44",
+      "links": [],
+      "episode_key": "266-rock-n-ball",
+      "episode_title": "Rock N Ball"
+    },
+    {
+      "name": "Tennis",
+      "kind": "game",
+      "description": "The earlier NES tennis game the hosts played and compared against.",
+      "timestamp": "07:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tennis_(1984_video_game)",
+          "label": "Wikipedia: Tennis (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "015-tennis",
+      "episode_title": "TENNIS"
+    },
+    {
+      "name": "MLB The Show",
+      "kind": "game",
+      "description": "Used as an analogy for why sports games don't simulate reality exactly.",
+      "timestamp": "09:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MLB%3A_The_Show",
+          "label": "Wikipedia: MLB: The Show",
+          "source": "wikipedia",
+          "note": "American baseball video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mario Tennis",
+      "kind": "game",
+      "description": "The N64 game one host played during a blizzard and used as a comparison.",
+      "timestamp": "11:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Tennis",
+          "label": "Wikipedia: Mario Tennis",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console of the Mario Tennis game used for comparison.",
+      "timestamp": "11:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "The simple paddle game the hosts say they preferred to this one.",
+      "timestamp": "20:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Top Spin",
+      "kind": "game",
+      "description": "Modern tennis game series with real players and a career circuit.",
+      "timestamp": "19:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Spin_(video_game_series)",
+          "label": "Wikipedia: Top Spin (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun: The Second Mission",
+      "kind": "game",
+      "description": "The NES game covered two episodes earlier, a very different game.",
+      "timestamp": "24:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun%3A_The_Second_Mission",
+          "label": "Wikipedia: Top Gun: The Second Mission",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "267-top-gun-the-second-mission",
+      "episode_title": "Top Gun: The Second Mission"
+    },
+    {
+      "name": "Black Bass",
+      "kind": "game",
+      "description": "An earlier NES fishing game, used to discuss what to play next.",
+      "timestamp": "23:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Black_Bass_(1988_video_game)",
+          "label": "Wikipedia: The Black Bass (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hades",
+      "kind": "game",
+      "description": "Roguelike one host keeps replaying because nothing else is like it.",
+      "timestamp": "24:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hades_(video_game)",
+          "label": "Wikipedia: Hades (video game)",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "Katamari Damacy",
+      "kind": "game",
+      "description": "Weird game one host played while looking for games that shouldn't exist.",
+      "timestamp": "24:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Katamari_Damacy",
+          "label": "Wikipedia: Katamari Damacy",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Action Button Reviews",
+      "kind": "website_or_article",
+      "description": "YouTube channel with very long game reviews, including one of Tokimeki Memorial.",
+      "timestamp": "25:53",
+      "links": [
+        {
+          "url": "https://www.tvtropes.org/pmwiki/pmwiki.php/WebVideo/ActionButton",
+          "label": "Action Button - TV Tropes",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Tokimeki Memorial",
+      "kind": "game",
+      "description": "Japan-only dating simulator reviewed on Action Button.",
+      "timestamp": "25:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokimeki_Memorial",
+          "label": "Wikipedia: Tokimeki Memorial",
+          "source": "wikipedia",
+          "note": "Video game series"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-21716/",
+          "label": "Tokimeki Memorial - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "I'm on Observation Duty",
+      "kind": "game",
+      "description": "Horror game where you watch security cameras for anomalies.",
+      "timestamp": "27:43",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/193777/im-on-observation-duty/",
+          "label": "I'm on Observation Duty - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Twin Cobra",
+      "kind": "game",
+      "description": "Next week's game, joked about as a story of two cobra brothers.",
+      "timestamp": "31:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twin_Cobra",
+          "label": "Wikipedia: Twin Cobra",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "269-twin-cobra",
+      "episode_title": "Twin Cobra"
+    }
+  ]
+}

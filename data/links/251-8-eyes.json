@@ -1,0 +1,519 @@
+{
+  "episode": 251,
+  "title": "251 - 8 Eyes",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "d2043603f3c9",
+  "items": [
+    {
+      "name": "8 Eyes",
+      "kind": "game",
+      "description": "The episode's main game, a Castlevania-like with a hero and a falcon, published by Taxan in 1990.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/8_Eyes",
+          "label": "Wikipedia: 8 Eyes",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org:443/wiki/8_Eyes",
+          "label": "8 Eyes - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10041/8-eyes/credits/nes/",
+          "label": "8 Eyes - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Compared throughout for its stairs, sub weapons, whip and jumping.",
+      "timestamp": "02:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Mentioned as quite different from the first Castlevania.",
+      "timestamp": "23:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Sonic and Tails used as an analogy for the asymmetric co-op.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Tails",
+      "kind": "game",
+      "description": "The sidekick character used to compare to the falcon.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tails_(Sonic_the_Hedgehog)",
+          "label": "Wikipedia: Tails (Sonic the Hedgehog)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Example of a game where a second controller can control the ducks.",
+      "timestamp": "02:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Its stage select and weapon-from-boss system compared to 8 Eyes' sword system.",
+      "timestamp": "09:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Taxan",
+      "kind": "company",
+      "description": "The game's North American publisher, whose name is the password for the harder difficulty.",
+      "timestamp": "21:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taxan",
+          "label": "Wikipedia: Taxan",
+          "source": "wikipedia",
+          "note": "Japanese video game brand"
+        },
+        {
+          "url": "https://www.mobygames.com/company/3164/taxan-usa-corp/",
+          "label": "Taxan USA Corp - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Thinking Rabbit",
+      "kind": "company",
+      "description": "The Japanese developer of 8 Eyes (not named on the show, added for context).",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thinking_Rabbit",
+          "label": "Wikipedia: Thinking Rabbit",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Companies/Thinking_Rabbit",
+          "label": "Thinking Rabbit - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Beretta",
+      "kind": "other",
+      "description": "The manual shows the hero with a gun that looked like a Beretta.",
+      "timestamp": "14:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beretta",
+          "label": "Wikipedia: Beretta",
+          "source": "wikipedia",
+          "note": "Italian firearms manufacturer"
+        }
+      ]
+    },
+    {
+      "name": "Blockbuster",
+      "kind": "company",
+      "description": "Rental chain discussed in relation to game manuals and box text.",
+      "timestamp": "16:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+          "label": "Wikipedia: Blockbuster (retailer)",
+          "source": "wikipedia",
+          "note": "American video rental corporation (1985–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Bloodborne",
+      "kind": "game",
+      "description": "Compared to the fantasy-with-guns tone of the game's world.",
+      "timestamp": "14:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bloodborne",
+          "label": "Wikipedia: Bloodborne",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil",
+      "kind": "game",
+      "description": "Its item-hunting altar puzzle was compared to a Resident Evil puzzle.",
+      "timestamp": "19:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)",
+          "label": "Wikipedia: Resident Evil (1996 video game)",
+          "source": "wikipedia",
+          "note": "Survival horror game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Compared for the trope of unknowingly summoning the final boss.",
+      "timestamp": "20:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Another game that makes you beat it multiple times.",
+      "timestamp": "51:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "Mentioned for a weak sword that wiggles in your wrist.",
+      "timestamp": "25:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "The Legend of Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Praised for its fencing-style enemy fights, unlike 8 Eyes.",
+      "timestamp": "26:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Anticipation",
+      "kind": "game",
+      "description": "The $30 NES game cited as a low-priced title against 8 Eyes' $45.",
+      "timestamp": "41:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anticipation_(video_game)",
+          "label": "Wikipedia: Anticipation (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "134-anticipation",
+      "episode_title": "ANTICIPATION"
+    },
+    {
+      "name": "Final Fantasy III",
+      "kind": "game",
+      "description": "Mentioned as a Famicom game that cost around $80 for being a bigger adventure.",
+      "timestamp": "41:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_III",
+          "label": "Wikipedia: Final Fantasy III",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Air Fortress",
+      "kind": "game",
+      "description": "One of the games on the $5 off coupon with 8 Eyes.",
+      "timestamp": "42:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Air_Fortress",
+          "label": "Wikipedia: Air Fortress",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "211-air-fortress",
+      "episode_title": "Air Fortress"
+    },
+    {
+      "name": "720°",
+      "kind": "game",
+      "description": "Another game on the $5 off coupon.",
+      "timestamp": "42:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/720%C2%B0",
+          "label": "Wikipedia: 720°",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max",
+      "kind": "game",
+      "description": "Another game on the $5 off coupon.",
+      "timestamp": "42:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_(1990_video_game)",
+          "label": "Wikipedia: Mad Max (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "343-mad-max",
+      "episode_title": "Mad Max"
+    },
+    {
+      "name": "Infiltrator",
+      "kind": "game",
+      "description": "Another game on the $5 off coupon.",
+      "timestamp": "42:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Infiltrator_(video_game)",
+          "label": "Wikipedia: Infiltrator (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "259-infiltrator",
+      "episode_title": "Infiltrator"
+    },
+    {
+      "name": "eBay",
+      "kind": "company",
+      "description": "Where the cart sells for around $10.70.",
+      "timestamp": "42:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EBay",
+          "label": "Wikipedia: EBay",
+          "source": "wikipedia",
+          "note": "American multinational e-commerce corporation"
+        }
+      ]
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "Used in the joke about emulator file sorting.",
+      "timestamp": "43:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "3-D WorldRunner",
+      "kind": "game",
+      "description": "Named as the game that sorts before 8 Eyes by number.",
+      "timestamp": "44:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_3-D_Battles_of_WorldRunner",
+          "label": "Wikipedia: The 3-D Battles of WorldRunner",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Berenstain Bears",
+      "kind": "other",
+      "description": "Referenced for the Mandela effect joke about sorting numbers.",
+      "timestamp": "45:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Berenstain_Bears",
+          "label": "Wikipedia: Berenstain Bears",
+          "source": "wikipedia",
+          "note": "Children's book series by Stan and Jan Berenstain"
+        }
+      ]
+    },
+    {
+      "name": "Mandela effect",
+      "kind": "event_or_term",
+      "description": "Phenomenon of shared false memories, joked about during the sorting debate.",
+      "timestamp": "45:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/False_memory",
+          "label": "Wikipedia: False memory",
+          "source": "wikipedia",
+          "note": "Psychological occurrence"
+        }
+      ]
+    },
+    {
+      "name": "Tim Apple",
+      "kind": "person",
+      "description": "Joke reference to Tim Cook (Apple) fixing file sorting.",
+      "timestamp": "46:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tim_Cook",
+          "label": "Wikipedia: Tim Cook",
+          "source": "wikipedia",
+          "note": "American business executive (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "Mike's early Essential Games List vote he later had to revisit.",
+      "timestamp": "46:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games voted on each episode.",
+      "timestamp": "46:19",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "It Takes Two",
+      "kind": "game",
+      "description": "Cited as a couch co-op game similar in spirit.",
+      "timestamp": "49:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)",
+          "label": "Wikipedia: It Takes Two (video game)",
+          "source": "wikipedia",
+          "note": "2021 video game"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Where Mike learned about the sword and jewel color weakness.",
+      "timestamp": "17:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    }
+  ]
+}

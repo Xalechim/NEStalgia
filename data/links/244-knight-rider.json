@@ -1,0 +1,472 @@
+{
+  "episode": 244,
+  "title": "244 - Knight Rider",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "0aea10604fc5",
+  "items": [
+    {
+      "name": "Knight Rider",
+      "kind": "game",
+      "description": "The episode's game: a 1989 NES driving and shooting game based on the TV series, played from KITT's cockpit.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1988_video_game)",
+          "label": "Wikipedia: Knight Rider (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game for the NES"
+        },
+        {
+          "url": "https://www.mobygames.com/game/12191",
+          "label": "Knight Rider - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Knight_Rider_(NES)",
+          "label": "Knight Rider (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Knight%20Rider%20%28USA%29_text.pdf",
+          "label": "Knight Rider (USA) manual text",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Knight Rider (TV series)",
+      "kind": "film_tv_music",
+      "description": "The 1980s TV show the game is based on; Mike watched the first episode on Peacock.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+          "label": "Wikipedia: Knight Rider (1982 TV series)",
+          "source": "wikipedia",
+          "note": "American crime drama television series (1982–1986)"
+        }
+      ]
+    },
+    {
+      "name": "KITT",
+      "kind": "other",
+      "description": "The talking, crime-fighting car from the show that the player drives.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/KITT",
+          "label": "Wikipedia: KITT",
+          "source": "wikipedia",
+          "note": "Fictional car in the 1980s television series Knight Rider"
+        }
+      ]
+    },
+    {
+      "name": "Michael Knight",
+      "kind": "other",
+      "description": "The show's hero, whom the player is cast as, played by David Hasselhoff.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Knight_(Knight_Rider)",
+          "label": "Wikipedia: Michael Knight (Knight Rider)",
+          "source": "wikipedia",
+          "note": "Protagonist of the 1980s television series Knight Rider"
+        }
+      ]
+    },
+    {
+      "name": "David Hasselhoff",
+      "kind": "person",
+      "description": "The actor who played Michael Knight on the TV series.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Hasselhoff",
+          "label": "Wikipedia: David Hasselhoff",
+          "source": "wikipedia",
+          "note": "American actor, singer, and television personality (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Peacock",
+      "kind": "other",
+      "description": "The streaming service where Mike watched the first Knight Rider episode.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peacock_(streaming_service)",
+          "label": "Wikipedia: Peacock (streaming service)",
+          "source": "wikipedia",
+          "note": "American video streaming service"
+        }
+      ]
+    },
+    {
+      "name": "Quantum Leap",
+      "kind": "film_tv_music",
+      "description": "Another 1980s TV show Sean confuses with Knight Rider.",
+      "timestamp": "02:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Quantum_Leap_(1989_TV_series)",
+          "label": "Wikipedia: Quantum Leap (1989 TV series)",
+          "source": "wikipedia",
+          "note": "Television series (1989–1993)"
+        }
+      ]
+    },
+    {
+      "name": "James Bond",
+      "kind": "film_tv_music",
+      "description": "Compared to the cheesy, lower-budget feel of Knight Rider; Roger Moore era films.",
+      "timestamp": "02:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "Roger Moore",
+      "kind": "person",
+      "description": "Played James Bond in the 1980s, cited for the show's cheesy tone.",
+      "timestamp": "02:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roger_Moore",
+          "label": "Wikipedia: Roger Moore",
+          "source": "wikipedia",
+          "note": "English actor (1927–2017)"
+        }
+      ]
+    },
+    {
+      "name": "Batman (1966 TV series)",
+      "kind": "film_tv_music",
+      "description": "Comparison for a campy show whose iconic car still draws crowds.",
+      "timestamp": "03:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_(TV_series)",
+          "label": "Wikipedia: Batman (TV series)",
+          "source": "wikipedia",
+          "note": "1966 American superhero comedy television series"
+        }
+      ]
+    },
+    {
+      "name": "Batmobile",
+      "kind": "other",
+      "description": "The famous car from Batman, compared with KITT's appeal.",
+      "timestamp": "03:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batmobile",
+          "label": "Wikipedia: Batmobile",
+          "source": "wikipedia",
+          "note": "Fictional automobile in Batman comics"
+        }
+      ]
+    },
+    {
+      "name": "Comic-Con",
+      "kind": "event_or_term",
+      "description": "Where the Batmobile draws crowds, used as a comparison for KITT.",
+      "timestamp": "03:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/San_Diego_Comic-Con",
+          "label": "Wikipedia: San Diego Comic-Con",
+          "source": "wikipedia",
+          "note": "Multi-genre entertainment and comic convention in California, US"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Movie with the DeLorean and randomly inserted terrorists; also an earlier NES episode.",
+      "timestamp": "08:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Who Framed Roger Rabbit",
+      "kind": "game",
+      "description": "Earlier NES licensed game the hosts felt was soulless compared with this one.",
+      "timestamp": "13:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit_(1989_video_game)",
+          "label": "Wikipedia: Who Framed Roger Rabbit (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "224-who-framed-roger-rabbit",
+      "episode_title": "Who Framed Roger Rabbit?"
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "game",
+      "description": "Earlier NES game compared with this one for its gas-conservation theme.",
+      "timestamp": "20:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+          "label": "Wikipedia: Ghostbusters (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Mentioned from an unrecorded episode as a game that punishes going fast.",
+      "timestamp": "27:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Another NES driving game the hosts compared this one's turns and handling to.",
+      "timestamp": "31:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Xbox 360 controller",
+      "kind": "hardware",
+      "description": "Compared with the NES controller when pressing Select while accelerating.",
+      "timestamp": "28:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_360_controller",
+          "label": "Wikipedia: Xbox 360 controller",
+          "source": "wikipedia",
+          "note": "Primary game controller for the Xbox 360"
+        }
+      ]
+    },
+    {
+      "name": "Gran Turismo",
+      "kind": "game",
+      "description": "Reference to the driver's license tests and the third-person car view.",
+      "timestamp": "43:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_(1997_video_game)",
+          "label": "Wikipedia: Gran Turismo (1997 video game)",
+          "source": "wikipedia",
+          "note": "1997 sim racing video game"
+        }
+      ]
+    },
+    {
+      "name": "Team Knight Rider",
+      "kind": "film_tv_music",
+      "description": "The 1997 spinoff TV show, mentioned for taxi-driver game ideas.",
+      "timestamp": "43:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Team_Knight_Rider",
+          "label": "Wikipedia: Team Knight Rider",
+          "source": "wikipedia",
+          "note": "American television series"
+        }
+      ]
+    },
+    {
+      "name": "Outrun",
+      "kind": "game",
+      "description": "Arcade racer that gave the outrun aesthetic its name; discussed for the show's look.",
+      "timestamp": "45:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Out_Run",
+          "label": "Wikipedia: Out Run",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Knight Rider (1986 video game)",
+      "kind": "game",
+      "description": "The earlier computer game that let you get out of the car and play as Michael.",
+      "timestamp": "48:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1986_video_game)",
+          "label": "Wikipedia: Knight Rider (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game released in Europe for Amstrad CPC, Commodore 64, and ZX Spectrum"
+        }
+      ]
+    },
+    {
+      "name": "Knight Rider Special",
+      "kind": "game",
+      "description": "A TurboGrafx-16 game, released only in Japan, with a third-person view.",
+      "timestamp": "48:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_Special",
+          "label": "Wikipedia: Knight Rider Special",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/54070/knight-rider-special/",
+          "label": "Knight Rider Special - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Knight_Rider_Special",
+          "label": "Knight Rider Special - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "TurboGrafx-16",
+      "kind": "hardware",
+      "description": "The console that got Knight Rider Special in Japan.",
+      "timestamp": "48:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+          "label": "Wikipedia: TurboGrafx-16",
+          "source": "wikipedia",
+          "note": "Fourth-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese NES, whose Knight Rider version had a purple title screen and no Michael.",
+      "timestamp": "48:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Skyrim",
+      "kind": "game",
+      "description": "Used as an example of never looking at your created character.",
+      "timestamp": "50:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 2",
+      "kind": "hardware",
+      "description": "Console that received two Knight Rider games.",
+      "timestamp": "51:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_2",
+          "label": "Wikipedia: PlayStation 2",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "RoboCop",
+      "kind": "game",
+      "description": "Next week's episode, another licensed game for the Essential list.",
+      "timestamp": "55:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboCop_(1988_video_game)",
+          "label": "Wikipedia: RoboCop (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "245-robocop",
+      "episode_title": "RoboCop"
+    },
+    {
+      "name": "The Odyssey",
+      "kind": "other",
+      "description": "Homer's epic, joked about as the first and only story ever told.",
+      "timestamp": "56:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Odyssey",
+          "label": "Wikipedia: Odyssey",
+          "source": "wikipedia",
+          "note": "Epic poem attributed to Homer"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Star Luster",
+      "kind": "game",
+      "description": "The next NEStalgia Bites episode teased at the end.",
+      "timestamp": "57:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Luster",
+          "label": "Wikipedia: Star Luster",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    }
+  ]
+}

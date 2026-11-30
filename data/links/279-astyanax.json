@@ -1,0 +1,418 @@
+{
+  "episode": 279,
+  "title": "279 - Astyanax",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "fe05d6a227ee",
+  "items": [
+    {
+      "name": "Astyanax",
+      "kind": "game",
+      "description": "The episode's NES game, named after its 16-year-old hero who is pulled into another world.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Astyanax",
+          "label": "Wikipedia: The Astyanax",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/11945",
+          "label": "Astyanax - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-15410/",
+          "label": "Astyanax - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://datacrystal.tcrf.net/wiki/Astyanax",
+          "label": "Astyanax - Data Crystal",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Astyanax (arcade)",
+      "kind": "game",
+      "description": "The 1989 arcade original, with a different story, a hero named Roche and a fire axe.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/The_Lord_of_King",
+          "label": "The Lord of King - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Lord of King",
+      "kind": "game",
+      "description": "The Japanese title of the game on Famicom and in arcades.",
+      "timestamp": "41:46",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/The_Lord_of_King",
+          "label": "The Lord of King - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Nintendo's Japanese console, where the game came out as The Lord of King.",
+      "timestamp": "41:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Boy Meets World",
+      "kind": "film_tv_music",
+      "description": "Sitcom the hosts joked the high-school-boy story resembles.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boy_Meets_World",
+          "label": "Wikipedia: Boy Meets World",
+          "source": "wikipedia",
+          "note": "American television sitcom (1993–2000)"
+        }
+      ]
+    },
+    {
+      "name": "FromSoftware",
+      "kind": "company",
+      "description": "Developer whose games' stamina gauge the hosts compared to this power gauge.",
+      "timestamp": "07:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FromSoftware",
+          "label": "Wikipedia: FromSoftware",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Series whose telegraphed boss fights the hosts compared these bosses to.",
+      "timestamp": "20:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Series the game's levels and feel were compared to.",
+      "timestamp": "25:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shooter whose slowdown helps the player, compared with this game's slowdown.",
+      "timestamp": "28:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Used as an example of a frame-rate drop at the Master Sword.",
+      "timestamp": "29:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Master Sword",
+      "kind": "other",
+      "description": "Zelda sword whose pedestal area dropped frames in Breath of the Wild.",
+      "timestamp": "29:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_Sword",
+          "label": "Wikipedia: Master Sword",
+          "source": "wikipedia",
+          "note": "Fictional weapon"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "Cited as the classic example of a final boss turning into a dragon.",
+      "timestamp": "36:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "206-dragon-warrior",
+      "episode_title": "Dragon Warrior"
+    },
+    {
+      "name": "Bahamut",
+      "kind": "other",
+      "description": "Final Fantasy dragon the final boss reminded the hosts of.",
+      "timestamp": "37:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bahamut_(Final_Fantasy)",
+          "label": "Wikipedia: Bahamut (Final Fantasy)",
+          "source": "wikipedia",
+          "note": "Final Fantasy character"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Joked about for its history as a card company and lack of cheats in its games.",
+      "timestamp": "40:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "Publisher of the NES Astyanax.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Aicom",
+      "kind": "company",
+      "description": "Developer of the NES version.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aicom",
+          "label": "Wikipedia: Aicom",
+          "source": "wikipedia",
+          "note": "Japanese video game developer (1988–2001)"
+        }
+      ]
+    },
+    {
+      "name": "Cobra Triangle",
+      "kind": "game",
+      "description": "Game Joe voted essential, mentioned while reviewing past votes.",
+      "timestamp": "47:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Triangle",
+          "label": "Wikipedia: Cobra Triangle",
+          "source": "wikipedia",
+          "note": "1989 NES game"
+        }
+      ],
+      "episode_key": "198-cobra-triangle",
+      "episode_title": "Cobra Triangle"
+    },
+    {
+      "name": "Strider",
+      "kind": "game",
+      "description": "Game Joe voted essential, mentioned while reviewing past votes.",
+      "timestamp": "47:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Strider_(1989_NES_video_game)",
+          "label": "Wikipedia: Strider (1989 NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "200-strider",
+      "episode_title": "Strider"
+    },
+    {
+      "name": "DuckTales",
+      "kind": "game",
+      "description": "Game only Sean voted essential, later reconsidered on the Best of 89 episode.",
+      "timestamp": "48:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DuckTales_(video_game)",
+          "label": "Wikipedia: DuckTales (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "216-ducktales",
+      "episode_title": "DuckTales"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Baseball Simulator 1.000",
+      "kind": "game",
+      "description": "Next week's game, with a title the hosts explain as a perfect batting average.",
+      "timestamp": "49:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_Simulator_1.000",
+          "label": "Wikipedia: Baseball Simulator 1.000",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10308/baseball-simulator-1000/",
+          "label": "Baseball Simulator 1.000 - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Baseball_Simulator_1,000",
+          "label": "Baseball Simulator 1.000 - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "280-baseball-simulator-1-000",
+      "episode_title": "Baseball Simulator 1.000"
+    },
+    {
+      "name": "Downtown Special: Kunio-kun no Jidaigeki da yo Zenin Shuugou!",
+      "kind": "game",
+      "description": "Famicom-only Kunio-kun period drama, this month's NEStalgia Bites episode.",
+      "timestamp": "49:41",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/24740",
+          "label": "Downtown Special - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Downtown_Special:_Kunio-kun_no_Jidaigeki_da_yo_Zenin_Shuugou!",
+          "label": "Downtown Special - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "River City Ransom",
+      "kind": "game",
+      "description": "Essential-list game that Downtown Special is the spiritual successor to.",
+      "timestamp": "50:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Ransom",
+          "label": "Wikipedia: River City Ransom",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "264-river-city-ransom",
+      "episode_title": "River City Ransom"
+    },
+    {
+      "name": "Discord",
+      "kind": "website_or_article",
+      "description": "Patreon members' Discord server for listeners.",
+      "timestamp": "48:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Discord",
+          "label": "Wikipedia: Discord",
+          "source": "wikipedia",
+          "note": "American online communication software"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Platform where listeners support the show and get Discord and bonus episodes.",
+      "timestamp": "48:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Save state",
+      "kind": "event_or_term",
+      "description": "Emulator feature Joe referred to instead of official cheats.",
+      "timestamp": "38:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saved_game",
+          "label": "Wikipedia: Saved game",
+          "source": "wikipedia",
+          "note": "Digital information about player progress"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+{
+  "episode": 269,
+  "title": "269 - Twin Cobra",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "de15dc4ae222",
+  "items": [
+    {
+      "name": "Twin Cobra",
+      "kind": "game",
+      "description": "The NES port of Toaplan's arcade helicopter shmup, this episode's game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twin_Cobra",
+          "label": "Wikipedia: Twin Cobra",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/twin-cobra/",
+          "label": "Twin Cobra - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/13725",
+          "label": "Twin Cobra - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Twin_Cobra",
+          "label": "Twin Cobra - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sky Shark",
+      "kind": "game",
+      "description": "An earlier episode's shmup, also with a shark design on its aircraft.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flying_Shark",
+          "label": "Wikipedia: Flying Shark",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "223-sky-shark",
+      "episode_title": "SKY SHARK"
+    },
+    {
+      "name": "Snakes on a Plane",
+      "kind": "film_tv_music",
+      "description": "The 2006 film the hosts joked about when discussing sharks on a helicopter.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snakes_on_a_Plane",
+          "label": "Wikipedia: Snakes on a Plane",
+          "source": "wikipedia",
+          "note": "2006 film by David R. Ellis"
+        }
+      ]
+    },
+    {
+      "name": "Twin Eagle",
+      "kind": "game",
+      "description": "An earlier episode's shmup that only had one eagle on the box.",
+      "timestamp": "02:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twin_Eagle",
+          "label": "Wikipedia: Twin Eagle",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "232-twin-eagle",
+      "episode_title": "Twin Eagle"
+    },
+    {
+      "name": "Bell AH-1 Cobra",
+      "kind": "other",
+      "description": "A twin-engine attack helicopter family, which Mike suggests explains the 'twin' in the name.",
+      "timestamp": "04:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bell_AH-1_Cobra",
+          "label": "Wikipedia: Bell AH-1 Cobra",
+          "source": "wikipedia",
+          "note": "Family of attack helicopters"
+        }
+      ]
+    },
+    {
+      "name": "Micronics",
+      "kind": "company",
+      "description": "Contract developer of the NES port, known for mediocre arcade ports.",
+      "timestamp": "04:41",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Companies/Micronics",
+          "label": "Micronics - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom arcade shmup ported to the NES by Micronics.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "Toaplan helicopter shmup, ported to the NES by Micronics and reviewed on the show.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/tiger-heli/",
+          "label": "Tiger-Heli - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "Thundercade",
+      "kind": "game",
+      "description": "Arcade shooter ported to the NES by Micronics.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thundercade",
+          "label": "Wikipedia: Thundercade",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "202-thundercade",
+      "episode_title": "Thundercade"
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "The one Micronics port not rated skip it on the show.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "One of the developers the hosts have received mostly good games from.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "A developer that has given the show mostly good games.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "A developer that has given the show mostly good games.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Tose",
+      "kind": "company",
+      "description": "A developer that has given the show mostly good games.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "A developer that has given the show mostly good games.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "A developer that has given the show mostly good games.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Arcade company with a few strong NES games, and rights holder of Toaplan's games.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Technos Japan",
+      "kind": "company",
+      "description": "Developer with a few essential and play-it games but low volume.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Techn%C5%8Ds_Japan",
+          "label": "Wikipedia: Technōs Japan",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer tied with Micronics at nine games, famously bad according to the hosts.",
+      "timestamp": "06:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Road Blasters",
+      "kind": "game",
+      "description": "A recent episode with the same problem of finding something new to say.",
+      "timestamp": "08:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoadBlasters",
+          "label": "Wikipedia: RoadBlasters",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "265-roadblasters",
+      "episode_title": "Roadblasters"
+    },
+    {
+      "name": "CNET",
+      "kind": "website_or_article",
+      "description": "Tech review site, used in a joke about reviewing shmups like AV equipment.",
+      "timestamp": "11:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CNET",
+          "label": "Wikipedia: CNET",
+          "source": "wikipedia",
+          "note": "American media website about technology"
+        }
+      ]
+    },
+    {
+      "name": "Wirecutter",
+      "kind": "website_or_article",
+      "description": "Product review site, used in the same shmup-as-AV-equipment joke.",
+      "timestamp": "11:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wirecutter_(website)",
+          "label": "Wikipedia: Wirecutter (website)",
+          "source": "wikipedia",
+          "note": "American product review website"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Site with enemy descriptions the hosts joked about using to map the game.",
+      "timestamp": "21:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "To the Earth",
+      "kind": "game",
+      "description": "A non-shmup the hosts replayed repeatedly to see how far they could get.",
+      "timestamp": "19:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/To_the_Earth",
+          "label": "Wikipedia: To the Earth",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "236-to-the-earth",
+      "episode_title": "To The Earth"
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "Konami shmup whose power-ups add extra shooting copies of your ship.",
+      "timestamp": "28:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "Former essential game where you shoot power-ups to upgrade them.",
+      "timestamp": "31:54",
+      "links": [],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "1943",
+      "kind": "game",
+      "description": "World War II shmup cited as a themed shmup.",
+      "timestamp": "32:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1943%3A_The_Battle_of_Midway",
+          "label": "Wikipedia: 1943: The Battle of Midway",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gun.Smoke",
+      "kind": "game",
+      "description": "Western-themed shmup cited as having a fun theme.",
+      "timestamp": "32:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+          "label": "Wikipedia: Gun.Smoke",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "093-gun-smoke",
+      "episode_title": "GUN.SMOKE"
+    },
+    {
+      "name": "The Adventures of Dino Riki",
+      "kind": "game",
+      "description": "Caveman shmup cited as having a fun theme.",
+      "timestamp": "32:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Dino_Riki",
+          "label": "Wikipedia: Adventures of Dino Riki",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "210-the-adventures-of-dino-riki",
+      "episode_title": "The Adventures of Dino Riki"
+    },
+    {
+      "name": "Twin Cobra II",
+      "kind": "game",
+      "description": "The sequel, begun by Toaplan and finished by Takumi, released in arcades and on Saturn.",
+      "timestamp": "35:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twin_Cobra_II",
+          "label": "Wikipedia: Twin Cobra II",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Toaplan",
+      "kind": "company",
+      "description": "Original arcade developer of Twin Cobra, closed in 1994.",
+      "timestamp": "35:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toaplan",
+          "label": "Wikipedia: Toaplan",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Takumi Corporation",
+      "kind": "company",
+      "description": "Toaplan offshoot that completed Twin Cobra II.",
+      "timestamp": "35:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Takumi_Corporation",
+          "label": "Wikipedia: Takumi Corporation",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        },
+        {
+          "url": "https://www.nintendolife.com/games/nintendo-switch/toaplan_arcade_garage_kyukyoku_tiger-heli",
+          "label": "Toaplan Arcade Garage: Kyukyoku Tiger-Heli - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "Console that received Twin Cobra II and the Japan-only Twin Cobra 2 Plus.",
+      "timestamp": "35:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console receiving the Toaplan Arcade Garage release.",
+      "timestamp": "36:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario 3D All-Stars",
+      "kind": "game",
+      "description": "Limited-release Switch collection, joked about as being resold by Nintendo.",
+      "timestamp": "37:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_3D_All-Stars",
+          "label": "Wikipedia: Super Mario 3D All-Stars",
+          "source": "wikipedia",
+          "note": "2020 video game compilation"
+        }
+      ]
+    },
+    {
+      "name": "eBay",
+      "kind": "company",
+      "description": "Marketplace where the joke has Nintendo reselling out-of-print games.",
+      "timestamp": "37:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EBay",
+          "label": "Wikipedia: EBay",
+          "source": "wikipedia",
+          "note": "American multinational e-commerce corporation"
+        }
+      ]
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Nintendo console whose games prompted players to take breaks, compared to the manual's warning.",
+      "timestamp": "42:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    }
+  ]
+}

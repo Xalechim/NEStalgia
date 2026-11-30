@@ -1,0 +1,457 @@
+{
+  "episode": 259,
+  "title": "259 - Infiltrator",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "162593f67b0c",
+  "items": [
+    {
+      "name": "Infiltrator",
+      "kind": "game",
+      "description": "The episode's game: a helicopter flight sim plus ground spy missions, actually the sequel released under the first game's name.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Infiltrator_(video_game)",
+          "label": "Wikipedia: Infiltrator (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7710/infiltrator/releases/",
+          "label": "Infiltrator - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Infiltrator",
+          "label": "Infiltrator - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.video-games-museum.com/en/faqs/Nes/5458-Infiltrator.pdf",
+          "label": "Infiltrator NES guide (Video Games Museum)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Infiltrator II",
+      "kind": "game",
+      "description": "The computer sequel that the NES game really is, subtitled The Next Day.",
+      "timestamp": "33:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Infiltrator_II",
+          "label": "Wikipedia: Infiltrator II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/3961",
+          "label": "Infiltrator II - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Chris Gray Enterprises",
+      "kind": "company",
+      "description": "Developer of Infiltrator, run by Chris Gray, later renamed Gray Matter.",
+      "timestamp": "36:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gray_Matter_(company)",
+          "label": "Wikipedia: Gray Matter (company)",
+          "source": "wikipedia",
+          "note": "Canadian video game developer"
+        },
+        {
+          "url": "https://www.mobygames.com/company/gray-matter-inc",
+          "label": "Gray Matter Inc - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Worlds of Power",
+      "kind": "other",
+      "description": "Scholastic's series of NES game novelizations, which included an Infiltrator book.",
+      "timestamp": "35:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Worlds_of_Power",
+          "label": "Wikipedia: Worlds of Power",
+          "source": "wikipedia",
+          "note": "Video game themed book series"
+        },
+        {
+          "url": "https://www.thevideogamelibrary.org/book/worlds-of-power-infiltrator",
+          "label": "Worlds of Power: Infiltrator (Video Game Library)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Computer Gaming World",
+      "kind": "website_or_article",
+      "description": "Magazine said to have given the computer version zero stars.",
+      "timestamp": "34:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_Gaming_World",
+          "label": "Wikipedia: Computer Gaming World",
+          "source": "wikipedia",
+          "note": "American computer game magazine"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "NES stealth game the hosts compare the ground missions to.",
+      "timestamp": "04:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "Stealth series the hosts first thought of before correcting to Metal Gear.",
+      "timestamp": "04:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)",
+          "label": "Wikipedia: Metal Gear Solid (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Solid Snake",
+      "kind": "other",
+      "description": "Metal Gear hero named as a comparison to the spy Jimbo Baby.",
+      "timestamp": "31:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solid_Snake",
+          "label": "Wikipedia: Solid Snake",
+          "source": "wikipedia",
+          "note": "Fictional character from the Metal Gear series"
+        }
+      ]
+    },
+    {
+      "name": "Hitman",
+      "kind": "game",
+      "description": "Stealth series compared to, including the silenced pistol and disguise ideas.",
+      "timestamp": "26:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hitman_(franchise)",
+          "label": "Wikipedia: Hitman (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Gran Turismo",
+      "kind": "game",
+      "description": "Racing sim used as an example of a game modeling every part of its subject.",
+      "timestamp": "11:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_(series)",
+          "label": "Wikipedia: Gran Turismo (series)",
+          "source": "wikipedia",
+          "note": "Series of racing video games"
+        }
+      ]
+    },
+    {
+      "name": "Cruisin' USA",
+      "kind": "game",
+      "description": "Arcade-style racer contrasted with Gran Turismo.",
+      "timestamp": "13:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cruis'n_USA",
+          "label": "Wikipedia: Cruis'n USA",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA 2K",
+      "kind": "game",
+      "description": "Sports series cited for extra flair beyond the core game.",
+      "timestamp": "13:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_2K",
+          "label": "Wikipedia: NBA 2K",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "No Man's Sky",
+      "kind": "game",
+      "description": "Space exploration game used in an analogy for the unneeded simulation.",
+      "timestamp": "14:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/No_Man's_Sky",
+          "label": "Wikipedia: No Man's Sky",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pilotwings",
+      "kind": "game",
+      "description": "Super Nintendo launch flying game used for comparison.",
+      "timestamp": "37:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pilotwings",
+          "label": "Wikipedia: Pilotwings",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console whose launch game Pilotwings was compared.",
+      "timestamp": "37:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Raid on Bungeling Bay",
+      "kind": "game",
+      "description": "Will Wright's helicopter game, called Radon Bungling Bay in the episode, covered earlier.",
+      "timestamp": "38:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        }
+      ],
+      "episode_key": "063-raid-on-bungeling-bay",
+      "episode_title": "RAID ON BUNGELING BAY"
+    },
+    {
+      "name": "Will Wright",
+      "kind": "person",
+      "description": "Designer compared to Chris Gray for ideas bigger than the game.",
+      "timestamp": "38:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Will_Wright_(game_designer)",
+          "label": "Wikipedia: Will Wright (game designer)",
+          "source": "wikipedia",
+          "note": "American video game designer and entrepreneur (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Spore",
+      "kind": "game",
+      "description": "Will Wright's ambitious everything game.",
+      "timestamp": "39:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spore_(2008_video_game)",
+          "label": "Wikipedia: Spore (2008 video game)",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Series whose first NES release was a sequel numbered as the first, cited as a precedent.",
+      "timestamp": "33:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Genghis Khan",
+      "kind": "game",
+      "description": "Earlier episode game also mentioned for sequel-as-first naming.",
+      "timestamp": "33:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genghis_Khan_(video_game)",
+          "label": "Wikipedia: Genghis Khan (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "Computer the earlier Infiltrator games ran on.",
+      "timestamp": "34:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Atari 8-bit computers",
+      "kind": "hardware",
+      "description": "Atari computer line, including the 400, that had the game.",
+      "timestamp": "34:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+          "label": "Wikipedia: Atari 8-bit computers",
+          "source": "wikipedia",
+          "note": "1979–1991 home computer series"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Atari home console contrasted with the Atari 400 computer.",
+      "timestamp": "34:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Bases Loaded II: Second Season",
+      "kind": "game",
+      "description": "Recent baseball game episode, said to have no lore compared to Infiltrator.",
+      "timestamp": "35:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_II%3A_Second_Season",
+          "label": "Wikipedia: Bases Loaded II: Second Season",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "252-bases-loaded-ii-the-second-season",
+      "episode_title": "Bases Loaded II - The Second Season"
+    },
+    {
+      "name": "Clash at Demonhead",
+      "kind": "game",
+      "description": "Game whose title the hosts mocked, called Clash of Demon Head's Engine of Destruction.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clash_at_Demonhead",
+          "label": "Wikipedia: Clash at Demonhead",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "255-clash-at-demonhead",
+      "episode_title": "Clash at Demonhead"
+    },
+    {
+      "name": "James Bond",
+      "kind": "other",
+      "description": "007 comparison for the spy hero's name.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "Dr. Seuss",
+      "kind": "person",
+      "description": "Author the manual's goofy writing style was compared to.",
+      "timestamp": "01:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Seuss",
+          "label": "Wikipedia: Dr. Seuss",
+          "source": "wikipedia",
+          "note": "American author and cartoonist (1904–1991)"
+        }
+      ]
+    },
+    {
+      "name": "Kings of the Beach",
+      "kind": "game",
+      "description": "Next week's NES volleyball game.",
+      "timestamp": "40:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kings_of_the_Beach",
+          "label": "Wikipedia: Kings of the Beach",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "260-kings-of-the-beach",
+      "episode_title": "Kings of the Beach"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "36:45",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

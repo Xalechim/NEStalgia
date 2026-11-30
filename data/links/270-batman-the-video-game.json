@@ -1,0 +1,576 @@
+{
+  "episode": 270,
+  "title": "270 - Batman: The Video Game",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "60cf193da828",
+  "items": [
+    {
+      "name": "Batman: The Video Game (NES)",
+      "kind": "game",
+      "description": "This episode's game: Sunsoft's 1990 side-scroller loosely based on the 1989 Batman film.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_The_Video_Game",
+          "label": "Wikipedia: Batman: The Video Game",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/batman-the-video-game-nes/",
+          "label": "Batman: The Video Game (NES) - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/4513/batman-the-video-game/",
+          "label": "Batman: The Video Game - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Batman:_The_Video_Game_(NES)",
+          "label": "Batman: The Video Game (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Batman (1989 film)",
+      "kind": "film_tv_music",
+      "description": "Tim Burton's film that the game is loosely based on and licensed from.",
+      "timestamp": "00:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_(1989_film)",
+          "label": "Wikipedia: Batman (1989 film)",
+          "source": "wikipedia",
+          "note": "1989 superhero film by Tim Burton"
+        }
+      ]
+    },
+    {
+      "name": "Batman: The Video Game (Game Boy)",
+      "kind": "game",
+      "description": "A different Sunsoft Game Boy game of the same name where Batman attacks only with a gun.",
+      "timestamp": "39:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_The_Video_Game_(Game_Boy_video_game)",
+          "label": "Wikipedia: Batman: The Video Game (Game Boy video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/batman-the-video-game-game-boy/",
+          "label": "Batman: The Video Game (Game Boy) - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Batman (Sega Genesis)",
+      "kind": "game",
+      "description": "The Genesis movie game, more faithful to the film but considered very short.",
+      "timestamp": "37:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_(Genesis_video_game)",
+          "label": "Wikipedia: Batman (Genesis video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/batman-the-video-game-genesis/",
+          "label": "Batman: The Video Game (Genesis) - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Batman (PC Engine)",
+      "kind": "game",
+      "description": "A Japan-only Sunsoft action puzzle game with a top-down Batman, never released on TurboGrafx-16.",
+      "timestamp": "41:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_(PC_Engine_video_game)",
+          "label": "Wikipedia: Batman (PC Engine video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/batman-pc-engine/",
+          "label": "Batman (PC Engine) - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sunsoft",
+      "kind": "company",
+      "description": "Developer and publisher of the NES game and the other 1989 movie Batman games.",
+      "timestamp": "42:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sun_Corporation",
+          "label": "Wikipedia: Sun Corporation",
+          "source": "wikipedia",
+          "note": "Japanese electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Tim Burton",
+      "kind": "person",
+      "description": "Director of the 1989 Batman film, whose style the hosts say the game only partly shows.",
+      "timestamp": "01:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tim_Burton",
+          "label": "Wikipedia: Tim Burton",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1958)"
+        }
+      ]
+    },
+    {
+      "name": "Jack Nicholson",
+      "kind": "person",
+      "description": "Played the Joker in the 1989 film; his sprite surprised a host in stage four.",
+      "timestamp": "05:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jack_Nicholson",
+          "label": "Wikipedia: Jack Nicholson",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1937)"
+        }
+      ]
+    },
+    {
+      "name": "Michael Keaton",
+      "kind": "person",
+      "description": "Played Batman in the 1989 film; the pixelated title-screen Batman resembles him.",
+      "timestamp": "05:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Keaton",
+          "label": "Wikipedia: Michael Keaton",
+          "source": "wikipedia",
+          "note": "American actor (born 1951)"
+        }
+      ]
+    },
+    {
+      "name": "Joker",
+      "kind": "other",
+      "description": "Batman's archenemy and the final boss of the game, based on the film version.",
+      "timestamp": "02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joker_(character)",
+          "label": "Wikipedia: Joker (character)",
+          "source": "wikipedia",
+          "note": "Supervillain appearing in DC Comics"
+        }
+      ]
+    },
+    {
+      "name": "Firebug",
+      "kind": "other",
+      "description": "The flamethrower boss the hosts call the Joker's odd henchman; a minor DC villain.",
+      "timestamp": "21:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Firebug_(comics)",
+          "label": "Wikipedia: Firebug (comics)",
+          "source": "wikipedia",
+          "note": "Comics character"
+        },
+        {
+          "url": "https://www.dcuguide.com/Firebug_(Joseph_Rigger)",
+          "label": "Firebug (Joseph Rigger) - DCU Guide",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Heat Wave",
+      "kind": "other",
+      "description": "A Flash villain whose name matches a flame-shooting enemy in the game.",
+      "timestamp": "23:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Heat_Wave_(character)",
+          "label": "Wikipedia: Heat Wave (character)",
+          "source": "wikipedia",
+          "note": "Supervillain appearing in DC Comics"
+        }
+      ]
+    },
+    {
+      "name": "Electrocutioner",
+      "kind": "other",
+      "description": "The third boss, who fires a large blade-like electric shot.",
+      "timestamp": "27:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electrocutioner",
+          "label": "Wikipedia: Electrocutioner",
+          "source": "wikipedia",
+          "note": "Comic book character"
+        }
+      ]
+    },
+    {
+      "name": "Batman: The Brave and the Bold",
+      "kind": "film_tv_music",
+      "description": "Animated series in which Heat Wave first appeared in a Batman story, after the game.",
+      "timestamp": "24:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_The_Brave_and_the_Bold",
+          "label": "Wikipedia: Batman: The Brave and the Bold",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Batman: The Animated Series",
+      "kind": "film_tv_music",
+      "description": "The top-regarded animated Batman show, compared with Brave and the Bold.",
+      "timestamp": "24:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_The_Animated_Series",
+          "label": "Wikipedia: Batman: The Animated Series",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Batman: Year One",
+      "kind": "other",
+      "description": "Comic storyline from the years just before the film, part of Batman's comic renaissance.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_Year_One",
+          "label": "Wikipedia: Batman: Year One",
+          "source": "wikipedia",
+          "note": "1987 comic book story arc"
+        }
+      ]
+    },
+    {
+      "name": "The Dark Knight Returns",
+      "kind": "other",
+      "description": "Frank Miller's comic released the year before the film, fueling the comic Batman renaissance.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Dark_Knight_Returns",
+          "label": "Wikipedia: The Dark Knight Returns",
+          "source": "wikipedia",
+          "note": "1986 four-issue comic book miniseries by Frank Miller"
+        }
+      ]
+    },
+    {
+      "name": "Batman: Arkham Asylum",
+      "kind": "game",
+      "description": "The Arkham games are the meme standard for making you feel like Batman.",
+      "timestamp": "07:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_Arkham_Asylum",
+          "label": "Wikipedia: Batman: Arkham Asylum",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Batman Returns",
+      "kind": "film_tv_music",
+      "description": "Burton's sequel with Danny DeVito as the Penguin, praised for its aesthetic.",
+      "timestamp": "05:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_Returns",
+          "label": "Wikipedia: Batman Returns",
+          "source": "wikipedia",
+          "note": "1992 superhero film directed by Tim Burton"
+        }
+      ]
+    },
+    {
+      "name": "Danny DeVito",
+      "kind": "person",
+      "description": "Played the Penguin in Batman Returns.",
+      "timestamp": "05:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Danny_DeVito",
+          "label": "Wikipedia: Danny DeVito",
+          "source": "wikipedia",
+          "note": "American actor, comedian and filmmaker (born 1944)"
+        }
+      ]
+    },
+    {
+      "name": "Batman Forever",
+      "kind": "film_tv_music",
+      "description": "One of the later films with Kilmer, grouped with the Schumacher-era sequels the hosts disliked.",
+      "timestamp": "05:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_Forever",
+          "label": "Wikipedia: Batman Forever",
+          "source": "wikipedia",
+          "note": "1995 superhero film by Joel Schumacher"
+        }
+      ]
+    },
+    {
+      "name": "Christopher Nolan",
+      "kind": "person",
+      "description": "Director of the Batman films one host prefers.",
+      "timestamp": "04:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+          "label": "Wikipedia: Christopher Nolan",
+          "source": "wikipedia",
+          "note": "British and American filmmaker (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Batman Begins (video game)",
+      "kind": "game",
+      "description": "Tie-in game to Nolan's film that the hosts are amazed exists.",
+      "timestamp": "37:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_Begins_(video_game)",
+          "label": "Wikipedia: Batman Begins (video game)",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Dark Knight (2008 film)",
+      "kind": "film_tv_music",
+      "description": "Nolan film whose Joker ledge scene is compared to the 1989 Joker's fall.",
+      "timestamp": "36:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Dark_Knight",
+          "label": "Wikipedia: The Dark Knight",
+          "source": "wikipedia",
+          "note": "2008 film by Christopher Nolan"
+        }
+      ]
+    },
+    {
+      "name": "Adam West",
+      "kind": "person",
+      "description": "Star of the 1960s Batman TV series, the other 'totally new' Batman.",
+      "timestamp": "00:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adam_West",
+          "label": "Wikipedia: Adam West",
+          "source": "wikipedia",
+          "note": "American actor (1928–2017)"
+        }
+      ]
+    },
+    {
+      "name": "The Shining (Overlook Hotel)",
+      "kind": "film_tv_music",
+      "description": "Jack Nicholson's role in The Shining at the Overlook Hotel came up as a joke.",
+      "timestamp": "06:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Shining_(film)",
+          "label": "Wikipedia: The Shining (film)",
+          "source": "wikipedia",
+          "note": "1980 film by Stanley Kubrick"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "NES game whose wall jump the hosts compare to Batman's.",
+      "timestamp": "10:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Prince of Persia",
+      "kind": "game",
+      "description": "Game with a similar emphasis on precise, weighty movement.",
+      "timestamp": "09:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)",
+          "label": "Wikipedia: Prince of Persia (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bionic Commando",
+      "kind": "game",
+      "description": "Suggested as a model for a grappling hook gadget.",
+      "timestamp": "49:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bionic_Commando_(1988_video_game)",
+          "label": "Wikipedia: Bionic Commando (1988 video game)",
+          "source": "wikipedia",
+          "note": "Platform game"
+        }
+      ],
+      "episode_key": "141-bionic-commando",
+      "episode_title": "Bionic Commando"
+    },
+    {
+      "name": "The Adventures of Lolo",
+      "kind": "game",
+      "description": "NES puzzle game compared to the PC Engine Batman.",
+      "timestamp": "41:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "172-the-adventures-of-lolo",
+      "episode_title": "The Adventures of Lolo"
+    },
+    {
+      "name": "X-Men (NES)",
+      "kind": "game",
+      "description": "Earlier episode game whose character sprites were less accurate than Batman's.",
+      "timestamp": "39:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Uncanny_X-Men_(video_game)",
+          "label": "Wikipedia: The Uncanny X-Men (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dark Souls",
+      "kind": "game",
+      "description": "Compared to the game's boss-run difficulty.",
+      "timestamp": "17:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls",
+          "label": "Wikipedia: Dark Souls",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Batman Beyond",
+      "kind": "film_tv_music",
+      "description": "Futuristic Batman series the hosts joke the game's cyberpunk setting resembles.",
+      "timestamp": "23:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_Beyond",
+          "label": "Wikipedia: Batman Beyond",
+          "source": "wikipedia",
+          "note": "American animated television series (1999-2001)"
+        }
+      ]
+    },
+    {
+      "name": "Genesis",
+      "kind": "hardware",
+      "description": "Sega console with a three-button controller that the hosts say could have fit the gadgets.",
+      "timestamp": "37:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo handheld that got its own Batman game.",
+      "timestamp": "39:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "TurboGrafx-16",
+      "kind": "hardware",
+      "description": "North American version of the PC Engine, which never got the Sunsoft Batman.",
+      "timestamp": "42:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+          "label": "Wikipedia: TurboGrafx-16",
+          "source": "wikipedia",
+          "note": "Fourth-generation home video game console"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Dash Galaxy in the Alien Asylum",
+      "kind": "game",
+      "description": "Next week's game.",
+      "timestamp": "50:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dash_Galaxy_in_the_Alien_Asylum",
+          "label": "Wikipedia: Dash Galaxy in the Alien Asylum",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "271-dash-galaxy-in-the-alien-asylum",
+      "episode_title": "Dash Galaxy in the Alien Asylum"
+    }
+  ]
+}

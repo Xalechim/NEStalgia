@@ -1,0 +1,587 @@
+{
+  "episode": 262,
+  "title": "262 - The Miracle Piano Teaching System",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "796fe12a9dc3",
+  "items": [
+    {
+      "name": "The Miracle Piano Teaching System",
+      "kind": "game",
+      "description": "This episode's game: piano-lesson software for the NES that requires its own full-size keyboard.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/nes/miracle-piano-teaching-system",
+          "label": "MobyGames: The Miracle Piano Teaching System",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesdev.org/wiki/Miracle_Piano",
+          "label": "NESdev Wiki: Miracle Piano",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Miracle%20Piano%20Teaching%20System%2C%20The%20%28USA%29_text.pdf",
+          "label": "Game manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Mexican Runner",
+      "kind": "person",
+      "description": "Streamer who beat every NES game, learning piano to finish the Miracle Piano lessons.",
+      "timestamp": "11:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Mexican_Runner",
+          "label": "Wikipedia: The Mexican Runner",
+          "source": "wikipedia",
+          "note": "Video game speedrunner"
+        },
+        {
+          "url": "https://kotaku.com/one-players-three-year-quest-to-beat-every-nes-game-is-1792644376",
+          "label": "Kotaku: one player's three-year quest to beat every NES game",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Piano Discovery System",
+      "kind": "game",
+      "description": "Mid-90s PC successor using Miracle technology with any MIDI keyboard; replaced the Miracle line.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://www.pianoeducation.org/pnopdfaq.html",
+          "label": "Piano Discovery System FAQ",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "MIDI",
+      "kind": "event_or_term",
+      "description": "Standard for connecting electronic instruments to computers; why emulating the Miracle Piano is hard.",
+      "timestamp": "01:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MIDI",
+          "label": "Wikipedia: MIDI",
+          "source": "wikipedia",
+          "note": "Connection standard for electronic musical instruments"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the Miracle Piano plugs into via the second controller port.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Cathode-ray tube",
+      "kind": "hardware",
+      "description": "Old-style TV the hosts debate needing to play the NES.",
+      "timestamp": "02:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cathode_ray_tube",
+          "label": "Wikipedia: Cathode ray tube",
+          "source": "wikipedia",
+          "note": "Vacuum tube used to display images"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "NES floor-mat accessory that was less reliable than the Miracle Piano.",
+      "timestamp": "02:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "eBay",
+      "kind": "company",
+      "description": "Where Mike found Miracle Pianos selling for around a hundred dollars.",
+      "timestamp": "02:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EBay",
+          "label": "Wikipedia: EBay",
+          "source": "wikipedia",
+          "note": "American multinational e-commerce corporation"
+        }
+      ]
+    },
+    {
+      "name": "Light gun",
+      "kind": "hardware",
+      "description": "Compared to the Miracle Piano's TV requirements, since light guns need a CRT.",
+      "timestamp": "04:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Light_gun",
+          "label": "Wikipedia: Light gun",
+          "source": "wikipedia",
+          "note": "Video game pointing device"
+        }
+      ]
+    },
+    {
+      "name": "Composite video (red and yellow cables)",
+      "kind": "hardware",
+      "description": "Red-and-yellow style cables discussed for connecting an NES to a modern TV.",
+      "timestamp": "05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Composite_video",
+          "label": "Wikipedia: Composite video",
+          "source": "wikipedia",
+          "note": "Baseband analog video signal format"
+        }
+      ]
+    },
+    {
+      "name": "Casio",
+      "kind": "company",
+      "description": "Maker of the keyboards with preset songs and tutorial modes Sean grew up with.",
+      "timestamp": "08:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Casio",
+          "label": "Wikipedia: Casio",
+          "source": "wikipedia",
+          "note": "Japanese electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "The NES educational game from Nintendo's education line, mentioned as the only one of its kind.",
+      "timestamp": "10:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "Rhythm game the hosts contrast with the Miracle Piano's real teaching.",
+      "timestamp": "11:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+          "label": "Wikipedia: Guitar Hero",
+          "source": "wikipedia",
+          "note": "Series of rhythm video games"
+        }
+      ]
+    },
+    {
+      "name": "Mike Tyson's Punch-Out!!",
+      "kind": "game",
+      "description": "Argued by Mike to be more of a rhythm game than the Miracle Piano.",
+      "timestamp": "11:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ],
+      "episode_key": "076-mike-tysons-punch-out",
+      "episode_title": "MIKE TYSON'S PUNCH-OUT"
+    },
+    {
+      "name": "Rocksmith",
+      "kind": "game",
+      "description": "Game that teaches guitar by plugging in a real electric guitar; a modern equivalent.",
+      "timestamp": "13:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocksmith",
+          "label": "Wikipedia: Rocksmith",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 3",
+      "kind": "hardware",
+      "description": "Console Joe played Rocksmith on.",
+      "timestamp": "13:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3",
+          "label": "Wikipedia: PlayStation 3",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Joked about being played on a Miracle Piano if it had an NES controller built in.",
+      "timestamp": "15:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Metronome",
+      "kind": "event_or_term",
+      "description": "Ticking timekeeper that plays from the TV while everything else comes from the keyboard.",
+      "timestamp": "13:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metronome",
+          "label": "Wikipedia: Metronome",
+          "source": "wikipedia",
+          "note": "Device that produces a sound at a regular interval"
+        }
+      ]
+    },
+    {
+      "name": "Duolingo",
+      "kind": "website_or_article",
+      "description": "Language app compared to the Miracle Piano's lesson structure.",
+      "timestamp": "20:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duolingo",
+          "label": "Wikipedia: Duolingo",
+          "source": "wikipedia",
+          "note": "American educational technology company"
+        }
+      ]
+    },
+    {
+      "name": "Ode to Joy",
+      "kind": "film_tv_music",
+      "description": "The first real song the Miracle Piano teaches, around the fourth lesson.",
+      "timestamp": "24:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ode_to_Joy",
+          "label": "Wikipedia: Ode to Joy",
+          "source": "wikipedia",
+          "note": "Ode (poem) by Friedrich Schiller"
+        }
+      ]
+    },
+    {
+      "name": "Linkin Park",
+      "kind": "film_tv_music",
+      "description": "Band whose song everyone tried to play on piano in fourth grade.",
+      "timestamp": "28:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Linkin_Park",
+          "label": "Wikipedia: Linkin Park",
+          "source": "wikipedia",
+          "note": "American rock band"
+        }
+      ]
+    },
+    {
+      "name": "Rugrats",
+      "kind": "film_tv_music",
+      "description": "Cartoon whose theme song is a piano target for beginners.",
+      "timestamp": "28:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rugrats",
+          "label": "Wikipedia: Rugrats",
+          "source": "wikipedia",
+          "note": "American animated television series (1991–2004)"
+        }
+      ]
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "Robot minigame in Miracle Piano reminded Mike of this R.O.B. game.",
+      "timestamp": "29:11",
+      "links": [],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's robot accessory that the first minigame's character resembles.",
+      "timestamp": "29:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The second minigame has ducks you shoot by pressing the right key.",
+      "timestamp": "29:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "Compared to Sesame Street games that escalate the same idea in small steps.",
+      "timestamp": "31:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "Wii Remote",
+      "kind": "hardware",
+      "description": "Used to swing in golf games without teaching you how to swing.",
+      "timestamp": "38:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Remote",
+          "label": "Wikipedia: Wii Remote",
+          "source": "wikipedia",
+          "note": "Game controller for the Wii and Wii U"
+        }
+      ]
+    },
+    {
+      "name": "The Typing of the Dead",
+      "kind": "game",
+      "description": "Zombie typing-tutor game the Duck Hunt-style minigame reminded Mike of.",
+      "timestamp": "39:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Typing_of_the_Dead",
+          "label": "Wikipedia: The Typing of the Dead",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Teaches Typing",
+      "kind": "game",
+      "description": "Typing-tutor game that never came to the NES, though Joe thinks it should have.",
+      "timestamp": "39:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Teaches_Typing",
+          "label": "Wikipedia: Mario Teaches Typing",
+          "source": "wikipedia",
+          "note": "1992 educational game"
+        }
+      ]
+    },
+    {
+      "name": "Internet Explorer",
+      "kind": "other",
+      "description": "Mentioned as a symbol of mid-90s software dominance.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Internet_Explorer",
+          "label": "Wikipedia: Internet Explorer",
+          "source": "wikipedia",
+          "note": "Web browser by Microsoft"
+        }
+      ]
+    },
+    {
+      "name": "LeapFrog Enterprises",
+      "kind": "company",
+      "description": "Maker of educational gaming systems, raised when asking if educational tools count as video games.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LeapFrog_Enterprises",
+          "label": "Wikipedia: LeapFrog Enterprises",
+          "source": "wikipedia",
+          "note": "American educational entertainment and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance Video",
+      "kind": "hardware",
+      "description": "Cartridges with condensed TV episodes and movies, compared as non-interactive media on a game system.",
+      "timestamp": "43:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance_Video",
+          "label": "Wikipedia: Game Boy Advance Video",
+          "source": "wikipedia",
+          "note": "Video format for Game Boy Advance (2004-2007)"
+        }
+      ]
+    },
+    {
+      "name": "Steam",
+      "kind": "website_or_article",
+      "description": "Game store that also sells non-game software like budgeting and 3D rendering tools.",
+      "timestamp": "43:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steam_(service)",
+          "label": "Wikipedia: Steam (service)",
+          "source": "wikipedia",
+          "note": "Video game distribution platform"
+        }
+      ]
+    },
+    {
+      "name": "You Need a Budget",
+      "kind": "website_or_article",
+      "description": "Budgeting software available on Steam, used as an example of software on a game platform.",
+      "timestamp": "43:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/YNAB",
+          "label": "Wikipedia: YNAB",
+          "source": "wikipedia",
+          "note": "American financial technology company"
+        }
+      ]
+    },
+    {
+      "name": "Valve Index",
+      "kind": "hardware",
+      "description": "VR headset used in the comparison of expensive peripherals that still sell.",
+      "timestamp": "35:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Valve_Index",
+          "label": "Wikipedia: Valve Index",
+          "source": "wikipedia",
+          "note": "Virtual reality headset by Valve"
+        }
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "kind": "website_or_article",
+      "description": "Joked as a modern way to learn piano.",
+      "timestamp": "46:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ChatGPT",
+          "label": "Wikipedia: ChatGPT",
+          "source": "wikipedia",
+          "note": "Generative AI chatbot by OpenAI"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of must-play NES games the hosts vote on.",
+      "timestamp": "45:10",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "River City Ransom",
+      "kind": "game",
+      "description": "Next week's episode, per the hosts.",
+      "timestamp": "48:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Ransom",
+          "label": "Wikipedia: River City Ransom",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "264-river-city-ransom",
+      "episode_title": "River City Ransom"
+    },
+    {
+      "name": "Captain Tsubasa Vol. II: Super Striker",
+      "kind": "game",
+      "description": "Subject of the upcoming Patreon Bites episode.",
+      "timestamp": "49:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Tsubasa_Vol._II%3A_Super_Striker",
+          "label": "Wikipedia: Captain Tsubasa Vol. II: Super Striker",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can support the show, access Discord and the Bites episodes.",
+      "timestamp": "49:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}

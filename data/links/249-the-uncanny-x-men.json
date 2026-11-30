@@ -1,0 +1,689 @@
+{
+  "episode": 249,
+  "title": "249 - The Uncanny X-Men",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1a78dd5bb2a8",
+  "items": [
+    {
+      "name": "The Uncanny X-Men",
+      "kind": "game",
+      "description": "The episode's NES game, a top-down LJN action game with an AI partner and a hidden Magneto code.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Uncanny_X-Men_(video_game)",
+          "label": "Wikipedia: The Uncanny X-Men (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/11935/the-uncanny-x-men/",
+          "label": "The Uncanny X-Men - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/X-Men_(NES)",
+          "label": "X-Men (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/details/the-uncanny-x-men-nes-manual",
+          "label": "The Uncanny X-Men NES Manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "X-Men",
+      "kind": "other",
+      "description": "The Marvel mutant franchise, whose comic history and naming the hosts debate at length.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X-Men",
+          "label": "Wikipedia: X-Men",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero team of mutants"
+        }
+      ]
+    },
+    {
+      "name": "Magneto",
+      "kind": "other",
+      "description": "The game's final villain, locked behind a secret code, and a comic villain with a Holocaust-rooted backstory.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magneto_(Marvel_Comics)",
+          "label": "Wikipedia: Magneto (Marvel Comics)",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Wolverine",
+      "kind": "other",
+      "description": "Mike's favorite X-Man and a playable character; his own NES game is coming in 1991.",
+      "timestamp": "09:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolverine_(character)",
+          "label": "Wikipedia: Wolverine (character)",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Cyclops",
+      "kind": "other",
+      "description": "A playable X-Man whose visor beams the hosts joke about.",
+      "timestamp": "11:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cyclops_(Marvel_Comics)",
+          "label": "Wikipedia: Cyclops (Marvel Comics)",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Storm",
+      "kind": "other",
+      "description": "A playable X-Man who flies and shoots lightning in the game.",
+      "timestamp": "08:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Storm_(Marvel_Comics)",
+          "label": "Wikipedia: Storm (Marvel Comics)",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Nightcrawler",
+      "kind": "other",
+      "description": "A playable X-Man who can walk through walls to simulate teleporting.",
+      "timestamp": "09:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nightcrawler_(character)",
+          "label": "Wikipedia: Nightcrawler (character)",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Colossus",
+      "kind": "other",
+      "description": "A playable X-Man who attacks with his fists, much like Wolverine in the game.",
+      "timestamp": "11:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Colossus_(character)",
+          "label": "Wikipedia: Colossus (character)",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Iceman",
+      "kind": "other",
+      "description": "A playable X-Man and an original team member who shoots ice and flies.",
+      "timestamp": "09:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Iceman_(Marvel_Comics)",
+          "label": "Wikipedia: Iceman (Marvel Comics)",
+          "source": "wikipedia",
+          "note": "Fictional character appearing in American comic books published by Marvel Comics"
+        }
+      ]
+    },
+    {
+      "name": "Juggernaut",
+      "kind": "other",
+      "description": "A boss whose defeat screen holds hidden red code words.",
+      "timestamp": "36:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Juggernaut_(character)",
+          "label": "Wikipedia: Juggernaut (character)",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "White Queen",
+      "kind": "other",
+      "description": "A boss whose level ends with a message containing code words.",
+      "timestamp": "32:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Emma_Frost",
+          "label": "Wikipedia: Emma Frost",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Scarlet Witch",
+      "kind": "other",
+      "description": "Wanda, who in a comic event wiped out most mutants.",
+      "timestamp": "05:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scarlet_Witch",
+          "label": "Wikipedia: Scarlet Witch",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Marvel Girl",
+      "kind": "other",
+      "description": "A founding X-Man from issue one, absent from the game.",
+      "timestamp": "07:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jean_Grey",
+          "label": "Wikipedia: Jean Grey",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Invisible Woman",
+      "kind": "other",
+      "description": "Fantastic Four hero used to discuss early-60s treatment of women heroes.",
+      "timestamp": "08:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Invisible_Woman",
+          "label": "Wikipedia: Invisible Woman",
+          "source": "wikipedia",
+          "note": "Fictional character appearing in American comic books published by Marvel Comics"
+        }
+      ]
+    },
+    {
+      "name": "Beast",
+      "kind": "other",
+      "description": "The fifth original X-Man Sean reads off the comic.",
+      "timestamp": "09:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beast_(Marvel_Comics)",
+          "label": "Wikipedia: Beast (Marvel Comics)",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Angel",
+      "kind": "other",
+      "description": "One of the original five X-Men.",
+      "timestamp": "08:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Warren_Worthington_III",
+          "label": "Wikipedia: Warren Worthington III",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Giant-Size X-Men",
+      "kind": "other",
+      "description": "The 1975 special that introduced a new X-Men team including Wolverine.",
+      "timestamp": "03:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Giant-Size_X-Men",
+          "label": "Wikipedia: Giant-Size X-Men",
+          "source": "wikipedia",
+          "note": "Special issue of the X-Men comic book series by Marvel"
+        }
+      ]
+    },
+    {
+      "name": "The Amazing Spider-Man",
+      "kind": "other",
+      "description": "Compared to Uncanny as the flagship comic title.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man",
+          "label": "Wikipedia: The Amazing Spider-Man",
+          "source": "wikipedia",
+          "note": "Comic book series"
+        }
+      ]
+    },
+    {
+      "name": "The New Mutants",
+      "kind": "other",
+      "description": "Another X-Men comic run with different characters.",
+      "timestamp": "05:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Mutants",
+          "label": "Wikipedia: New Mutants",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero team"
+        }
+      ]
+    },
+    {
+      "name": "Fantastic Four",
+      "kind": "other",
+      "description": "Marvel team always made of four members, contrasted with the X-Men.",
+      "timestamp": "05:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fantastic_Four",
+          "label": "Wikipedia: Fantastic Four",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero team"
+        }
+      ]
+    },
+    {
+      "name": "Marvel's Spider-Man",
+      "kind": "game",
+      "description": "The PS4 game used as a title-branding comparison.",
+      "timestamp": "07:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_(video_game)",
+          "label": "Wikipedia: Marvel's Spider-Man (video game)",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Stan Lee",
+      "kind": "person",
+      "description": "Marvel co-creator the hosts joke about asking whether to singularize X-Men.",
+      "timestamp": "20:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stan_Lee",
+          "label": "Wikipedia: Stan Lee",
+          "source": "wikipedia",
+          "note": "American comic book writer (1922–2018)"
+        }
+      ]
+    },
+    {
+      "name": "Hugh Jackman",
+      "kind": "person",
+      "description": "Actor who played Wolverine in the Fox films.",
+      "timestamp": "09:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hugh_Jackman",
+          "label": "Wikipedia: Hugh Jackman",
+          "source": "wikipedia",
+          "note": "Australian actor and singer (born 1968)"
+        }
+      ]
+    },
+    {
+      "name": "20th Century Fox",
+      "kind": "company",
+      "description": "Studio behind the earlier X-Men movies.",
+      "timestamp": "10:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/20th_Century_Studios",
+          "label": "Wikipedia: 20th Century Studios",
+          "source": "wikipedia",
+          "note": "American film production and distribution company"
+        }
+      ]
+    },
+    {
+      "name": "Marvel Cinematic Universe",
+      "kind": "film_tv_music",
+      "description": "Film series that Joe knows X-Men references from.",
+      "timestamp": "10:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe",
+          "label": "Wikipedia: Marvel Cinematic Universe",
+          "source": "wikipedia",
+          "note": "American superhero media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Captain America",
+      "kind": "other",
+      "description": "Frozen-in-ice hero cited as a way to keep Magneto around.",
+      "timestamp": "10:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_America",
+          "label": "Wikipedia: Captain America",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "The Walt Disney Company",
+      "kind": "company",
+      "description": "Joked about being bought to fix Magneto's timeline.",
+      "timestamp": "10:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Walt_Disney_Company",
+          "label": "Wikipedia: The Walt Disney Company",
+          "source": "wikipedia",
+          "note": "American media and entertainment conglomerate"
+        }
+      ]
+    },
+    {
+      "name": "Sears",
+      "kind": "company",
+      "description": "The retailer where Joe sold appliances on commission.",
+      "timestamp": "01:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sears",
+          "label": "Wikipedia: Sears",
+          "source": "wikipedia",
+          "note": "Department store chain in the United States"
+        }
+      ]
+    },
+    {
+      "name": "Black Friday",
+      "kind": "event_or_term",
+      "description": "The shopping day around which this episode's joke theme is built.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Black_Friday_(shopping)",
+          "label": "Wikipedia: Black Friday (shopping)",
+          "source": "wikipedia",
+          "note": "Friday following Thanksgiving in the US"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "company",
+      "description": "The platform where subscribers get episodes early.",
+      "timestamp": "00:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Compared for its stage select and Dr. Wily reveal.",
+      "timestamp": "12:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Its top-down dungeon style is compared to the game's levels.",
+      "timestamp": "12:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "game",
+      "description": "An earlier NES game the hosts compare for team play and visual clarity.",
+      "timestamp": "28:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(NES_video_game)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "Famous for the look-at-the-box Meryl frequency puzzle.",
+      "timestamp": "34:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)",
+          "label": "Wikipedia: Metal Gear Solid (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hideo Kojima",
+      "kind": "person",
+      "description": "Joe jokes only he could pull off a box-based puzzle.",
+      "timestamp": "39:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+          "label": "Wikipedia: Hideo Kojima",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1963)"
+        },
+        {
+          "url": "https://tcrf.net/X-Men_(NES)",
+          "label": "X-Men (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Its fireworks on even digits are cited as a fun hidden payoff.",
+      "timestamp": "40:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Used in a comparison to glitched tile graphics.",
+      "timestamp": "31:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "M.U.S.C.L.E.",
+      "kind": "game",
+      "description": "An obscure NES game whose putty-like sprites the hosts are reminded of.",
+      "timestamp": "45:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tag_Team_Match%3A_M.U.S.C.L.E.",
+          "label": "Wikipedia: Tag Team Match: M.U.S.C.L.E.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wolverine (NES)",
+      "kind": "game",
+      "description": "The 1991 side-scrolling sequel the hosts will cover later.",
+      "timestamp": "46:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolverine_(1991_video_game)",
+          "label": "Wikipedia: Wolverine (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "X-Men (arcade game)",
+      "kind": "game",
+      "description": "Konami's 1992 six-player arcade game.",
+      "timestamp": "47:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X-Men_(1992_video_game)",
+          "label": "Wikipedia: X-Men (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Simpsons Arcade Game",
+      "kind": "game",
+      "description": "Konami arcade beat-em-up compared to the X-Men arcade game.",
+      "timestamp": "47:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons_(video_game)",
+          "label": "Wikipedia: The Simpsons (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer of the X-Men and Simpsons arcade games.",
+      "timestamp": "47:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "X-Men Legends",
+      "kind": "game",
+      "description": "Mid-2000s console X-Men action RPG, also ported to N-Gage.",
+      "timestamp": "48:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X-Men_Legends",
+          "label": "Wikipedia: X-Men Legends",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        },
+        {
+          "url": "https://x-menlegends.fandom.com/wiki/X-Men_Legends",
+          "label": "X-Men Legends - Fandom wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "X-Men vs. Street Fighter",
+      "kind": "game",
+      "description": "Capcom crossover that followed Children of the Atom.",
+      "timestamp": "49:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X-Men_vs._Street_Fighter",
+          "label": "Wikipedia: X-Men vs. Street Fighter",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Marvel vs. Capcom: Infinite",
+      "kind": "game",
+      "description": "Entry the hosts say killed the franchise.",
+      "timestamp": "49:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom%3A_Infinite",
+          "label": "Wikipedia: Marvel vs. Capcom: Infinite",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "N-Gage",
+      "kind": "hardware",
+      "description": "Nokia handheld that received X-Men Legends versions.",
+      "timestamp": "50:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/N-Gage",
+          "label": "Wikipedia: N-Gage",
+          "source": "wikipedia",
+          "note": "Mobile phone and handheld game system"
+        }
+      ]
+    }
+  ]
+}

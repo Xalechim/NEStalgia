@@ -1,0 +1,578 @@
+{
+  "episode": 271,
+  "title": "271 - Dash Galaxy in the Alien Asylum",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "d00de3244217",
+  "items": [
+    {
+      "name": "Dash Galaxy in the Alien Asylum",
+      "kind": "game",
+      "description": "This episode's game, a 1990 Data East platformer-puzzler with a 1950s sci-fi look.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dash_Galaxy_in_the_Alien_Asylum",
+          "label": "Wikipedia: Dash Galaxy in the Alien Asylum",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Dash_Galaxy_in_the_Alien_Asylum",
+          "label": "Dash Galaxy in the Alien Asylum - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Dash%20Galaxy%20in%20the%20Alien%20Asylum%20%28USA%29_text.pdf",
+          "label": "Dash Galaxy manual (archive.org)",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/dash-galaxy-in-the-alien-asylum",
+          "label": "NES Guide: Dash Galaxy in the Alien Asylum",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Beam Software",
+      "kind": "company",
+      "description": "Australian developer of Dash Galaxy, Back to the Future and Bad Street Brawler.",
+      "timestamp": "23:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beam_Software",
+          "label": "Wikipedia: Beam Software",
+          "source": "wikipedia",
+          "note": "Australian video game studio"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Companies/Beam_Software",
+          "label": "Beam Software - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Publisher of Dash Galaxy.",
+      "timestamp": "24:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Bad Street Brawler",
+      "kind": "game",
+      "description": "Beam Software's NES brawler published by Mattel, made for the Power Glove.",
+      "timestamp": "23:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bad_Street_Brawler",
+          "label": "Wikipedia: Bad Street Brawler",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/291/bad-street-brawler/trivia/",
+          "label": "Bad Street Brawler - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://gamedeveloper.com/production/retro-game-of-the-day-bad-street-brawler",
+          "label": "Retro Game of the Day: Bad Street Brawler",
+          "source": "other"
+        }
+      ],
+      "episode_key": "213-bad-street-brawler",
+      "episode_title": "Bad Street Brawler"
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "game",
+      "description": "LJN-published NES game developed by Beam Software.",
+      "timestamp": "23:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_(1989_video_game)",
+          "label": "Wikipedia: Back to the Future (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Power Glove",
+      "kind": "hardware",
+      "description": "Mattel's NES glove controller; Bad Street Brawler had a move needing it.",
+      "timestamp": "24:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Glove",
+          "label": "Wikipedia: Power Glove",
+          "source": "wikipedia",
+          "note": "Controller accessory for the Nintendo Entertainment System"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Accessories/Power_Glove",
+          "label": "Power Glove - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "Publisher of the NES Back to the Future game, known for licensed games.",
+      "timestamp": "24:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Mattel",
+      "kind": "company",
+      "description": "Publisher of Bad Street Brawler and maker of the Power Glove.",
+      "timestamp": "24:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattel",
+          "label": "Wikipedia: Mattel",
+          "source": "wikipedia",
+          "note": "American multinational toy manufacturing and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Prince of Persia",
+      "kind": "game",
+      "description": "Cinematic platformer the hosts compare Dash's momentum-based controls to.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prince_of_Persia_(1989_video_game)",
+          "label": "Wikipedia: Prince of Persia (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Hosts joke that the box art hero resembles Mega Man.",
+      "timestamp": "06:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared to the game's overhead block-pushing puzzle sections.",
+      "timestamp": "05:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "The hosts compare the symbol-collecting to this NES collectathon.",
+      "timestamp": "08:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "Chip's Challenge",
+      "kind": "game",
+      "description": "Block-pushing puzzle game one host enjoyed back in the day.",
+      "timestamp": "21:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chip's_Challenge",
+          "label": "Wikipedia: Chip's Challenge",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mario's one-star invincibility versus Dash's ten stars; Mario-style slipperiness.",
+      "timestamp": "13:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Example of a well-controlling NES platformer.",
+      "timestamp": "18:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Batman",
+      "kind": "game",
+      "description": "Reference to the earlier Batman episode, tied to the Arkham Asylum comparison.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_(1989_video_game)",
+          "label": "Wikipedia: Batman (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Arkham Asylum",
+      "kind": "event_or_term",
+      "description": "Batman's asylum for villains, compared to the alien asylum.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkham_Asylum",
+          "label": "Wikipedia: Arkham Asylum",
+          "source": "wikipedia",
+          "note": "Fictional psychiatric hospital in DC Comics"
+        }
+      ]
+    },
+    {
+      "name": "James Bond",
+      "kind": "film_tv_music",
+      "description": "Used as an example of a franchise-title naming joke (Dr. No).",
+      "timestamp": "02:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "Dr. No",
+      "kind": "film_tv_music",
+      "description": "First James Bond film, used in the title-naming joke.",
+      "timestamp": "02:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._No_(film)",
+          "label": "Wikipedia: Dr. No (film)",
+          "source": "wikipedia",
+          "note": "1962 James Bond film directed by Terence Young"
+        }
+      ]
+    },
+    {
+      "name": "Buck Rogers",
+      "kind": "film_tv_music",
+      "description": "Classic sci-fi hero compared to Dash Galaxy's franchise-style title.",
+      "timestamp": "03:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buck_Rogers",
+          "label": "Wikipedia: Buck Rogers",
+          "source": "wikipedia",
+          "note": "Science fiction hero"
+        }
+      ]
+    },
+    {
+      "name": "Flash Gordon",
+      "kind": "film_tv_music",
+      "description": "Ray gun sci-fi serial hero the hosts liken Dash Galaxy to.",
+      "timestamp": "03:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flash_Gordon",
+          "label": "Wikipedia: Flash Gordon",
+          "source": "wikipedia",
+          "note": "Comic strip character created 1934"
+        }
+      ]
+    },
+    {
+      "name": "Star Trek",
+      "kind": "film_tv_music",
+      "description": "Blue suit and aesthetic compared to the character sprite.",
+      "timestamp": "03:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Trek",
+          "label": "Wikipedia: Star Trek",
+          "source": "wikipedia",
+          "note": "American science fiction media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "Home computer the hosts say Dash Galaxy looks like it came from.",
+      "timestamp": "25:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "X-Men",
+      "kind": "game",
+      "description": "LJN licensed NES game cited as a poor licensed game.",
+      "timestamp": "24:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Uncanny_X-Men_(video_game)",
+          "label": "Wikipedia: The Uncanny X-Men (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Occupational Safety and Health Administration",
+      "kind": "company",
+      "description": "OSHA joke about the floor numbers on the rugs.",
+      "timestamp": "06:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Occupational_Safety_and_Health_Administration",
+          "label": "Wikipedia: Occupational Safety and Health Administration",
+          "source": "wikipedia",
+          "note": "United States federal regulatory agency"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Today's console with little quality control compared to the NES era.",
+      "timestamp": "28:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 5",
+      "kind": "hardware",
+      "description": "Modern console mentioned alongside the Switch.",
+      "timestamp": "28:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+          "label": "Wikipedia: PlayStation 5",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Unity",
+      "kind": "other",
+      "description": "Game engine that lowers the barrier to making games today.",
+      "timestamp": "29:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Unity_(game_engine)",
+          "label": "Wikipedia: Unity (game engine)",
+          "source": "wikipedia",
+          "note": "Cross-platform video game and simulation engine"
+        }
+      ]
+    },
+    {
+      "name": "Godot",
+      "kind": "other",
+      "description": "Game engine mentioned as easy way to make games today.",
+      "timestamp": "29:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godot_(game_engine)",
+          "label": "Wikipedia: Godot (game engine)",
+          "source": "wikipedia",
+          "note": "Open source game engine"
+        }
+      ]
+    },
+    {
+      "name": "Metal Slug",
+      "kind": "game",
+      "description": "Example of a game you thought you bought at a thrift store.",
+      "timestamp": "27:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Slug",
+          "label": "Wikipedia: Metal Slug",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "FIFA",
+      "kind": "game",
+      "description": "Example of the wrong game inside a mismatched box.",
+      "timestamp": "27:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIFA_(video_game_series)",
+          "label": "Wikipedia: FIFA (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Destination Earthstar",
+      "kind": "game",
+      "description": "Next week's episode, an NES shoot-'em-up.",
+      "timestamp": "30:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Destination_Earthstar",
+          "label": "Wikipedia: Destination Earthstar",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "272-destination-earthstar",
+      "episode_title": "Destination Earthstar"
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "Genre one host is tired of seeing in the Essential Games List.",
+      "timestamp": "30:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's running vote on which games are essential.",
+      "timestamp": "26:13",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can support the show.",
+      "timestamp": "30:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Discord",
+      "kind": "website_or_article",
+      "description": "Platform where listeners can reach the show.",
+      "timestamp": "31:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Discord",
+          "label": "Wikipedia: Discord",
+          "source": "wikipedia",
+          "note": "American online communication software"
+        }
+      ]
+    },
+    {
+      "name": "Platform game",
+      "kind": "event_or_term",
+      "description": "The genre of Dash Galaxy's side-scrolling sections.",
+      "timestamp": "05:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Platformer",
+          "label": "Wikipedia: Platformer",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    }
+  ]
+}

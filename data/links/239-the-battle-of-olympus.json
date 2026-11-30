@@ -1,0 +1,638 @@
+{
+  "episode": 239,
+  "title": "239 - The Battle of Olympus",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "99ca617ff413",
+  "items": [
+    {
+      "name": "The Battle of Olympus",
+      "kind": "game",
+      "description": "This week's game: a Greek-mythology side-scrolling adventure that the hosts compare to Zelda II.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Battle_of_Olympus",
+          "label": "Wikipedia: The Battle of Olympus",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/the-battle-of-olympus/",
+          "label": "Battle of Olympus, The - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/9860",
+          "label": "The Battle of Olympus - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/The_Battle_of_Olympus",
+          "label": "The Battle of Olympus - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "The game the hosts constantly compare Olympus to, including the final shadow fight.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Zelda_II%3A_The_Adventure_of_Link/Bosses",
+          "label": "Zelda II: The Adventure of Link/Bosses - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Faxanadu",
+      "kind": "game",
+      "description": "Recently covered side-scrolling action RPG, another comparison point for exploration and map design.",
+      "timestamp": "01:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Faxanadu",
+          "label": "Wikipedia: Faxanadu",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/faxanadu/",
+          "label": "Faxanadu - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "207-faxanadu",
+      "episode_title": "Faxanadu"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Mentioned for how much its overworld matters compared to Olympus.",
+      "timestamp": "02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Odyssey",
+      "kind": "film_tv_music",
+      "description": "Homer's epic, which one host read before visiting Greece and used to frame the game's story.",
+      "timestamp": "02:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Odyssey",
+          "label": "Wikipedia: Odyssey",
+          "source": "wikipedia",
+          "note": "Epic poem attributed to Homer"
+        }
+      ]
+    },
+    {
+      "name": "Orpheus",
+      "kind": "person",
+      "description": "The hero's name in the game, a mythological musician; the hosts debate whether it is the same character.",
+      "timestamp": "03:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Orpheus",
+          "label": "Wikipedia: Orpheus",
+          "source": "wikipedia",
+          "note": "Greek mythological figure"
+        }
+      ]
+    },
+    {
+      "name": "Eurydice",
+      "kind": "person",
+      "description": "Orpheus's love in the myth, though the game calls the girlfriend Helen.",
+      "timestamp": "04:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eurydice",
+          "label": "Wikipedia: Eurydice",
+          "source": "wikipedia",
+          "note": "Wife of Orpheus in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Helen of Troy",
+      "kind": "person",
+      "description": "The game's name for the rescued love interest, who the player can rename.",
+      "timestamp": "04:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Helen_of_Troy",
+          "label": "Wikipedia: Helen of Troy",
+          "source": "wikipedia",
+          "note": "Most beautiful woman in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Aphrodite",
+      "kind": "person",
+      "description": "Goddess of love who recruits the other gods to help the hero.",
+      "timestamp": "04:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aphrodite",
+          "label": "Wikipedia: Aphrodite",
+          "source": "wikipedia",
+          "note": "Ancient Greek goddess of love"
+        }
+      ]
+    },
+    {
+      "name": "Pegasus",
+      "kind": "event_or_term",
+      "description": "The winged horse summoned by playing the harp, used as a fast-travel system.",
+      "timestamp": "05:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pegasus",
+          "label": "Wikipedia: Pegasus",
+          "source": "wikipedia",
+          "note": "Winged horse in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Athens",
+      "kind": "other",
+      "description": "One of the real Greek locations the hero travels between.",
+      "timestamp": "07:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athens",
+          "label": "Wikipedia: Athens",
+          "source": "wikipedia",
+          "note": "Capital and largest city of Greece"
+        }
+      ]
+    },
+    {
+      "name": "Crete",
+      "kind": "other",
+      "description": "The southern end of the game's Greek map.",
+      "timestamp": "07:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crete",
+          "label": "Wikipedia: Crete",
+          "source": "wikipedia",
+          "note": "Largest Greek island"
+        }
+      ]
+    },
+    {
+      "name": "Peloponnese",
+      "kind": "other",
+      "description": "Region of Greece the hosts joke you can wander into by accident.",
+      "timestamp": "08:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peloponnese",
+          "label": "Wikipedia: Peloponnese",
+          "source": "wikipedia",
+          "note": "Traditional peninsular region in Greece"
+        }
+      ]
+    },
+    {
+      "name": "Metroidvania",
+      "kind": "event_or_term",
+      "description": "Genre built on item-gated exploration; the hosts debate whether Olympus counts.",
+      "timestamp": "10:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroidvania",
+          "label": "Wikipedia: Metroidvania",
+          "source": "wikipedia",
+          "note": "Video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "Hermes",
+      "kind": "person",
+      "description": "God whose sandals let the hero walk on treetops and jump higher.",
+      "timestamp": "10:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hermes",
+          "label": "Wikipedia: Hermes",
+          "source": "wikipedia",
+          "note": "Ancient Greek deity"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "kind": "person",
+      "description": "Goddess the hero visits to receive a shield.",
+      "timestamp": "10:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena",
+          "label": "Wikipedia: Athena",
+          "source": "wikipedia",
+          "note": "Ancient Greek goddess"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Ares",
+      "kind": "person",
+      "description": "God of war the hero visits for a gift.",
+      "timestamp": "10:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ares",
+          "label": "Wikipedia: Ares",
+          "source": "wikipedia",
+          "note": "God of war in ancient Greek religion"
+        }
+      ]
+    },
+    {
+      "name": "Prometheus",
+      "kind": "person",
+      "description": "Titan who gives the hero fire power for his staff.",
+      "timestamp": "11:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prometheus",
+          "label": "Wikipedia: Prometheus",
+          "source": "wikipedia",
+          "note": "Greek mythological figure"
+        }
+      ]
+    },
+    {
+      "name": "Zeus",
+      "kind": "person",
+      "description": "King of the gods, who the hero must speak to first or no one helps.",
+      "timestamp": "12:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zeus",
+          "label": "Wikipedia: Zeus",
+          "source": "wikipedia",
+          "note": "Greek god of the sky and king of the gods"
+        }
+      ]
+    },
+    {
+      "name": "Hephaestus",
+      "kind": "person",
+      "description": "God of the forge, said to make great swords.",
+      "timestamp": "23:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hephaestus",
+          "label": "Wikipedia: Hephaestus",
+          "source": "wikipedia",
+          "note": "Greek god of blacksmiths"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Another game with walking between towns and poorly translated NPC clues.",
+      "timestamp": "21:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Apollo",
+      "kind": "person",
+      "description": "God whose harp lets the hero summon Pegasus.",
+      "timestamp": "29:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apollo",
+          "label": "Wikipedia: Apollo",
+          "source": "wikipedia",
+          "note": "Ancient Greek god"
+        }
+      ]
+    },
+    {
+      "name": "Lernaean Hydra",
+      "kind": "other",
+      "description": "The Hydra boss, just before the harp is obtained.",
+      "timestamp": "29:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lernaean_Hydra",
+          "label": "Wikipedia: Lernaean Hydra",
+          "source": "wikipedia",
+          "note": "Snake-monster in Greek and Roman mythology"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid (NES video game)",
+      "kind": "game",
+      "description": "Used as the benchmark for annoying respawning enemies.",
+      "timestamp": "38:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid_(video_game)",
+          "label": "Wikipedia: The Karate Kid (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hades",
+      "kind": "person",
+      "description": "God of the underworld and the game's final villain.",
+      "timestamp": "41:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hades",
+          "label": "Wikipedia: Hades",
+          "source": "wikipedia",
+          "note": "God of the underworld in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Cyclops",
+      "kind": "other",
+      "description": "A boss that must be hit in the eye with the sword.",
+      "timestamp": "42:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cyclopes",
+          "label": "Wikipedia: Cyclopes",
+          "source": "wikipedia",
+          "note": "One-eyed giants in Greek and Roman mythology"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Compared to the Olympus enemy placement and platforming moments.",
+      "timestamp": "43:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Siren",
+      "kind": "other",
+      "description": "Boss whose song you must cancel with the harp.",
+      "timestamp": "43:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Siren_(mythology)",
+          "label": "Wikipedia: Siren (mythology)",
+          "source": "wikipedia",
+          "note": "Creature in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Tartarus",
+      "kind": "other",
+      "description": "The underworld prison, likely a late-game dungeon.",
+      "timestamp": "46:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tartarus",
+          "label": "Wikipedia: Tartarus",
+          "source": "wikipedia",
+          "note": "Place and deity in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Mike's RPG Center",
+      "kind": "website_or_article",
+      "description": "Walkthrough site read aloud on the show, written in terse bullet points.",
+      "timestamp": "49:08",
+      "links": [
+        {
+          "url": "https://mikesrpgcenter.com/olympus/walkthrough.html",
+          "label": "The Battle of Olympus walkthrough - Mike's RPG Center",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Walkthrough site contrasted for its detailed, formatted guides.",
+      "timestamp": "49:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Doom",
+      "kind": "game",
+      "description": "Used as an example of a short, terse level walkthrough.",
+      "timestamp": "50:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+          "label": "Wikipedia: Doom (1993 video game)",
+          "source": "wikipedia",
+          "note": "First-person shooter game"
+        }
+      ]
+    },
+    {
+      "name": "Persephone",
+      "kind": "person",
+      "description": "Queen of the underworld, tied into the host's recollection of the Orpheus myth.",
+      "timestamp": "53:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Persephone",
+          "label": "Wikipedia: Persephone",
+          "source": "wikipedia",
+          "note": "Greek goddess of spring and the queen of the underworld"
+        }
+      ]
+    },
+    {
+      "name": "Medusa",
+      "kind": "other",
+      "description": "Googled to see whether she could turn Hades to stone.",
+      "timestamp": "54:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Medusa",
+          "label": "Wikipedia: Medusa",
+          "source": "wikipedia",
+          "note": "Female monster in Greek mythology"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "The Battle of Olympus was released there in 1993, in Europe only.",
+      "timestamp": "54:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential games, which the hosts vote on every episode.",
+      "timestamp": "56:05",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Triforce",
+      "kind": "event_or_term",
+      "description": "Zelda item structure the host says Olympus lacks.",
+      "timestamp": "58:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Triforce",
+          "label": "Wikipedia: Triforce",
+          "source": "wikipedia",
+          "note": "Fictional artifact in The Legend of Zelda series"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "company",
+      "description": "Where the hosts' bonus feed lives.",
+      "timestamp": "00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Championship Bowling",
+      "kind": "game",
+      "description": "Next week's game, called the spiritual successor to Olympus as a joke.",
+      "timestamp": "1:02:28",
+      "links": [],
+      "episode_key": "240-championship-bowling",
+      "episode_title": "Championship Bowling"
+    },
+    {
+      "name": "Homer Simpson",
+      "kind": "person",
+      "description": "Joked about as the author of the Odyssey.",
+      "timestamp": "1:02:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Homer_Simpson",
+          "label": "Wikipedia: Homer Simpson",
+          "source": "wikipedia",
+          "note": "Character from The Simpsons franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Portopia Serial Murder Case",
+      "kind": "game",
+      "description": "Japan-only adventure game covered on the Patreon feed NEStalgia Bites.",
+      "timestamp": "1:03:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Portopia_Serial_Murder_Case",
+          "label": "Wikipedia: The Portopia Serial Murder Case",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/portopia-renzoku-satsujin-jiken/",
+          "label": "Portopia Renzoku Satsujin Jiken - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://dvdtranslations.eludevisibility.org/portopia.html",
+          "label": "Portopia English translation - DvD Translations",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese console where Portopia eventually came out.",
+      "timestamp": "1:03:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

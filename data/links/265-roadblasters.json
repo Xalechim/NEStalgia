@@ -1,0 +1,354 @@
+{
+  "episode": 265,
+  "title": "265 - Roadblasters",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1af0fe00fae5",
+  "items": [
+    {
+      "name": "RoadBlasters",
+      "kind": "game",
+      "description": "The main game: an armed-car rally racer where fuel and a score multiplier drive everything.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoadBlasters",
+          "label": "Wikipedia: RoadBlasters",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8003/",
+          "label": "RoadBlasters on MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/RoadBlasters%20%28USA%29_text.pdf",
+          "label": "RoadBlasters NES manual (USA)",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/RoadBlasters",
+          "label": "RoadBlasters on Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "Earlier NES car-combat game the hosts compared fuel management against.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Earlier NES pseudo-3D racer with extreme turns, compared to RoadBlasters' handling.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Bump 'n' Jump",
+      "kind": "game",
+      "description": "Earlier NES driving game mentioned as a comparison.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bump_'n'_Jump",
+          "label": "Wikipedia: Bump 'n' Jump",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "142-bump-n-jump",
+      "episode_title": "BUMP 'N' JUMP"
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "game",
+      "description": "NES game with both fuel and a time limit, and enemy cars that shoot back.",
+      "timestamp": "02:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1988_video_game)",
+          "label": "Wikipedia: Knight Rider (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game for the NES"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "Chess",
+      "kind": "other",
+      "description": "The joke comparison for how much thinking RoadBlasters requires.",
+      "timestamp": "09:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess",
+          "label": "Wikipedia: Chess",
+          "source": "wikipedia",
+          "note": "Traditional board game for two players"
+        }
+      ]
+    },
+    {
+      "name": "Uzi cannon",
+      "kind": "other",
+      "description": "One of RoadBlasters' four power-ups; rapid fire that doesn't lower your multiplier.",
+      "timestamp": "13:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uzi",
+          "label": "Wikipedia: Uzi",
+          "source": "wikipedia",
+          "note": "Family of Israeli submachine guns"
+        }
+      ]
+    },
+    {
+      "name": "Patriot missile",
+      "kind": "other",
+      "description": "The hosts joke the cruise missile power-up is a Patriot missile strike.",
+      "timestamp": "12:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+          "label": "Wikipedia: MIM-104 Patriot",
+          "source": "wikipedia",
+          "note": "American surface-to-air missile system since 1981"
+        }
+      ]
+    },
+    {
+      "name": "Wreck-It Ralph",
+      "kind": "film_tv_music",
+      "description": "Disney film in which RoadBlasters is the game that Turbo tries to take over.",
+      "timestamp": "20:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wreck-It_Ralph",
+          "label": "Wikipedia: Wreck-It Ralph",
+          "source": "wikipedia",
+          "note": "2012 animated film by Rich Moore"
+        },
+        {
+          "url": "https://wreckitralph.fandom.com/wiki/RoadBlasters",
+          "label": "RoadBlasters on the Wreck-It Ralph Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Turbo",
+      "kind": "other",
+      "description": "Wreck-It Ralph villain whose game is overshadowed by RoadBlasters in the film's backstory.",
+      "timestamp": "20:17",
+      "links": [
+        {
+          "url": "https://wreckitralph.fandom.com/wiki/Turbo",
+          "label": "Turbo on the Wreck-It Ralph Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ralph Breaks the Internet",
+      "kind": "film_tv_music",
+      "description": "The Wreck-It Ralph sequel, counted as a RoadBlasters follow-up.",
+      "timestamp": "21:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ralph_Breaks_the_Internet",
+          "label": "Wikipedia: Ralph Breaks the Internet",
+          "source": "wikipedia",
+          "note": "2018 animated Disney film"
+        }
+      ]
+    },
+    {
+      "name": "Lego Dimensions",
+      "kind": "game",
+      "description": "Crossover game where you can play a port of the arcade RoadBlasters.",
+      "timestamp": "22:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lego_Dimensions",
+          "label": "Wikipedia: Lego Dimensions",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari Games",
+      "kind": "company",
+      "description": "Arcade maker behind the original RoadBlasters.",
+      "timestamp": "22:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Games",
+          "label": "Wikipedia: Atari Games",
+          "source": "wikipedia",
+          "note": "American arcade game developer"
+        },
+        {
+          "url": "https://archive.org/details/arcade_roadblst",
+          "label": "RoadBlasters arcade game on the Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Atari Lynx",
+      "kind": "hardware",
+      "description": "Handheld whose RoadBlasters port dominates the game's Wikipedia reception section.",
+      "timestamp": "22:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Lynx",
+          "label": "Wikipedia: Atari Lynx",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        },
+        {
+          "url": "https://atarigamer.com/lynx/game-review/RoadBlasters/5128928880492544",
+          "label": "RoadBlasters (Lynx) review, Atari Gamer",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Computer and Video Games",
+      "kind": "website_or_article",
+      "description": "British magazine whose Lynx review the hosts quote.",
+      "timestamp": "22:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Computer_and_Video_Games",
+          "label": "Wikipedia: Computer and Video Games",
+          "source": "wikipedia",
+          "note": "UK magazine and website"
+        }
+      ]
+    },
+    {
+      "name": "Hulk Hogan",
+      "kind": "person",
+      "description": "Joked about as a 'Hulkamaniac' not recommended the game.",
+      "timestamp": "24:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list of essential NES games and the vote for each episode.",
+      "timestamp": "24:03",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Rock and Ball",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "27:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rock_'n_Ball",
+          "label": "Wikipedia: Rock 'n Ball",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Prisoner's dilemma",
+      "kind": "event_or_term",
+      "description": "Game theory problem the hosts joke about for Rock and Ball.",
+      "timestamp": "27:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Prisoner's_dilemma",
+          "label": "Wikipedia: Prisoner's dilemma",
+          "source": "wikipedia",
+          "note": "Standard example in game theory"
+        }
+      ]
+    },
+    {
+      "name": "Captain Tsubasa Vol. II: Super Striker",
+      "kind": "game",
+      "description": "Game played on the Patreon-only NEStalgia Bites podcast.",
+      "timestamp": "28:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Tsubasa_Vol._II%3A_Super_Striker",
+          "label": "Wikipedia: Captain Tsubasa Vol. II: Super Striker",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Quentin Tarantino",
+      "kind": "person",
+      "description": "Joked about as the director of a soccer version.",
+      "timestamp": "28:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Quentin_Tarantino",
+          "label": "Wikipedia: Quentin Tarantino",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "kind": "other",
+      "description": "AI chatbot the hosts joke about asking for Patreon details.",
+      "timestamp": "28:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ChatGPT",
+          "label": "Wikipedia: ChatGPT",
+          "source": "wikipedia",
+          "note": "Generative AI chatbot by OpenAI"
+        }
+      ]
+    }
+  ]
+}

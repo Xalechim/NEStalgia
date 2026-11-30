@@ -1,0 +1,510 @@
+{
+  "episode": 266,
+  "title": "266 - Rock N Ball",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ba64fa69a539",
+  "items": [
+    {
+      "name": "Rock 'n' Ball",
+      "kind": "game",
+      "description": "This week's game: an NES pinball game with regular, nine-ball, battle and sports pinball modes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rock_'n_Ball",
+          "label": "Wikipedia: Rock 'n Ball",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Rock_%27n_Ball",
+          "label": "Rock 'n Ball - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7729",
+          "label": "Rock 'n Ball - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Rock%27n%27Ball",
+          "label": "Rock 'n' Ball - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Pinball",
+      "kind": "event_or_term",
+      "description": "The real-world machines the hosts debate as a video game subject, including tilt rules and flippers.",
+      "timestamp": "00:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinball",
+          "label": "Wikipedia: Pinball",
+          "source": "wikipedia",
+          "note": "Arcade entertainment machine"
+        }
+      ],
+      "episode_key": "011-pinball",
+      "episode_title": "Pinball"
+    },
+    {
+      "name": "Pinball (NES)",
+      "kind": "game",
+      "description": "The original black-box Nintendo pinball game, the last pinball on the console before this one.",
+      "timestamp": "02:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinball_(1984_video_game)",
+          "label": "Wikipedia: Pinball (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Game of Life",
+      "kind": "game",
+      "description": "Mentioned as a video game version of a board game, on PS1.",
+      "timestamp": "02:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Game_of_Life",
+          "label": "Wikipedia: The Game of Life",
+          "source": "wikipedia",
+          "note": "Board game created in 1960"
+        }
+      ]
+    },
+    {
+      "name": "Texas hold 'em",
+      "kind": "event_or_term",
+      "description": "Card game used as an example of a non-video game that has video game versions.",
+      "timestamp": "02:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Texas_hold_'em",
+          "label": "Wikipedia: Texas hold 'em",
+          "source": "wikipedia",
+          "note": "Variation of the card game of poker"
+        }
+      ]
+    },
+    {
+      "name": "Casino Kid",
+      "kind": "game",
+      "description": "NES casino game where you face opponents with distinct personalities, suggested as a model for the pinball characters.",
+      "timestamp": "05:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Casino_Kid",
+          "label": "Wikipedia: Casino Kid",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/casino-kid",
+          "label": "Casino Kid - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "225-casino-kid",
+      "episode_title": "Casino Kid"
+    },
+    {
+      "name": "The Sims",
+      "kind": "game",
+      "description": "Cited as a character-creator idea for picking pinball characters.",
+      "timestamp": "05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Sims",
+          "label": "Wikipedia: The Sims",
+          "source": "wikipedia",
+          "note": "Series of video games"
+        }
+      ]
+    },
+    {
+      "name": "NFL Blitz",
+      "kind": "game",
+      "description": "Suggested branding model: pinball for rebels, like NFL Blitz for hardcore kids.",
+      "timestamp": "09:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NFL_Blitz",
+          "label": "Wikipedia: NFL Blitz",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Pachinko",
+      "kind": "event_or_term",
+      "description": "Japanese gambling game compared to the nine-ball mode's peg-and-hole board.",
+      "timestamp": "15:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pachinko",
+          "label": "Wikipedia: Pachinko",
+          "source": "wikipedia",
+          "note": "Japanese arcade gambling game"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Debated comparison for Battle Pinball, which is one-on-one with flippers instead of paddles.",
+      "timestamp": "19:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Air hockey",
+      "kind": "event_or_term",
+      "description": "Compared with the sports pinball modes and the battle modes.",
+      "timestamp": "23:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Air_hockey",
+          "label": "Wikipedia: Air hockey",
+          "source": "wikipedia",
+          "note": "Tabletop sport"
+        }
+      ]
+    },
+    {
+      "name": "Table football (foosball)",
+      "kind": "event_or_term",
+      "description": "Compared with the sports pinball modes; the hosts also mention bubble hockey.",
+      "timestamp": "23:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Foosball",
+          "label": "Wikipedia: Foosball",
+          "source": "wikipedia",
+          "note": "Table-top game similar to association football"
+        }
+      ]
+    },
+    {
+      "name": "Family Pinball",
+      "kind": "game",
+      "description": "The Japanese Famicom version, with a Pac-Man and Namco theme instead of the 1950s rock theme.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rock_'n_Ball",
+          "label": "Wikipedia: Rock 'n Ball",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Family_Pinball",
+          "label": "Family Pinball - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Japanese publisher of Family Pinball who did not publish the North American version.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Namco mascot who appears in Family Pinball but was removed from the North American version.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Valkyrie no Bōken",
+      "kind": "game",
+      "description": "Namco game that Family Pinball's Valkyrie character comes from.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventure_of_Valkyrie",
+          "label": "Wikipedia: The Adventure of Valkyrie",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wonder Momo",
+      "kind": "game",
+      "description": "Namco arcade character who is a playable pinball character in the Japanese version.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonder_Momo",
+          "label": "Wikipedia: Wonder Momo",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Fever",
+      "kind": "film_tv_music",
+      "description": "1982 novelty song about Pac-Man, cited as proof of his American popularity.",
+      "timestamp": "35:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Fever_(song)",
+          "label": "Wikipedia: Pac-Man Fever (song)",
+          "source": "wikipedia",
+          "note": "1981 single by Buckner & Garcia"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Mania",
+      "kind": "game",
+      "description": "1987 isometric Pac-Man game, mentioned while checking what Pac-Man was doing in 1990.",
+      "timestamp": "36:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Mania",
+          "label": "Wikipedia: Pac-Mania",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Land",
+      "kind": "game",
+      "description": "The hosts mention Pac-Man getting arms and legs, a design later seen in Pac-Land and other games.",
+      "timestamp": "36:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Land",
+          "label": "Wikipedia: Pac-Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Attack",
+      "kind": "game",
+      "description": "Pac-Man puzzle game in the style of Tetris, released in America while Family Pinball's Pac-Man was dropped.",
+      "timestamp": "37:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Attack",
+          "label": "Wikipedia: Pac-Attack",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tetris",
+      "kind": "game",
+      "description": "Puzzle game Pac-Attack is based on.",
+      "timestamp": "37:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetris",
+          "label": "Wikipedia: Tetris",
+          "source": "wikipedia",
+          "note": "Puzzle video game"
+        }
+      ],
+      "episode_key": "235-tetris",
+      "episode_title": "Tetris"
+    },
+    {
+      "name": "Glossary of pinball terms",
+      "kind": "website_or_article",
+      "description": "Glossary Mike checked to see what the ball in pinball is called, finding the term pin game.",
+      "timestamp": "40:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Glossary_of_pinball_terms",
+          "label": "Wikipedia: Glossary of pinball terms",
+          "source": "wikipedia",
+          "note": ""
+        },
+        {
+          "url": "https://www.lysator.liu.se/pinball/glossary/",
+          "label": "A Pinball Glossary",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Multiball",
+      "kind": "event_or_term",
+      "description": "Pinball bonus where several balls are in play at once.",
+      "timestamp": "41:19",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Concepts/Multiball",
+          "label": "Multiball - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rock 'n' Ball manual",
+      "kind": "website_or_article",
+      "description": "The game manual, where the NTVIC address at 50 Rockefeller Plaza appears.",
+      "timestamp": "42:19",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Rock%20%27n%27%20Ball%20%28USA%29_text.pdf",
+          "label": "Rock 'n' Ball (USA) manual text - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo New York",
+      "kind": "other",
+      "description": "Nintendo's New York City store, close to NTVIC's listed Rockefeller Plaza address.",
+      "timestamp": "42:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_New_York",
+          "label": "Wikipedia: Nintendo New York",
+          "source": "wikipedia",
+          "note": "Flagship store of Nintendo corporation"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun: The Second Mission",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "47:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun%3A_The_Second_Mission",
+          "label": "Wikipedia: Top Gun: The Second Mission",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "267-top-gun-the-second-mission",
+      "episode_title": "Top Gun: The Second Mission"
+    },
+    {
+      "name": "Top Gun: Maverick",
+      "kind": "film_tv_music",
+      "description": "2022 film compared to the second Top Gun game, which needs no knowledge of the first.",
+      "timestamp": "47:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Gun%3A_Maverick",
+          "label": "Wikipedia: Top Gun: Maverick",
+          "source": "wikipedia",
+          "note": "2022 action drama film by Joseph Kosinski"
+        }
+      ]
+    },
+    {
+      "name": "Captain Tsubasa",
+      "kind": "game",
+      "description": "Upcoming Nostalgia Bites episode (the NES game Tecmo Cup), described as cinematic soccer.",
+      "timestamp": "48:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Cup_Soccer_Game",
+          "label": "Wikipedia: Tecmo Cup Soccer Game",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Lisa Left Eye Lopes",
+      "kind": "person",
+      "description": "Joked as a possible namesake for the character Lisa.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lisa_Lopes",
+          "label": "Wikipedia: Lisa Lopes",
+          "source": "wikipedia",
+          "note": "American rapper (1971–2002)"
+        }
+      ]
+    },
+    {
+      "name": "Diana Ross",
+      "kind": "person",
+      "description": "Joked as a possible namesake for the character Diana.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diana_Ross",
+          "label": "Wikipedia: Diana Ross",
+          "source": "wikipedia",
+          "note": "American singer and actress (born 1944)"
+        }
+      ]
+    },
+    {
+      "name": "Elton John",
+      "kind": "person",
+      "description": "Joked as a look-alike for the character Billy.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elton_John",
+          "label": "Wikipedia: Elton John",
+          "source": "wikipedia",
+          "note": "British musician and songwriter (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Elvis Presley",
+      "kind": "person",
+      "description": "Joked as a look-alike for the character Billy.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elvis_Presley",
+          "label": "Wikipedia: Elvis Presley",
+          "source": "wikipedia",
+          "note": "American singer and actor (1935–1977)"
+        }
+      ]
+    }
+  ]
+}

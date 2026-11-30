@@ -1,0 +1,442 @@
+{
+  "episode": 242,
+  "title": "242 - Dig Dug II: Trouble in Paradise",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "f175c95c5cc4",
+  "items": [
+    {
+      "name": "Dig Dug II: Trouble in Paradise",
+      "kind": "game",
+      "description": "This episode's game: an NES port of the arcade sequel where you jackhammer fault lines to sink islands.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug_II",
+          "label": "Wikipedia: Dig Dug II",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8457?s=platform",
+          "label": "Dig Dug II: Trouble in Paradise - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Dig%20Dug%20II%20-%20Trouble%20in%20Paradise%20%28USA%29_text.pdf",
+          "label": "Dig Dug II: Trouble in Paradise manual (archive.org)",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Dig_Dug_II",
+          "label": "Dig Dug II - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Dig Dug",
+      "kind": "game",
+      "description": "The original 1982 arcade game, which the hosts covered for the Patreon-only Nostalgia Bites podcast.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug",
+          "label": "Wikipedia: Dig Dug",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dig Dug: Digging Strike",
+      "kind": "game",
+      "description": "A Nintendo DS game combining Dig Dug II's top screen with original Dig Dug gameplay on the bottom screen.",
+      "timestamp": "17:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug%3A_Digging_Strike",
+          "label": "Wikipedia: Dig Dug: Digging Strike",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/35795/dig-dug-digging-strike/",
+          "label": "Dig Dug: Digging Strike - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Dig Dug Island",
+      "kind": "game",
+      "description": "A Japan-only 2008 online PC remake of Dig Dug II with multiplayer, long since shut down.",
+      "timestamp": "20:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug_Island",
+          "label": "Wikipedia: Dig Dug Island",
+          "source": "wikipedia",
+          "note": "Massively multiplayer online video game"
+        },
+        {
+          "url": "https://breezewiki.discard.no/digdug/wiki/Dig_Dug_Island",
+          "label": "Dig Dug Island (Dig Dug wiki)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Mr. Driller",
+      "kind": "game",
+      "description": "A digging puzzle series described as a spiritual sequel to Dig Dug.",
+      "timestamp": "17:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mr._Driller",
+          "label": "Wikipedia: Mr. Driller",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man Vs.",
+      "kind": "game",
+      "description": "Namco's asymmetric multiplayer Pac-Man game the hosts wish Dig Dug had received.",
+      "timestamp": "21:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Vs.",
+          "label": "Wikipedia: Pac-Man Vs.",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Land",
+      "kind": "game",
+      "description": "Namco's side-scrolling Pac-Man spin-off, covered on Nostalgia Bites and found unimpressive.",
+      "timestamp": "24:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Land",
+          "label": "Wikipedia: Pac-Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Namco's most iconic arcade franchise, compared with Dig Dug's treatment.",
+      "timestamp": "21:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "An earlier NES episode with a level select whose final level was no harder than early ones.",
+      "timestamp": "16:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "The Bugs Bunny Crazy Castle",
+      "kind": "game",
+      "description": "NES puzzle game with many levels that are different rather than harder, like Dig Dug II.",
+      "timestamp": "16:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle",
+          "label": "Wikipedia: The Bugs Bunny Crazy Castle",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "205-the-bugs-bunny-crazy-castle",
+      "episode_title": "The Bugs Bunny Crazy Castle"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as the benchmark for staying power compared with an arcade-first design.",
+      "timestamp": "11:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Raised with Donkey Kong Jr. as a pairing Nintendo could combine like Digging Strike.",
+      "timestamp": "19:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "The arcade sequel to Donkey Kong, imagined in a mixed-gameplay combination.",
+      "timestamp": "19:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Ironsword: Wizards & Warriors II",
+      "kind": "game",
+      "description": "Next week's NES game, whose subtitle numbering the hosts joked about.",
+      "timestamp": "25:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ironsword%3A_Wizards_%26_Warriors_II",
+          "label": "Wikipedia: Ironsword: Wizards & Warriors II",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "243-ironsword-wizards-warriors-ii",
+      "episode_title": "Ironsword: Wizards & Warriors II"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Cited as a sequel with a subtitle that drops Link's name into the title.",
+      "timestamp": "26:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Link's Crossbow Training",
+      "kind": "game",
+      "description": "Wii shooter that also puts Link's name in the title.",
+      "timestamp": "26:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Link's_Crossbow_Training",
+          "label": "Wikipedia: Link's Crossbow Training",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo DS",
+      "kind": "hardware",
+      "description": "Dual-screen handheld that Digging Strike used to combine two Dig Dug games.",
+      "timestamp": "17:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+          "label": "Wikipedia: Nintendo DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 3DS",
+      "kind": "hardware",
+      "description": "A host plays Digging Strike on a hacked 3DS.",
+      "timestamp": "18:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+          "label": "Wikipedia: Nintendo 3DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Console that Link's Crossbow Training was released on.",
+      "timestamp": "26:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Arcade maker behind Dig Dug and Pac-Man; later Namco Bandai.",
+      "timestamp": "20:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Bandai Namco Entertainment",
+      "kind": "company",
+      "description": "The company that publishes the Pac-Man games and Dig Dug Island.",
+      "timestamp": "21:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment",
+          "label": "Wikipedia: Bandai Namco Entertainment",
+          "source": "wikipedia",
+          "note": "Japanese video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Mentioned in wondering why it never mixed Donkey Kong and Donkey Kong Jr.",
+      "timestamp": "19:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Three Mile Island accident",
+      "kind": "event_or_term",
+      "description": "The 1979 Pennsylvania nuclear meltdown, mentioned in a joke about islands.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Three_Mile_Island_accident",
+          "label": "Wikipedia: Three Mile Island accident",
+          "source": "wikipedia",
+          "note": "1979 nuclear accident in Pennsylvania"
+        }
+      ]
+    },
+    {
+      "name": "Long Island",
+      "kind": "event_or_term",
+      "description": "New York island joked about as not being paradise.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Long_Island",
+          "label": "Wikipedia: Long Island",
+          "source": "wikipedia",
+          "note": "Populous island in southeastern New York State"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Cited as a home for 3v1 minigames like an imagined Dig Dug asymmetric mode.",
+      "timestamp": "21:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Roman numerals",
+      "kind": "event_or_term",
+      "description": "Joked about because both Dig Dug II and Wizards & Warriors II use the numeral 2.",
+      "timestamp": "26:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roman_numerals",
+          "label": "Wikipedia: Roman numerals",
+          "source": "wikipedia",
+          "note": "Numbers in the Roman numeral system"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, which the hosts vote on each episode.",
+      "timestamp": "21:35",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Discord",
+      "kind": "website_or_article",
+      "description": "Platform for the show's Discord community for Patreon supporters.",
+      "timestamp": "27:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Discord",
+          "label": "Wikipedia: Discord",
+          "source": "wikipedia",
+          "note": "American online communication software"
+        }
+      ]
+    }
+  ]
+}
