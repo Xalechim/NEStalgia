@@ -1,0 +1,391 @@
+{
+  "episode": 330,
+  "title": "330 - Shingen the Ruler",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "dd01b06c66c4",
+  "items": [
+    {
+      "name": "Shingen the Ruler",
+      "kind": "game",
+      "description": "This episode's game, a 1990 turn-based strategy game about the warlord Takeda Shingen, published by Hot-B.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://mobygames.com/game/8445/shingen-the-ruler",
+          "label": "Shingen the Ruler - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Shingen_the_Ruler",
+          "label": "Shingen the Ruler - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Shingen_the_Ruler",
+          "label": "Shingen the Ruler - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Takeda Shingen",
+      "kind": "person",
+      "description": "The Sengoku-era warlord the game is about, and the player's character.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Takeda_Shingen",
+          "label": "Wikipedia: Takeda Shingen",
+          "source": "wikipedia",
+          "note": "Japanese samurai and daimyo (1521–1573)"
+        }
+      ]
+    },
+    {
+      "name": "Oda Nobunaga",
+      "kind": "person",
+      "description": "Rival warlord whose family was tied to Shingen's by marriage and who is often credited with unifying Japan.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Oda_Nobunaga",
+          "label": "Wikipedia: Oda Nobunaga",
+          "source": "wikipedia",
+          "note": "Japanese samurai and warlord (1534–1582)"
+        }
+      ]
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "Koei's earlier NES strategy game the hosts compare this one to.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition_(video_game)",
+          "label": "Wikipedia: Nobunaga's Ambition (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/5825/nobunagas-ambition/reviews/nes/",
+          "label": "Nobunaga's Ambition (NES) - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "Koei",
+      "kind": "company",
+      "description": "Maker of the Nobunaga and Bandit Kings games; Shingen the Ruler is not a Koei game.",
+      "timestamp": "08:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koei",
+          "label": "Wikipedia: Koei",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Tactical series whose battle style the hosts say this game's combat resembles.",
+      "timestamp": "10:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Romance of the Three Kingdoms",
+      "kind": "game",
+      "description": "Another Koei strategy game the hosts compare with this one.",
+      "timestamp": "11:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_(video_game_series)",
+          "label": "Wikipedia: Romance of the Three Kingdoms (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "229-romance-of-the-three-kingdoms",
+      "episode_title": "Romance of the Three Kingdoms"
+    },
+    {
+      "name": "Crusader Kings",
+      "kind": "game",
+      "description": "Modern strategy series with systemic heirs and marriages, contrasted with this game's scripted ones.",
+      "timestamp": "21:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crusader_Kings",
+          "label": "Wikipedia: Crusader Kings",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Genghis Khan",
+      "kind": "game",
+      "description": "Another Koei historical strategy game on NES, cited for not portraying its leader accurately.",
+      "timestamp": "22:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genghis_Khan_(video_game)",
+          "label": "Wikipedia: Genghis Khan (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Civilization",
+      "kind": "game",
+      "description": "Sid Meier's series, which gives each leader unique bonuses.",
+      "timestamp": "22:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_(series)",
+          "label": "Wikipedia: Civilization (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Sid Meier",
+      "kind": "person",
+      "description": "Designer of the Civilization games.",
+      "timestamp": "22:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier",
+          "label": "Wikipedia: Sid Meier",
+          "source": "wikipedia",
+          "note": "American game programmer and designer (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Sengoku period",
+      "kind": "event_or_term",
+      "description": "The era of Japanese civil war in which the game is set.",
+      "timestamp": "27:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sengoku_period",
+          "label": "Wikipedia: Sengoku period",
+          "source": "wikipedia",
+          "note": "Period of Japanese history from 1467 to 1615"
+        }
+      ]
+    },
+    {
+      "name": "Mochizuki Chiyome",
+      "kind": "person",
+      "description": "Woman said to have led a network of female spies for Shingen.",
+      "timestamp": "27:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mochizuki_Chiyome",
+          "label": "Wikipedia: Mochizuki Chiyome",
+          "source": "wikipedia",
+          "note": "16th-century Japanese poet and noblewoman"
+        }
+      ]
+    },
+    {
+      "name": "Ninja",
+      "kind": "event_or_term",
+      "description": "In the game, ninjas are how you spy on other territories.",
+      "timestamp": "28:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja",
+          "label": "Wikipedia: Ninja",
+          "source": "wikipedia",
+          "note": "Mercenary and spy in feudal Japan"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese console; its controller button layout differs for the sound test code.",
+      "timestamp": "26:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console that got Lord of Darkness.",
+      "timestamp": "30:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania: Symphony of the Night",
+      "kind": "game",
+      "description": "Joked about as a Revolutionary War sim equivalent of Lord of Darkness.",
+      "timestamp": "30:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night",
+          "label": "Wikipedia: Castlevania: Symphony of the Night",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon Conquest",
+      "kind": "game",
+      "description": "A DS crossover between Pokémon and Nobunaga's Ambition.",
+      "timestamp": "31:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Conquest",
+          "label": "Wikipedia: Pokémon Conquest",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo DS",
+      "kind": "hardware",
+      "description": "Handheld that Pokémon Conquest is on.",
+      "timestamp": "32:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_DS",
+          "label": "Wikipedia: Nintendo DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games, which they vote on at the end.",
+      "timestamp": "32:28",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Bandit_Kings_of_Ancient_China",
+          "label": "Bandit Kings of Ancient China - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/bandit-kings-of-ancient-china/",
+          "label": "Bandit Kings of Ancient China - NES Guide",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Bandit Kings of Ancient China",
+      "kind": "game",
+      "description": "The next Koei game on the show, set in 12th-century China.",
+      "timestamp": "35:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandit_Kings_of_Ancient_China",
+          "label": "Wikipedia: Bandit Kings of Ancient China",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "404-bandit-kings-of-ancient-china",
+      "episode_title": "Bandit Kings of Ancient China"
+    },
+    {
+      "name": "Silkworm",
+      "kind": "game",
+      "description": "The game for next week's episode.",
+      "timestamp": "36:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silk_Worm",
+          "label": "Wikipedia: Silk Worm",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "331-silkworm",
+      "episode_title": "Silkworm"
+    },
+    {
+      "name": "George Washington",
+      "kind": "person",
+      "description": "Used as an analogy for credit in unifying a country.",
+      "timestamp": "02:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/George_Washington",
+          "label": "Wikipedia: George Washington",
+          "source": "wikipedia",
+          "note": "Founding Father, U.S. president from 1789 to 1797"
+        }
+      ]
+    },
+    {
+      "name": "Mahatma Gandhi",
+      "kind": "person",
+      "description": "Used in a joke about a game named for a historical ruler.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mahatma_Gandhi",
+          "label": "Wikipedia: Mahatma Gandhi",
+          "source": "wikipedia",
+          "note": "Indian independence activist (1869–1948)"
+        }
+      ]
+    },
+    {
+      "name": "LeBron James",
+      "kind": "person",
+      "description": "Compared to the idea of a sports game named for a player.",
+      "timestamp": "00:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LeBron_James",
+          "label": "Wikipedia: LeBron James",
+          "source": "wikipedia",
+          "note": "American basketball player (born 1984)"
+        }
+      ]
+    }
+  ]
+}

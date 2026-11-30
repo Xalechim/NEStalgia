@@ -1,0 +1,485 @@
+{
+  "episode": 322,
+  "title": "322 - The Last Starfighter",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e0a0aa84b89e",
+  "items": [
+    {
+      "name": "The Last Starfighter (NES)",
+      "kind": "game",
+      "description": "The episode's game: a 1990 NES shooter that is really a reskinned port of Uridium, with movie references added.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/29756/the-last-starfighter/",
+          "label": "The Last Starfighter - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-5273/",
+          "label": "The Last Starfighter - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/the-last-starfighter",
+          "label": "The Last Starfighter - NES Guide",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Last Starfighter",
+      "kind": "film_tv_music",
+      "description": "The 1984 movie about a teenager whose arcade high score gets him recruited for a real space war.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_Starfighter",
+          "label": "Wikipedia: The Last Starfighter",
+          "source": "wikipedia",
+          "note": "1984 American film by Nick Castle"
+        }
+      ]
+    },
+    {
+      "name": "Uridium",
+      "kind": "game",
+      "description": "The 1986 Commodore 64 shooter by Andrew Braybrook that the NES game copies (the hosts say Iridium).",
+      "timestamp": "01:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uridium",
+          "label": "Wikipedia: Uridium",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.c64-wiki.com/wiki/Uridium",
+          "label": "Uridium - C64-Wiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/uridium/3030-5346/releases/",
+          "label": "Uridium - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "The home computer where Uridium originally appeared.",
+      "timestamp": "01:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Image Fight",
+      "kind": "game",
+      "description": "The shmup the hosts recorded two weeks earlier, compared to the movie's game-as-training-simulator idea.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Image_Fight",
+          "label": "Wikipedia: Image Fight",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "320-imagefight",
+      "episode_title": "ImageFight"
+    },
+    {
+      "name": "Tron",
+      "kind": "film_tv_music",
+      "description": "1982 film with early computer graphics, compared to the Last Starfighter CGI.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tron",
+          "label": "Wikipedia: Tron",
+          "source": "wikipedia",
+          "note": "1982 film by Steven Lisberger"
+        }
+      ]
+    },
+    {
+      "name": "Toy Story",
+      "kind": "film_tv_music",
+      "description": "Pixar's first CG feature, used as a comparison for how dated CG holds up.",
+      "timestamp": "04:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toy_Story",
+          "label": "Wikipedia: Toy Story",
+          "source": "wikipedia",
+          "note": "1995 film by John Lasseter"
+        }
+      ]
+    },
+    {
+      "name": "Toy Story 3",
+      "kind": "film_tv_music",
+      "description": "Used to show how far CG animation came after the first film.",
+      "timestamp": "04:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toy_Story_3",
+          "label": "Wikipedia: Toy Story 3",
+          "source": "wikipedia",
+          "note": "2010 film by Lee Unkrich"
+        }
+      ]
+    },
+    {
+      "name": "Spy Kids 3-D: Game Over",
+      "kind": "film_tv_music",
+      "description": "Joked comparison for how the movie's CG ages.",
+      "timestamp": "05:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Kids_3-D%3A_Game_Over",
+          "label": "Wikipedia: Spy Kids 3-D: Game Over",
+          "source": "wikipedia",
+          "note": "2003 film by Robert Rodriguez"
+        }
+      ]
+    },
+    {
+      "name": "David Lynch",
+      "kind": "person",
+      "description": "Director whom a host jokingly quotes about watching movie clips on a phone.",
+      "timestamp": "03:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Lynch",
+          "label": "Wikipedia: David Lynch",
+          "source": "wikipedia",
+          "note": "American filmmaker (1946–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Jurassic Park",
+      "kind": "film_tv_music",
+      "description": "Hypothetical example of a game ahead of a movie.",
+      "timestamp": "06:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jurassic_Park",
+          "label": "Wikipedia: Jurassic Park",
+          "source": "wikipedia",
+          "note": "1993 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "The Land Before Time",
+      "kind": "film_tv_music",
+      "description": "Dinosaur movie joked about as a possible reskin.",
+      "timestamp": "06:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Land_Before_Time",
+          "label": "Wikipedia: The Land Before Time",
+          "source": "wikipedia",
+          "note": "American animated media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Steven Spielberg",
+      "kind": "person",
+      "description": "Director of Jurassic Park, mentioned in the joke about beating him to market.",
+      "timestamp": "06:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+          "label": "Wikipedia: Steven Spielberg",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Defender",
+      "kind": "game",
+      "description": "Classic arcade shooter the hosts compare the gameplay to.",
+      "timestamp": "08:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Defender_(video_game)",
+          "label": "Wikipedia: Defender (video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Console that also had a popular Defender version.",
+      "timestamp": "08:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Top Gun",
+      "kind": "film_tv_music",
+      "description": "Landing in this game compared to the landing section of the Top Gun NES game.",
+      "timestamp": "11:53",
+      "links": [],
+      "episode_key": "086-top-gun",
+      "episode_title": "TOP GUN"
+    },
+    {
+      "name": "TIE fighter",
+      "kind": "event_or_term",
+      "description": "Star Wars ship the hosts liken the player's ship to.",
+      "timestamp": "15:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TIE_fighter",
+          "label": "Wikipedia: TIE fighter",
+          "source": "wikipedia",
+          "note": "Fictional spacecraft from Star Wars"
+        }
+      ]
+    },
+    {
+      "name": "Star Destroyer",
+      "kind": "event_or_term",
+      "description": "Star Wars capital ship compared to the alien bases.",
+      "timestamp": "15:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Destroyer",
+          "label": "Wikipedia: Star Destroyer",
+          "source": "wikipedia",
+          "note": "Fictional class of armed starships"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Site hosting the only FAQ for the NES game, which explains how to land.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Mindscape",
+      "kind": "company",
+      "description": "Publisher that licensed the movie and chose to port Uridium.",
+      "timestamp": "35:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mindscape_(company)",
+          "label": "Wikipedia: Mindscape (company)",
+          "source": "wikipedia",
+          "note": "Video game company"
+        }
+      ]
+    },
+    {
+      "name": "MOS Technology 6502",
+      "kind": "hardware",
+      "description": "The processor whose assembly language the NES port was written in.",
+      "timestamp": "36:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MOS_Technology_6502",
+          "label": "Wikipedia: MOS Technology 6502",
+          "source": "wikipedia",
+          "note": "8-bit microprocessor from 1975"
+        }
+      ]
+    },
+    {
+      "name": "Conan O'Brien",
+      "kind": "person",
+      "description": "Joked about as being confused with Conan the barbarian.",
+      "timestamp": "38:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Conan_O'Brien",
+          "label": "Wikipedia: Conan O'Brien",
+          "source": "wikipedia",
+          "note": "American television host and comedian (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Myth: History in the Making",
+      "kind": "game",
+      "description": "The C64 computer game that the NES Conan game was based on.",
+      "timestamp": "38:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Myth%3A_History_in_the_Making",
+          "label": "Wikipedia: Myth: History in the Making",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Raiders II",
+      "kind": "game",
+      "description": "Atari 8-bit game that began as the real Last Starfighter tie-in.",
+      "timestamp": "38:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Raiders_II",
+          "label": "Wikipedia: Star Raiders II",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Star_Raiders_II",
+          "label": "Star Raiders II - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.atariprotos.com/8bit/software/tlsf/tlsf.htm",
+          "label": "The Last Starfighter (Atari 8-bit prototype) - Atari Protos",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Atari 8-bit computers",
+      "kind": "hardware",
+      "description": "Family of home computers that Star Raiders II ran on.",
+      "timestamp": "38:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+          "label": "Wikipedia: Atari 8-bit computers",
+          "source": "wikipedia",
+          "note": "1979–1991 home computer series"
+        }
+      ]
+    },
+    {
+      "name": "Uridium 2",
+      "kind": "game",
+      "description": "Amiga sequel to Uridium (the hosts say Iridium 2).",
+      "timestamp": "40:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uridium_2",
+          "label": "Wikipedia: Uridium 2",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Amiga",
+      "kind": "hardware",
+      "description": "Computer with a huge library, home of Uridium 2.",
+      "timestamp": "40:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiga",
+          "label": "Wikipedia: Amiga",
+          "source": "wikipedia",
+          "note": "Family of personal computers sold by Commodore"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Joked about because C64 sounds like N64.",
+      "timestamp": "37:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Golgo 13: Top Secret Episode",
+      "kind": "game",
+      "description": "Next week's game, with varied gameplay, covered back in episode 115.",
+      "timestamp": "43:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "115-golgo-13-top-secret-episode",
+      "episode_title": "GOLGO 13: TOP SECRET EPISODE"
+    },
+    {
+      "name": "Blue Velvet",
+      "kind": "film_tv_music",
+      "description": "David Lynch film the host jokes about watching clips of.",
+      "timestamp": "44:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blue_Velvet_(film)",
+          "label": "Wikipedia: Blue Velvet (film)",
+          "source": "wikipedia",
+          "note": "1986 American neo-noir mystery film by David Lynch"
+        }
+      ]
+    },
+    {
+      "name": "YouTube",
+      "kind": "website_or_article",
+      "description": "Where the hosts watched Last Starfighter movie clips.",
+      "timestamp": "03:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/YouTube",
+          "label": "Wikipedia: YouTube",
+          "source": "wikipedia",
+          "note": "Video-sharing platform"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list the hosts vote on; this game got three no votes.",
+      "timestamp": "14:53",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,378 @@
+{
+  "episode": 331,
+  "title": "331 - Silkworm",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "726e6aa33f69",
+  "items": [
+    {
+      "name": "Silkworm",
+      "kind": "game",
+      "description": "This episode's game: a side-scrolling shmup where you pick a helicopter or a jeep, built for asymmetrical two-player co-op.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silk_Worm",
+          "label": "Wikipedia: Silk Worm",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Silkworm",
+          "label": "Silkworm - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/silkworm/3030-14144/releases/",
+          "label": "Silkworm - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Silkworm_(NES)",
+          "label": "Silkworm (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "SWIV",
+      "kind": "game",
+      "description": "A vertical-scrolling helicopter-and-jeep shmup inspired by Silkworm, mentioned from the Wikipedia notes.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SWIV",
+          "label": "Wikipedia: SWIV",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Silkworm missile",
+      "kind": "event_or_term",
+      "description": "The real Chinese anti-ship missile the game's name apparently comes from, and the enemy missiles named in the hints.",
+      "timestamp": "34:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silkworm_(missile)",
+          "label": "Wikipedia: Silkworm (missile)",
+          "source": "wikipedia",
+          "note": "Series of Chinese anti-ship missiles"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII Rebirth",
+      "kind": "game",
+      "description": "Used as a modern example of a game where you would need friends to control the other party members.",
+      "timestamp": "08:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth",
+          "label": "Wikipedia: Final Fantasy VII Rebirth",
+          "source": "wikipedia",
+          "note": "2024 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cloud Strife",
+      "kind": "other",
+      "description": "Final Fantasy VII character in the party-member example.",
+      "timestamp": "08:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cloud_Strife",
+          "label": "Wikipedia: Cloud Strife",
+          "source": "wikipedia",
+          "note": "Protagonist in Final Fantasy VII"
+        }
+      ]
+    },
+    {
+      "name": "Tifa Lockhart",
+      "kind": "other",
+      "description": "Final Fantasy VII character in the party-member example.",
+      "timestamp": "08:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tifa_Lockhart",
+          "label": "Wikipedia: Tifa Lockhart",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Aerith Gainsborough",
+      "kind": "other",
+      "description": "Final Fantasy VII character in the party-member example.",
+      "timestamp": "08:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aerith_Gainsborough",
+          "label": "Wikipedia: Aerith Gainsborough",
+          "source": "wikipedia",
+          "note": "Character in Final Fantasy VII"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Used as an example of a platformer that never had real two-player play on the NES.",
+      "timestamp": "08:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned for playing Mario and Luigi on screen at the same time.",
+      "timestamp": "10:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "A Way Out",
+      "kind": "game",
+      "description": "Modern co-op-only game compared to Silkworm's design.",
+      "timestamp": "14:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Way_Out",
+          "label": "Wikipedia: A Way Out",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "It Takes Two",
+      "kind": "game",
+      "description": "Co-op game compared to Silkworm's asymmetrical teamwork.",
+      "timestamp": "14:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/It_Takes_Two_(video_game)",
+          "label": "Wikipedia: It Takes Two (video game)",
+          "source": "wikipedia",
+          "note": "2021 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kane & Lynch",
+      "kind": "game",
+      "description": "Transcribed as 'Cannon Lynch'; a co-op-focused shooter series cited as designed for multiplayer.",
+      "timestamp": "14:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kane_%26_Lynch%3A_Dead_Men",
+          "label": "Wikipedia: Kane & Lynch: Dead Men",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Army of Two",
+      "kind": "game",
+      "description": "Co-op shooter cited as designed for two players.",
+      "timestamp": "14:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Army_of_Two",
+          "label": "Wikipedia: Army of Two",
+          "source": "wikipedia",
+          "note": "Third-person shooter video game series"
+        }
+      ]
+    },
+    {
+      "name": "Lethal Company",
+      "kind": "game",
+      "description": "Modern co-op game cited as built around multiplayer.",
+      "timestamp": "14:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lethal_Company",
+          "label": "Wikipedia: Lethal Company",
+          "source": "wikipedia",
+          "note": "Video game"
+        }
+      ]
+    },
+    {
+      "name": "Among Us",
+      "kind": "game",
+      "description": "Modern multiplayer game cited as not working with bots.",
+      "timestamp": "14:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Among_Us",
+          "label": "Wikipedia: Among Us",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Unreal Tournament",
+      "kind": "game",
+      "description": "Example of a multiplayer game that still supports bots.",
+      "timestamp": "15:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Unreal_Tournament",
+          "label": "Wikipedia: Unreal Tournament",
+          "source": "wikipedia",
+          "note": "1999 first-person shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "The game show, and its NES adaptation, mentioned as games that play differently with more people.",
+      "timestamp": "17:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Mentioned for its little-known asymmetrical two-player mode.",
+      "timestamp": "18:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Compared as a conventional co-op game versus Silkworm's asymmetrical co-op.",
+      "timestamp": "12:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Amiga",
+      "kind": "hardware",
+      "description": "One of the computers where Silkworm was released, which the hosts watched footage of.",
+      "timestamp": "31:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiga",
+          "label": "Wikipedia: Amiga",
+          "source": "wikipedia",
+          "note": "Family of personal computers sold by Commodore"
+        }
+      ]
+    },
+    {
+      "name": "Shmup (shoot 'em up)",
+      "kind": "event_or_term",
+      "description": "The genre Silkworm belongs to.",
+      "timestamp": "02:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Bullet hell",
+      "kind": "event_or_term",
+      "description": "Subgenre the hosts say Silkworm's hit detection resembles.",
+      "timestamp": "20:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bullet_hell",
+          "label": "Wikipedia: Bullet hell",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "The Shawshank Redemption",
+      "kind": "film_tv_music",
+      "description": "Joke comparison for the back-of-the-box slogan.",
+      "timestamp": "01:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Shawshank_Redemption",
+          "label": "Wikipedia: The Shawshank Redemption",
+          "source": "wikipedia",
+          "note": "1994 film by Frank Darabont"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Suggested by listeners as the NES's grand finale.",
+      "timestamp": "32:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    }
+  ]
+}

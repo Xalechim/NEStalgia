@@ -1,0 +1,507 @@
+{
+  "episode": 362,
+  "title": "362 - Journey to Silius",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "d6d96543d772",
+  "items": [
+    {
+      "name": "Journey to Silius",
+      "kind": "game",
+      "description": "The episode's game, a Sunsoft run-and-gun platformer that began life as a Terminator game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Journey_to_Silius",
+          "label": "Wikipedia: Journey to Silius",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-18435/",
+          "label": "Journey to Silius - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Prerelease:Journey_to_Silius",
+          "label": "Prerelease: Journey to Silius - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Terminator",
+      "kind": "film_tv_music",
+      "description": "The 1984 film Journey to Silius was originally meant to adapt, before the license was lost.",
+      "timestamp": "03:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Terminator",
+          "label": "Wikipedia: The Terminator",
+          "source": "wikipedia",
+          "note": "1984 film by James Cameron"
+        },
+        {
+          "url": "https://www.engadget.com/2019-07-08-sunsoft-unreleased-terminator-game.html",
+          "label": "1989 promo shows the Terminator NES game that never was",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Sunsoft",
+      "kind": "company",
+      "description": "Developer and publisher of Journey to Silius, and of many other NES games the hosts list.",
+      "timestamp": "28:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sun_Corporation",
+          "label": "Wikipedia: Sun Corporation",
+          "source": "wikipedia",
+          "note": "Japanese electronics company"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Sunsoft_(company)",
+          "label": "Sunsoft - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Terminator 2: Judgment Day",
+      "kind": "film_tv_music",
+      "description": "The 1991 sequel whose tabletop RPG sourcebook the hosts looked up while discussing the final boss.",
+      "timestamp": "23:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Terminator_2%3A_Judgment_Day",
+          "label": "Wikipedia: Terminator 2: Judgment Day",
+          "source": "wikipedia",
+          "note": "1991 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "The Terminator RPG: T2 Judgment Day",
+      "kind": "other",
+      "description": "Tabletop roleplaying sourcebook the hosts found while checking the T-1 million enemy.",
+      "timestamp": "23:41",
+      "links": [
+        {
+          "url": "https://nightfall.games/the-terminator-t2-judgement-day",
+          "label": "The Terminator RPG: T2 Judgement Day - Nightfall Games",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Xenomorph",
+      "kind": "film_tv_music",
+      "description": "The Alien creatures the hosts spot in the game's final stages.",
+      "timestamp": "04:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xenomorph",
+          "label": "Wikipedia: Xenomorph",
+          "source": "wikipedia",
+          "note": "Alien franchise extraterrestrial species"
+        }
+      ]
+    },
+    {
+      "name": "Arnold Schwarzenegger",
+      "kind": "person",
+      "description": "Action star whose Terminator-era films shaped the games of the period.",
+      "timestamp": "04:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+          "label": "Wikipedia: Arnold Schwarzenegger",
+          "source": "wikipedia",
+          "note": "Austrian and American bodybuilder, actor and politician (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Kyle Reese",
+      "kind": "person",
+      "description": "Terminator character the hosts debate the hero Jay might be modeled on.",
+      "timestamp": "09:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kyle_Reese",
+          "label": "Wikipedia: Kyle Reese",
+          "source": "wikipedia",
+          "note": "Fictional character in the Terminator franchise"
+        }
+      ]
+    },
+    {
+      "name": "John Connor",
+      "kind": "person",
+      "description": "Future resistance leader in the Terminator films, another guess for the hero's inspiration.",
+      "timestamp": "08:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Connor",
+          "label": "Wikipedia: John Connor",
+          "source": "wikipedia",
+          "note": "Fictional character in the Terminator franchise"
+        }
+      ]
+    },
+    {
+      "name": "Jaws",
+      "kind": "game",
+      "description": "Another licensed NES game, brought up when joking about why a Terminator game could be dropped.",
+      "timestamp": "05:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "081-jaws",
+      "episode_title": "JAWS"
+    },
+    {
+      "name": "The Three Stooges",
+      "kind": "game",
+      "description": "The NES game based on the comedy trio, mentioned as another licensed title.",
+      "timestamp": "06:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Three_Stooges_(video_game)",
+          "label": "Wikipedia: The Three Stooges (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "231-the-three-stooges",
+      "episode_title": "The Three Stooges"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Series whose boss-weapon system the hosts compare to Silius's sub-boss guns.",
+      "timestamp": "12:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "NES run-and-gun the hosts contrast with Silius's carefully placed enemies.",
+      "timestamp": "16:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Castlevania: Rondo of Blood",
+      "kind": "game",
+      "description": "TurboGrafx-CD Castlevania one host is currently playing, used to talk about memorizing levels.",
+      "timestamp": "19:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania%3A_Rondo_of_Blood",
+          "label": "Wikipedia: Castlevania: Rondo of Blood",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "NES game whose final stage switches to a shmup, compared to Silius's auto-scroll finale.",
+      "timestamp": "21:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Lagrange Point",
+      "kind": "game",
+      "description": "Konami sci-fi RPG the hosts played on their other podcast, which Silius was mistaken for.",
+      "timestamp": "26:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lagrange_Point_(video_game)",
+          "label": "Wikipedia: Lagrange Point (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/lagrange-point/",
+          "label": "Lagrange Point - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Blaster Master",
+      "kind": "game",
+      "description": "Sunsoft's well-known NES game, cited as proof of their skill.",
+      "timestamp": "28:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blaster_Master_(video_game)",
+          "label": "Wikipedia: Blaster Master (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "135-blaster-master",
+      "episode_title": "BLASTER MASTER"
+    },
+    {
+      "name": "Batman: The Video Game",
+      "kind": "game",
+      "description": "Sunsoft's NES Batman game, voted essential on the show.",
+      "timestamp": "28:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_The_Video_Game",
+          "label": "Wikipedia: Batman: The Video Game",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "270-batman-the-video-game",
+      "episode_title": "Batman: The Video Game"
+    },
+    {
+      "name": "Freedom Force",
+      "kind": "game",
+      "description": "Sunsoft light-gun game once on the Essential Games List.",
+      "timestamp": "28:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freedom_Force_(1988_video_game)",
+          "label": "Wikipedia: Freedom Force (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "098-freedom-force",
+      "episode_title": "FREEDOM FORCE"
+    },
+    {
+      "name": "Fester's Quest",
+      "kind": "game",
+      "description": "Sunsoft's Addams Family game, voted essential earlier in the show.",
+      "timestamp": "28:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fester's_Quest",
+          "label": "Wikipedia: Fester's Quest",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/festers-quest/",
+          "label": "Fester's Quest - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "217-festers-quest",
+      "episode_title": "Fester's Quest"
+    },
+    {
+      "name": "Dr. Jekyll and Mr. Hyde",
+      "kind": "game",
+      "description": "The NES game the hosts jokingly call Jackal and Hyde, a bad game compared to Fester's Quest.",
+      "timestamp": "28:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(video_game)",
+          "label": "Wikipedia: Dr. Jekyll and Mr. Hyde (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "174-dr-jekyll-and-mr-hyde",
+      "episode_title": "Dr. Jekyll and Mr. Hyde"
+    },
+    {
+      "name": "Gremlins 2: The New Batch",
+      "kind": "game",
+      "description": "Sunsoft's upcoming NES game, which the hosts joke about.",
+      "timestamp": "29:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins_2%3A_The_New_Batch_(video_game)",
+          "label": "Wikipedia: Gremlins 2: The New Batch (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/gremlins-2-the-new-batch-nes/",
+          "label": "Gremlins 2: The New Batch (NES) - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "382-gremlins-2-the-new-batch",
+      "episode_title": "Gremlins 2: The New Batch"
+    },
+    {
+      "name": "Gremlins",
+      "kind": "film_tv_music",
+      "description": "The 1984 film that Gremlins 2 follows.",
+      "timestamp": "29:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlins",
+          "label": "Wikipedia: Gremlins",
+          "source": "wikipedia",
+          "note": "1984 film by Joe Dante"
+        }
+      ]
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "Sunsoft's car-based NES action game.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Sky Kid",
+      "kind": "game",
+      "description": "Sunsoft's plane-based NES shooter.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sky_Kid",
+          "label": "Wikipedia: Sky Kid",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "065-sky-kid",
+      "episode_title": "SKY KID"
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "film_tv_music",
+      "description": "TV show about a talking car, joked about as a Spy Hunter crossover.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+          "label": "Wikipedia: Knight Rider (1982 TV series)",
+          "source": "wikipedia",
+          "note": "American crime drama television series (1982–1986)"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "The Messenger",
+      "kind": "game",
+      "description": "Modern indie game modeled on Ninja Gaiden but beatable by anyone, per the hosts.",
+      "timestamp": "36:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Messenger_(2018_video_game)",
+          "label": "Wikipedia: The Messenger (2018 video game)",
+          "source": "wikipedia",
+          "note": "Action-platform game"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Notoriously hard NES game used as a comparison for old-school difficulty.",
+      "timestamp": "36:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Super Hexagon",
+      "kind": "game",
+      "description": "Short but brutally hard modern game cited as hard by design.",
+      "timestamp": "36:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Hexagon",
+          "label": "Wikipedia: Super Hexagon",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "God of War Ragnarök",
+      "kind": "game",
+      "description": "Big modern game the hosts say is designed so players reach the end.",
+      "timestamp": "37:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/God_of_War_Ragnar%C3%B6k",
+          "label": "Wikipedia: God of War Ragnarök",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's running list of essential NES games, voted on at the end of each episode.",
+      "timestamp": "30:31",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

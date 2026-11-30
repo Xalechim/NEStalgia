@@ -1,0 +1,565 @@
+{
+  "episode": 364,
+  "title": "364 - Little Nemo",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "86c3f960ae0d",
+  "items": [
+    {
+      "name": "Little Nemo: The Dream Master",
+      "kind": "game",
+      "description": "The episode's NES game: a Capcom puzzle platformer where Nemo collects keys and merges with animals.",
+      "timestamp": "00:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Nemo%3A_The_Dream_Master",
+          "label": "Wikipedia: Little Nemo: The Dream Master",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/little-nemo-dream-master/",
+          "label": "Little Nemo: Dream Master - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Little_Nemo:_The_Dream_Master",
+          "label": "Little Nemo: The Dream Master - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7879/little-nemo-the-dream-master/trivia/",
+          "label": "Little Nemo: The Dream Master - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Little Nemo: Adventures in Slumberland",
+      "kind": "film_tv_music",
+      "description": "The 1989 Japanese-American animated film the game is loosely based on.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Nemo%3A_Adventures_in_Slumberland",
+          "label": "Wikipedia: Little Nemo: Adventures in Slumberland",
+          "source": "wikipedia",
+          "note": "1989 Japanese-American animated musical film"
+        },
+        {
+          "url": "https://www.IMDB.com/title/tt0104740/",
+          "label": "Little Nemo: Adventures in Slumberland - IMDb",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Little Nemo (1911 film)",
+      "kind": "film_tv_music",
+      "description": "Winsor McCay's 1911 silent animated short, one of the earliest animated films.",
+      "timestamp": "03:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Nemo_(1911_film)",
+          "label": "Wikipedia: Little Nemo (1911 film)",
+          "source": "wikipedia",
+          "note": "Silent animated short film by Winsor McCay"
+        },
+        {
+          "url": "https://moviessilently.com/2018/01/14/little-nemo-1911-a-silent-film-review)",
+          "label": "Little Nemo (1911) A Silent Film Review",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Little Nemo in Slumberland",
+      "kind": "film_tv_music",
+      "description": "Winsor McCay's 1905 New York Herald comic strip that started it all.",
+      "timestamp": "03:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_Nemo",
+          "label": "Wikipedia: Little Nemo",
+          "source": "wikipedia",
+          "note": "American 20th century comic strip"
+        },
+        {
+          "url": "https://archive.org/stream/LittleNemo1905-1914ByWinsorMccay/little-nemo_djvu.txt",
+          "label": "Little Nemo 1905-1914 by Winsor McCay (Internet Archive)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Winsor McCay",
+      "kind": "person",
+      "description": "Cartoonist who created the Little Nemo comic strip and the 1911 animated film.",
+      "timestamp": "03:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winsor_McCay",
+          "label": "Wikipedia: Winsor McCay",
+          "source": "wikipedia",
+          "note": "American cartoonist and animator (c.1866–1934)"
+        }
+      ]
+    },
+    {
+      "name": "Nemo (arcade game)",
+      "kind": "game",
+      "description": "Capcom's separate 1990 arcade game with two-player co-op, the second player being Flip.",
+      "timestamp": "41:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nemo_(arcade_game)",
+          "label": "Wikipedia: Nemo (arcade game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://tcrf.net/Nemo",
+          "label": "Nemo (arcade) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Slumberland (2022 film)",
+      "kind": "film_tv_music",
+      "description": "A 2022 Netflix film directed by Francis Lawrence, also tapping into the Little Nemo story.",
+      "timestamp": "44:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slumberland_(film)",
+          "label": "Wikipedia: Slumberland (film)",
+          "source": "wikipedia",
+          "note": "2022 film by Francis Lawrence"
+        },
+        {
+          "url": "https://www.netflix.com/tudum/articles/slumberland-release-date-cast-news",
+          "label": "Everything to Know About Slumberland - Netflix Tudum",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Francis Lawrence",
+      "kind": "person",
+      "description": "Director of the 2022 Netflix film Slumberland.",
+      "timestamp": "44:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Francis_Lawrence",
+          "label": "Wikipedia: Francis Lawrence",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1971)"
+        }
+      ]
+    },
+    {
+      "name": "Mickey Rooney",
+      "kind": "person",
+      "description": "Actor who voiced Flip in the film; joked about being mocapped for the game.",
+      "timestamp": "22:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Rooney",
+          "label": "Wikipedia: Mickey Rooney",
+          "source": "wikipedia",
+          "note": "American actor (1920–2014)"
+        }
+      ]
+    },
+    {
+      "name": "Alice in Wonderland",
+      "kind": "film_tv_music",
+      "description": "Story the hosts joke Little Nemo ripped off after ten years of production.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alice's_Adventures_in_Wonderland",
+          "label": "Wikipedia: Alice's Adventures in Wonderland",
+          "source": "wikipedia",
+          "note": "1865 children's novel by Lewis Carroll"
+        }
+      ]
+    },
+    {
+      "name": "Shrek",
+      "kind": "film_tv_music",
+      "description": "Another film that took about ten years to make, compared with Little Nemo.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shrek",
+          "label": "Wikipedia: Shrek",
+          "source": "wikipedia",
+          "note": "2001 DreamWorks Animation film"
+        }
+      ]
+    },
+    {
+      "name": "Studio Ghibli",
+      "kind": "company",
+      "description": "Japanese animation studio; the film gives off a Ghibli vibe to one host.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Studio_Ghibli",
+          "label": "Wikipedia: Studio Ghibli",
+          "source": "wikipedia",
+          "note": "Japanese animation studio"
+        }
+      ]
+    },
+    {
+      "name": "Michael Jackson",
+      "kind": "person",
+      "description": "His music-video choreographer did the dance sequences for the film.",
+      "timestamp": "07:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jackson",
+          "label": "Wikipedia: Michael Jackson",
+          "source": "wikipedia",
+          "note": "American singer and songwriter (1958–2009)"
+        }
+      ]
+    },
+    {
+      "name": "Captain Nemo",
+      "kind": "other",
+      "description": "Jules Verne character one host mistakenly expected the game to be about.",
+      "timestamp": "02:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Nemo",
+          "label": "Wikipedia: Captain Nemo",
+          "source": "wikipedia",
+          "note": "Character created by Jules Verne"
+        }
+      ]
+    },
+    {
+      "name": "Twenty Thousand Leagues Under the Seas",
+      "kind": "other",
+      "description": "Jules Verne novel featuring Captain Nemo, which a host expected the story to resemble.",
+      "timestamp": "02:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas",
+          "label": "Wikipedia: Twenty Thousand Leagues Under the Seas",
+          "source": "wikipedia",
+          "note": "1870 science fiction novel by Jules Verne"
+        }
+      ]
+    },
+    {
+      "name": "Finding Nemo",
+      "kind": "film_tv_music",
+      "description": "Pixar film with the clownfish, which a host confused with this Nemo.",
+      "timestamp": "02:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Finding_Nemo",
+          "label": "Wikipedia: Finding Nemo",
+          "source": "wikipedia",
+          "note": "2003 film by Andrew Stanton"
+        }
+      ]
+    },
+    {
+      "name": "The Cabin in the Woods",
+      "kind": "film_tv_music",
+      "description": "Film in which one host heard Little Nemo mentioned in passing.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Cabin_in_the_Woods",
+          "label": "Wikipedia: The Cabin in the Woods",
+          "source": "wikipedia",
+          "note": "2011 film by Drew Goddard"
+        }
+      ]
+    },
+    {
+      "name": "The Lord of the Rings",
+      "kind": "film_tv_music",
+      "description": "Extended editions used as a runtime comparison for the film's length.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_(film_series)",
+          "label": "Wikipedia: The Lord of the Rings (film series)",
+          "source": "wikipedia",
+          "note": "2001–2003 films by Peter Jackson"
+        }
+      ]
+    },
+    {
+      "name": "Aladdin",
+      "kind": "film_tv_music",
+      "description": "Disney film cited as an old story that kids loved anyway.",
+      "timestamp": "04:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+          "label": "Wikipedia: Aladdin (1992 Disney film)",
+          "source": "wikipedia",
+          "note": "1992 animated Disney film"
+        }
+      ]
+    },
+    {
+      "name": "Mary Poppins",
+      "kind": "film_tv_music",
+      "description": "Film whose old-time banker figure resembles Nemo's dad.",
+      "timestamp": "24:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mary_Poppins_(film)",
+          "label": "Wikipedia: Mary Poppins (film)",
+          "source": "wikipedia",
+          "note": "1964 musical fantasy comedy film"
+        }
+      ]
+    },
+    {
+      "name": "Kickle Cubicle",
+      "kind": "game",
+      "description": "The previous week's NES episode game, which also looked great.",
+      "timestamp": "32:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kickle_Cubicle",
+          "label": "Wikipedia: Kickle Cubicle",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "363-kickle-cubicle",
+      "episode_title": "Kickle Cubicle"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "NES series whose enemies were compared with Little Nemo's.",
+      "timestamp": "17:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Castlevania: Rondo of Blood",
+      "kind": "game",
+      "description": "Difficult game one host recently beat.",
+      "timestamp": "35:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania%3A_Rondo_of_Blood",
+          "label": "Wikipedia: Castlevania: Rondo of Blood",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Notoriously hard NES game used as a difficulty benchmark.",
+      "timestamp": "36:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "NES series cited when discussing how few players saw the whole game.",
+      "timestamp": "38:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "God of War",
+      "kind": "game",
+      "description": "Modern AAA game used to argue games are designed to be finished.",
+      "timestamp": "38:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/God_of_War_(franchise)",
+          "label": "Wikipedia: God of War (franchise)",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Ni no Kuni",
+      "kind": "game",
+      "description": "Studio Ghibli-style JRPG that a host wants a Little Nemo game to resemble.",
+      "timestamp": "43:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ni_no_Kuni",
+          "label": "Wikipedia: Ni no Kuni",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Palworld",
+      "kind": "game",
+      "description": "Pokemon-like game with guns, joked about as a mix-up with Ni no Kuni.",
+      "timestamp": "44:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Palworld",
+          "label": "Wikipedia: Palworld",
+          "source": "wikipedia",
+          "note": "2026 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "NES game whose Tanooki and frog suits are compared with Nemo's animal forms.",
+      "timestamp": "47:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Kirby",
+      "kind": "game",
+      "description": "Series whose animal helpers were compared with Nemo's animals.",
+      "timestamp": "46:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby's_Adventure",
+          "label": "Wikipedia: Kirby's Adventure",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Film joked about in a Doc Brown and Icarus team-up.",
+      "timestamp": "23:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Leonard Nimoy",
+      "kind": "person",
+      "description": "Joked about as a possible meaning of 'Nemo' on the arcade title.",
+      "timestamp": "42:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonard_Nimoy",
+          "label": "Wikipedia: Leonard Nimoy",
+          "source": "wikipedia",
+          "note": "American actor (1931–2015)"
+        }
+      ]
+    },
+    {
+      "name": "Insane Clown Posse",
+      "kind": "person",
+      "description": "Horrorcore group joked to have taken their ideas from Little Nemo.",
+      "timestamp": "25:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Insane_Clown_Posse",
+          "label": "Wikipedia: Insane Clown Posse",
+          "source": "wikipedia",
+          "note": "American hip-hop duo"
+        }
+      ]
+    },
+    {
+      "name": "Steampunk",
+      "kind": "event_or_term",
+      "description": "Genre aesthetic used to describe the game's dream world.",
+      "timestamp": "24:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steampunk",
+          "label": "Wikipedia: Steampunk",
+          "source": "wikipedia",
+          "note": "Subgenre of science fiction"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Developer and publisher of the Little Nemo NES game and the Nemo arcade game.",
+      "timestamp": "41:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "45:23",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

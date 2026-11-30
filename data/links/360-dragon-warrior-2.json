@@ -1,0 +1,544 @@
+{
+  "episode": 360,
+  "title": "360 - Dragon Warrior 2",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "31a8d0bd322c",
+  "items": [
+    {
+      "name": "Dragon Warrior II",
+      "kind": "game",
+      "description": "This episode's game: the 1990 North American NES release of the 1987 sequel, set 100 years after the first game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_II",
+          "label": "Wikipedia: Dragon Quest II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/dragon-quest-ii/",
+          "label": "Hardcore Gaming 101: Dragon Quest",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8075/dragon-warrior-ii/specs/",
+          "label": "MobyGames: Dragon Warrior II",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Dragon_Warrior_II",
+          "label": "StrategyWiki: Dragon Warrior II",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "The original NES RPG that this game continues; compared throughout for features and difficulty.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Dragon%20Warrior%20%28USA%29_text.pdf",
+          "label": "Dragon Warrior manual (archive.org)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "206-dragon-warrior",
+      "episode_title": "Dragon Warrior"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "The NES RPG released months earlier in North America; constantly compared and already on the Essential Games List.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games; Dragon Warrior II did not make it.",
+      "timestamp": "01:56",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Warrior III",
+      "kind": "game",
+      "description": "The next episode's game, recently remade in 2.5D and praised by fans.",
+      "timestamp": "01:07:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_III",
+          "label": "Wikipedia: Dragon Quest III",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy II",
+      "kind": "game",
+      "description": "Compared to the part 2 title screen; the hosts note it is not a direct story sequel.",
+      "timestamp": "05:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_II",
+          "label": "Wikipedia: Final Fantasy II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Cited as the series that kept Link as the hero.",
+      "timestamp": "06:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Compared for revisiting the first game's world, like returning to Alefgard here.",
+      "timestamp": "06:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Mentioned for Simon Belmont in the first two games before a new hero in the third.",
+      "timestamp": "06:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Castlevania III: Dracula's Curse",
+      "kind": "game",
+      "description": "The previous Castlevania episode and the game that switched to Trevor Belmont.",
+      "timestamp": "21:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_III%3A_Dracula's_Curse",
+          "label": "Wikipedia: Castlevania III: Dracula's Curse",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "357-castlevania-iii-draculas-curse",
+      "episode_title": "Castlevania III: Dracula's Curse"
+    },
+    {
+      "name": "Castlevania (Netflix series)",
+      "kind": "film_tv_music",
+      "description": "Mike is watching the animated show and jokes about it adapting grinding.",
+      "timestamp": "21:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(TV_series)",
+          "label": "Wikipedia: Castlevania (TV series)",
+          "source": "wikipedia",
+          "note": "American adult animated series"
+        }
+      ]
+    },
+    {
+      "name": "Akira Toriyama",
+      "kind": "person",
+      "description": "Creator of Dragon Ball and designer of the series' memorable monsters.",
+      "timestamp": "12:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Akira_Toriyama",
+          "label": "Wikipedia: Akira Toriyama",
+          "source": "wikipedia",
+          "note": "Japanese manga artist (1955–2024)"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball",
+      "kind": "film_tv_music",
+      "description": "Toriyama's franchise; the hosts say the heroes and baboons resemble Goku, Trunks and Saiyan apes.",
+      "timestamp": "12:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball",
+          "label": "Wikipedia: Dragon Ball",
+          "source": "wikipedia",
+          "note": "Japanese media franchise created by Akira Toriyama"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Warrior Monsters",
+      "kind": "game",
+      "description": "Sean's first Dragon Warrior game, on the Game Boy, full of slimes.",
+      "timestamp": "12:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_Monsters",
+          "label": "Wikipedia: Dragon Quest Monsters",
+          "source": "wikipedia",
+          "note": "Spin-off series of the Dragon Quest video games"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry",
+      "kind": "game",
+      "description": "Dungeon crawler recalled for plain black battle screens and recovering dead party members.",
+      "timestamp": "14:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry%3A_Proving_Grounds_of_the_Mad_Overlord",
+          "label": "Wikipedia: Wizardry: Proving Grounds of the Mad Overlord",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Swords and Serpents",
+      "kind": "game",
+      "description": "A recent dungeon-crawling NES game where you live entirely in the dungeon.",
+      "timestamp": "14:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Swords_and_Serpents",
+          "label": "Wikipedia: Swords and Serpents",
+          "source": "wikipedia",
+          "note": "1990 role-playing video game"
+        }
+      ],
+      "episode_key": "352-swords-and-serpents",
+      "episode_title": "Swords and Serpents"
+    },
+    {
+      "name": "Apple II",
+      "kind": "hardware",
+      "description": "Computer whose look the black battle screens recall.",
+      "timestamp": "14:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_II",
+          "label": "Wikipedia: Apple II",
+          "source": "wikipedia",
+          "note": "1977–1993 series of microcomputers"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Sean grew up with its three-person parties and renamed characters.",
+      "timestamp": "15:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "Another three-member-party RPG Sean grew up with.",
+      "timestamp": "15:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Destiny of an Emperor",
+      "kind": "game",
+      "description": "Recent NES game with a huge roster of generals and a real plot.",
+      "timestamp": "15:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Destiny_of_an_Emperor",
+          "label": "Wikipedia: Destiny of an Emperor",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "359-destiny-of-an-emperor",
+      "episode_title": "Destiny of an Emperor"
+    },
+    {
+      "name": "Final Fantasy VI",
+      "kind": "game",
+      "description": "Discussed for its real-time battle meters and surprise moments, like Terra first using magic.",
+      "timestamp": "17:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VI",
+          "label": "Wikipedia: Final Fantasy VI",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bloodborne",
+      "kind": "game",
+      "description": "Mentioned in a comparison of enemies using healing items like the player.",
+      "timestamp": "40:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bloodborne",
+          "label": "Wikipedia: Bloodborne",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: The Wind Waker",
+      "kind": "game",
+      "description": "Compared to the sea-faring hunt for crest pieces, like Triforce pieces.",
+      "timestamp": "31:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_The_Wind_Waker",
+          "label": "Wikipedia: The Legend of Zelda: The Wind Waker",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        },
+        {
+          "url": "https://mail.mikesrpgcenter.com/dw2/walkthrough.html",
+          "label": "Mike's RPG Center: Dragon Warrior II walkthrough",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Zelda creator; Mike wonders whether the Zelda team drew on this story.",
+      "timestamp": "32:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Gold and Silver",
+      "kind": "game",
+      "description": "Mike recalls its radio lottery number that few kids understood.",
+      "timestamp": "47:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+          "label": "Wikipedia: Pokémon Gold and Silver",
+          "source": "wikipedia",
+          "note": "1999 video games"
+        }
+      ]
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "Mike renamed its characters after his friends.",
+      "timestamp": "55:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Crypt of the NecroDancer",
+      "kind": "game",
+      "description": "Compared to the step-by-step, sometimes laggy movement.",
+      "timestamp": "57:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crypt_of_the_NecroDancer",
+          "label": "Wikipedia: Crypt of the NecroDancer",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Famicom",
+      "kind": "hardware",
+      "description": "Japanese SNES, which got a Dragon Quest I and II remake never released in North America.",
+      "timestamp": "01:01:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest I & II",
+      "kind": "game",
+      "description": "The 1993 Super Famicom compilation with better graphics, quality-of-life fixes and rebalancing.",
+      "timestamp": "01:01:51",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Games/Dragon_Warrior_I_And_II",
+          "label": "Giant Bomb: Dragon Warrior I & II",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Color",
+      "kind": "hardware",
+      "description": "Portable system that got a remake with new monster sprites.",
+      "timestamp": "01:03:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+          "label": "Wikipedia: Game Boy Color",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Yoshitaka Amano",
+      "kind": "person",
+      "description": "Final Fantasy artist whose art gets simplified into pixel sprites, like Terra.",
+      "timestamp": "01:04:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshitaka_Amano",
+          "label": "Wikipedia: Yoshitaka Amano",
+          "source": "wikipedia",
+          "note": "Japanese artist, character designer, and illustrator (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Tetsuya Nomura",
+      "kind": "person",
+      "description": "Final Fantasy VII character designer, mentioned alongside Amano.",
+      "timestamp": "01:04:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetsuya_Nomura",
+          "label": "Wikipedia: Tetsuya Nomura",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console where the mobile port of Dragon Quest II is sold cheaply.",
+      "timestamp": "01:05:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        },
+        {
+          "url": "https://www.oldschoolgamermagazine.com/howard-phillips-speaks-on-dragon-quests-initial-performance-and-nintendo-power-giveaway",
+          "label": "Howard Phillips on the Dragon Quest Nintendo Power giveaway",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's magazine that gave Dragon Warrior away free with a subscription.",
+      "timestamp": "01:08:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Octopath Traveler",
+      "kind": "game",
+      "description": "Its 2.5D look was used for the Dragon Quest III remake.",
+      "timestamp": "01:07:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Octopath_Traveler",
+          "label": "Wikipedia: Octopath Traveler",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    }
+  ]
+}

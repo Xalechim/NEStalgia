@@ -1,0 +1,394 @@
+{
+  "episode": 371,
+  "title": "371 - Rally Bike",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "0dc9dd8389ce",
+  "items": [
+    {
+      "name": "Rally Bike",
+      "kind": "game",
+      "description": "The episode's game: a top-down NES motorcycle racer ported from Toaplan's arcade original by Visco.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rally_Bike",
+          "label": "Wikipedia: Rally Bike",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://nesguide.com/games/rally-bike",
+          "label": "Rally Bike - NES Guide",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.retrogamesreview.co.uk/2018/07/rally-bike-nes-review.html",
+          "label": "Rally Bike NES review - Retro Games Review",
+          "source": "other"
+        },
+        {
+          "url": "https://retroxp.substack.com/p/remembering-toaplan-rally-bike",
+          "label": "Remembering Toaplan: Rally Bike",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ridge Racer",
+      "kind": "game",
+      "description": "Cited as a racer that also stretches the field out so you are always catching up.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ridge_Racer",
+          "label": "Wikipedia: Ridge Racer",
+          "source": "wikipedia",
+          "note": "Racing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Gran Turismo 7",
+      "kind": "game",
+      "description": "Said to start you at the back of the grid every race, much like Rally Bike.",
+      "timestamp": "03:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gran_Turismo_7",
+          "label": "Wikipedia: Gran Turismo 7",
+          "source": "wikipedia",
+          "note": "2022 sim racing video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart",
+      "kind": "game",
+      "description": "Compared to Rally Bike's racing and used for a long tangent about its lore and arcade version.",
+      "timestamp": "02:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart",
+          "label": "Wikipedia: Mario Kart",
+          "source": "wikipedia",
+          "note": "Video game series by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Flappy Bird",
+      "kind": "game",
+      "description": "Joe says Rally Bike is closer to this obstacle-dodging game than to a real racer.",
+      "timestamp": "07:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flappy_Bird",
+          "label": "Wikipedia: Flappy Bird",
+          "source": "wikipedia",
+          "note": "2013 mobile game"
+        }
+      ]
+    },
+    {
+      "name": "Forza",
+      "kind": "game",
+      "description": "The realistic racing series contrasted with Rally Bike's object-avoidance gameplay.",
+      "timestamp": "07:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Forza",
+          "label": "Wikipedia: Forza",
+          "source": "wikipedia",
+          "note": "Racing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Bowser",
+      "kind": "person",
+      "description": "Koopa King of the Mario series, joked about during a tangent on the politics of Mario Kart.",
+      "timestamp": "16:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Joked to happen after Mario and Bowser make peace.",
+      "timestamp": "17:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Crash Team Racing",
+      "kind": "game",
+      "description": "Praised as a kart racer that, unlike Mario Kart, has a story setup.",
+      "timestamp": "17:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Team_Racing",
+          "label": "Wikipedia: Crash Team Racing",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Freddie Spencer",
+      "kind": "person",
+      "description": "1980s Grand Prix motorcycle champion the hosts say should have endorsed the game.",
+      "timestamp": "18:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freddie_Spencer",
+          "label": "Wikipedia: Freddie Spencer",
+          "source": "wikipedia",
+          "note": "American motorcycle racer (born 1961)"
+        },
+        {
+          "url": "https://www.motogp.com/en/riders/freddie-spencer/20e83b35-5a8e-4b8e-8b06-6a5ddb131a40",
+          "label": "Freddie Spencer - MotoGP",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Evel Knievel",
+      "kind": "person",
+      "description": "Daredevil motorcyclist suggested as another famous face for the game.",
+      "timestamp": "18:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Evel_Knievel",
+          "label": "Wikipedia: Evel Knievel",
+          "source": "wikipedia",
+          "note": "American stunt performer (1938–2007)"
+        }
+      ]
+    },
+    {
+      "name": "Magic Johnson's Fast Break",
+      "kind": "game",
+      "description": "Basketball game cited as a model for celebrity mugshots between races.",
+      "timestamp": "18:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson's_Fast_Break",
+          "label": "Wikipedia: Magic Johnson's Fast Break",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "289-magic-johnsons-fast-break",
+      "episode_title": "Magic Johnson's Fast Break"
+    },
+    {
+      "name": "Mario Kart Arcade GP 2",
+      "kind": "game",
+      "description": "Mike's modern arcade Mario Kart cabinet, which takes a photo of you before each race.",
+      "timestamp": "20:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart_Arcade_GP",
+          "label": "Wikipedia: Mario Kart Arcade GP",
+          "source": "wikipedia",
+          "note": "Japanese video game franchise"
+        },
+        {
+          "url": "https://bandainamco-am.co.jp/am/english/aa/mariokart2/",
+          "label": "Mario Kart Arcade GP 2 - Bandai Namco",
+          "source": "other"
+        },
+        {
+          "url": "https://arcade-museum.com/Videogame/mario-kart-arcade-gp-2",
+          "label": "Mario Kart Arcade GP 2 - Arcade Museum",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Daytona USA",
+      "kind": "game",
+      "description": "Mentioned as the style of sit-down arcade cabinet that Mario Kart Arcade GP 2 uses.",
+      "timestamp": "20:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daytona_USA",
+          "label": "Wikipedia: Daytona USA",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cidercade",
+      "kind": "other",
+      "description": "Austin arcade bar where Mike played Mario Kart Arcade GP 2, with a rock-paper-scissors entry promotion.",
+      "timestamp": "21:42",
+      "links": [
+        {
+          "url": "https://cidercade.com/austin/about",
+          "label": "Cidercade Austin",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rock paper scissors",
+      "kind": "event_or_term",
+      "description": "Hand game used in Cidercade's promotion and a tangent on winning strategy.",
+      "timestamp": "22:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rock_paper_scissors",
+          "label": "Wikipedia: Rock paper scissors",
+          "source": "wikipedia",
+          "note": "Hand game for two players or more"
+        }
+      ]
+    },
+    {
+      "name": "Dark Souls",
+      "kind": "game",
+      "description": "Used as a joke about stories you have to piece together from the environment.",
+      "timestamp": "24:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls",
+          "label": "Wikipedia: Dark Souls",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Pipe Dream",
+      "kind": "game",
+      "description": "NES game used as a price comparison for a complete-in-box copy of Rally Bike.",
+      "timestamp": "26:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pipe_Mania",
+          "label": "Wikipedia: Pipe Mania",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "370-pipe-dream",
+      "episode_title": "Pipe Dream"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list where listeners and hosts vote on which games are essential.",
+      "timestamp": "26:33",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "NASCAR 98",
+      "kind": "game",
+      "description": "PlayStation-era NASCAR game with a cheat code that shot sprites from your car.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NASCAR_98",
+          "label": "Wikipedia: NASCAR 98",
+          "source": "wikipedia",
+          "note": "1997 video game by Stormfront Studios"
+        }
+      ]
+    },
+    {
+      "name": "Dale Earnhardt",
+      "kind": "person",
+      "description": "NASCAR driver whose car could shoot sprites in the cheat code Mike recalls.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dale_Earnhardt",
+          "label": "Wikipedia: Dale Earnhardt",
+          "source": "wikipedia",
+          "note": "American racing driver (1951–2001)"
+        }
+      ]
+    },
+    {
+      "name": "Jeff Gordon",
+      "kind": "person",
+      "description": "NASCAR driver whose car could shoot sprites in the cheat code Mike recalls.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeff_Gordon",
+          "label": "Wikipedia: Jeff Gordon",
+          "source": "wikipedia",
+          "note": "American racing driver (born 1971)"
+        }
+      ]
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "NES racer the hosts liked for its feel of speed, covered in an earlier episode.",
+      "timestamp": "31:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "OutRun",
+      "kind": "game",
+      "description": "Sega arcade racer called more of a speed simulator than a race.",
+      "timestamp": "32:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Out_Run",
+          "label": "Wikipedia: Out Run",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "Cited for its many good arcade racers.",
+      "timestamp": "31:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

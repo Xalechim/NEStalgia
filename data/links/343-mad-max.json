@@ -1,0 +1,483 @@
+{
+  "episode": 343,
+  "title": "343 - Mad Max",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "18ef91a337f2",
+  "items": [
+    {
+      "name": "Mad Max",
+      "kind": "game",
+      "description": "The episode's main game: the 1990 NES vehicular-combat game based on the Mad Max films.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_(1990_video_game)",
+          "label": "Wikipedia: Mad Max (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/mad-max/",
+          "label": "Mad Max - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Mad%20Max%20%28USA%29_text.pdf",
+          "label": "Mad Max (USA) NES manual text",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/mad-max",
+          "label": "Mad Max - NES Guide",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max (film series)",
+      "kind": "film_tv_music",
+      "description": "The post-apocalyptic movie franchise the game is based on, and Sean's area of expertise.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max",
+          "label": "Wikipedia: Mad Max",
+          "source": "wikipedia",
+          "note": "Australian media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max 2",
+      "kind": "film_tv_music",
+      "description": "The 1981 sequel (The Road Warrior); the game draws most from it and Beyond Thunderdome.",
+      "timestamp": "01:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_2",
+          "label": "Wikipedia: Mad Max 2",
+          "source": "wikipedia",
+          "note": "1981 Australian post-apocalyptic action film"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max Beyond Thunderdome",
+      "kind": "film_tv_music",
+      "description": "The third film; the game's arena fights resemble its Thunderdome.",
+      "timestamp": "01:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+          "label": "Wikipedia: Mad Max Beyond Thunderdome",
+          "source": "wikipedia",
+          "note": "1985 Australian post-apocalyptic action film"
+        }
+      ]
+    },
+    {
+      "name": "Mel Gibson",
+      "kind": "person",
+      "description": "Actor who played Max; his jacket image is on the game's front.",
+      "timestamp": "01:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mel_Gibson",
+          "label": "Wikipedia: Mel Gibson",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1956)"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max: Fury Road",
+      "kind": "film_tv_music",
+      "description": "The 2015 film that made the franchise bigger than ever.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max%3A_Fury_Road",
+          "label": "Wikipedia: Mad Max: Fury Road",
+          "source": "wikipedia",
+          "note": "2015 film by George Miller"
+        }
+      ]
+    },
+    {
+      "name": "Furiosa: A Mad Max Saga",
+      "kind": "film_tv_music",
+      "description": "The 2024 Fury Road follow-up, mentioned as part of the franchise's recent popularity.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Furiosa%3A_A_Mad_Max_Saga",
+          "label": "Wikipedia: Furiosa: A Mad Max Saga",
+          "source": "wikipedia",
+          "note": "2024 film by George Miller"
+        }
+      ]
+    },
+    {
+      "name": "Need for Speed",
+      "kind": "game",
+      "description": "Racing franchise Mike compares to car-destruction expectations; he has not seen the movie.",
+      "timestamp": "03:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Need_for_Speed",
+          "label": "Wikipedia: Need for Speed",
+          "source": "wikipedia",
+          "note": "Racing video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Interceptor",
+      "kind": "other",
+      "description": "Max's black Pursuit Special car, the iconic vehicle driven in the game.",
+      "timestamp": "03:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pursuit_Special",
+          "label": "Wikipedia: Pursuit Special",
+          "source": "wikipedia",
+          "note": "Fictional automobile in the Mad Max franchise"
+        }
+      ]
+    },
+    {
+      "name": "Hot Wheels",
+      "kind": "other",
+      "description": "Toy cars the game's cartoony Interceptor graphics resemble.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hot_Wheels",
+          "label": "Wikipedia: Hot Wheels",
+          "source": "wikipedia",
+          "note": "Brand of scale model cars by Mattel"
+        }
+      ]
+    },
+    {
+      "name": "Twisted Metal",
+      "kind": "game",
+      "description": "Vehicular combat series the game resembles, years before its debut.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twisted_Metal",
+          "label": "Wikipedia: Twisted Metal",
+          "source": "wikipedia",
+          "note": "Vehicular combat video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Earlier NES game with a similar post-apocalyptic world, covered in a previous episode.",
+      "timestamp": "10:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Batman: Arkham",
+      "kind": "game",
+      "description": "Combat style the 2015 Mad Max game borrowed for its on-foot sections.",
+      "timestamp": "06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman%3A_Arkham",
+          "label": "Wikipedia: Batman: Arkham",
+          "source": "wikipedia",
+          "note": "Superhero video game series"
+        }
+      ]
+    },
+    {
+      "name": "Four Score",
+      "kind": "hardware",
+      "description": "NES four-player adapter; the hosts wish the arena mode had used it.",
+      "timestamp": "14:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        }
+      ]
+    },
+    {
+      "name": "Outlander",
+      "kind": "game",
+      "description": "16-bit vehicular combat game for SNES and Genesis, originally a Mad Max game before the license was lost.",
+      "timestamp": "20:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Outlander_(video_game)",
+          "label": "Wikipedia: Outlander (video game)",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/outlander/",
+          "label": "Outlander - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.gamesthatwerent.com/2022/12/outlander/",
+          "label": "Outlander - Games That Weren't",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console that received Outlander.",
+      "timestamp": "20:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console that received Outlander.",
+      "timestamp": "20:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max (2015 video game)",
+      "kind": "game",
+      "description": "The only other released Mad Max game, from Avalanche Studios, developed alongside Fury Road.",
+      "timestamp": "20:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_(2015_video_game)",
+          "label": "Wikipedia: Mad Max (2015 video game)",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Mad_Max_2015",
+          "label": "Mad Max 2015 - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://uproxx.com/edge/how-a-forgotten-mad-max-video-game-ties-into-furiosa",
+          "label": "How a Forgotten Mad Max Video Game Ties Into Furiosa",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rage 2",
+      "kind": "game",
+      "description": "Open-world game the hosts say feels like Fury Road and later Mad Max.",
+      "timestamp": "21:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rage_2",
+          "label": "Wikipedia: Rage 2",
+          "source": "wikipedia",
+          "note": "First-person shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Fallout 3",
+      "kind": "game",
+      "description": "Game whose marketing leaned on Mad Max imagery.",
+      "timestamp": "22:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_3",
+          "label": "Wikipedia: Fallout 3",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Immortan Joe",
+      "kind": "person",
+      "description": "Fury Road villain whose son is the main villain of the 2015 game.",
+      "timestamp": "22:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Immortan_Joe",
+          "label": "Wikipedia: Immortan Joe",
+          "source": "wikipedia",
+          "note": "Antagonist of Mad Max: Fury Road"
+        }
+      ]
+    },
+    {
+      "name": "The Terminator",
+      "kind": "film_tv_music",
+      "description": "Another 80s action franchise the hosts say suits games but has few good ones.",
+      "timestamp": "24:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Terminator",
+          "label": "Wikipedia: The Terminator",
+          "source": "wikipedia",
+          "note": "1984 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "Gilligan's Island",
+      "kind": "game",
+      "description": "Previous NES episode's licensed game, compared to Mad Max.",
+      "timestamp": "26:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Gilligan's_Island",
+          "label": "Wikipedia: The Adventures of Gilligan's Island",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "game",
+      "description": "Movie tie-in approach of loosely retelling the story, cited as a bad model.",
+      "timestamp": "27:45",
+      "links": [],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Series the hosts wish Mad Max's wasteland had resembled with backtracking exploration.",
+      "timestamp": "26:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid",
+          "label": "Wikipedia: Metroid",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list voted on at the end of each episode.",
+      "timestamp": "26:08",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary",
+      "kind": "game",
+      "description": "Next week's episode.",
+      "timestamp": "30:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+          "label": "Wikipedia: Pictionary (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Dick Tracy",
+      "kind": "game",
+      "description": "Upcoming episode's franchise; Joe is nominated to consume the media.",
+      "timestamp": "30:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dick_Tracy_(video_game)",
+          "label": "Wikipedia: Dick Tracy (video game)",
+          "source": "wikipedia",
+          "note": "Video game"
+        }
+      ],
+      "episode_key": "349-dick-tracy",
+      "episode_title": "Dick Tracy"
+    },
+    {
+      "name": "Dick Tracy (comic strip)",
+      "kind": "other",
+      "description": "Newspaper comic strip the hosts discuss.",
+      "timestamp": "30:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dick_Tracy",
+          "label": "Wikipedia: Dick Tracy",
+          "source": "wikipedia",
+          "note": "American comic strip starting 1931"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "other",
+      "description": "Superman and Spider-Man newspaper comics mentioned in the aside.",
+      "timestamp": "31:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Amazing_Spider-Man_(comic_strip)",
+          "label": "Wikipedia: The Amazing Spider-Man (comic strip)",
+          "source": "wikipedia",
+          "note": "1977–2019 daily comic strip"
+        }
+      ]
+    },
+    {
+      "name": "Superman",
+      "kind": "other",
+      "description": "Superman newspaper comic mentioned in the aside.",
+      "timestamp": "31:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Superman_(comic_strip)",
+          "label": "Wikipedia: Superman (comic strip)",
+          "source": "wikipedia",
+          "note": "American comic strip by Jerry Siegel and Joe Shuster"
+        }
+      ],
+      "episode_key": "152-superman",
+      "episode_title": "Superman"
+    }
+  ]
+}

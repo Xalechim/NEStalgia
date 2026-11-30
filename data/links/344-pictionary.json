@@ -1,0 +1,423 @@
+{
+  "episode": 344,
+  "title": "344 - Pictionary",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "66b8cb4afe1c",
+  "items": [
+    {
+      "name": "Pictionary (NES)",
+      "kind": "game",
+      "description": "This episode's game: LJN's 1990 NES version of the drawing board game, with a minigame mode and a D-pad drawing mode.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+          "label": "Wikipedia: Pictionary (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/34729/pictionary-the-game-of-video-quick-draw/",
+          "label": "MobyGames: Pictionary: The Game of Video Quick Draw",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Pictionary%20-%20The%20Game%20of%20Video%20Quick%20Draw%20%28USA%29_text.pdf",
+          "label": "Game manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary (board game)",
+      "kind": "other",
+      "description": "The party drawing board game the NES cartridge adapts, played with paper and pencil.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary",
+          "label": "Wikipedia: Pictionary",
+          "source": "wikipedia",
+          "note": "Word guessing game"
+        }
+      ]
+    },
+    {
+      "name": "Jackbox Party Pack",
+      "kind": "game",
+      "description": "Modern party game series compared to Pictionary as a game built for video play.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Jackbox_Party_Pack",
+          "label": "Wikipedia: The Jackbox Party Pack",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Chess",
+      "kind": "other",
+      "description": "Mentioned as a board game that already got video versions.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess",
+          "label": "Wikipedia: Chess",
+          "source": "wikipedia",
+          "note": "Traditional board game for two players"
+        }
+      ]
+    },
+    {
+      "name": "Monopoly",
+      "kind": "game",
+      "description": "Board game they expect to reach the NES, and which they later played on PlayStation 5.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+          "label": "Wikipedia: Monopoly (game)",
+          "source": "wikipedia",
+          "note": "Property-trading board game"
+        }
+      ]
+    },
+    {
+      "name": "Scrabble",
+      "kind": "other",
+      "description": "Another board game that will eventually get an NES version.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scrabble",
+          "label": "Wikipedia: Scrabble",
+          "source": "wikipedia",
+          "note": "Crossword-style word making board game"
+        }
+      ]
+    },
+    {
+      "name": "Yahtzee",
+      "kind": "other",
+      "description": "Dice game compared to Pictionary as a video version that only rolls dice and does the math.",
+      "timestamp": "01:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yahtzee",
+          "label": "Wikipedia: Yahtzee",
+          "source": "wikipedia",
+          "note": "Dice game by Milton Bradley"
+        }
+      ]
+    },
+    {
+      "name": "Octodad",
+      "kind": "game",
+      "description": "Game with deliberately clumsy controls, compared to drawing with the NES pen.",
+      "timestamp": "04:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Octodad%3A_Dadliest_Catch",
+          "label": "Wikipedia: Octodad: Dadliest Catch",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game & Watch",
+      "kind": "hardware",
+      "description": "Nintendo handhelds; the Fire Rescue minigame resembles the Game & Watch title where you catch people jumping from a building.",
+      "timestamp": "10:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_%26_Watch",
+          "label": "Wikipedia: Game & Watch",
+          "source": "wikipedia",
+          "note": "Series of handheld electronic games by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Mario Party",
+      "kind": "game",
+      "description": "Board-and-minigame series compared to the NES Pictionary's board mode.",
+      "timestamp": "13:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Party",
+          "label": "Wikipedia: Mario Party",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used in a hypothetical of Mario Party-style minigames replaced by small Super Mario Bros. levels.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "The Paint Invaders minigame is essentially this arcade classic with enemies rising upward.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Space Invaders company, joked to hold a patent on enemies descending the screen.",
+      "timestamp": "14:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Another One Bites the Dust",
+      "kind": "film_tv_music",
+      "description": "Queen song the hosts think the Fire Rescue music resembles.",
+      "timestamp": "16:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Another_One_Bites_the_Dust",
+          "label": "Wikipedia: Another One Bites the Dust",
+          "source": "wikipedia",
+          "note": "1980 single by Queen"
+        }
+      ]
+    },
+    {
+      "name": "Tim Follin",
+      "kind": "person",
+      "description": "Composer of the game's celebrated title theme and music, whose tracks have appeared on earlier episodes.",
+      "timestamp": "17:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tim_Follin",
+          "label": "Wikipedia: Tim Follin",
+          "source": "wikipedia",
+          "note": "English video game music composer"
+        },
+        {
+          "url": "https://www.mobygames.com/person/56818/tim-follin/credits/sort:genre/",
+          "label": "MobyGames: Tim Follin credits",
+          "source": "reference"
+        },
+        {
+          "url": "https://ocremix.org/song/1011",
+          "label": "OC ReMix: Let's Draw a Picture (Pictionary)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "kind": "website_or_article",
+      "description": "AI chatbot Joe used to analyze the list of every possible drawing prompt.",
+      "timestamp": "22:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ChatGPT",
+          "label": "Wikipedia: ChatGPT",
+          "source": "wikipedia",
+          "note": "Generative AI chatbot by OpenAI"
+        }
+      ]
+    },
+    {
+      "name": "Scribblenauts",
+      "kind": "game",
+      "description": "Game where typed words become objects, suggested as an idea for Pictionary's minigames.",
+      "timestamp": "24:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scribblenauts",
+          "label": "Wikipedia: Scribblenauts",
+          "source": "wikipedia",
+          "note": "Series of puzzle video games by 5th Cell"
+        }
+      ]
+    },
+    {
+      "name": "Tabletop Simulator",
+      "kind": "game",
+      "description": "PC game that simulates tabletop games with user mods; the hosts looked for a Pictionary mod.",
+      "timestamp": "25:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tabletop_Simulator",
+          "label": "Wikipedia: Tabletop Simulator",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Aladdin",
+      "kind": "film_tv_music",
+      "description": "Disney film used in a joke about a kids' Disney trivia question on Aladdin's pet monkey.",
+      "timestamp": "26:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+          "label": "Wikipedia: Aladdin (1992 Disney film)",
+          "source": "wikipedia",
+          "note": "1992 animated Disney film"
+        }
+      ]
+    },
+    {
+      "name": "Abu",
+      "kind": "film_tv_music",
+      "description": "Aladdin's monkey, subject of the trick-question joke.",
+      "timestamp": "26:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Disney's_Aladdin_characters",
+          "label": "Wikipedia: List of Disney's Aladdin characters",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "Music game compared to the trombone game for sounding bad on purpose.",
+      "timestamp": "31:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+          "label": "Wikipedia: Guitar Hero",
+          "source": "wikipedia",
+          "note": "Series of rhythm video games"
+        }
+      ]
+    },
+    {
+      "name": "Trombone Champ",
+      "kind": "game",
+      "description": "Rhythm game where playing sounds terrible, compared to the NES drawing's appeal.",
+      "timestamp": "31:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trombone_Champ",
+          "label": "Wikipedia: Trombone Champ",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        }
+      ]
+    },
+    {
+      "name": "Among Us",
+      "kind": "game",
+      "description": "Multiplayer communication game Mike joked Pictionary resembles.",
+      "timestamp": "21:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Among_Us",
+          "label": "Wikipedia: Among Us",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Party",
+      "kind": "game",
+      "description": "Modern party game Mike compared Pictionary to.",
+      "timestamp": "21:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Party",
+          "label": "Wikipedia: Super Mario Party",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 5",
+      "kind": "hardware",
+      "description": "Console on which Mike and Joe played a video game Monopoly.",
+      "timestamp": "33:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+          "label": "Wikipedia: PlayStation 5",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "The Game of Life",
+      "kind": "other",
+      "description": "Board game whose PlayStation version Mike liked.",
+      "timestamp": "34:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Game_of_Life",
+          "label": "Wikipedia: The Game of Life",
+          "source": "wikipedia",
+          "note": "Board game created in 1960"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation (console)",
+      "kind": "hardware",
+      "description": "Original PlayStation, where Mike played the Game of Life.",
+      "timestamp": "34:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list on which the hosts vote at the end of each episode.",
+      "timestamp": "32:19",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

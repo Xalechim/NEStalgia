@@ -1,0 +1,669 @@
+{
+  "episode": 368,
+  "title": "368 - Mission Impossible_Edit",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e0dcd9ed2592",
+  "items": [
+    {
+      "name": "Mission: Impossible (NES)",
+      "kind": "game",
+      "description": "This episode's game, a 1990 top-down spy action game by Konami where you switch between three IMF agents.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_(1990_video_game)",
+          "label": "Wikipedia: Mission: Impossible (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Mission:_Impossible",
+          "label": "Mission: Impossible - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587466-mission-impossible",
+          "label": "Mission: Impossible for NES - GameFAQs",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Mission:_Impossible_(NES)",
+          "label": "Mission: Impossible (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Mission: Impossible (1966 TV series)",
+      "kind": "film_tv_music",
+      "description": "The original 1960s spy TV series that the franchise began with.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_(1966_TV_series)",
+          "label": "Wikipedia: Mission: Impossible (1966 TV series)",
+          "source": "wikipedia",
+          "note": "American television series (1966–1973)"
+        }
+      ]
+    },
+    {
+      "name": "Mission: Impossible (1988 TV series)",
+      "kind": "film_tv_music",
+      "description": "The late-80s revival series, running 1988 to 1990, that the NES game is based on.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_(1988_TV_series)",
+          "label": "Wikipedia: Mission: Impossible (1988 TV series)",
+          "source": "wikipedia",
+          "note": "1988 television series"
+        }
+      ]
+    },
+    {
+      "name": "Mission: Impossible (film series)",
+      "kind": "film_tv_music",
+      "description": "The Tom Cruise movie franchise, now a big Paramount brand, which the hosts discuss and compare to James Bond.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_(film_series)",
+          "label": "Wikipedia: Mission: Impossible (film series)",
+          "source": "wikipedia",
+          "note": "Action spy film series"
+        }
+      ]
+    },
+    {
+      "name": "Mission: Impossible (1996 film)",
+      "kind": "film_tv_music",
+      "description": "The first Tom Cruise movie, directed by Brian De Palma.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_(film)",
+          "label": "Wikipedia: Mission: Impossible (film)",
+          "source": "wikipedia",
+          "note": "1996 film by Brian De Palma"
+        }
+      ]
+    },
+    {
+      "name": "Tom Cruise",
+      "kind": "person",
+      "description": "Star of the Mission: Impossible movies as Ethan Hunt.",
+      "timestamp": "01:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "label": "Wikipedia: Tom Cruise",
+          "source": "wikipedia",
+          "note": "American actor and film producer (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Paramount",
+      "kind": "company",
+      "description": "Studio behind the Mission: Impossible movie franchise.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paramount_Pictures",
+          "label": "Wikipedia: Paramount Pictures",
+          "source": "wikipedia",
+          "note": "American film and distribution company"
+        }
+      ]
+    },
+    {
+      "name": "Brian De Palma",
+      "kind": "person",
+      "description": "Director of the first Mission: Impossible film, also known for Blow Out and Scarface.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brian_De_Palma",
+          "label": "Wikipedia: Brian De Palma",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1940)"
+        }
+      ]
+    },
+    {
+      "name": "John Woo",
+      "kind": "person",
+      "description": "Director of Mission: Impossible 2.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Woo",
+          "label": "Wikipedia: John Woo",
+          "source": "wikipedia",
+          "note": "Hong Kong filmmaker (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "J. J. Abrams",
+      "kind": "person",
+      "description": "Director of Mission: Impossible III.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/J._J._Abrams",
+          "label": "Wikipedia: J. J. Abrams",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "Brad Bird",
+      "kind": "person",
+      "description": "Director of Mission: Impossible - Ghost Protocol.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brad_Bird",
+          "label": "Wikipedia: Brad Bird",
+          "source": "wikipedia",
+          "note": "American filmmaker, animator, and voice actor (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Blow Out",
+      "kind": "film_tv_music",
+      "description": "A De Palma thriller mentioned as one of his other films.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blow_Out",
+          "label": "Wikipedia: Blow Out",
+          "source": "wikipedia",
+          "note": "1981 film by Brian De Palma"
+        }
+      ]
+    },
+    {
+      "name": "Scarface (1983 film)",
+      "kind": "film_tv_music",
+      "description": "A De Palma film mentioned alongside Blow Out.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scarface_(1983_film)",
+          "label": "Wikipedia: Scarface (1983 film)",
+          "source": "wikipedia",
+          "note": "1983 American film by Brian De Palma"
+        }
+      ]
+    },
+    {
+      "name": "James Bond",
+      "kind": "film_tv_music",
+      "description": "The British spy franchise the hosts compare to Mission: Impossible.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "Simon Pegg",
+      "kind": "person",
+      "description": "Comic-relief actor in the later Mission: Impossible movies.",
+      "timestamp": "04:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Pegg",
+          "label": "Wikipedia: Simon Pegg",
+          "source": "wikipedia",
+          "note": "English actor (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "21 Jump Street",
+      "kind": "film_tv_music",
+      "description": "A TV show turned movie, compared to learning Mission: Impossible was a TV show first.",
+      "timestamp": "05:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/21_Jump_Street",
+          "label": "Wikipedia: 21 Jump Street",
+          "source": "wikipedia",
+          "note": "American police procedural television series (1987–1991)"
+        }
+      ]
+    },
+    {
+      "name": "The Man from U.N.C.L.E.",
+      "kind": "film_tv_music",
+      "description": "A 1960s spy TV show compared to the original Mission: Impossible series.",
+      "timestamp": "05:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Man_from_U.N.C.L.E.",
+          "label": "Wikipedia: The Man from U.N.C.L.E.",
+          "source": "wikipedia",
+          "note": "American television spy drama series (1964–1968)"
+        }
+      ]
+    },
+    {
+      "name": "NCIS",
+      "kind": "film_tv_music",
+      "description": "Modern crime drama used to show how dated older spy shows feel.",
+      "timestamp": "06:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NCIS_(TV_series)",
+          "label": "Wikipedia: NCIS (TV series)",
+          "source": "wikipedia",
+          "note": "American television series (since 2003)"
+        }
+      ]
+    },
+    {
+      "name": "Mission: Impossible theme",
+      "kind": "film_tv_music",
+      "description": "The iconic theme tune, from the TV show and used in the movies, which opens the game.",
+      "timestamp": "07:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Theme_from_Mission%3A_Impossible",
+          "label": "Wikipedia: Theme from Mission: Impossible",
+          "source": "wikipedia",
+          "note": "American television theme music"
+        }
+      ]
+    },
+    {
+      "name": "Maniac Mansion",
+      "kind": "game",
+      "description": "Last week's episode, whose item and number randomization is compared to this game.",
+      "timestamp": "08:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Maniac_Mansion",
+          "label": "Wikipedia: Maniac Mansion",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "367-maniac-mansion",
+      "episode_title": "Maniac Mansion"
+    },
+    {
+      "name": "SPECTRE",
+      "kind": "company",
+      "description": "The James Bond villain organization compared to this game's Sinister Seven.",
+      "timestamp": "09:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SPECTRE",
+          "label": "Wikipedia: SPECTRE",
+          "source": "wikipedia",
+          "note": "Fictional organisation in the James Bond franchise"
+        }
+      ]
+    },
+    {
+      "name": "Mini-Me",
+      "kind": "film_tv_music",
+      "description": "Austin Powers villain sidekick, joked about when the game's villains seem silly.",
+      "timestamp": "09:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mini-Me",
+          "label": "Wikipedia: Mini-Me",
+          "source": "wikipedia",
+          "note": "Character in the Austin Powers films"
+        }
+      ]
+    },
+    {
+      "name": "Cold War",
+      "kind": "event_or_term",
+      "description": "The era whose outwardly villainous enemies the hosts say the game reflects.",
+      "timestamp": "09:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cold_War",
+          "label": "Wikipedia: Cold War",
+          "source": "wikipedia",
+          "note": "1947–1991 geopolitical rivalry between US and USSR"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto V",
+      "kind": "game",
+      "description": "Compared for how it switches between characters, unlike this game's tag-in system.",
+      "timestamp": "10:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_V",
+          "label": "Wikipedia: Grand Theft Auto V",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Vince McMahon",
+      "kind": "person",
+      "description": "His wrestling-walk shoulder swing is compared to the agents' walk animation.",
+      "timestamp": "11:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vince_McMahon",
+          "label": "Wikipedia: Vince McMahon",
+          "source": "wikipedia",
+          "note": "American professional wrestling promoter (born 1945)"
+        }
+      ]
+    },
+    {
+      "name": "Hotline Miami",
+      "kind": "game",
+      "description": "Top-down game whose look the hosts compare to this game's visual style.",
+      "timestamp": "11:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hotline_Miami",
+          "label": "Wikipedia: Hotline Miami",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania III: Dracula's Curse",
+      "kind": "game",
+      "description": "Earlier episode game, also with swappable characters with different abilities.",
+      "timestamp": "12:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_III%3A_Dracula's_Curse",
+          "label": "Wikipedia: Castlevania III: Dracula's Curse",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "357-castlevania-iii-draculas-curse",
+      "episode_title": "Castlevania III: Dracula's Curse"
+    },
+    {
+      "name": "Dick Tracy (video game)",
+      "kind": "game",
+      "description": "Earlier NES game whose fixed item order the hosts contrast with this game's randomization.",
+      "timestamp": "31:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dick_Tracy_(video_game)",
+          "label": "Wikipedia: Dick Tracy (video game)",
+          "source": "wikipedia",
+          "note": "Video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "The stealth NES game this one resembles in engine and design.",
+      "timestamp": "38:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "GamePro",
+      "kind": "website_or_article",
+      "description": "The magazine that gave this game a perfect 25 out of 25.",
+      "timestamp": "37:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GamePro",
+          "label": "Wikipedia: GamePro",
+          "source": "wikipedia",
+          "note": "American video game magazine"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "description": "Example of a once-groundbreaking game compared to how this one's praise has aged.",
+      "timestamp": "39:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "GoldenEye 007",
+      "kind": "game",
+      "description": "Another once-revolutionary game that is less fun to play now.",
+      "timestamp": "39:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GoldenEye_007",
+          "label": "Wikipedia: GoldenEye 007",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        },
+        {
+          "url": "https://www.lemon64.com/game/impossible-mission",
+          "label": "Impossible Mission - Lemon64",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Impossible Mission",
+      "kind": "game",
+      "description": "1984 Epyx spy game that came out as a rival series with a reversed name.",
+      "timestamp": "39:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Impossible_Mission",
+          "label": "Wikipedia: Impossible Mission",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "The home computer Impossible Mission originally ran on.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Joked about while asking if anyone played Impossible Mission on it.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        },
+        {
+          "url": "https://tcrf.net/Mission:_Impossible_(Nintendo_64)",
+          "label": "Mission: Impossible (Nintendo 64) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console of the 1998 Mission: Impossible game, joked about next to the C64.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/gba/582186-mission-impossible-operation-surma",
+          "label": "Mission: Impossible: Operation Surma - GameFAQs",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Mission: Impossible (1998 video game)",
+      "kind": "game",
+      "description": "The 1998 movie tie-in for N64, PS1 and Game Boy Color with a face-stealing disguise mechanic.",
+      "timestamp": "41:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_(1998_video_game)",
+          "label": "Wikipedia: Mission: Impossible (1998 video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Color",
+      "kind": "hardware",
+      "description": "Handheld that got a separate game with the same name as the 1998 title.",
+      "timestamp": "42:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+          "label": "Wikipedia: Game Boy Color",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Mission: Impossible – Operation Surma",
+      "kind": "game",
+      "description": "2003 stealth game for GameCube, PS2, Xbox and GBA, in the Splinter Cell style.",
+      "timestamp": "42:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mission%3A_Impossible_%E2%80%93_Operation_Surma",
+          "label": "Wikipedia: Mission: Impossible – Operation Surma",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "Stealth series the hosts say Operation Surma leans on.",
+      "timestamp": "43:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)",
+          "label": "Wikipedia: Metal Gear Solid (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Splinter Cell",
+      "kind": "game",
+      "description": "Stealth franchise also compared to Operation Surma.",
+      "timestamp": "44:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Clancy's_Splinter_Cell",
+          "label": "Wikipedia: Tom Clancy's Splinter Cell",
+          "source": "wikipedia",
+          "note": "Stealth video game series"
+        }
+      ]
+    },
+    {
+      "name": "Hitman",
+      "kind": "game",
+      "description": "Stealth franchise also compared to Operation Surma.",
+      "timestamp": "44:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hitman_(franchise)",
+          "label": "Wikipedia: Hitman (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Com Truise",
+      "kind": "person",
+      "description": "Synthwave musician, joked about as a legally distinct Tom Cruise.",
+      "timestamp": "44:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Com_Truise",
+          "label": "Wikipedia: Com Truise",
+          "source": "wikipedia",
+          "note": "American electronic musician and DJ (born 1985)"
+        }
+      ]
+    },
+    {
+      "name": "NES Play Action Football",
+      "kind": "game",
+      "description": "Next week's game, whose box says Nintendo and NES many times.",
+      "timestamp": "49:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Play_Action_Football",
+          "label": "Wikipedia: NES Play Action Football",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "369-nes-play-action-football",
+      "episode_title": "NES Play Action Football"
+    }
+  ]
+}

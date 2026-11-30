@@ -1,0 +1,584 @@
+{
+  "episode": 355,
+  "title": "355 - Battle Tank",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "920c6b6f312d",
+  "items": [
+    {
+      "name": "Garry Kitchen's Battletank",
+      "kind": "game",
+      "description": "The episode's game: a first-person NES tank simulator with missions, a live map and fuel and ammo management.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battletank",
+          "label": "Wikipedia: Battletank",
+          "source": "wikipedia",
+          "note": "1990 video game for NES"
+        },
+        {
+          "url": "https://www.mobygames.com/game/21970",
+          "label": "Garry Kitchen's Battletank - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Battletank%20%28USA%29_text.pdf",
+          "label": "Battletank (USA) manual text - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Garry Kitchen",
+      "kind": "person",
+      "description": "Designer whose name is on the game; the hosts joke about putting your own name in the title.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Garry_Kitchen",
+          "label": "Wikipedia: Garry Kitchen",
+          "source": "wikipedia",
+          "note": "American video game designer"
+        },
+        {
+          "url": "https://www.mobygames.com/person/25192/garry-kitchen/",
+          "label": "Garry Kitchen - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.arcadeattack.co.uk/garry-kitchen/",
+          "label": "Garry Kitchen interview - Arcade Attack",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Garry Kitchen's GameMaker",
+      "kind": "game",
+      "description": "Kitchen's 1985 Commodore 64 tool for making your own games, cited as an early example of his name branding.",
+      "timestamp": "03:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Garry_Kitchen's_GameMaker",
+          "label": "Wikipedia: Garry Kitchen's GameMaker",
+          "source": "wikipedia",
+          "note": "1985 game creation system"
+        },
+        {
+          "url": "https://garrykitchen.com/product_history/garry_kitchens_gamemaker.html",
+          "label": "Garry Kitchen's GameMaker - garrykitchen.com",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "A Boy and His Blob: Trouble on Blobolonia",
+      "kind": "game",
+      "description": "NES game Kitchen worked on with David Crane, whose name is in the full title.",
+      "timestamp": "02:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Boy_and_His_Blob%3A_Trouble_on_Blobolonia",
+          "label": "Wikipedia: A Boy and His Blob: Trouble on Blobolonia",
+          "source": "wikipedia",
+          "note": "1989 NES video game"
+        }
+      ]
+    },
+    {
+      "name": "David Crane",
+      "kind": "person",
+      "description": "Designer of A Boy and His Blob, who worked with Kitchen on it.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Crane_(programmer)",
+          "label": "Wikipedia: David Crane (programmer)",
+          "source": "wikipedia",
+          "note": "American video game designer and programmer (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Sid Meier",
+      "kind": "person",
+      "description": "Famous designer whose name brands his games, compared with Kitchen.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier",
+          "label": "Wikipedia: Sid Meier",
+          "source": "wikipedia",
+          "note": "American game programmer and designer (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Sid Meier's Pirates!",
+      "kind": "game",
+      "description": "Meier's game, discussed as the first to carry his name.",
+      "timestamp": "00:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier's_Pirates!",
+          "label": "Wikipedia: Sid Meier's Pirates!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sid Meier's Civilization",
+      "kind": "game",
+      "description": "Meier's strategy game, debated as to when his name was added to the title.",
+      "timestamp": "00:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_(video_game)",
+          "label": "Wikipedia: Civilization (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Keystone Kapers",
+      "kind": "game",
+      "description": "Atari 2600 game by Kitchen, named in the joking list of his early work.",
+      "timestamp": "01:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Keystone_Kapers",
+          "label": "Wikipedia: Keystone Kapers",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.retrovideogamer.co.uk/rvg-interviews-garry-kitchen",
+          "label": "RVG interviews Garry Kitchen",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong (Atari 2600)",
+      "kind": "game",
+      "description": "Kitchen worked on the Atari 2600 port of Donkey Kong, which did not carry his name.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Console that Kitchen's Donkey Kong port ran on.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer that GameMaker ran on.",
+      "timestamp": "03:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "RPG Maker",
+      "kind": "game",
+      "description": "Game-creation software the hosts grew up with, compared with GameMaker.",
+      "timestamp": "04:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RPG_Maker",
+          "label": "Wikipedia: RPG Maker",
+          "source": "wikipedia",
+          "note": "Video game creation system software series"
+        }
+      ]
+    },
+    {
+      "name": "Dreams",
+      "kind": "game",
+      "description": "PlayStation game-creation platform compared with GameMaker.",
+      "timestamp": "04:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dreams_(video_game)",
+          "label": "Wikipedia: Dreams (video game)",
+          "source": "wikipedia",
+          "note": "2020 video game by Media Molecule"
+        }
+      ]
+    },
+    {
+      "name": "Steel Battalion",
+      "kind": "game",
+      "description": "Mech simulator with a huge controller, which the hosts played at a retro expo.",
+      "timestamp": "10:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steel_Battalion",
+          "label": "Wikipedia: Steel Battalion",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Long Island Retro Gaming Expo",
+      "kind": "event_or_term",
+      "description": "Annual convention where the hosts played the complex mech simulator.",
+      "timestamp": "09:44",
+      "links": [
+        {
+          "url": "https://www.cradleofaviation.org/plan_your_visit/event_calendar.html/event/2024/08/11/long-island-retro-gaming-expo",
+          "label": "Long Island Retro Gaming Expo - Cradle of Aviation",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Iron Tank",
+      "kind": "game",
+      "description": "Earlier arcade-style top-down tank game on the NES.",
+      "timestamp": "14:06",
+      "links": [],
+      "episode_key": "109-iron-tank",
+      "episode_title": "IRON TANK"
+    },
+    {
+      "name": "Battlezone",
+      "kind": "game",
+      "description": "Vector arcade tank game Joe played as a kid.",
+      "timestamp": "16:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battlezone_(1980_video_game)",
+          "label": "Wikipedia: Battlezone (1980 video game)",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ]
+    },
+    {
+      "name": "Halo",
+      "kind": "game",
+      "description": "Joe's favorite tank memory, with simple controls and unlimited ammo.",
+      "timestamp": "16:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo%3A_Combat_Evolved",
+          "label": "Wikipedia: Halo: Combat Evolved",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "SimCity",
+      "kind": "game",
+      "description": "Sim game that makes you feel you could run a city, used to explain the appeal of simulators.",
+      "timestamp": "17:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimCity",
+          "label": "Wikipedia: SimCity",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Will Wright",
+      "kind": "person",
+      "description": "Creator of SimCity, brought up as a simulator designer.",
+      "timestamp": "17:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Will_Wright_(game_designer)",
+          "label": "Wikipedia: Will Wright (game designer)",
+          "source": "wikipedia",
+          "note": "American video game designer and entrepreneur (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Dirt Rally",
+      "kind": "game",
+      "description": "Hard rally racing sim used as an example of a hardcore sim.",
+      "timestamp": "15:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dirt_Rally",
+          "label": "Wikipedia: Dirt Rally",
+          "source": "wikipedia",
+          "note": "Racing video game"
+        }
+      ]
+    },
+    {
+      "name": "Forza Horizon",
+      "kind": "game",
+      "description": "Arcade racing series used as the easy end of the spectrum.",
+      "timestamp": "15:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Forza_Horizon",
+          "label": "Wikipedia: Forza Horizon",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "NASCAR Heat",
+      "kind": "game",
+      "description": "Racing series described as a middle ground between sim and arcade.",
+      "timestamp": "15:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NASCAR_Heat_(series)",
+          "label": "Wikipedia: NASCAR Heat (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "World of Tanks",
+      "kind": "game",
+      "description": "Modern tank game, mentioned jokingly as not a sponsor.",
+      "timestamp": "19:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_of_Tanks",
+          "label": "Wikipedia: World of Tanks",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Series where Joe has driven a tank in ridiculous fashion.",
+      "timestamp": "19:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Series raised in a tangent about saving potions and speedrunning.",
+      "timestamp": "29:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil 2",
+      "kind": "game",
+      "description": "Game one host replayed trying for an S+ rank.",
+      "timestamp": "30:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_2_(2019_video_game)",
+          "label": "Wikipedia: Resident Evil 2 (2019 video game)",
+          "source": "wikipedia",
+          "note": "Video game remake"
+        }
+      ]
+    },
+    {
+      "name": "Euro Truck Simulator",
+      "kind": "game",
+      "description": "Job-like driving sim used to joke about why people play slow simulators.",
+      "timestamp": "31:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Euro_Truck_Simulator_2",
+          "label": "Wikipedia: Euro Truck Simulator 2",
+          "source": "wikipedia",
+          "note": "2012 video game about driving trucks across Europe"
+        }
+      ]
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "film_tv_music",
+      "description": "TV series about an intelligent car, used for a joke about the tank.",
+      "timestamp": "41:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+          "label": "Wikipedia: Knight Rider (1982 TV series)",
+          "source": "wikipedia",
+          "note": "American crime drama television series (1982–1986)"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "The Simpsons: Bart vs. the Space Mutants",
+      "kind": "game",
+      "description": "NES Simpsons game Kitchen worked on, which the hosts hear is bad.",
+      "timestamp": "38:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons%3A_Bart_vs._the_Space_Mutants",
+          "label": "Wikipedia: The Simpsons: Bart vs. the Space Mutants",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "443-the-simpsons-bart-vs-the-space-mutants",
+      "episode_title": "The Simpsons: Bart vs The Space Mutants"
+    },
+    {
+      "name": "Super Battletank: War in the Gulf",
+      "kind": "game",
+      "description": "Super Nintendo sequel with different mission types.",
+      "timestamp": "42:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Battletank",
+          "label": "Wikipedia: Super Battletank",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/31178",
+          "label": "Garry Kitchen's Super Battletank: War in the Gulf - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://garrykitchen.com/product_history/super_battletank.html",
+          "label": "Super Battletank - garrykitchen.com",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Battletank 2",
+      "kind": "game",
+      "description": "Second Super Nintendo entry in the series.",
+      "timestamp": "42:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Battletank_2",
+          "label": "Wikipedia: Super Battletank 2",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Call of Duty: Warzone",
+      "kind": "game",
+      "description": "Battle royale game one host just played.",
+      "timestamp": "42:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Call_of_Duty%3A_Warzone_(2022_video_game)",
+          "label": "Wikipedia: Call of Duty: Warzone (2022 video game)",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        }
+      ]
+    },
+    {
+      "name": "Absolute Entertainment",
+      "kind": "company",
+      "description": "Publisher of Battletank, founded by Kitchen.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Absolute_Entertainment",
+          "label": "Wikipedia: Absolute Entertainment",
+          "source": "wikipedia",
+          "note": "American video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "The Muppets",
+      "kind": "film_tv_music",
+      "description": "Recent Muppets movie where characters travel by map, compared with the game's map travel.",
+      "timestamp": "09:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Muppets_(2011_film)",
+          "label": "Wikipedia: The Muppets (2011 film)",
+          "source": "wikipedia",
+          "note": "2011 film by James Bobin"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Joked about as the game with the twist that the hero is a girl.",
+      "timestamp": "41:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid",
+          "label": "Wikipedia: Metroid",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used in a joke argument about who you play as.",
+      "timestamp": "41:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    }
+  ]
+}

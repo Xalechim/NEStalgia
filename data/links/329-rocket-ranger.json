@@ -1,0 +1,611 @@
+{
+  "episode": 329,
+  "title": "329 - Rocket Ranger",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "bd3fe60c5484",
+  "items": [
+    {
+      "name": "Rocket Ranger",
+      "kind": "game",
+      "description": "The episode's game: Cinemaware's 1988 Amiga strategy-action title, ported to the NES in 1990 with the Nazis swapped for aliens.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocket_Ranger",
+          "label": "Wikipedia: Rocket Ranger",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/45",
+          "label": "Rocket Ranger - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Rocket_Ranger",
+          "label": "Rocket Ranger - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.gamesdatabase.org/game/nintendo-nes/rocket-ranger",
+          "label": "Rocket Ranger - NES Games Database",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Cinemaware",
+      "kind": "company",
+      "description": "Developer of Rocket Ranger, known for cinematic games inspired by movie genres; it went bankrupt in 1991.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cinemaware",
+          "label": "Wikipedia: Cinemaware",
+          "source": "wikipedia",
+          "note": "Video game developer"
+        }
+      ]
+    },
+    {
+      "name": "The Rocketeer",
+      "kind": "film_tv_music",
+      "description": "The 1991 film the hosts say Rocket Ranger's box pose resembles.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Rocketeer_(film)",
+          "label": "Wikipedia: The Rocketeer (film)",
+          "source": "wikipedia",
+          "note": "1991 film by Joe Johnston"
+        }
+      ]
+    },
+    {
+      "name": "Crimson Skies",
+      "kind": "game",
+      "description": "Old Xbox game whose steampunk vibe one host was reminded of at first.",
+      "timestamp": "01:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crimson_Skies_(video_game)",
+          "label": "Wikipedia: Crimson Skies (video game)",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Defender of the Crown",
+      "kind": "game",
+      "description": "Earlier Cinemaware strategy game, compared to Nobunaga's Ambition and played on the show.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Defender_of_the_Crown",
+          "label": "Wikipedia: Defender of the Crown",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/181",
+          "label": "Defender of the Crown - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "199-defender-of-the-crown",
+      "episode_title": "Defender of the Crown"
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "Koei strategy series the hosts compare Defender of the Crown and Rocket Ranger to.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition",
+          "label": "Wikipedia: Nobunaga's Ambition",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "The Three Stooges",
+      "kind": "game",
+      "description": "Cinemaware's licensed NES game about raising money to save an orphanage.",
+      "timestamp": "02:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Three_Stooges_(video_game)",
+          "label": "Wikipedia: The Three Stooges (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "231-the-three-stooges",
+      "episode_title": "The Three Stooges"
+    },
+    {
+      "name": "The King of Chicago",
+      "kind": "game",
+      "description": "A Cinemaware mob-movie game, not released on the NES.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_King_of_Chicago",
+          "label": "Wikipedia: The King of Chicago",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "SDI",
+      "kind": "game",
+      "description": "Cinemaware's Cold War game about the Strategic Defense Initiative, not released on the NES.",
+      "timestamp": "04:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/S.D.I._(video_game)",
+          "label": "Wikipedia: S.D.I. (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sinbad and the Throne of the Falcon",
+      "kind": "game",
+      "description": "Cinemaware game based on Arabian Nights tales, not on the NES.",
+      "timestamp": "04:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sinbad_and_the_Throne_of_the_Falcon",
+          "label": "Wikipedia: Sinbad and the Throne of the Falcon",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cedric the Entertainer",
+      "kind": "person",
+      "description": "Comedian joked about as the star of the genie movie Sinbad never made.",
+      "timestamp": "04:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cedric_the_Entertainer",
+          "label": "Wikipedia: Cedric the Entertainer",
+          "source": "wikipedia",
+          "note": "American comedian and actor (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "Bionic Commando",
+      "kind": "game",
+      "description": "NES game with the censored exploding Hitler face, referenced as Nintendo's Nazi censorship.",
+      "timestamp": "06:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bionic_Commando_(1988_video_game)",
+          "label": "Wikipedia: Bionic Commando (1988 video game)",
+          "source": "wikipedia",
+          "note": "Platform game"
+        }
+      ],
+      "episode_key": "141-bionic-commando",
+      "episode_title": "Bionic Commando"
+    },
+    {
+      "name": "Groucho Marx",
+      "kind": "person",
+      "description": "Joked to be the mustached man in Bionic Commando's censored face.",
+      "timestamp": "07:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Groucho_Marx",
+          "label": "Wikipedia: Groucho Marx",
+          "source": "wikipedia",
+          "note": "American comedian (1890–1977)"
+        }
+      ]
+    },
+    {
+      "name": "Amiga",
+      "kind": "hardware",
+      "description": "Commodore computer where Rocket Ranger originally appeared, with the Nazi storyline.",
+      "timestamp": "07:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiga",
+          "label": "Wikipedia: Amiga",
+          "source": "wikipedia",
+          "note": "Family of personal computers sold by Commodore"
+        }
+      ]
+    },
+    {
+      "name": "Steampunk",
+      "kind": "event_or_term",
+      "description": "Genre label the hosts debate for Rocket Ranger's look, alongside dieselpunk and ray gun gothic.",
+      "timestamp": "07:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steampunk",
+          "label": "Wikipedia: Steampunk",
+          "source": "wikipedia",
+          "note": "Subgenre of science fiction"
+        }
+      ]
+    },
+    {
+      "name": "Dieselpunk",
+      "kind": "event_or_term",
+      "description": "Genre inspired by the World War eras, which one host says fits Rocket Ranger.",
+      "timestamp": "07:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dieselpunk",
+          "label": "Wikipedia: Dieselpunk",
+          "source": "wikipedia",
+          "note": "Subgenre of science fiction"
+        }
+      ]
+    },
+    {
+      "name": "Cyberman",
+      "kind": "film_tv_music",
+      "description": "Doctor Who cyborg villains that the Rocket Ranger sprite reminded a host of.",
+      "timestamp": "07:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cyberman",
+          "label": "Wikipedia: Cyberman",
+          "source": "wikipedia",
+          "note": "Fictional race of cyborgs from Doctor Who"
+        }
+      ]
+    },
+    {
+      "name": "Wolfenstein",
+      "kind": "game",
+      "description": "Game series that Germany long restricted from showing Nazi imagery, explaining the changes.",
+      "timestamp": "09:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolfenstein",
+          "label": "Wikipedia: Wolfenstein",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Risk",
+      "kind": "game",
+      "description": "Board game the hosts compare the strategy portion to.",
+      "timestamp": "09:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Risk_(game)",
+          "label": "Wikipedia: Risk (game)",
+          "source": "wikipedia",
+          "note": "1957 map-based war board game"
+        }
+      ]
+    },
+    {
+      "name": "XCOM",
+      "kind": "game",
+      "description": "Alien-defense strategy series the base and agent management reminded hosts of.",
+      "timestamp": "20:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/XCOM",
+          "label": "Wikipedia: XCOM",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Punch-Out!!",
+      "kind": "game",
+      "description": "Boxing game compared to Rocket Ranger's simplified fistfight sequences.",
+      "timestamp": "21:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Arcade shooter compared to the temple shooting stage.",
+      "timestamp": "23:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Run-and-gun NES game mentioned when describing a stage.",
+      "timestamp": "23:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Friday the 13th",
+      "kind": "game",
+      "description": "NES game where Jason's appearance was called an earlier jump scare.",
+      "timestamp": "28:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_the_13th_(1989_video_game)",
+          "label": "Wikipedia: Friday the 13th (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "161-friday-the-13th",
+      "episode_title": "Friday the 13th"
+    },
+    {
+      "name": "Sweet Home",
+      "kind": "game",
+      "description": "Horror game whose flying chairs a host counts as a jump scare, covered on Nostalgia Bites.",
+      "timestamp": "28:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sweet_Home_(video_game)",
+          "label": "Wikipedia: Sweet Home (video game)",
+          "source": "wikipedia",
+          "note": "1989 role-playing video game"
+        }
+      ],
+      "episode_key": "nb-022-sweet-home",
+      "episode_title": "Sweet Home"
+    },
+    {
+      "name": "Flash Gordon",
+      "kind": "film_tv_music",
+      "description": "Space adventure serial the hosts describe as a quarterback who goes to space.",
+      "timestamp": "31:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flash_Gordon",
+          "label": "Wikipedia: Flash Gordon",
+          "source": "wikipedia",
+          "note": "Comic strip character created 1934"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "NES game used to ask if text scenes would have been welcomed there.",
+      "timestamp": "32:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Rocket Ranger Reloaded",
+      "kind": "game",
+      "description": "The 2014 Kickstarter remake, funded then canceled in 2015 with refunds.",
+      "timestamp": "34:06",
+      "links": [
+        {
+          "url": "https://cliqist.com/2015/11/08/rocket-ranger-reloaded-grounded-kickstarter-backers-get-refunds/",
+          "label": "Rocket Ranger Reloaded grounded, backers get refunds - Cliqist",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Last Guardian",
+      "kind": "game",
+      "description": "Long-delayed game joked about as a cancellation trailer punchline.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Last_Guardian",
+          "label": "Wikipedia: The Last Guardian",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy XV",
+      "kind": "game",
+      "description": "Game whose DLC cancellation announcement a host vaguely recalls.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_XV",
+          "label": "Wikipedia: Final Fantasy XV",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Commodore computer one host thinks of first, rather than the Amiga.",
+      "timestamp": "36:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Malibu Comics",
+      "kind": "company",
+      "description": "Publisher of a five-issue Rocket Ranger comic in 1991.",
+      "timestamp": "36:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Malibu_Comics",
+          "label": "Wikipedia: Malibu Comics",
+          "source": "wikipedia",
+          "note": "Former comic book company now part of Marvel Comics"
+        }
+      ]
+    },
+    {
+      "name": "Rocket Ranger comic",
+      "kind": "other",
+      "description": "Five-issue comic series based on the game, left on a cliffhanger.",
+      "timestamp": "36:49",
+      "links": [
+        {
+          "url": "https://mycomicshop.com/search?TID=149401",
+          "label": "Rocket Ranger (1991) comic books",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Marvel Comics",
+      "kind": "company",
+      "description": "Used as a comparison for how minor Malibu Comics was.",
+      "timestamp": "37:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_Comics",
+          "label": "Wikipedia: Marvel Comics",
+          "source": "wikipedia",
+          "note": "American comic book publisher"
+        }
+      ]
+    },
+    {
+      "name": "Sid Meier's Pirates!",
+      "kind": "game",
+      "description": "Strategy and adventure game a host compares Rocket Ranger unfavorably to.",
+      "timestamp": "41:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier's_Pirates!",
+          "label": "Wikipedia: Sid Meier's Pirates!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Paradox Interactive",
+      "kind": "company",
+      "description": "Grand strategy game publisher a host plays.",
+      "timestamp": "40:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paradox_Interactive",
+          "label": "Wikipedia: Paradox Interactive",
+          "source": "wikipedia",
+          "note": "Swedish video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Shingen the Ruler",
+      "kind": "game",
+      "description": "Next week's game, which surprisingly has no Wikipedia page.",
+      "timestamp": "43:24",
+      "links": [
+        {
+          "url": "https://mobygames.com/game/8445/shingen-the-ruler",
+          "label": "Shingen the Ruler - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Shingen_the_Ruler",
+          "label": "Shingen the Ruler - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "330-shingen-the-ruler",
+      "episode_title": "Shingen The Ruler"
+    },
+    {
+      "name": "Rad Racer II",
+      "kind": "game",
+      "description": "NES game that only has a section on the Rad Racer Wikipedia page.",
+      "timestamp": "43:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "328-rad-racer-ii",
+      "episode_title": "Rad Racer II"
+    },
+    {
+      "name": "Wikipedia",
+      "kind": "website_or_article",
+      "description": "Site the hosts joke about for lacking a Shingen the Ruler page.",
+      "timestamp": "43:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wikipedia",
+          "label": "Wikipedia: Wikipedia",
+          "source": "wikipedia",
+          "note": "Free online crowdsourced encyclopedia"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's ranked vote list, where Rocket Ranger got three no votes.",
+      "timestamp": "38:30",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

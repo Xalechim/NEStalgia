@@ -1,0 +1,530 @@
+{
+  "episode": 328,
+  "title": "328 - Rad Racer II",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a10664f273b0",
+  "items": [
+    {
+      "name": "Rad Racer II",
+      "kind": "game",
+      "description": "This episode's game: Square's 1990 NES sequel with a Ferrari, checkpoint racing and a turbo boost start.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.hardcoregaming101.net/rad-racer-ii/",
+          "label": "Rad Racer II - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/18283",
+          "label": "Rad Racer II - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Rad_Racer_II",
+          "label": "Rad Racer II - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "The 1987 original, which had two cars and 3D glasses support; covered in episode 77.",
+      "timestamp": "01:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Rad_Racer",
+          "label": "Rad Racer - Giant Bomb",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "077-rad-racer",
+      "episode_title": "RAD RACER"
+    },
+    {
+      "name": "Square",
+      "kind": "company",
+      "description": "The developer of Rad Racer and Rad Racer II, soon better known for Final Fantasy.",
+      "timestamp": "02:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_(video_game_company)",
+          "label": "Wikipedia: Square (video game company)",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Square's RPG series; its early success explains why Rad Racer never got a third game.",
+      "timestamp": "02:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Hironobu Sakaguchi",
+      "kind": "person",
+      "description": "Square designer who reportedly saw Final Fantasy as his last project if it failed.",
+      "timestamp": "04:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hironobu_Sakaguchi",
+          "label": "Wikipedia: Hironobu Sakaguchi",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Earlier NES pseudo-3D driving game, on a motorcycle, mentioned as a predecessor.",
+      "timestamp": "05:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Ferrari",
+      "kind": "company",
+      "description": "The car maker whose style of car is the only vehicle in Rad Racer II.",
+      "timestamp": "06:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ferrari",
+          "label": "Wikipedia: Ferrari",
+          "source": "wikipedia",
+          "note": "Italian luxury sports car manufacturer"
+        }
+      ]
+    },
+    {
+      "name": "Formula One",
+      "kind": "event_or_term",
+      "description": "The open-wheel racing style of the second car in the original Rad Racer.",
+      "timestamp": "06:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formula_One",
+          "label": "Wikipedia: Formula One",
+          "source": "wikipedia",
+          "note": "Motorsport championship held worldwide"
+        }
+      ]
+    },
+    {
+      "name": "Michael Andretti's World GP",
+      "kind": "game",
+      "description": "A more simulation-style NES racing game compared against Rad Racer II's depth.",
+      "timestamp": "10:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nakajima_Satoru_F-1_Hero",
+          "label": "Wikipedia: Nakajima Satoru F-1 Hero",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Michael_Andretti%27s_World_GP",
+          "label": "Michael Andretti's World GP - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "325-michael-andrettis-world-gp",
+      "episode_title": "Michael Andretti's World GP"
+    },
+    {
+      "name": "NASCAR",
+      "kind": "event_or_term",
+      "description": "Oval stock car racing, contrasted with Rad Racer II's winding point-to-point courses.",
+      "timestamp": "14:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NASCAR",
+          "label": "Wikipedia: NASCAR",
+          "source": "wikipedia",
+          "note": "American automobile racing company"
+        }
+      ]
+    },
+    {
+      "name": "Stereoscopic 3D glasses",
+      "kind": "event_or_term",
+      "description": "The red and blue 3D glasses of the first Rad Racer, removed in the sequel.",
+      "timestamp": "16:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anaglyph_3D",
+          "label": "Wikipedia: Anaglyph 3D",
+          "source": "wikipedia",
+          "note": "Method of representing images in 3D"
+        }
+      ]
+    },
+    {
+      "name": "Need for Speed",
+      "kind": "game",
+      "description": "Racing franchise quoted in a joke about needing speed.",
+      "timestamp": "17:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Need_for_Speed",
+          "label": "Wikipedia: Need for Speed",
+          "source": "wikipedia",
+          "note": "Racing video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "New York City",
+      "kind": "other",
+      "description": "One of the stages in Rad Racer II depicts New York City.",
+      "timestamp": "19:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_City",
+          "label": "Wikipedia: New York City",
+          "source": "wikipedia",
+          "note": "Most populous city in the United States"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII Rebirth",
+      "kind": "game",
+      "description": "Joked that Rad Racer II should be a minigame in it, since Square owns the rights.",
+      "timestamp": "22:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Rebirth",
+          "label": "Wikipedia: Final Fantasy VII Rebirth",
+          "source": "wikipedia",
+          "note": "2024 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Sony's console, home of Ridge Racer 4 and Chocobo Racing.",
+      "timestamp": "22:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Ridge Racer Type 4",
+      "kind": "game",
+      "description": "PS1 racer whose evenly spaced opponents felt sterile to one host.",
+      "timestamp": "22:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R4%3A_Ridge_Racer_Type_4",
+          "label": "Wikipedia: R4: Ridge Racer Type 4",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "NES racer where each opponent acts independently, unlike Rad Racer II's patterned cars.",
+      "timestamp": "24:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "097-r-c-pro-am",
+      "episode_title": "R.C. PRO-AM"
+    },
+    {
+      "name": "Chocobo Racing",
+      "kind": "game",
+      "description": "Square's 1999 PS1 kart racer, the company's next racing game after Rad Racer II.",
+      "timestamp": "26:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chocobo_Racing",
+          "label": "Wikipedia: Chocobo Racing",
+          "source": "wikipedia",
+          "note": "1999 racing video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/6185/?s=platform",
+          "label": "Chocobo Racing - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart",
+      "kind": "game",
+      "description": "Chocobo Racing is compared to it as a Final Fantasy kart racer.",
+      "timestamp": "26:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart",
+          "label": "Wikipedia: Mario Kart",
+          "source": "wikipedia",
+          "note": "Video game series by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "PocketStation",
+      "kind": "hardware",
+      "description": "Sony's handheld memory card accessory that ran Chocobo World.",
+      "timestamp": "28:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PocketStation",
+          "label": "Wikipedia: PocketStation",
+          "source": "wikipedia",
+          "note": "PlayStation Memory Card and PDA by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "The game Chocobo World was compatible with.",
+      "timestamp": "28:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tamagotchi",
+      "kind": "hardware",
+      "description": "Virtual pet toy compared to the Chocobo World pedometer.",
+      "timestamp": "28:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+          "label": "Wikipedia: Tamagotchi",
+          "source": "wikipedia",
+          "note": "Digital pet toy brand"
+        }
+      ]
+    },
+    {
+      "name": "Chocobo GP",
+      "kind": "game",
+      "description": "Kart racer released on Nintendo Switch in 2022, a modern Chocobo racing game.",
+      "timestamp": "28:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chocobo_GP",
+          "label": "Wikipedia: Chocobo GP",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        },
+        {
+          "url": "https://square-enix-games.com/chocobo-gp",
+          "label": "Chocobo GP - Square Enix",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "The console Chocobo GP is exclusive to.",
+      "timestamp": "28:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Rocket Ranger",
+      "kind": "game",
+      "description": "Next week's episode game.",
+      "timestamp": "32:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocket_Ranger",
+          "label": "Wikipedia: Rocket Ranger",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "329-rocket-ranger",
+      "episode_title": "Rocket Ranger"
+    },
+    {
+      "name": "Road Runner",
+      "kind": "game",
+      "description": "Mistakenly named by a host as next week's game.",
+      "timestamp": "32:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Road_Runner_(video_game)",
+          "label": "Wikipedia: Road Runner (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "SmarterChild",
+      "kind": "other",
+      "description": "Early 2000s chatbot joked about in connection with the Essential Games List.",
+      "timestamp": "32:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SmarterChild",
+          "label": "Wikipedia: SmarterChild",
+          "source": "wikipedia",
+          "note": "Chatbot on AOL instant messenger"
+        }
+      ]
+    },
+    {
+      "name": "The Grapes of Wrath",
+      "kind": "film_tv_music",
+      "description": "John Steinbeck novel joked about as an essential game pick.",
+      "timestamp": "32:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Grapes_of_Wrath",
+          "label": "Wikipedia: The Grapes of Wrath",
+          "source": "wikipedia",
+          "note": "1939 novel by John Steinbeck"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Spirit",
+      "kind": "game",
+      "description": "Recent Essential Games List addition.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Spirit",
+          "label": "Wikipedia: Dragon Spirit",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Chip 'n Dale Rescue Rangers",
+      "kind": "game",
+      "description": "Recent Essential Games List addition.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chip_'n_Dale_Rescue_Rangers_(video_game)",
+          "label": "Wikipedia: Chip 'n Dale Rescue Rangers (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super C",
+      "kind": "game",
+      "description": "Recent Essential Games List addition.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Contra",
+          "label": "Wikipedia: Super Contra",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "303-super-c",
+      "episode_title": "Super C"
+    },
+    {
+      "name": "Terra Cresta",
+      "kind": "game",
+      "description": "Recent Essential Games List addition.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Terra_Cresta",
+          "label": "Wikipedia: Terra Cresta",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "291-terra-cresta",
+      "episode_title": "Terra Cresta"
+    },
+    {
+      "name": "John Steinbeck",
+      "kind": "person",
+      "description": "Author of The Grapes of Wrath, credited as developer in a joke.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Steinbeck",
+          "label": "Wikipedia: John Steinbeck",
+          "source": "wikipedia",
+          "note": "American writer and novelist (1902–1968)"
+        }
+      ]
+    },
+    {
+      "name": "Rad Racer II manual",
+      "kind": "website_or_article",
+      "description": "The manual explains the turbo boost ignition and preview direction indicator.",
+      "timestamp": "08:12",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

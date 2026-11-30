@@ -1,0 +1,592 @@
+{
+  "episode": 361,
+  "title": "361 - Gauntlet II",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "bd41c82f8694",
+  "items": [
+    {
+      "name": "Gauntlet II",
+      "kind": "game",
+      "description": "The episode's game: Atari's four-player dungeon arcade game, ported to the NES in 1990.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gauntlet_II",
+          "label": "Wikipedia: Gauntlet II",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Gauntlet%20II%20%28USA%29_text.pdf",
+          "label": "Gauntlet II NES manual (Internet Archive)",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/3481/",
+          "label": "Gauntlet II - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/gauntlet-2",
+          "label": "Gauntlet II - NES Guide",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Gauntlet",
+      "kind": "game",
+      "description": "The original 1985 arcade game and its NES port, which had two players and a story.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gauntlet_(1985_video_game)",
+          "label": "Wikipedia: Gauntlet (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Gauntlet%20%28USA%29_text.pdf",
+          "label": "Gauntlet NES manual (Internet Archive)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "108-gauntlet",
+      "episode_title": "GAUNTLET"
+    },
+    {
+      "name": "NES Four Score",
+      "kind": "hardware",
+      "description": "Four-player controller adapter the NES needed for Gauntlet II's four-player mode.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        },
+        {
+          "url": "https://nesdev.org/wiki/Four_Score",
+          "label": "Four player adapters - NESdev Wiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NES Satellite",
+      "kind": "hardware",
+      "description": "Nintendo's infrared wireless four-player adapter, which also works with Gauntlet II.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/NES%20Satellite_text.pdf",
+          "label": "NES Satellite manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "WaveBird",
+      "kind": "hardware",
+      "description": "Nintendo's wireless GameCube controller, praised for actually working well.",
+      "timestamp": "02:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WaveBird_Wireless_Controller",
+          "label": "Wikipedia: WaveBird Wireless Controller",
+          "source": "wikipedia",
+          "note": "Radio frequency-based wireless controller for the GameCube"
+        }
+      ]
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "Rhythm series whose wireless guitars suffered timing lag, used as a wireless-controller comparison.",
+      "timestamp": "02:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+          "label": "Wikipedia: Guitar Hero",
+          "source": "wikipedia",
+          "note": "Series of rhythm video games"
+        }
+      ]
+    },
+    {
+      "name": "Magic Johnson's Fast Break",
+      "kind": "game",
+      "description": "NES basketball game recalled as an earlier four-player title, with Magic Johnson dream sequences.",
+      "timestamp": "03:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson's_Fast_Break",
+          "label": "Wikipedia: Magic Johnson's Fast Break",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "289-magic-johnsons-fast-break",
+      "episode_title": "Magic Johnson's Fast Break"
+    },
+    {
+      "name": "The Simpsons arcade game",
+      "kind": "game",
+      "description": "Konami beat-'em-up where up to four players take on the Simpson family.",
+      "timestamp": "01:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons_(video_game)",
+          "label": "Wikipedia: The Simpsons (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "Sega console that got arcade ports, sometimes with matching arcade-style controllers.",
+      "timestamp": "04:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Dreamcast",
+      "kind": "hardware",
+      "description": "Sega console known for arcade ports and unusual controllers.",
+      "timestamp": "04:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dreamcast",
+          "label": "Wikipedia: Dreamcast",
+          "source": "wikipedia",
+          "note": "Sega video game console"
+        }
+      ]
+    },
+    {
+      "name": "Seaman",
+      "kind": "game",
+      "description": "Dreamcast virtual-pet game with a microphone, joked about as an arcade game.",
+      "timestamp": "04:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Seaman_(video_game)",
+          "label": "Wikipedia: Seaman (video game)",
+          "source": "wikipedia",
+          "note": "1999 Sega Dreamcast video game"
+        }
+      ]
+    },
+    {
+      "name": "Crazy Taxi",
+      "kind": "game",
+      "description": "Sega driving game whose home versions added modes beyond the arcade original.",
+      "timestamp": "05:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crazy_Taxi",
+          "label": "Wikipedia: Crazy Taxi",
+          "source": "wikipedia",
+          "note": "Series of racing video games"
+        }
+      ]
+    },
+    {
+      "name": "Adventures of Lolo",
+      "kind": "game",
+      "description": "NES puzzle game compared to Gauntlet II as an expanded version of an original.",
+      "timestamp": "07:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Cited as a game with per-level timers, in a discussion of Gauntlet II's draining health.",
+      "timestamp": "14:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Gauntlet: Seven Sorrows",
+      "kind": "game",
+      "description": "2005 PS2 and Xbox Gauntlet reboot, a 3D hack-and-slash with stronger melee.",
+      "timestamp": "23:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gauntlet%3A_Seven_Sorrows",
+          "label": "Wikipedia: Gauntlet: Seven Sorrows",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/20420",
+          "label": "Gauntlet: Seven Sorrows - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://StrategyWiki.org/wiki/Gauntlet:_Seven_Sorrows",
+          "label": "Gauntlet: Seven Sorrows - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Devil May Cry",
+      "kind": "game",
+      "description": "Capcom action series raised as a possible comparison for Seven Sorrows.",
+      "timestamp": "23:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)",
+          "label": "Wikipedia: Devil May Cry (video game)",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Diablo",
+      "kind": "game",
+      "description": "Action RPG compared to Seven Sorrows, with direct control and less complexity.",
+      "timestamp": "24:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Diablo_(video_game)",
+          "label": "Wikipedia: Diablo (video game)",
+          "source": "wikipedia",
+          "note": "1997 video game developed by Blizzard North"
+        }
+      ]
+    },
+    {
+      "name": "Wizardry",
+      "kind": "game",
+      "description": "Classic dungeon-crawler RPG series cited as the specific meaning of dungeon crawler.",
+      "timestamp": "24:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizardry_(video_game_series)",
+          "label": "Wikipedia: Wizardry (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "XCOM",
+      "kind": "game",
+      "description": "Tactics series where each mission is randomized, compared to Gauntlet II's shuffled levels.",
+      "timestamp": "28:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/XCOM",
+          "label": "Wikipedia: XCOM",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared to Gauntlet II's shuffled levels, like its harder second run.",
+      "timestamp": "28:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario Maker",
+      "kind": "game",
+      "description": "Level-creation game, joked about regarding the submitted Gauntlet II levels.",
+      "timestamp": "30:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker",
+          "label": "Wikipedia: Super Mario Maker",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari Games",
+      "kind": "company",
+      "description": "Arcade company that made Gauntlet and ran contests for Gauntlet II ideas and secret rooms.",
+      "timestamp": "29:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Games",
+          "label": "Wikipedia: Atari Games",
+          "source": "wikipedia",
+          "note": "American arcade game developer"
+        }
+      ]
+    },
+    {
+      "name": "Halo",
+      "kind": "game",
+      "description": "Joked about because Halo skulls offer no prizes, unlike Atari's $5,000 bond contest.",
+      "timestamp": "31:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo_(franchise)",
+          "label": "Wikipedia: Halo (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls",
+      "kind": "game",
+      "description": "RPG series, brought up in a mix-up between Halo skulls and scrolls.",
+      "timestamp": "31:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls",
+          "label": "Wikipedia: The Elder Scrolls",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Warrior II",
+      "kind": "game",
+      "description": "The previous episode's JRPG, contrasted with Gauntlet II's pick-up-and-play design.",
+      "timestamp": "33:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_II",
+          "label": "Wikipedia: Dragon Quest II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "360-dragon-warrior-ii",
+      "episode_title": "Dragon Warrior II"
+    },
+    {
+      "name": "Electronic Gaming Monthly",
+      "kind": "website_or_article",
+      "description": "Magazine that ranked Gauntlet II the third best arcade game of all time in 1997.",
+      "timestamp": "33:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Gaming_Monthly",
+          "label": "Wikipedia: Electronic Gaming Monthly",
+          "source": "wikipedia",
+          "note": "American video game magazine"
+        },
+        {
+          "url": "https://dn790000.ca.archive.org/0/items/electronic-gaming-monthly-issue-100-november-1997_202106/Electronic%20Gaming%20Monthly%20Issue%20100%20%28November%201997%29.pdf",
+          "label": "EGM Issue 100 (November 1997), Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Guessed as EGM's number one arcade game of 1997.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "Arcade basketball game guessed as EGM's number two, which Jordan was not in.",
+      "timestamp": "34:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Gauntlet: The Third Encounter",
+      "kind": "game",
+      "description": "Atari Lynx Gauntlet game that reused the NES Gauntlet box art.",
+      "timestamp": "35:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gauntlet%3A_The_Third_Encounter",
+          "label": "Wikipedia: Gauntlet: The Third Encounter",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/wd/3030-13636",
+          "label": "Gauntlet: The Third Encounter - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/11622/",
+          "label": "Gauntlet: The Third Encounter - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Close Encounters of the Third Kind",
+      "kind": "film_tv_music",
+      "description": "Spielberg film joked about as the inspiration for Gauntlet: The Third Encounter's title.",
+      "timestamp": "36:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Close_Encounters_of_the_Third_Kind",
+          "label": "Wikipedia: Close Encounters of the Third Kind",
+          "source": "wikipedia",
+          "note": "1977 science fiction film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch 2",
+      "kind": "hardware",
+      "description": "Upcoming Nintendo console, used as an example of sequels with no subtitle.",
+      "timestamp": "36:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+          "label": "Wikipedia: Nintendo Switch 2",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Beethoven's 3rd",
+      "kind": "film_tv_music",
+      "description": "Dog movie joked about as a comparison for the 'Third Encounter' title.",
+      "timestamp": "36:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beethoven's_3rd_(film)",
+          "label": "Wikipedia: Beethoven's 3rd (film)",
+          "source": "wikipedia",
+          "note": "2000 film by David M. Evans"
+        }
+      ]
+    },
+    {
+      "name": "Atari Lynx",
+      "kind": "hardware",
+      "description": "Atari's handheld, home of Gauntlet: The Third Encounter, said to eat batteries.",
+      "timestamp": "43:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Lynx",
+          "label": "Wikipedia: Atari Lynx",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Gauntlet III: The Final Quest",
+      "kind": "game",
+      "description": "Gauntlet sequel that followed after the Lynx game flopped.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gauntlet_III%3A_The_Final_Quest",
+          "label": "Wikipedia: Gauntlet III: The Final Quest",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gauntlet IV",
+      "kind": "game",
+      "description": "The next Gauntlet game, released a couple of years after The Final Quest.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gauntlet_IV",
+          "label": "Wikipedia: Gauntlet IV",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "War of the Monsters",
+      "kind": "game",
+      "description": "PS2 kaiju-fighting game cited as a modern game that is fun without being essential.",
+      "timestamp": "41:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/War_of_the_Monsters",
+          "label": "Wikipedia: War of the Monsters",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games that Gauntlet II was voted off.",
+      "timestamp": "38:15",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

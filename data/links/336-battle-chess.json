@@ -1,0 +1,610 @@
+{
+  "episode": 336,
+  "title": "336 - Battle Chess",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a779751a97dd",
+  "items": [
+    {
+      "name": "Battle Chess",
+      "kind": "game",
+      "description": "The episode's game: Interplay's animated chess game on the NES, where captures play out as short battle scenes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_Chess",
+          "label": "Wikipedia: Battle Chess",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1950/battle-chess/releases/",
+          "label": "Battle Chess - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Battle%20Chess%20%28USA%29_text.pdf",
+          "label": "Battle Chess (USA) NES manual text",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Battle_Chess",
+          "label": "Battle Chess - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Chess",
+      "kind": "event_or_term",
+      "description": "The board game the hosts compare against, with Battle Chess changing nothing about its rules.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess",
+          "label": "Wikipedia: Chess",
+          "source": "wikipedia",
+          "note": "Traditional board game for two players"
+        }
+      ]
+    },
+    {
+      "name": "Interplay Productions",
+      "kind": "company",
+      "description": "Developer and publisher of Battle Chess, later known for Fallout and Baldur's Gate.",
+      "timestamp": "20:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Interplay_Entertainment",
+          "label": "Wikipedia: Interplay Entertainment",
+          "source": "wikipedia",
+          "note": "American video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Archon",
+      "kind": "game",
+      "description": "Hosts expected Battle Chess to play like this strategy game with fights when pieces meet.",
+      "timestamp": "06:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Archon%3A_The_Light_and_the_Dark",
+          "label": "Wikipedia: Archon: The Light and the Dark",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "238-archon",
+      "episode_title": "Archon"
+    },
+    {
+      "name": "Harry Potter wizard's chess",
+      "kind": "film_tv_music",
+      "description": "Joe's Harry Potter chess set and the giant chess scene from the first film.",
+      "timestamp": "02:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Harry_Potter_and_the_Philosopher's_Stone_(film)",
+          "label": "Wikipedia: Harry Potter and the Philosopher's Stone (film)",
+          "source": "wikipedia",
+          "note": "2001 film by Chris Columbus"
+        }
+      ]
+    },
+    {
+      "name": "Game of Thrones",
+      "kind": "film_tv_music",
+      "description": "Joked about when asking why the rook is a walking castle.",
+      "timestamp": "05:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_of_Thrones",
+          "label": "Wikipedia: Game of Thrones",
+          "source": "wikipedia",
+          "note": "American fantasy drama TV series (2011–2019)"
+        }
+      ]
+    },
+    {
+      "name": "Rook (chess)",
+      "kind": "event_or_term",
+      "description": "The piece depicted as a golem in the game's animations.",
+      "timestamp": "04:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rook_(chess)",
+          "label": "Wikipedia: Rook (chess)",
+          "source": "wikipedia",
+          "note": "Chess piece"
+        }
+      ]
+    },
+    {
+      "name": "Monty Python",
+      "kind": "film_tv_music",
+      "description": "One of the movie references in Battle Chess capture animations.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monty_Python",
+          "label": "Wikipedia: Monty Python",
+          "source": "wikipedia",
+          "note": "British surreal comedy group"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones",
+      "kind": "film_tv_music",
+      "description": "Another movie reference the hosts remembered in the capture animations.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones",
+          "label": "Wikipedia: Indiana Jones",
+          "source": "wikipedia",
+          "note": "American film franchise"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars Chess",
+      "kind": "game",
+      "description": "1993 computer and Sega CD chess game where Star Wars characters battle.",
+      "timestamp": "09:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_Chess",
+          "label": "Wikipedia: Star Wars Chess",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fallout",
+      "kind": "game",
+      "description": "Famous Interplay RPG series the hosts connect to the company.",
+      "timestamp": "20:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+          "label": "Wikipedia: Fallout (video game)",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        },
+        {
+          "url": "https://www.shacknews.com/article/114982/world-on-fire-the-oral-history-of-fallout-and-fallout-2?amphtml=1",
+          "label": "World on Fire: The Oral History of Fallout - Shacknews",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Baldur's Gate",
+      "kind": "game",
+      "description": "RPG series published by Interplay.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldur's_Gate",
+          "label": "Wikipedia: Baldur's Gate",
+          "source": "wikipedia",
+          "note": "Fantasy role-playing video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Amiga",
+      "kind": "hardware",
+      "description": "One of the many platforms Battle Chess was released on; the original version came here.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiga",
+          "label": "Wikipedia: Amiga",
+          "source": "wikipedia",
+          "note": "Family of personal computers sold by Commodore"
+        }
+      ]
+    },
+    {
+      "name": "Amiga CDTV",
+      "kind": "hardware",
+      "description": "Commodore's CD-based Amiga; its Battle Chess version added voiced intros.",
+      "timestamp": "17:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CDTV",
+          "label": "Wikipedia: CDTV",
+          "source": "wikipedia",
+          "note": "Multimedia entertainment and video game console"
+        }
+      ]
+    },
+    {
+      "name": "3DO",
+      "kind": "hardware",
+      "description": "Console that also received Battle Chess.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/3DO",
+          "label": "Wikipedia: 3DO",
+          "source": "wikipedia",
+          "note": "Video gaming format"
+        }
+      ]
+    },
+    {
+      "name": "Acorn Archimedes",
+      "kind": "hardware",
+      "description": "British computer line that had a Battle Chess release.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Acorn_Archimedes",
+          "label": "Wikipedia: Acorn Archimedes",
+          "source": "wikipedia",
+          "note": "Personal computer"
+        }
+      ]
+    },
+    {
+      "name": "Amiga CD32",
+      "kind": "hardware",
+      "description": "Commodore's 1993 console, another Battle Chess platform.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiga_CD32",
+          "label": "Wikipedia: Amiga CD32",
+          "source": "wikipedia",
+          "note": "1993 video game console"
+        }
+      ]
+    },
+    {
+      "name": "Apple IIGS",
+      "kind": "hardware",
+      "description": "Apple computer that had a Battle Chess version.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apple_IIGS",
+          "label": "Wikipedia: Apple IIGS",
+          "source": "wikipedia",
+          "note": "1986 personal computer"
+        }
+      ]
+    },
+    {
+      "name": "Atari ST",
+      "kind": "hardware",
+      "description": "Atari computer with a Battle Chess release.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_ST",
+          "label": "Wikipedia: Atari ST",
+          "source": "wikipedia",
+          "note": "Line of home computers from Atari Corporation"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer that received Battle Chess.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "FM Towns",
+      "kind": "hardware",
+      "description": "Japanese computer the hosts joked Battle Chess would reach.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FM_Towns",
+          "label": "Wikipedia: FM Towns",
+          "source": "wikipedia",
+          "note": "Japanese personal computer"
+        }
+      ]
+    },
+    {
+      "name": "PC-98",
+      "kind": "hardware",
+      "description": "Japanese NEC computer line with a Battle Chess release.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PC-98",
+          "label": "Wikipedia: PC-98",
+          "source": "wikipedia",
+          "note": "Series of PCs by NEC, sold primarily in Japan"
+        }
+      ]
+    },
+    {
+      "name": "Battle Chess II: Chinese Chess",
+      "kind": "game",
+      "description": "The sequel, which swapped regular chess for Chinese chess with the same animations.",
+      "timestamp": "21:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battle_Chess_II%3A_Chinese_Chess",
+          "label": "Wikipedia: Battle Chess II: Chinese Chess",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1301",
+          "label": "Battle Chess II: Chinese Chess - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Xiangqi",
+      "kind": "event_or_term",
+      "description": "Chinese chess, which the hosts had never played; it uses a different board and rules.",
+      "timestamp": "23:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xiangqi",
+          "label": "Wikipedia: Xiangqi",
+          "source": "wikipedia",
+          "note": "Chess variant native to China"
+        }
+      ]
+    },
+    {
+      "name": "Chinese checkers",
+      "kind": "event_or_term",
+      "description": "Different game Joe confused with Chinese chess.",
+      "timestamp": "23:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chinese_checkers",
+          "label": "Wikipedia: Chinese checkers",
+          "source": "wikipedia",
+          "note": "Abstract strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "Shogi",
+      "kind": "event_or_term",
+      "description": "Japanese chess, which Sean played on Nintendo Switch.",
+      "timestamp": "24:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shogi",
+          "label": "Wikipedia: Shogi",
+          "source": "wikipedia",
+          "note": "Japanese strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "Clubhouse Games: 51 Worldwide Classics",
+      "kind": "game",
+      "description": "Nintendo Switch collection where Sean played shogi.",
+      "timestamp": "24:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clubhouse_Games%3A_51_Worldwide_Classics",
+          "label": "Wikipedia: Clubhouse Games: 51 Worldwide Classics",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "Brian Fargo",
+      "kind": "person",
+      "description": "Interplay founder who produced Battle Chess and revealed a cancelled sequel in 2015.",
+      "timestamp": "26:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brian_Fargo",
+          "label": "Wikipedia: Brian Fargo",
+          "source": "wikipedia",
+          "note": "American video game executive"
+        },
+        {
+          "url": "https://www.gamespot.com/articles/brian-fargo-back-in-play/1100-6076237/",
+          "label": "Brian Fargo: Back in play - GameSpot",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Battle Chess 3",
+      "kind": "game",
+      "description": "Cancelled sequel from the late 1990s whose prototype footage Fargo released.",
+      "timestamp": "26:15",
+      "links": [
+        {
+          "url": "https://www.pcgamer.com/brian-fargo-reveals-battle-chess-3-prototype-fight-video",
+          "label": "Brian Fargo reveals Battle Chess 3 prototype video - PC Gamer",
+          "source": "other"
+        },
+        {
+          "url": "https://pcgamesn.com/battle-chess-game-of-kings/brian-fargo-digs-up-footage-from-cancelled-battle-chess-3",
+          "label": "Brian Fargo digs up footage from cancelled Battle Chess 3 - PCGamesN",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Wasteland",
+      "kind": "game",
+      "description": "Early CRPG Brian Fargo worked on at Interplay.",
+      "timestamp": "26:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wasteland_(video_game)",
+          "label": "Wikipedia: Wasteland (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Teaches Typing",
+      "kind": "game",
+      "description": "1991 Interplay computer game made with Nintendo.",
+      "timestamp": "27:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Teaches_Typing",
+          "label": "Wikipedia: Mario Teaches Typing",
+          "source": "wikipedia",
+          "note": "1992 educational game"
+        }
+      ]
+    },
+    {
+      "name": "The Bard's Tale",
+      "kind": "game",
+      "description": "Interplay RPG series Sean half-remembered.",
+      "timestamp": "28:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bard's_Tale",
+          "label": "Wikipedia: The Bard's Tale",
+          "source": "wikipedia",
+          "note": "Fantasy role-playing video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "ClayFighter",
+      "kind": "game",
+      "description": "Interplay fighting game named in the company's portfolio.",
+      "timestamp": "28:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ClayFighter",
+          "label": "Wikipedia: ClayFighter",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Earthworm Jim",
+      "kind": "game",
+      "description": "Interplay-published platformer series.",
+      "timestamp": "28:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Earthworm_Jim_(video_game)",
+          "label": "Wikipedia: Earthworm Jim (video game)",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Toy Story",
+      "kind": "film_tv_music",
+      "description": "Pixar film referenced when describing the early CG look of the prototype.",
+      "timestamp": "29:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toy_Story",
+          "label": "Wikipedia: Toy Story",
+          "source": "wikipedia",
+          "note": "1995 film by John Lasseter"
+        }
+      ]
+    },
+    {
+      "name": "Pixar",
+      "kind": "company",
+      "description": "Animation studio compared to the prototype's early CG.",
+      "timestamp": "29:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pixar",
+          "label": "Wikipedia: Pixar",
+          "source": "wikipedia",
+          "note": "American computer animation studio"
+        }
+      ]
+    },
+    {
+      "name": "Circus Caper",
+      "kind": "game",
+      "description": "Next week's NES game, where your sister is kidnapped at a circus.",
+      "timestamp": "32:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Circus_Caper",
+          "label": "Wikipedia: Circus Caper",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "337-circus-caper",
+      "episode_title": "Circus Caper"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Upcoming NES game the hosts expect to be a gem.",
+      "timestamp": "32:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Todd Howard",
+      "kind": "person",
+      "description": "Joked as a developer on Circus Caper.",
+      "timestamp": "33:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Todd_Howard",
+          "label": "Wikipedia: Todd Howard",
+          "source": "wikipedia",
+          "note": "American video game designer (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Tamagotchi",
+      "kind": "other",
+      "description": "Virtual pet toy Joe joked a Battle Chess sequel could imitate.",
+      "timestamp": "22:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+          "label": "Wikipedia: Tamagotchi",
+          "source": "wikipedia",
+          "note": "Digital pet toy brand"
+        }
+      ]
+    }
+  ]
+}

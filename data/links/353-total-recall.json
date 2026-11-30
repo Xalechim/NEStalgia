@@ -1,0 +1,473 @@
+{
+  "episode": 353,
+  "title": "353 - Total Recall",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1b2d39b42ca3",
+  "items": [
+    {
+      "name": "Total Recall",
+      "kind": "game",
+      "description": "The episode's game: the NES action adaptation of the 1990 Schwarzenegger sci-fi movie.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Total_Recall_(video_game)",
+          "label": "Wikipedia: Total Recall (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/total-recall-nes-1990/",
+          "label": "Total Recall (NES, 1990) - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/55032/total-recall/",
+          "label": "Total Recall - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://gamesdatabase.org/game/nintendo-nes/total-recall",
+          "label": "Total Recall - Games Database (NES)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Total Recall (film)",
+      "kind": "film_tv_music",
+      "description": "The 1990 Paul Verhoeven movie the game adapts; Mike and Sean watched it to prepare.",
+      "timestamp": "00:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Total_Recall_(1990_film)",
+          "label": "Wikipedia: Total Recall (1990 film)",
+          "source": "wikipedia",
+          "note": "1990 film by Paul Verhoeven"
+        }
+      ]
+    },
+    {
+      "name": "Arnold Schwarzenegger",
+      "kind": "person",
+      "description": "Star of the movie, whose likeness appears in the game's menu and game-over screen.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+          "label": "Wikipedia: Arnold Schwarzenegger",
+          "source": "wikipedia",
+          "note": "Austrian and American bodybuilder, actor and politician (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "game",
+      "description": "Earlier NES movie tie-in the hosts say followed its film less closely than this game.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_(1989_video_game)",
+          "label": "Wikipedia: Back to the Future (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Deja Vu",
+      "kind": "game",
+      "description": "A later NES game the hosts mention as a better home for the episode's opening joke.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(video_game)",
+          "label": "Wikipedia: Déjà Vu (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sharon Stone",
+      "kind": "person",
+      "description": "Actress playing the supposed wife whom you fight in the apartment level.",
+      "timestamp": "12:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sharon_Stone",
+          "label": "Wikipedia: Sharon Stone",
+          "source": "wikipedia",
+          "note": "American actress (born 1958)"
+        }
+      ]
+    },
+    {
+      "name": "Dennis Quaid",
+      "kind": "person",
+      "description": "Mistakenly named by a host as the movie's hero, who is actually Douglas Quaid, played by Schwarzenegger.",
+      "timestamp": "07:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dennis_Quaid",
+          "label": "Wikipedia: Dennis Quaid",
+          "source": "wikipedia",
+          "note": "American actor (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Tom Cruise",
+      "kind": "person",
+      "description": "Used as an example of a star so famous every role feels like them.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "label": "Wikipedia: Tom Cruise",
+          "source": "wikipedia",
+          "note": "American actor and film producer (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Robin Williams",
+      "kind": "person",
+      "description": "Used as another example of an actor remembered more than his character names.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robin_Williams",
+          "label": "Wikipedia: Robin Williams",
+          "source": "wikipedia",
+          "note": "American actor and comedian (1951–2014)"
+        }
+      ]
+    },
+    {
+      "name": "Patch Adams",
+      "kind": "film_tv_music",
+      "description": "1998 Robin Williams film the hosts joke about while discussing character names.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patch_Adams_(film)",
+          "label": "Wikipedia: Patch Adams (film)",
+          "source": "wikipedia",
+          "note": "1998 film by Tom Shadyac"
+        }
+      ]
+    },
+    {
+      "name": "Good Will Hunting",
+      "kind": "film_tv_music",
+      "description": "1997 Robin Williams film mentioned in the character-name tangent.",
+      "timestamp": "14:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Good_Will_Hunting",
+          "label": "Wikipedia: Good Will Hunting",
+          "source": "wikipedia",
+          "note": "1997 film by Gus Van Sant"
+        }
+      ]
+    },
+    {
+      "name": "Flubber",
+      "kind": "film_tv_music",
+      "description": "Robin Williams film, with the hosts joking about 'Donnie Flubber' as the absent-minded professor.",
+      "timestamp": "14:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flubber_(film)",
+          "label": "Wikipedia: Flubber (film)",
+          "source": "wikipedia",
+          "note": "1997 film by Les Mayfield"
+        }
+      ]
+    },
+    {
+      "name": "Paul Verhoeven",
+      "kind": "person",
+      "description": "Director of the movie, whose over-the-top style the hosts say the game lacks.",
+      "timestamp": "06:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paul_Verhoeven",
+          "label": "Wikipedia: Paul Verhoeven",
+          "source": "wikipedia",
+          "note": "Dutch filmmaker (born 1938)"
+        }
+      ]
+    },
+    {
+      "name": "Terminator",
+      "kind": "film_tv_music",
+      "description": "Schwarzenegger film whose catchphrase 'I'll be back' shows up oddly on the game-over screen.",
+      "timestamp": "08:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Terminator",
+          "label": "Wikipedia: The Terminator",
+          "source": "wikipedia",
+          "note": "1984 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "Braid",
+      "kind": "game",
+      "description": "Indie game used as a joke about how to capture Total Recall's twist.",
+      "timestamp": "09:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Braid_(video_game)",
+          "label": "Wikipedia: Braid (video game)",
+          "source": "wikipedia",
+          "note": "2008 puzzle platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "NES run-and-gun the hosts compare the game's gun sections to.",
+      "timestamp": "15:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "River City Ransom",
+      "kind": "game",
+      "description": "NES brawler the hosts liken the game to, but with guns.",
+      "timestamp": "15:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/River_City_Ransom",
+          "label": "Wikipedia: River City Ransom",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "264-river-city-ransom",
+      "episode_title": "River City Ransom"
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Its Lakitu intro cutscene is compared to the alley enemies grabbing you.",
+      "timestamp": "20:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Its tricky jumping is compared to this game's edge-of-platform jumps.",
+      "timestamp": "21:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Joked that the series should have a cinema where you watch the credits like this game.",
+      "timestamp": "19:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mars",
+      "kind": "event_or_term",
+      "description": "The planet where the movie and the second half of the game are set.",
+      "timestamp": "04:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mars",
+          "label": "Wikipedia: Mars",
+          "source": "wikipedia",
+          "note": "Fourth planet from the Sun"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Magazine that ran a Total Recall contest with a Hollywood trip as a prize.",
+      "timestamp": "34:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        },
+        {
+          "url": "https://games.multimedia.cx/nintendo-power-contests/",
+          "label": "Nintendo Power contests",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rambo",
+      "kind": "game",
+      "description": "Earlier NES game based on an R-rated action movie, noted as a precedent.",
+      "timestamp": "44:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1987_video_game)",
+          "label": "Wikipedia: Rambo (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "102-rambo",
+      "episode_title": "RAMBO"
+    },
+    {
+      "name": "Paramount+",
+      "kind": "company",
+      "description": "Streaming service the hosts recommend for watching the movie, with a joke about their day jobs.",
+      "timestamp": "43:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paramount%2B",
+          "label": "Wikipedia: Paramount+",
+          "source": "wikipedia",
+          "note": "American video streaming service"
+        }
+      ]
+    },
+    {
+      "name": "Josh Allen",
+      "kind": "person",
+      "description": "Buffalo Bills quarterback, used in a joke about a chance meeting.",
+      "timestamp": "38:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Josh_Allen",
+          "label": "Wikipedia: Josh Allen",
+          "source": "wikipedia",
+          "note": "American football player (born 1996)"
+        }
+      ]
+    },
+    {
+      "name": "Gold's Gym",
+      "kind": "company",
+      "description": "Famous bodybuilding gym where Schwarzenegger trained, joked about as a place to meet him.",
+      "timestamp": "38:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gold's_Gym",
+          "label": "Wikipedia: Gold's Gym",
+          "source": "wikipedia",
+          "note": "American chain of international fitness centers"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo",
+      "kind": "other",
+      "description": "Home city of a host, mentioned in the Josh Allen joke.",
+      "timestamp": "38:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo%2C_New_York",
+          "label": "Wikipedia: Buffalo, New York",
+          "source": "wikipedia",
+          "note": "City in New York, United States"
+        }
+      ]
+    },
+    {
+      "name": "Amazon Prime Video",
+      "kind": "company",
+      "description": "Where Joe watched the movie, buying it for five dollars.",
+      "timestamp": "43:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amazon_Prime_Video",
+          "label": "Wikipedia: Amazon Prime Video",
+          "source": "wikipedia",
+          "note": "American video streaming service"
+        }
+      ]
+    },
+    {
+      "name": "NES Essential Games List",
+      "kind": "other",
+      "description": "The show's recurring vote on whether a game is essential.",
+      "timestamp": "39:29",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Governor of California",
+      "kind": "event_or_term",
+      "description": "Office Schwarzenegger later held, joked about in the discussion of his casting.",
+      "timestamp": "10:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Governor_of_California",
+          "label": "Wikipedia: Governor of California",
+          "source": "wikipedia",
+          "note": "Head of government of the U.S. state of California"
+        }
+      ]
+    },
+    {
+      "name": "Super Bowl",
+      "kind": "event_or_term",
+      "description": "Mentioned in the Paramount+ mountain commercials joke.",
+      "timestamp": "43:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl",
+          "label": "Wikipedia: Super Bowl",
+          "source": "wikipedia",
+          "note": "National Football League championship game"
+        }
+      ]
+    }
+  ]
+}

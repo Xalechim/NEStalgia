@@ -1,0 +1,419 @@
+{
+  "episode": 366,
+  "title": "366 - MULE",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "669513f27605",
+  "items": [
+    {
+      "name": "M.U.L.E.",
+      "kind": "game",
+      "description": "This episode's game: a 1983 computer resource-management and trading game, ported to the NES, where players colonize an alien planet.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/M.U.L.E.",
+          "label": "Wikipedia: M.U.L.E.",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/9752?s=platform",
+          "label": "M.U.L.E. on MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/M.U.L.E.",
+          "label": "M.U.L.E. on StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/M.U.L.E.%20%28USA%29_text.pdf",
+          "label": "M.U.L.E. NES manual (text)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Arts",
+      "kind": "company",
+      "description": "M.U.L.E. was one of the first five games from the then brand-new publisher, founded in the early 1980s.",
+      "timestamp": "01:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Arts",
+          "label": "Wikipedia: Electronic Arts",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Danielle Bunten Berry",
+      "kind": "person",
+      "description": "Designer of M.U.L.E.; not named on the show, but the game's creator and the source of the Planet Pioneers working title.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Danielle_Bunten_Berry",
+          "label": "Wikipedia: Danielle Bunten Berry",
+          "source": "wikipedia",
+          "note": "American game designer and programmer"
+        }
+      ]
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "Computer-version mules looked like AT-AT walkers, prompting a joke about EA and the Star Wars license.",
+      "timestamp": "10:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars",
+          "label": "Wikipedia: Star Wars",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "AT-AT",
+      "kind": "event_or_term",
+      "description": "The Star Wars walkers that the computer versions of the mules resembled.",
+      "timestamp": "10:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Walker_(Star_Wars)",
+          "label": "Wikipedia: Walker (Star Wars)",
+          "source": "wikipedia",
+          "note": "Fictional weapons system in Star Wars"
+        }
+      ]
+    },
+    {
+      "name": "LucasArts",
+      "kind": "company",
+      "description": "Joked about as the studio that might have approved EA working with Star Wars.",
+      "timestamp": "11:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lucasfilm_Games",
+          "label": "Wikipedia: Lucasfilm Games",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Civilization",
+      "kind": "game",
+      "description": "Compared to M.U.L.E. for its multiple victory conditions; contrasted with M.U.L.E.'s wealth-only win.",
+      "timestamp": "13:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_(video_game)",
+          "label": "Wikipedia: Civilization (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Phantom Menace",
+      "kind": "film_tv_music",
+      "description": "Joked that M.U.L.E. is the Phantom Menace of video games because it rewards fans of trade negotiations.",
+      "timestamp": "18:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars%3A_Episode_I_%E2%80%93_The_Phantom_Menace",
+          "label": "Wikipedia: Star Wars: Episode I – The Phantom Menace",
+          "source": "wikipedia",
+          "note": "1999 film by George Lucas"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "The crude stick-figure graphics of the 1983 version were compared to games on older systems like the Atari 2600.",
+      "timestamp": "27:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "E.T. the Extra-Terrestrial (Atari 2600)",
+      "kind": "game",
+      "description": "Cited as an example of crude Atari 2600 graphics.",
+      "timestamp": "27:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial_(video_game)",
+          "label": "Wikipedia: E.T. the Extra-Terrestrial (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Monopoly",
+      "kind": "game",
+      "description": "The board game EA said influenced M.U.L.E., and whose land-acquisition feedback loop it resembles.",
+      "timestamp": "35:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+          "label": "Wikipedia: Monopoly (game)",
+          "source": "wikipedia",
+          "note": "Property-trading board game"
+        }
+      ]
+    },
+    {
+      "name": "Planet Pioneers",
+      "kind": "other",
+      "description": "The working title of M.U.L.E. during development.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://dadgum.com/halcyon/BOOK/BERRY.HTM",
+          "label": "Dan Bunten Berry interview (Halcyon Days)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Catan",
+      "kind": "game",
+      "description": "Guessed as the board game that inspired M.U.L.E.",
+      "timestamp": "35:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Catan",
+          "label": "Wikipedia: Catan",
+          "source": "wikipedia",
+          "note": "Multi-player competitive board game"
+        }
+      ]
+    },
+    {
+      "name": "Risk",
+      "kind": "game",
+      "description": "Another board game guessed as M.U.L.E.'s inspiration.",
+      "timestamp": "35:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Risk_(game)",
+          "label": "Wikipedia: Risk (game)",
+          "source": "wikipedia",
+          "note": "1957 map-based war board game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Joe recalled calling the PlayStation 'the Sony' as a kid, like calling the NES 'the Nintendo'.",
+      "timestamp": "33:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Mentioned as the console Joe called 'the Super Nintendo'.",
+      "timestamp": "33:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sony",
+      "kind": "company",
+      "description": "Joe's childhood name for the PlayStation, and the company known for TVs and sound systems.",
+      "timestamp": "34:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sony",
+          "label": "Wikipedia: Sony",
+          "source": "wikipedia",
+          "note": "Japanese multinational conglomerate"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 5",
+      "kind": "hardware",
+      "description": "Its controller's touchpad prompted a tangent about a PS6 controller with an LCD screen.",
+      "timestamp": "39:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+          "label": "Wikipedia: PlayStation 5",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "The first PlayStation controller with the touchpad area.",
+      "timestamp": "39:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Dreamcast VMU",
+      "kind": "hardware",
+      "description": "Sega's Dreamcast memory card with a tiny LCD screen, cited as inspiration for a PS6 controller screen.",
+      "timestamp": "39:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/VMU",
+          "label": "Wikipedia: VMU",
+          "source": "wikipedia",
+          "note": "Memory card for the Dreamcast"
+        },
+        {
+          "url": "https://www.segaretro.org/VMU",
+          "label": "Visual Memory Unit on Sega Retro",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Tamagotchi",
+      "kind": "hardware",
+      "description": "Handheld virtual pet at its peak around the Dreamcast era, compared to the VMU.",
+      "timestamp": "40:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tamagotchi",
+          "label": "Wikipedia: Tamagotchi",
+          "source": "wikipedia",
+          "note": "Digital pet toy brand"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Compared to a controller with a built-in screen.",
+      "timestamp": "40:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Moscow Mule",
+      "kind": "other",
+      "description": "Joked about as a possible sequel title.",
+      "timestamp": "42:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moscow_mule",
+          "label": "Wikipedia: Moscow mule",
+          "source": "wikipedia",
+          "note": "Cocktail"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games; M.U.L.E. was voted not essential.",
+      "timestamp": "41:24",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Everybody Votes Channel",
+      "kind": "other",
+      "description": "Wii channel Joe wished for in an auction-style form.",
+      "timestamp": "47:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Everybody_Votes_Channel",
+          "label": "Wikipedia: Everybody Votes Channel",
+          "source": "wikipedia",
+          "note": "Channel on the Nintendo Wii console"
+        }
+      ]
+    },
+    {
+      "name": "Wii",
+      "kind": "hardware",
+      "description": "Console that had the Everybody Votes Channel.",
+      "timestamp": "47:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Jackbox Games",
+      "kind": "company",
+      "description": "Publisher of the party game Split the Room, which Joe described at the end.",
+      "timestamp": "47:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackbox_Games",
+          "label": "Wikipedia: Jackbox Games",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Split the Room",
+      "kind": "game",
+      "description": "A Jackbox party game where players write two choices that will divide the room.",
+      "timestamp": "47:21",
+      "links": [
+        {
+          "url": "https://www.jackboxgames.com/product/split-the-room",
+          "label": "Split the Room (Jackbox Games)",
+          "source": "other"
+        }
+      ]
+    }
+  ]
+}
