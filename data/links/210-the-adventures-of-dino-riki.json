@@ -1,0 +1,477 @@
+{
+  "episode": 210,
+  "title": "210 - The Adventures of Dino Riki",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "4814465b30fd",
+  "items": [
+    {
+      "name": "Adventures of Dino Riki",
+      "kind": "game",
+      "description": "The episode's game: a Hudson Soft caveman vertical shmup with a jump button.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Dino_Riki",
+          "label": "Wikipedia: Adventures of Dino Riki",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/adventures-of-dino-riki-the/",
+          "label": "Adventures of Dino Riki - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/13000",
+          "label": "Adventures of Dino Riki - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Adventures_of_Dino_Riki",
+          "label": "Adventures of Dino Riki - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Developer and publisher of Dino Riki.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Joked that Dino Riki could be a prequel in the Gradius universe.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Top-down run-and-gun the hosts expected Dino Riki to play like.",
+      "timestamp": "01:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Another overhead run-and-gun the game reminded them of.",
+      "timestamp": "01:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre, shortened to shmup, that Dino Riki belongs to.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        },
+        {
+          "url": "https://nestalgia.squarespace.com/articles/shmups",
+          "label": "How To Enjoy SHMUPs (NEStalgia article)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Amagon",
+      "kind": "game",
+      "description": "Earlier NES episode where a kid becomes a big muscular form at full power, like Macho Ricky.",
+      "timestamp": "04:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amagon",
+          "label": "Wikipedia: Amagon",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "173-amagon",
+      "episode_title": "Amagon"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Mentioned for its auto-scrolling levels, compared with Dino Riki's forced scrolling.",
+      "timestamp": "19:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Shooter where the extra button does a loop-the-loop dodge, contrasted with Dino Riki's jump.",
+      "timestamp": "22:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "1943: The Battle of Midway",
+      "kind": "game",
+      "description": "Sequel possibly meant for the loop-the-loop dodge comparison.",
+      "timestamp": "22:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1943%3A_The_Battle_of_Midway",
+          "label": "Wikipedia: 1943: The Battle of Midway",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "122-1943-the-battle-of-midway",
+      "episode_title": "1943: The Battle of Midway"
+    },
+    {
+      "name": "Faxanadu",
+      "kind": "game",
+      "description": "Long NES game (transcript says 'Fizanadu') a kid might have picked over Dino Riki.",
+      "timestamp": "38:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Faxanadu",
+          "label": "Wikipedia: Faxanadu",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "207-faxanadu",
+      "episode_title": "Faxanadu"
+    },
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "Long RPG compared with Dino Riki's short length.",
+      "timestamp": "38:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "206-dragon-warrior",
+      "episode_title": "Dragon Warrior"
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Toy store where kids bought NES games on impulse.",
+      "timestamp": "38:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "film_tv_music",
+      "description": "Nintendo's official magazine that guided players toward good games.",
+      "timestamp": "39:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Example of a game Nintendo Power steered kids toward.",
+      "timestamp": "39:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "Later Nintendo game Nintendo Power promoted.",
+      "timestamp": "39:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spyro the Dragon",
+      "kind": "game",
+      "description": "Game one host bought on impulse at Toys R Us.",
+      "timestamp": "40:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spyro_the_Dragon",
+          "label": "Wikipedia: Spyro the Dragon",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest",
+      "kind": "game",
+      "description": "The Japanese series of Dragon Warrior, joked about as a dragon game.",
+      "timestamp": "40:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest",
+          "label": "Wikipedia: Dragon Quest",
+          "source": "wikipedia",
+          "note": "Japanese video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation Magazine",
+      "kind": "other",
+      "description": "Magazine with demo discs the hosts loved.",
+      "timestamp": "41:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Official_U.S._PlayStation_Magazine",
+          "label": "Wikipedia: Official U.S. PlayStation Magazine",
+          "source": "wikipedia",
+          "note": "Video game magazine"
+        }
+      ]
+    },
+    {
+      "name": "PSM",
+      "kind": "other",
+      "description": "Independent PlayStation magazine one host subscribed to.",
+      "timestamp": "41:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation%3A_The_Official_Magazine",
+          "label": "Wikipedia: PlayStation: The Official Magazine",
+          "source": "wikipedia",
+          "note": "Defunct magazine in the United States"
+        }
+      ]
+    },
+    {
+      "name": "Medievil",
+      "kind": "game",
+      "description": "PlayStation game whose demo came on a Pizza Hut disc.",
+      "timestamp": "42:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MediEvil",
+          "label": "Wikipedia: MediEvil",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ape Escape",
+      "kind": "game",
+      "description": "PlayStation game that needed an analog controller; maybe on the demo disc.",
+      "timestamp": "42:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ape_Escape",
+          "label": "Wikipedia: Ape Escape",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island",
+      "kind": "game",
+      "description": "Hudson Soft caveman series, with the NEStalgia episode still unreleased at recording.",
+      "timestamp": "42:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_(video_game)",
+          "label": "Wikipedia: Adventure Island (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "113-adventure-island",
+      "episode_title": "Adventure Island"
+    },
+    {
+      "name": "Air Fortress",
+      "kind": "game",
+      "description": "Next game on the show, covered the following week.",
+      "timestamp": "47:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Air_Fortress",
+          "label": "Wikipedia: Air Fortress",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "211-air-fortress",
+      "episode_title": "Air Fortress"
+    },
+    {
+      "name": "Nestalgia Bites",
+      "kind": "other",
+      "description": "Patreon-exclusive companion podcast covering NES-adjacent games.",
+      "timestamp": "48:36",
+      "links": [
+        {
+          "url": "https://www.patreon.com/nestalgia",
+          "label": "NEStalgia on Patreon",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "company",
+      "description": "Platform hosting the show's exclusive podcast for $5.",
+      "timestamp": "48:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Formation Z",
+      "kind": "game",
+      "description": "Shmup paired with Exerion in the Bites double feature.",
+      "timestamp": "48:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formation_Z",
+          "label": "Wikipedia: Formation Z",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://gamesdatabase.org/game/nintendo-nes/formation-z",
+          "label": "Formation Z - GamesDatabase",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NES Baseball",
+      "kind": "game",
+      "description": "Game subject of a 2018 site article about it being haunted.",
+      "timestamp": "50:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "company",
+      "description": "Where the show posts, at NostalgiaCast.",
+      "timestamp": "50:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's recurring vote on which games are essential.",
+      "timestamp": "43:29",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

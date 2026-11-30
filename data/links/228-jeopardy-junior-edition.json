@@ -1,0 +1,453 @@
+{
+  "episode": 228,
+  "title": "228 - Jeopardy Junior Edition",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "d7375f7effec",
+  "items": [
+    {
+      "name": "Jeopardy! Junior Edition",
+      "kind": "game",
+      "description": "The NES game this episode covers: Jeopardy! with kid-friendly avatars and easier questions, with spelled-out answers.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/30664",
+          "label": "Jeopardy! Junior Edition - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-6988/",
+          "label": "Jeopardy! Junior Edition - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Jeopardy%21%20Junior%20Edition%20%28USA%29_text.pdf",
+          "label": "Jeopardy! Junior Edition manual",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "The TV game show, and the earlier NES Jeopardy! game the hosts already covered, played as a contest between Sean and Joe.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Alex Trebek",
+      "kind": "person",
+      "description": "Longtime Jeopardy! host, whose passing the hosts say began a rocky stretch for the show.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alex_Trebek",
+          "label": "Wikipedia: Alex Trebek",
+          "source": "wikipedia",
+          "note": "Canadian-American TV personality (1940–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Aaron Rodgers",
+      "kind": "person",
+      "description": "Football quarterback who guest hosted Jeopardy!, joked about with his cheesehead fans.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers",
+          "label": "Wikipedia: Aaron Rodgers",
+          "source": "wikipedia",
+          "note": "American football player (born 1983)"
+        },
+        {
+          "url": "https://www.si.com/nfl/2021/04/06/aaron-rodgers-making-most-jeopardy-guest-host",
+          "label": "Aaron Rodgers making the most of Jeopardy guest hosting - SI",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ken Jennings",
+      "kind": "person",
+      "description": "Record-setting Jeopardy! champion whom many fans wanted as permanent host.",
+      "timestamp": "21:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ken_Jennings",
+          "label": "Wikipedia: Ken Jennings",
+          "source": "wikipedia",
+          "note": "American game show host (born 1974)"
+        }
+      ]
+    },
+    {
+      "name": "James Holzhauer",
+      "kind": "person",
+      "description": "Jeopardy! contestant who dominated with the strategy of picking the biggest-value clues first.",
+      "timestamp": "19:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Holzhauer",
+          "label": "Wikipedia: James Holzhauer",
+          "source": "wikipedia",
+          "note": "American game show contestant and poker player (born 1984)"
+        }
+      ]
+    },
+    {
+      "name": "Monopoly Junior",
+      "kind": "other",
+      "description": "Kids' version of the board game, cited as another Junior Edition geared to children.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monopoly_Junior",
+          "label": "Wikipedia: Monopoly Junior",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "Trivial Pursuit",
+      "kind": "other",
+      "description": "Trivia board game, also available in a Junior Edition for kids.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trivial_Pursuit",
+          "label": "Wikipedia: Trivial Pursuit",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "Who Wants to Be a Millionaire",
+      "kind": "film_tv_music",
+      "description": "Game show with one host and one contestant, joked about as a format for a two-person episode.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire%3F",
+          "label": "Wikipedia: Who Wants to Be a Millionaire?",
+          "source": "wikipedia",
+          "note": "Game show franchise"
+        }
+      ]
+    },
+    {
+      "name": "The Flintstones",
+      "kind": "film_tv_music",
+      "description": "Cartoon that was one of the game's categories, used to explain how categories are grouped.",
+      "timestamp": "04:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Flintstones",
+          "label": "Wikipedia: The Flintstones",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Fantastic Four",
+      "kind": "other",
+      "description": "Comic book team and one of the game's categories; the Human Torch question tested answer spelling.",
+      "timestamp": "07:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fantastic_Four",
+          "label": "Wikipedia: Fantastic Four",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero team"
+        }
+      ]
+    },
+    {
+      "name": "Human Torch",
+      "kind": "other",
+      "description": "Fantastic Four character whose real name, Johnny Storm, the hosts tried to answer.",
+      "timestamp": "07:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Human_Torch",
+          "label": "Wikipedia: Human Torch",
+          "source": "wikipedia",
+          "note": "Marvel Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Pepé Le Pew",
+      "kind": "film_tv_music",
+      "description": "Looney Tunes skunk used as an example of how exact the game's answer matching is.",
+      "timestamp": "07:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pep%C3%A9_Le_Pew",
+          "label": "Wikipedia: Pepé Le Pew",
+          "source": "wikipedia",
+          "note": "Warner Bros. theatrical cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Looney Tunes",
+      "kind": "film_tv_music",
+      "description": "Cartoon franchise whose category had fair, non-obvious questions.",
+      "timestamp": "10:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Looney_Tunes",
+          "label": "Wikipedia: Looney Tunes",
+          "source": "wikipedia",
+          "note": "Animated short film series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Captain Power and the Soldiers of the Future",
+      "kind": "film_tv_music",
+      "description": "1987 sci-fi TV show and toy line that had its own category, which neither host had heard of.",
+      "timestamp": "11:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Power_and_the_Soldiers_of_the_Future",
+          "label": "Wikipedia: Captain Power and the Soldiers of the Future",
+          "source": "wikipedia",
+          "note": "1987 Canadian TV series or program"
+        },
+        {
+          "url": "https://www.mentalfloss.com/entertainment/tv/when-captain-power-and-soldiers-future-revolutionized-tv",
+          "label": "When Captain Power Revolutionized TV - Mental Floss",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Andy Griffith Show",
+      "kind": "film_tv_music",
+      "description": "Classic sitcom the hosts know of but could not answer questions about.",
+      "timestamp": "11:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Andy_Griffith_Show",
+          "label": "Wikipedia: The Andy Griffith Show",
+          "source": "wikipedia",
+          "note": "American sitcom TV series (1960–1968)"
+        }
+      ]
+    },
+    {
+      "name": "Three's Company",
+      "kind": "film_tv_music",
+      "description": "Sitcom Sean tried to recall while the hosts discussed TV-show categories.",
+      "timestamp": "12:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Three's_Company",
+          "label": "Wikipedia: Three's Company",
+          "source": "wikipedia",
+          "note": "American television sitcom (1977–1984)"
+        }
+      ]
+    },
+    {
+      "name": "Lyndon B. Johnson",
+      "kind": "person",
+      "description": "President who followed JFK, a question used to debate acceptable answer variations.",
+      "timestamp": "08:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lyndon_B._Johnson",
+          "label": "Wikipedia: Lyndon B. Johnson",
+          "source": "wikipedia",
+          "note": "President of the United States from 1963 to 1969"
+        }
+      ]
+    },
+    {
+      "name": "Wordle",
+      "kind": "other",
+      "description": "Word puzzle game that the computer players' garbled answers reminded the hosts of.",
+      "timestamp": "18:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wordle",
+          "label": "Wikipedia: Wordle",
+          "source": "wikipedia",
+          "note": "2021 browser game"
+        }
+      ]
+    },
+    {
+      "name": "Jackbox Games",
+      "kind": "other",
+      "description": "Party game series the hosts compared with this game's lack of high scores.",
+      "timestamp": "25:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackbox_Games",
+          "label": "Wikipedia: Jackbox Games",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "film_tv_music",
+      "description": "Game show whose prize reveal, like the pixelated car, the hosts contrasted with Jeopardy's ending.",
+      "timestamp": "23:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+          "label": "Wikipedia: Wheel of Fortune (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Jeopardy! 25th Anniversary Edition",
+      "kind": "game",
+      "description": "Upcoming NES Jeopardy! sequel the hosts plan to play together.",
+      "timestamp": "26:05",
+      "links": [],
+      "episode_key": "321-jeopardy-25th-anniversary-edition",
+      "episode_title": "Jeopardy 25th Anniversary Edition"
+    },
+    {
+      "name": "Romance of the Three Kingdoms",
+      "kind": "game",
+      "description": "Koei strategy game covered next week.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_(video_game)",
+          "label": "Wikipedia: Romance of the Three Kingdoms (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/9093/romance-of-the-three-kingdoms/reviews/nes/",
+          "label": "Romance of the Three Kingdoms - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Romance_of_the_Three_Kingdoms",
+          "label": "Romance of the Three Kingdoms - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "229-romance-of-the-three-kingdoms",
+      "episode_title": "Romance of the Three Kingdoms"
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "Earlier Koei strategy game and episode recommended as preparation for Romance of the Three Kingdoms.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition_(video_game)",
+          "label": "Wikipedia: Nobunaga's Ambition (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "Koei",
+      "kind": "company",
+      "description": "Developer of Romance of the Three Kingdoms and Nobunaga's Ambition.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koei",
+          "label": "Wikipedia: Koei",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Strategy RPG series jokingly compared to a Three Kingdoms love triangle.",
+      "timestamp": "30:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "The Jerry Springer Show",
+      "kind": "film_tv_music",
+      "description": "Talk show used as a joke to describe Three Kingdoms drama.",
+      "timestamp": "30:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Jerry_Springer_Show",
+          "label": "Wikipedia: The Jerry Springer Show",
+          "source": "wikipedia",
+          "note": "American tabloid talk show (1991–2018)"
+        }
+      ]
+    },
+    {
+      "name": "The Tower of Druaga",
+      "kind": "game",
+      "description": "Namco game coming to the NEStalgia Bites series for patrons.",
+      "timestamp": "30:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Tower_of_Druaga",
+          "label": "Wikipedia: The Tower of Druaga",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/The_Tower_of_Druaga",
+          "label": "The Tower of Druaga - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Exorcist",
+      "kind": "film_tv_music",
+      "description": "Horror film the hosts compared to the avatars' possessed head shaking.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Exorcist",
+          "label": "Wikipedia: The Exorcist",
+          "source": "wikipedia",
+          "note": "1973 film by William Friedkin"
+        }
+      ]
+    }
+  ]
+}

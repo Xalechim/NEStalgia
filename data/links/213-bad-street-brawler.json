@@ -1,0 +1,462 @@
+{
+  "episode": 213,
+  "title": "213 - Bad Street Brawler",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "d137fc211689",
+  "items": [
+    {
+      "name": "Bad Street Brawler",
+      "kind": "game",
+      "description": "This episode's game: a 1989 NES beat-em-up starring punk-rocker-turned-vigilante Duke Davis.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bad_Street_Brawler",
+          "label": "Wikipedia: Bad Street Brawler",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/291/bad-street-brawler/trivia/",
+          "label": "Bad Street Brawler trivia - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-13315/",
+          "label": "Bad Street Brawler - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://gamedeveloper.com/production/retro-game-of-the-day-bad-street-brawler",
+          "label": "Retro Game of the Day: Bad Street Brawler",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Power Glove",
+      "kind": "hardware",
+      "description": "Mattel's glove controller; Bad Street Brawler was one of two NES games designed for it.",
+      "timestamp": "25:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Glove",
+          "label": "Wikipedia: Power Glove",
+          "source": "wikipedia",
+          "note": "Controller accessory for the Nintendo Entertainment System"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Accessories/Power_Glove",
+          "label": "Power Glove - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Glove Ball",
+      "kind": "game",
+      "description": "The other NES game made for the Power Glove, which the hosts plan to play.",
+      "timestamp": "28:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Glove_Ball",
+          "label": "Wikipedia: Super Glove Ball",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/13678/super-glove-ball/",
+          "label": "Super Glove Ball - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Super%20Glove%20Ball%20%28USA%29_text.pdf",
+          "label": "Super Glove Ball manual (archive.org)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "388-super-glove-ball",
+      "episode_title": "Super Glove Ball"
+    },
+    {
+      "name": "Beam Software",
+      "kind": "company",
+      "description": "Developer of Bad Street Brawler, and later of the NES Back to the Future Part II & III game.",
+      "timestamp": "31:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beam_Software",
+          "label": "Wikipedia: Beam Software",
+          "source": "wikipedia",
+          "note": "Australian video game studio"
+        }
+      ]
+    },
+    {
+      "name": "Mattel",
+      "kind": "company",
+      "description": "Toy company that published Bad Street Brawler and made the Power Glove.",
+      "timestamp": "25:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattel",
+          "label": "Wikipedia: Mattel",
+          "source": "wikipedia",
+          "note": "American multinational toy manufacturing and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "Publisher behind the previous episode's Back to the Future game; the hosts wondered if it made the sequels.",
+      "timestamp": "30:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future Part II & III",
+      "kind": "game",
+      "description": "The NES sequel game that Beam Software went on to develop.",
+      "timestamp": "30:59",
+      "links": [],
+      "episode_key": "354-back-to-the-future-part-ii-iii",
+      "episode_title": "Back to the Future Part II & III"
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "The film franchise from last week's episode.",
+      "timestamp": "30:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "An earlier NES shooter with wacky enemies like watermelons and saxophones.",
+      "timestamp": "17:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stinger_(1983_video_game)",
+          "label": "Wikipedia: Stinger (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Bad Dudes Vs. DragonNinja",
+      "kind": "game",
+      "description": "Arcade beat-em-up whose 'bad enough dude' line Mike riffed on in the title joke.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bad_Dudes_Vs._DragonNinja",
+          "label": "Wikipedia: Bad Dudes Vs. DragonNinja",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Skid Row",
+      "kind": "film_tv_music",
+      "description": "Used as an example of a name for a violent neighborhood.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skid_row",
+          "label": "Wikipedia: Skid row",
+          "source": "wikipedia",
+          "note": "Impoverished urban area in North America"
+        }
+      ]
+    },
+    {
+      "name": "Neil Patrick Harris",
+      "kind": "person",
+      "description": "Actor Duke's manual artwork reminded the hosts of.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neil_Patrick_Harris",
+          "label": "Wikipedia: Neil Patrick Harris",
+          "source": "wikipedia",
+          "note": "American actor and singer (born 1973)"
+        }
+      ]
+    },
+    {
+      "name": "King of the Hill",
+      "kind": "film_tv_music",
+      "description": "Animated TV show the menu-screen Duke reminded Joe of.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_of_the_Hill",
+          "label": "Wikipedia: King of the Hill",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Ringling Bros. and Barnum & Bailey Circus",
+      "kind": "company",
+      "description": "A canceled circus game whose assets were reportedly reused in this game.",
+      "timestamp": "04:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ringling_Bros._and_Barnum_%26_Bailey_Circus",
+          "label": "Wikipedia: Ringling Bros. and Barnum & Bailey Circus",
+          "source": "wikipedia",
+          "note": "Traveling circus company"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "The headbutt charge was compared to Sonic's spin dash.",
+      "timestamp": "16:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog",
+          "label": "Wikipedia: Sonic the Hedgehog",
+          "source": "wikipedia",
+          "note": "Video game and media franchise"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Ric Flair",
+      "kind": "person",
+      "description": "Pro wrestler the hosts compared one somersaulting enemy to.",
+      "timestamp": "17:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ric_Flair",
+          "label": "Wikipedia: Ric Flair",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1949)"
+        }
+      ]
+    },
+    {
+      "name": "Johnny Bravo",
+      "kind": "film_tv_music",
+      "description": "Cartoon character Duke's in-between-level art resembled.",
+      "timestamp": "20:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Johnny_Bravo",
+          "label": "Wikipedia: Johnny Bravo",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Biff Tannen",
+      "kind": "film_tv_music",
+      "description": "Old Biff from Back to the Future, compared to Duke's in-game look.",
+      "timestamp": "20:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Biff_Tannen",
+          "label": "Wikipedia: Biff Tannen",
+          "source": "wikipedia",
+          "note": "Back to the Future character"
+        }
+      ]
+    },
+    {
+      "name": "Gorillaz",
+      "kind": "film_tv_music",
+      "description": "The bananas thrown into the dumpster were a joke on the band's name.",
+      "timestamp": "20:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gorillaz",
+          "label": "Wikipedia: Gorillaz",
+          "source": "wikipedia",
+          "note": "British virtual band"
+        }
+      ]
+    },
+    {
+      "name": "Toy Story",
+      "kind": "film_tv_music",
+      "description": "Chattering teeth toy, to which the bouncing score numbers were compared.",
+      "timestamp": "21:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toy_Story",
+          "label": "Wikipedia: Toy Story",
+          "source": "wikipedia",
+          "note": "1995 film by John Lasseter"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "other",
+      "description": "Duke was compared to the friendly neighborhood superhero.",
+      "timestamp": "22:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man",
+          "label": "Wikipedia: Spider-Man",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Bazooka",
+      "kind": "other",
+      "description": "Weapon the final boss Duke Sensei brings to a martial arts fight.",
+      "timestamp": "23:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bazooka",
+          "label": "Wikipedia: Bazooka",
+          "source": "wikipedia",
+          "note": "Unguided man-portable recoilless antitank rocket"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "NES floor-mat accessory the hosts once tried to track down for its games.",
+      "timestamp": "25:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Virtual reality headset",
+      "kind": "hardware",
+      "description": "Compared to the Power Glove's receiver-based motion tracking.",
+      "timestamp": "27:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtual_reality_headset",
+          "label": "Wikipedia: Virtual reality headset",
+          "source": "wikipedia",
+          "note": "Head-mounted device that provides virtual reality for the wearer"
+        }
+      ]
+    },
+    {
+      "name": "The New York Times",
+      "kind": "company",
+      "description": "Newspaper the hosts joked about pitching their Beam Software trivia to.",
+      "timestamp": "32:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_New_York_Times",
+          "label": "Wikipedia: The New York Times",
+          "source": "wikipedia",
+          "note": "American daily newspaper"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "32:39",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Black Bass",
+      "kind": "game",
+      "description": "Next week's game, about which the hosts guessed fishing or music.",
+      "timestamp": "36:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Black_Bass_(1988_video_game)",
+          "label": "Wikipedia: The Black Bass (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Echo the Dolphin",
+      "kind": "game",
+      "description": "Sea-life game Joe compared a non-fishing Black Bass to.",
+      "timestamp": "37:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ecco_the_Dolphin",
+          "label": "Wikipedia: Ecco the Dolphin",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "kind": "game",
+      "description": "1998 game that worked out how to do fishing in 3D.",
+      "timestamp": "37:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
+          "label": "Wikipedia: The Legend of Zelda: Ocarina of Time",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console joked about buying when a new Pokemon game arrives.",
+      "timestamp": "37:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    }
+  ]
+}

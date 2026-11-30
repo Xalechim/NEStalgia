@@ -1,0 +1,475 @@
+{
+  "episode": 220,
+  "title": "220 - Nfl",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "674c8aa2a065",
+  "items": [
+    {
+      "name": "NFL (LJN, 1989)",
+      "kind": "game",
+      "description": "The episode's game: the only officially NFL-licensed NES football game, with real team names but no players or stats.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NFL_(video_game)",
+          "label": "Wikipedia: NFL (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/nfl-football/3030-15289/",
+          "label": "NFL Football - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://gamesdatabase.org/game/nintendo-nes/nfl",
+          "label": "NFL - Nintendo NES - Games Database",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/NFL%20%28USA%29_text.pdf",
+          "label": "NFL (USA) manual text - archive.org",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tom Bass",
+      "kind": "person",
+      "description": "Football coach credited in the manual as a consultant with 20 years of NFL coaching experience.",
+      "timestamp": "01:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Bass_(American_football)",
+          "label": "Wikipedia: Tom Bass (American football)",
+          "source": "wikipedia",
+          "note": "American football coach (1935–2019)"
+        }
+      ]
+    },
+    {
+      "name": "NFL",
+      "kind": "company",
+      "description": "The league whose license the game carries, including the shield logo and the exclusive right to say Super Bowl.",
+      "timestamp": "00:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Football_League",
+          "label": "Wikipedia: National Football League",
+          "source": "wikipedia",
+          "note": "Professional American football league"
+        }
+      ]
+    },
+    {
+      "name": "NFL Players Association",
+      "kind": "company",
+      "description": "The players union whose license the game lacks, which is why there are no player names or stats.",
+      "timestamp": "01:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NFL_Players_Association",
+          "label": "Wikipedia: NFL Players Association",
+          "source": "wikipedia",
+          "note": "US National Football League labor union"
+        }
+      ]
+    },
+    {
+      "name": "Super Bowl",
+      "kind": "event_or_term",
+      "description": "The NFL championship game, a trademark the box brags about being allowed to use.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bowl",
+          "label": "Wikipedia: Super Bowl",
+          "source": "wikipedia",
+          "note": "National Football League championship game"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "Sean's team, who appear in the game as just the Bills with no city name or logo.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "New York Jets",
+      "kind": "team_or_league",
+      "description": "Example of a team that plays identically to the Bills because teams are not unique in the game.",
+      "timestamp": "04:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Jets",
+          "label": "Wikipedia: New York Jets",
+          "source": "wikipedia",
+          "note": "NFL team in East Rutherford, New Jersey"
+        }
+      ]
+    },
+    {
+      "name": "Los Angeles Rams",
+      "kind": "team_or_league",
+      "description": "Team whose later move works in the game's favor since no city names appear.",
+      "timestamp": "09:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Rams",
+          "label": "Wikipedia: Los Angeles Rams",
+          "source": "wikipedia",
+          "note": "NFL team in Los Angeles, California"
+        }
+      ]
+    },
+    {
+      "name": "Las Vegas Raiders",
+      "kind": "team_or_league",
+      "description": "Team that has changed cities, so the game's lack of city names keeps it from feeling dated.",
+      "timestamp": "09:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Las_Vegas_Raiders",
+          "label": "Wikipedia: Las Vegas Raiders",
+          "source": "wikipedia",
+          "note": "NFL team in the Las Vegas metropolitan area"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "The classic NES football game the hosts keep comparing this one to; it is on the Essential Games List.",
+      "timestamp": "02:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "10-Yard Fight",
+      "kind": "game",
+      "description": "Earlier NES football game; its slow-moving players are the only match for this game's pace.",
+      "timestamp": "02:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "001-10-yard-fight",
+      "episode_title": "10-YARD FIGHT"
+    },
+    {
+      "name": "John Elway's Quarterback",
+      "kind": "game",
+      "description": "NES football game with no NFL license, making NFL the fourth football game on the NES.",
+      "timestamp": "02:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Elway's_Quarterback",
+          "label": "Wikipedia: John Elway's Quarterback",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/John%20Elway%27s%20Quarterback%20%28USA%29_text.pdf",
+          "label": "John Elway's Quarterback manual - archive.org",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "167-john-elways-quarterback",
+      "episode_title": "John Elway's Quarterback"
+    },
+    {
+      "name": "John Elway",
+      "kind": "person",
+      "description": "Quarterback whose name, but not the NFL license, was on an earlier NES football game.",
+      "timestamp": "02:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Elway",
+          "label": "Wikipedia: John Elway",
+          "source": "wikipedia",
+          "note": "American football player and executive (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Baseball Stars",
+      "kind": "game",
+      "description": "NES baseball game where you can create your own team, which the hosts wished this game had copied.",
+      "timestamp": "08:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_Stars",
+          "label": "Wikipedia: Baseball Stars",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "197-baseball-stars",
+      "episode_title": "Baseball Stars"
+    },
+    {
+      "name": "Bases Loaded",
+      "kind": "game",
+      "description": "NES baseball game briefly mistaken for the one with team creation and season play.",
+      "timestamp": "08:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_(video_game)",
+          "label": "Wikipedia: Bases Loaded (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "106-bases-loaded",
+      "episode_title": "BASES LOADED"
+    },
+    {
+      "name": "Fallout",
+      "kind": "game",
+      "description": "Role-playing series cited as a model for starting with low stats and spending points to build a team.",
+      "timestamp": "08:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fallout_(video_game)",
+          "label": "Wikipedia: Fallout (video game)",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jim Kelly",
+      "kind": "person",
+      "description": "Bills quarterback who wears number 12; the game has no way to give a QB his stats.",
+      "timestamp": "06:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jim_Kelly",
+          "label": "Wikipedia: Jim Kelly",
+          "source": "wikipedia",
+          "note": "American football player (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Matt Leinart",
+      "kind": "person",
+      "description": "USC quarterback used as an example of how unlicensed college games stand in for real players.",
+      "timestamp": "06:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Matt_Leinart",
+          "label": "Wikipedia: Matt Leinart",
+          "source": "wikipedia",
+          "note": "American football player (born 1983)"
+        }
+      ]
+    },
+    {
+      "name": "USC Trojans football",
+      "kind": "team_or_league",
+      "description": "College team used as an example in unlicensed college football games.",
+      "timestamp": "06:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/USC_Trojans_football",
+          "label": "Wikipedia: USC Trojans football",
+          "source": "wikipedia",
+          "note": "American college football team at University of Southern California"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision NFL Football",
+      "kind": "game",
+      "description": "The 1979 Intellivision game, the previous NFL-licensed game, which looks far cruder than this one.",
+      "timestamp": "28:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NFL_Football_(video_game)",
+          "label": "Wikipedia: NFL Football (video game)",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/198075/nfl-football/",
+          "label": "NFL Football (Intellivision) - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://intvfunhouse.com/games/nfl.php",
+          "label": "NFL Football - Intellivision Funhouse",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "Mattel console that hosted the earlier NFL Football game.",
+      "timestamp": "28:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Console whose line-and-stick-figure graphics are compared with Intellivision's.",
+      "timestamp": "29:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "Toy and game company that published NFL, known for licensed, often half-baked NES games.",
+      "timestamp": "32:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Endless Legend",
+      "kind": "game",
+      "description": "Strategy game used to compare the zoomed-in 15-yard screen to a mini-battle on a hex grid.",
+      "timestamp": "25:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Endless_Legend",
+          "label": "Wikipedia: Endless Legend",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as an analogy for the manual telling beginners not to try passing before learning to run.",
+      "timestamp": "19:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "P.O.W.: Prisoners of War",
+      "kind": "game",
+      "description": "Next week's episode, an SNK game.",
+      "timestamp": "34:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/P.O.W.%3A_Prisoners_of_War",
+          "label": "Wikipedia: P.O.W.: Prisoners of War",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "Developer of P.O.W., last heard from with Baseball Stars.",
+      "timestamp": "34:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street ABC",
+      "kind": "game",
+      "description": "Upcoming episode, the sequel to Sesame Street 123.",
+      "timestamp": "35:09",
+      "links": [],
+      "episode_key": "222-sesame-street-abc",
+      "episode_title": "SESAME STREET ABC"
+    },
+    {
+      "name": "Sesame Street 123",
+      "kind": "game",
+      "description": "The earlier NES Sesame Street game that ABC follows up.",
+      "timestamp": "35:09",
+      "links": [],
+      "episode_key": "156-sesame-street-123",
+      "episode_title": "Sesame Street 123"
+    },
+    {
+      "name": "Dig Dug",
+      "kind": "game",
+      "description": "Subject of the upcoming NEStalgia Bites episode for Patreon members.",
+      "timestamp": "35:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug",
+          "label": "Wikipedia: Dig Dug",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, which NFL did not make.",
+      "timestamp": "30:01",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

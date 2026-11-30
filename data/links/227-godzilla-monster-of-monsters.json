@@ -1,0 +1,577 @@
+{
+  "episode": 227,
+  "title": "227 - Godzilla: Monster of Monsters",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "5138e01de7f9",
+  "items": [
+    {
+      "name": "Godzilla: Monster of Monsters",
+      "kind": "game",
+      "description": "The episode's game: a 1989 NES board-game-style Godzilla title with side-scrolling stages and monster battles.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla%3A_Monster_of_Monsters!",
+          "label": "Wikipedia: Godzilla: Monster of Monsters!",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Godzilla:_Monster_of_Monsters",
+          "label": "StrategyWiki: Godzilla: Monster of Monsters",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-8755/",
+          "label": "Giant Bomb: Godzilla: Monster of Monsters",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Godzilla%20-%20Monster%20of%20Monsters%21%20%28USA%29_text.pdf",
+          "label": "US instruction manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla",
+      "kind": "other",
+      "description": "The King of the Monsters, star of the long-running Toho film series and of this game.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla",
+          "label": "Wikipedia: Godzilla",
+          "source": "wikipedia",
+          "note": "Fictional monster, or kaiju"
+        }
+      ]
+    },
+    {
+      "name": "Mothra",
+      "kind": "other",
+      "description": "The guardian monster who is Godzilla's playable partner in the game.",
+      "timestamp": "06:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mothra",
+          "label": "Wikipedia: Mothra",
+          "source": "wikipedia",
+          "note": "Fictional monster, or kaiju"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla (1998 film)",
+      "kind": "film_tv_music",
+      "description": "The Matthew Broderick American film that was Sean's first Godzilla.",
+      "timestamp": "00:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(1998_film)",
+          "label": "Wikipedia: Godzilla (1998 film)",
+          "source": "wikipedia",
+          "note": "American film by Roland Emmerich"
+        }
+      ]
+    },
+    {
+      "name": "Matthew Broderick",
+      "kind": "person",
+      "description": "Star of the 1998 American Godzilla film.",
+      "timestamp": "00:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Matthew_Broderick",
+          "label": "Wikipedia: Matthew Broderick",
+          "source": "wikipedia",
+          "note": "American actor (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla (2014 film)",
+      "kind": "film_tv_music",
+      "description": "The American reboot that began the modern Hollywood Godzilla films.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(2014_film)",
+          "label": "Wikipedia: Godzilla (2014 film)",
+          "source": "wikipedia",
+          "note": "Film by Gareth Edwards"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla vs. Kong",
+      "kind": "film_tv_music",
+      "description": "One of the later American Godzilla films, in which he fights King Kong.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_vs._Kong",
+          "label": "Wikipedia: Godzilla vs. Kong",
+          "source": "wikipedia",
+          "note": "2021 American film by Adam Wingard"
+        }
+      ]
+    },
+    {
+      "name": "King Kong",
+      "kind": "other",
+      "description": "Giant ape that Godzilla fights in the American films.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_Kong",
+          "label": "Wikipedia: King Kong",
+          "source": "wikipedia",
+          "note": "Fictional monster"
+        }
+      ]
+    },
+    {
+      "name": "Shin Godzilla",
+      "kind": "film_tv_music",
+      "description": "2016 Japanese Godzilla film that Mike liked, described as a dark-comedy take.",
+      "timestamp": "03:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shin_Godzilla",
+          "label": "Wikipedia: Shin Godzilla",
+          "source": "wikipedia",
+          "note": "2016 film by Hideaki Anno and Shinji Higuchi"
+        }
+      ]
+    },
+    {
+      "name": "Kaiju",
+      "kind": "event_or_term",
+      "description": "Japanese term for giant movie monsters like those in the game.",
+      "timestamp": "05:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kaiju",
+          "label": "Wikipedia: Kaiju",
+          "source": "wikipedia",
+          "note": "Japanese media genre"
+        }
+      ]
+    },
+    {
+      "name": "Rampage",
+      "kind": "game",
+      "description": "Monster-smashing game mentioned as partly based on Godzilla and set in cities.",
+      "timestamp": "06:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_(video_game)",
+          "label": "Wikipedia: Rampage (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "149-rampage",
+      "episode_title": "RAMPAGE"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shoot-'em-up that Mothra's levels reminded Mike of.",
+      "timestamp": "21:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "Genre (shmup) the hosts compared Mothra's stages to.",
+      "timestamp": "21:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Varan",
+      "kind": "other",
+      "description": "Kaiju boss in the game.",
+      "timestamp": "33:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Varan",
+          "label": "Wikipedia: Varan",
+          "source": "wikipedia",
+          "note": "Fictional monster, or kaiju"
+        }
+      ]
+    },
+    {
+      "name": "Hedorah",
+      "kind": "other",
+      "description": "Smog monster who appears as a boss in the game.",
+      "timestamp": "33:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hedorah",
+          "label": "Wikipedia: Hedorah",
+          "source": "wikipedia",
+          "note": "Kaiju from Godzilla franchise"
+        }
+      ]
+    },
+    {
+      "name": "Baragon",
+      "kind": "other",
+      "description": "Kaiju boss in the game.",
+      "timestamp": "33:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baragon",
+          "label": "Wikipedia: Baragon",
+          "source": "wikipedia",
+          "note": "Fictional monster, or kaiju"
+        }
+      ]
+    },
+    {
+      "name": "Mechagodzilla",
+      "kind": "other",
+      "description": "Robotic Godzilla double that appears as a boss.",
+      "timestamp": "33:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mechagodzilla",
+          "label": "Wikipedia: Mechagodzilla",
+          "source": "wikipedia",
+          "note": "Robot kaiju from Godzilla franchise"
+        }
+      ]
+    },
+    {
+      "name": "King Ghidorah",
+      "kind": "other",
+      "description": "Three-headed dragon Godzilla enemy, also the 'Ghidorah' password.",
+      "timestamp": "33:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_Ghidorah",
+          "label": "Wikipedia: King Ghidorah",
+          "source": "wikipedia",
+          "note": "Kaiju from Godzilla franchise"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Fighting game that had not yet been released when this NES game came out.",
+      "timestamp": "34:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Primal Rage",
+      "kind": "game",
+      "description": "90s dinosaur fighting game the hosts were trying to remember.",
+      "timestamp": "35:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Primal_Rage",
+          "label": "Wikipedia: Primal Rage",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "NES Godzilla Creepypasta",
+      "kind": "website_or_article",
+      "description": "Online horror story about a haunted copy of the game, featuring the monster Red.",
+      "timestamp": "40:24",
+      "links": [
+        {
+          "url": "https://knowyourmeme.com/memes/nes-godzilla-creepypasta",
+          "label": "Know Your Meme: NES Godzilla Creepypasta",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Creepypasta",
+      "kind": "event_or_term",
+      "description": "Spooky stories first told online, like the one about this game.",
+      "timestamp": "40:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Creepypasta",
+          "label": "Wikipedia: Creepypasta",
+          "source": "wikipedia",
+          "note": "Horror-related media shared around the Internet"
+        }
+      ]
+    },
+    {
+      "name": "Majora's Mask",
+      "kind": "game",
+      "description": "Zelda game with the 'Ben Drowned' creepypasta.",
+      "timestamp": "44:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora's_Mask",
+          "label": "Wikipedia: The Legend of Zelda: Majora's Mask",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ben Drowned",
+      "kind": "website_or_article",
+      "description": "Creepy online story about a haunted copy of Majora's Mask.",
+      "timestamp": "44:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ben_Drowned",
+          "label": "Wikipedia: Ben Drowned",
+          "source": "wikipedia",
+          "note": "Fiction web-serialized novel"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla 2: War of the Monsters",
+      "kind": "game",
+      "description": "The next NES Godzilla game, which the hosts will cover.",
+      "timestamp": "46:00",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Godzilla%202%20-%20War%20of%20the%20Monsters%20%28USA%29_text.pdf",
+          "label": "US instruction manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla: Destroy All Monsters Melee",
+      "kind": "game",
+      "description": "Good Godzilla fighting game with destructible cities and many playable kaiju.",
+      "timestamp": "46:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla%3A_Destroy_All_Monsters_Melee",
+          "label": "Wikipedia: Godzilla: Destroy All Monsters Melee",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7452",
+          "label": "MobyGames: Godzilla: Destroy All Monsters Melee",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Kyoei Toshi",
+      "kind": "game",
+      "description": "Japan-only PS4 game (City Shrouded in Shadow) about escaping a city of giant monsters.",
+      "timestamp": "47:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kyoei_Toshi",
+          "label": "Wikipedia: Kyoei Toshi",
+          "source": "wikipedia",
+          "note": "2017 PlayStation 4 video game"
+        },
+        {
+          "url": "https://wikizilla.org/wiki/City_Shrouded_in_Shadow",
+          "label": "Wikizilla: City Shrouded in Shadow",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ultra Series",
+      "kind": "film_tv_music",
+      "description": "Ultraman franchise, among the series crossing over in Kyoei Toshi.",
+      "timestamp": "48:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultraman",
+          "label": "Wikipedia: Ultraman",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Gamera",
+      "kind": "other",
+      "description": "Giant turtle kaiju, one of the series featured in Kyoei Toshi.",
+      "timestamp": "48:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gamera",
+          "label": "Wikipedia: Gamera",
+          "source": "wikipedia",
+          "note": "Fictional monster, or kaiju"
+        }
+      ]
+    },
+    {
+      "name": "Neon Genesis Evangelion",
+      "kind": "film_tv_music",
+      "description": "Anime series featured in Kyoei Toshi.",
+      "timestamp": "48:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neon_Genesis_Evangelion",
+          "label": "Wikipedia: Neon Genesis Evangelion",
+          "source": "wikipedia",
+          "note": "Japanese anime television series"
+        }
+      ]
+    },
+    {
+      "name": "Cloverfield",
+      "kind": "film_tv_music",
+      "description": "Found-footage monster movie compared to Kyoei Toshi.",
+      "timestamp": "48:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cloverfield",
+          "label": "Wikipedia: Cloverfield",
+          "source": "wikipedia",
+          "note": "2008 film by Matt Reeves"
+        }
+      ]
+    },
+    {
+      "name": "Yakuza (series)",
+      "kind": "game",
+      "description": "Game series Mike compared the city scale of Kyoei Toshi to.",
+      "timestamp": "48:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yakuza_(franchise)",
+          "label": "Wikipedia: Yakuza (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "SimCity",
+      "kind": "game",
+      "description": "City builder where Godzilla can show up as a disaster.",
+      "timestamp": "50:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SimCity",
+          "label": "Wikipedia: SimCity",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Replaced Godzilla as the disaster in the Super Nintendo SimCity.",
+      "timestamp": "50:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "War of the Monsters",
+      "kind": "game",
+      "description": "PS2 kaiju game by Insomniac that Sean calls the best kaiju game.",
+      "timestamp": "51:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/War_of_the_Monsters",
+          "label": "Wikipedia: War of the Monsters",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Insomniac Games",
+      "kind": "company",
+      "description": "Developer of War of the Monsters.",
+      "timestamp": "51:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Insomniac_Games",
+          "label": "Wikipedia: Insomniac Games",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "game",
+      "description": "Earlier NES episode named as a bizarre spin on a hit movie.",
+      "timestamp": "54:48",
+      "links": [],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Tower of Druaga",
+      "kind": "game",
+      "description": "Game covered this month on the NEStalgia Bites show.",
+      "timestamp": "55:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Tower_of_Druaga",
+          "label": "Wikipedia: The Tower of Druaga",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games, voted on each episode.",
+      "timestamp": "51:13",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

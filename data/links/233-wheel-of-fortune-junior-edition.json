@@ -1,0 +1,425 @@
+{
+  "episode": 233,
+  "title": "233 - Wheel of Fortune Junior Edition",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "018475c567ca",
+  "items": [
+    {
+      "name": "Wheel of Fortune: Junior Edition",
+      "kind": "game",
+      "description": "The episode's game: the 1989 kids' version of the TV game show on the NES, made by Rare.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/31770/wheel-of-fortune-junior-edition/",
+          "label": "Wheel of Fortune: Junior Edition - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-8864/",
+          "label": "Wheel of Fortune: Junior Edition - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Wheel%20of%20Fortune%20-%20Junior%20Edition%20%28USA%29_text.pdf",
+          "label": "Wheel of Fortune: Junior Edition NES manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune (NES)",
+      "kind": "game",
+      "description": "The original NES Wheel of Fortune episode the hosts compare this junior version against.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/16631/wheel-of-fortune/",
+          "label": "Wheel of Fortune - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune: Family Edition",
+      "kind": "game",
+      "description": "The next NES Wheel of Fortune game, which the hosts speculate about.",
+      "timestamp": "21:57",
+      "links": [
+        {
+          "url": "https://kotaku.com/games/wheel-of-fortune-family-edition",
+          "label": "Wheel of Fortune: Family Edition - Kotaku",
+          "source": "other"
+        }
+      ],
+      "episode_key": "293-wheel-of-fortune-family-edition",
+      "episode_title": "Wheel of Fortune: Family Edition"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "film_tv_music",
+      "description": "The long-running TV game show the game adapts, with its wheel, bankrupt space and letter guessing.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+          "label": "Wikipedia: Wheel of Fortune (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "game",
+      "description": "The earlier NES game show adaptation the hosts say translates less well to a video game.",
+      "timestamp": "00:47",
+      "links": [],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "The TV quiz show that the earlier NES game was based on.",
+      "timestamp": "00:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Vanna White",
+      "kind": "person",
+      "description": "The Wheel of Fortune co-host who reveals the letters; the hosts joke about her dress and role.",
+      "timestamp": "01:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vanna_White",
+          "label": "Wikipedia: Vanna White",
+          "source": "wikipedia",
+          "note": "American game show personality (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "Children's TV show; the hosts compare this to the earlier Sesame Street NES games.",
+      "timestamp": "01:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "Hangman",
+      "kind": "game",
+      "description": "Letter-guessing paper game that the hosts compare the gameplay to.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hangman_(game)",
+          "label": "Wikipedia: Hangman (game)",
+          "source": "wikipedia",
+          "note": "Word game"
+        }
+      ]
+    },
+    {
+      "name": "Wordle",
+      "kind": "game",
+      "description": "Modern word game the hosts jokingly call the kids' version of Hangman.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wordle",
+          "label": "Wikipedia: Wordle",
+          "source": "wikipedia",
+          "note": "2021 browser game"
+        }
+      ]
+    },
+    {
+      "name": "Disney World",
+      "kind": "other",
+      "description": "The vacation prize in the junior edition of the game.",
+      "timestamp": "05:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Walt_Disney_World",
+          "label": "Wikipedia: Walt Disney World",
+          "source": "wikipedia",
+          "note": "Entertainment resort in Florida"
+        }
+      ]
+    },
+    {
+      "name": "Pat Sajak",
+      "kind": "person",
+      "description": "Longtime host of Wheel of Fortune, noticeably absent from the game.",
+      "timestamp": "19:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pat_Sajak",
+          "label": "Wikipedia: Pat Sajak",
+          "source": "wikipedia",
+          "note": "American television host (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Rugrats",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon cartoon; the hosts joke the Rugrats could get Pat Sajak but Rare could not.",
+      "timestamp": "20:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rugrats",
+          "label": "Wikipedia: Rugrats",
+          "source": "wikipedia",
+          "note": "American animated television series (1991–2004)"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The British developer that made this game and other game show adaptations on the NES.",
+      "timestamp": "23:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Noam Chomsky",
+      "kind": "person",
+      "description": "Linguist the hosts joke a kid wouldn't know, as a word from the adult edition.",
+      "timestamp": "23:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Noam_Chomsky",
+          "label": "Wikipedia: Noam Chomsky",
+          "source": "wikipedia",
+          "note": "American linguist and activist (born 1928)"
+        }
+      ]
+    },
+    {
+      "name": "Blockbuster",
+      "kind": "company",
+      "description": "Video rental chain where families might have rented the game on a Friday night.",
+      "timestamp": "26:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blockbuster_(retailer)",
+          "label": "Wikipedia: Blockbuster (retailer)",
+          "source": "wikipedia",
+          "note": "American video rental corporation (1985–2020)"
+        }
+      ]
+    },
+    {
+      "name": "720 Degrees",
+      "kind": "game",
+      "description": "Next week's game, a skateboarding title.",
+      "timestamp": "27:00",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/720_Degrees",
+          "label": "720 Degrees - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/720%20Degrees%20%28USA%29_text.pdf",
+          "label": "720 Degrees NES manual (Internet Archive)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "234-720-degrees",
+      "episode_title": "720 Degrees"
+    },
+    {
+      "name": "Tetsuya Nomura",
+      "kind": "person",
+      "description": "Kingdom Hearts designer the hosts mistakenly connect to 720 Degrees.",
+      "timestamp": "27:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetsuya_Nomura",
+          "label": "Wikipedia: Tetsuya Nomura",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Square Enix series the hosts mention while mixing up the creators.",
+      "timestamp": "27:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Nobuo Uematsu",
+      "kind": "person",
+      "description": "Final Fantasy composer, mentioned in the same mix-up.",
+      "timestamp": "27:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobuo_Uematsu",
+          "label": "Wikipedia: Nobuo Uematsu",
+          "source": "wikipedia",
+          "note": "Japanese composer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Square Enix RPG series whose composer the hosts mention.",
+      "timestamp": "27:33",
+      "links": [],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Yoko Shimomura",
+      "kind": "person",
+      "description": "Composer for Kingdom Hearts, named after the mix-up.",
+      "timestamp": "27:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoko_Shimomura",
+          "label": "Wikipedia: Yoko Shimomura",
+          "source": "wikipedia",
+          "note": "Japanese composer (born 1967)"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk",
+      "kind": "person",
+      "description": "Pro skateboarder the host jokes about when discussing 720 Degrees.",
+      "timestamp": "27:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk",
+          "label": "Wikipedia: Tony Hawk",
+          "source": "wikipedia",
+          "note": "American professional skateboarder (born 1968)"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "company",
+      "description": "Platform where listeners can support the show and get the Bites episodes.",
+      "timestamp": "28:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Land",
+      "kind": "game",
+      "description": "Upcoming Bites episode game.",
+      "timestamp": "28:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Land",
+          "label": "Wikipedia: Pac-Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Luster",
+      "kind": "game",
+      "description": "Upcoming Bites episode game, a Famicom space shooter.",
+      "timestamp": "28:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Luster",
+          "label": "Wikipedia: Star Luster",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Discord",
+      "kind": "company",
+      "description": "Chat platform where the patrons hang out.",
+      "timestamp": "29:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Discord",
+          "label": "Wikipedia: Discord",
+          "source": "wikipedia",
+          "note": "American online communication software"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+      "kind": "game",
+      "description": "Beat-em-up the patrons beat in six-player co-op on Discord.",
+      "timestamp": "29:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Shredder's_Revenge",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles: Shredder's Revenge",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer the hosts cite for the good/bad developer stats on the website.",
+      "timestamp": "29:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    }
+  ]
+}

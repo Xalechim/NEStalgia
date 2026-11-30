@@ -1,0 +1,654 @@
+{
+  "episode": 226,
+  "title": "226 - Goal!",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "4277c80873b0",
+  "items": [
+    {
+      "name": "Goal!",
+      "kind": "game",
+      "description": "The episode's game: Jaleco's 1989 isometric-style soccer game for the NES, with World Cup, tournament and shoot modes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goal!_(video_game)",
+          "label": "Wikipedia: Goal! (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Goal!",
+          "label": "Goal! - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Goal%21%20%28USA%29_text.pdf",
+          "label": "Goal! (USA) manual text (Internet Archive)",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Goal!_(NES)",
+          "label": "Goal! (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "Publisher of Goal! and a line of NES sports games including Bases Loaded.",
+      "timestamp": "06:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Tose",
+      "kind": "company",
+      "description": "The largely uncredited 'ghost' developer behind Goal! and many Jaleco sports games.",
+      "timestamp": "09:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        },
+        {
+          "url": "https://gamedeveloper.com/business/inside-tose-software-the-biggest-japanese-game-dev-you-ve-never-heard-of",
+          "label": "Inside Tose Software, the biggest Japanese game dev you've never heard of",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Soccer",
+      "kind": "game",
+      "description": "Nintendo's launch-era NES soccer game, the only other soccer game covered so far.",
+      "timestamp": "06:46",
+      "links": [],
+      "episode_key": "012-soccer",
+      "episode_title": "SOCCER"
+    },
+    {
+      "name": "Bases Loaded",
+      "kind": "game",
+      "description": "Jaleco's NES baseball series, another entry in the company's sports line.",
+      "timestamp": "06:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_(video_game)",
+          "label": "Wikipedia: Bases Loaded (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "106-bases-loaded",
+      "episode_title": "BASES LOADED"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shmup on the Essential Games List, cited as a shooter genre surprise.",
+      "timestamp": "02:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Run-and-gun series mentioned as in the same vein as shmups.",
+      "timestamp": "02:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Zapper game Joe revisited, surprised by how accurate the Zapper is.",
+      "timestamp": "03:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Freedom Force",
+      "kind": "game",
+      "description": "NES Zapper shooter Joe loved for the same accuracy reason.",
+      "timestamp": "03:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freedom_Force_(1988_video_game)",
+          "label": "Wikipedia: Freedom Force (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "098-freedom-force",
+      "episode_title": "FREEDOM FORCE"
+    },
+    {
+      "name": "Golgo 13",
+      "kind": "game",
+      "description": "NES game mixing genres, including a first-person shooting section.",
+      "timestamp": "04:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Adventures of Bayou Billy",
+      "kind": "game",
+      "description": "NES game that tries to do everything, including Zapper sections.",
+      "timestamp": "04:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Adventures_of_Bayou_Billy",
+          "label": "Wikipedia: The Adventures of Bayou Billy",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "183-the-adventures-of-bayou-billy",
+      "episode_title": "The Adventures of Bayou Billy"
+    },
+    {
+      "name": "Lunar Pool",
+      "kind": "game",
+      "description": "NES pool game named among sports games that surprised the hosts.",
+      "timestamp": "05:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lunar_Pool",
+          "label": "Wikipedia: Lunar Pool",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "075-lunar-pool",
+      "episode_title": "LUNAR POOL"
+    },
+    {
+      "name": "RBI Baseball",
+      "kind": "game",
+      "description": "NES baseball game the hosts say feels different from modern baseball games.",
+      "timestamp": "05:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.B.I._Baseball",
+          "label": "Wikipedia: R.B.I. Baseball",
+          "source": "wikipedia",
+          "note": "Baseball video game series"
+        }
+      ],
+      "episode_key": "105-r-b-i-baseball",
+      "episode_title": "R.B.I BASEBALL"
+    },
+    {
+      "name": "Baseball Stars",
+      "kind": "game",
+      "description": "SNK's NES baseball game, compared with RBI Baseball.",
+      "timestamp": "05:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_Stars",
+          "label": "Wikipedia: Baseball Stars",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "197-baseball-stars",
+      "episode_title": "Baseball Stars"
+    },
+    {
+      "name": "Tecmo Bowl",
+      "kind": "game",
+      "description": "NES football game on the Essential Games List, a rare sports game the hosts praise.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_Bowl",
+          "label": "Wikipedia: Tecmo Bowl",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "164-tecmo-bowl",
+      "episode_title": "TECMO BOWL"
+    },
+    {
+      "name": "Marble Madness",
+      "kind": "game",
+      "description": "Isometric game used as an example of true depth in a tilted view.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marble_Madness",
+          "label": "Wikipedia: Marble Madness",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "169-marble-madness",
+      "episode_title": "Marble Madness"
+    },
+    {
+      "name": "Kirby's Dream Course",
+      "kind": "game",
+      "description": "SNES game that feels 3D though it is 2D, compared to Goal's view.",
+      "timestamp": "37:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby's_Dream_Course",
+          "label": "Wikipedia: Kirby's Dream Course",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Goal! Two",
+      "kind": "game",
+      "description": "The NES sequel the hosts will play later, spelled out as Goal! Two.",
+      "timestamp": "41:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goal!_(1992_video_game)",
+          "label": "Wikipedia: Goal! (1992 video game)",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Moero!! Pro Soccer",
+      "kind": "game",
+      "description": "The Japanese Famicom release of Goal!.",
+      "timestamp": "29:25",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Moero!!_Pro_Soccer",
+          "label": "Moero!! Pro Soccer - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "FIFA",
+      "kind": "game",
+      "description": "EA's dominant soccer video game series, now renamed EA Sports FC.",
+      "timestamp": "09:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIFA_(video_game_series)",
+          "label": "Wikipedia: FIFA (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "EA Sports FC",
+      "kind": "other",
+      "description": "EA's new football game series after it ended its FIFA license, discussed as breaking news.",
+      "timestamp": "45:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EA_Sports_FC",
+          "label": "Wikipedia: EA Sports FC",
+          "source": "wikipedia",
+          "note": "Video game series"
+        },
+        {
+          "url": "https://www.espn.com/soccer/story/4662729/fifaea-sports-to-end-video-game-partnership-game-to-continue-under-new-name",
+          "label": "FIFA, EA Sports to end video game partnership (ESPN)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Arts",
+      "kind": "company",
+      "description": "Publisher with a near monopoly on sports games, which split from FIFA.",
+      "timestamp": "45:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Arts",
+          "label": "Wikipedia: Electronic Arts",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "FIFA",
+      "kind": "company",
+      "description": "Soccer's governing body, which ended its video game license deal with EA.",
+      "timestamp": "45:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIFA",
+          "label": "Wikipedia: FIFA",
+          "source": "wikipedia",
+          "note": "International governing body of association football"
+        }
+      ]
+    },
+    {
+      "name": "Winning Eleven",
+      "kind": "game",
+      "description": "Konami's soccer series, known in the West as Pro Evolution Soccer.",
+      "timestamp": "43:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pro_Evolution_Soccer",
+          "label": "Wikipedia: Pro Evolution Soccer",
+          "source": "wikipedia",
+          "note": "Association football video game series"
+        }
+      ]
+    },
+    {
+      "name": "eFootball",
+      "kind": "game",
+      "description": "The latest release in Konami's Pro Evolution Soccer line.",
+      "timestamp": "44:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/EFootball",
+          "label": "Wikipedia: EFootball",
+          "source": "wikipedia",
+          "note": "2021 video game"
+        }
+      ]
+    },
+    {
+      "name": "Major League Soccer",
+      "kind": "team_or_league",
+      "description": "US soccer league the hosts wonder about regarding the American city teams.",
+      "timestamp": "30:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Soccer",
+          "label": "Wikipedia: Major League Soccer",
+          "source": "wikipedia",
+          "note": "Professional soccer league in the United States and Canada"
+        }
+      ]
+    },
+    {
+      "name": "FIFA World Cup",
+      "kind": "event_or_term",
+      "description": "The international tournament that inspired Goal's World Cup mode.",
+      "timestamp": "28:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+          "label": "Wikipedia: FIFA World Cup",
+          "source": "wikipedia",
+          "note": "Football tournament"
+        }
+      ]
+    },
+    {
+      "name": "Association football",
+      "kind": "event_or_term",
+      "description": "Soccer, the sport simulated by the game.",
+      "timestamp": "06:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Association_football",
+          "label": "Wikipedia: Association football",
+          "source": "wikipedia",
+          "note": "Team sport played with a ball"
+        }
+      ]
+    },
+    {
+      "name": "Yellow and red cards",
+      "kind": "event_or_term",
+      "description": "Soccer penalties the hosts mention in relation to slide tackles.",
+      "timestamp": "18:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Penalty_card",
+          "label": "Wikipedia: Penalty card",
+          "source": "wikipedia",
+          "note": "Card shown for misconduct in sports"
+        }
+      ]
+    },
+    {
+      "name": "Offside",
+      "kind": "event_or_term",
+      "description": "Soccer rule that Goal implements deterministically.",
+      "timestamp": "19:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Offside_(association_football)",
+          "label": "Wikipedia: Offside (association football)",
+          "source": "wikipedia",
+          "note": "Law in association football"
+        }
+      ]
+    },
+    {
+      "name": "Isometric video game graphics",
+      "kind": "event_or_term",
+      "description": "The tilted pseudo-3D view the hosts debate for Goal.",
+      "timestamp": "36:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Isometric_video_game_graphics",
+          "label": "Wikipedia: Isometric video game graphics",
+          "source": "wikipedia",
+          "note": "Type of video game graphics"
+        }
+      ]
+    },
+    {
+      "name": "NHL 22",
+      "kind": "game",
+      "description": "Modern hockey game compared to soccer's low scoring.",
+      "timestamp": "27:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NHL_22",
+          "label": "Wikipedia: NHL 22",
+          "source": "wikipedia",
+          "note": "2021 video game"
+        }
+      ]
+    },
+    {
+      "name": "RollerCoaster Tycoon",
+      "kind": "game",
+      "description": "Game whose guests the hosts joke the identical players resemble.",
+      "timestamp": "26:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RollerCoaster_Tycoon_(video_game)",
+          "label": "Wikipedia: RollerCoaster Tycoon (video game)",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "MobyGames",
+      "kind": "website_or_article",
+      "description": "Game database the hosts use, which lists 1,534 soccer games.",
+      "timestamp": "43:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MobyGames",
+          "label": "Wikipedia: MobyGames",
+          "source": "wikipedia",
+          "note": "Video game database"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8456/-/adblurbs/",
+          "label": "Goal! on MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Bites",
+      "kind": "other",
+      "description": "The hosts' companion Famicom show, available to Patreon members.",
+      "timestamp": "50:55",
+      "links": [
+        {
+          "url": "https://www.patreon.com/nestalgia",
+          "label": "NEStalgia on Patreon",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "company",
+      "description": "Platform where NEStalgia offers bonus episodes and a Discord.",
+      "timestamp": "50:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        },
+        {
+          "url": "https://www.patreon.com/nestalgia",
+          "label": "NEStalgia on Patreon",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Dig Dug",
+      "kind": "game",
+      "description": "Famicom episode just recorded for the Patreon show.",
+      "timestamp": "50:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug",
+          "label": "Wikipedia: Dig Dug",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Tower of Druaga",
+      "kind": "game",
+      "description": "Namco game to be covered on the Famicom show; recently got an Arcade Archives release.",
+      "timestamp": "51:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Tower_of_Druaga",
+          "label": "Wikipedia: The Tower of Druaga",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://store.playstation.com/concept/10004417",
+          "label": "Arcade Archives THE TOWER OF DRUAGA (PlayStation Store)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Arcade Archives",
+      "kind": "other",
+      "description": "Hamster's re-release line that brought Tower of Druaga to PS4 and Switch.",
+      "timestamp": "51:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arcade_Archives",
+          "label": "Wikipedia: Arcade Archives",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla: Monster of Monsters",
+      "kind": "game",
+      "description": "Next week's NES game, whose title the hosts question.",
+      "timestamp": "50:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla%3A_Monster_of_Monsters!",
+          "label": "Wikipedia: Godzilla: Monster of Monsters!",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "227-godzilla-monster-of-monsters",
+      "episode_title": "Godzilla: Monster of Monsters"
+    },
+    {
+      "name": "Godzilla",
+      "kind": "film_tv_music",
+      "description": "The movie monster the hosts discuss ahead of next week's game.",
+      "timestamp": "50:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla",
+          "label": "Wikipedia: Godzilla",
+          "source": "wikipedia",
+          "note": "Fictional monster, or kaiju"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

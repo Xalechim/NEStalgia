@@ -1,0 +1,628 @@
+{
+  "episode": 209,
+  "title": "209 - Jordan VS Bird: One on One",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "56d14f06d099",
+  "items": [
+    {
+      "name": "Jordan vs. Bird: One on One",
+      "kind": "game",
+      "description": "This episode's NES game: a half-court basketball game with one-on-one, slam dunk and three-point modes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jordan_vs._Bird%3A_One_on_One",
+          "label": "Wikipedia: Jordan vs. Bird: One on One",
+          "source": "wikipedia",
+          "note": "1988 sports video game"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Jordan%20vs%20Bird%20-%20One%20On%20One%20%28USA%29_text.pdf",
+          "label": "NES manual (Internet Archive)",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/180961/jordan-vs-bird-one-on-one/",
+          "label": "MobyGames: Jordan vs Bird: One on One",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Jordan_vs_Bird_One_on_One",
+          "label": "Giant Bomb: Jordan vs. Bird: One-on-One",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Larry Bird",
+      "kind": "person",
+      "description": "Boston Celtics legend who stars in the game, nicknamed Larry Legend.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Larry_Bird",
+          "label": "Wikipedia: Larry Bird",
+          "source": "wikipedia",
+          "note": "American basketball player (born 1956)"
+        }
+      ]
+    },
+    {
+      "name": "Michael Jordan",
+      "kind": "person",
+      "description": "Chicago Bulls star and the other half of the matchup; his Space Jam role and licensing came up.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+          "label": "Wikipedia: Michael Jordan",
+          "source": "wikipedia",
+          "note": "American basketball player and businessman (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Electronic Arts",
+      "kind": "company",
+      "description": "Publisher of the original computer game and the Jordan sequel.",
+      "timestamp": "42:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electronic_Arts",
+          "label": "Wikipedia: Electronic Arts",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "One on One: Dr. J vs. Larry Bird",
+      "kind": "game",
+      "description": "The 1983 computer game this one is a sequel to.",
+      "timestamp": "41:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/One_on_One%3A_Dr._J_vs._Larry_Bird",
+          "label": "Wikipedia: One on One: Dr. J vs. Larry Bird",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.vice.com/en/article/how-dr-j-and-larry-bird-helped-build-a-video-game-empire",
+          "label": "How Dr. J and Larry Bird helped build a video game empire (Vice)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Julius Erving",
+      "kind": "person",
+      "description": "Dr. J, the star of the original game and a nickname the hosts joked about.",
+      "timestamp": "41:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Julius_Erving",
+          "label": "Wikipedia: Julius Erving",
+          "source": "wikipedia",
+          "note": "American former basketball player (born 1950)"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "The earlier NES basketball game the hosts kept comparing this one to.",
+      "timestamp": "06:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "Hoops",
+      "kind": "game",
+      "description": "The NES street-style basketball game played earlier on the show.",
+      "timestamp": "08:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hoops_(1988_video_game)",
+          "label": "Wikipedia: Hoops (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "188-hoops",
+      "episode_title": "HOOPS"
+    },
+    {
+      "name": "Michael Jordan in Flight",
+      "kind": "game",
+      "description": "1993 computer basketball game starring Jordan, not a flight sim.",
+      "timestamp": "42:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan_in_Flight",
+          "label": "Wikipedia: Michael Jordan in Flight",
+          "source": "wikipedia",
+          "note": "1993 sports video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/4919/michael-jordan-in-flight/",
+          "label": "MobyGames: Michael Jordan in Flight",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Michael Jordan: Chaos in the Windy City",
+      "kind": "game",
+      "description": "Side-scrolling action game where Jordan rescues kidnapped players from Maximus Cranium.",
+      "timestamp": "44:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan%3A_Chaos_in_the_Windy_City",
+          "label": "Wikipedia: Michael Jordan: Chaos in the Windy City",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/michael-jordan-chaos-in-the-windy-city/",
+          "label": "Hardcore Gaming 101: Michael Jordan: Chaos in the Windy City",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Space Jam",
+      "kind": "film_tv_music",
+      "description": "1996 film starring Jordan with the Looney Tunes; the hosts joked Bird has no such movie.",
+      "timestamp": "03:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Jam",
+          "label": "Wikipedia: Space Jam",
+          "source": "wikipedia",
+          "note": "1996 film by Joe Pytka"
+        }
+      ]
+    },
+    {
+      "name": "Space Jam (video game)",
+      "kind": "game",
+      "description": "The PC and PlayStation game with the halftime shoe-fetching minigame.",
+      "timestamp": "45:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Jam_(video_game)",
+          "label": "Wikipedia: Space Jam (video game)",
+          "source": "wikipedia",
+          "note": "1996 sports video game"
+        }
+      ]
+    },
+    {
+      "name": "Barkley, Shut Up and Jam: Gaiden",
+      "kind": "game",
+      "description": "Fan-made RPG where Jordan hunts down Charles Barkley; its sequel Kickstarter was canceled.",
+      "timestamp": "46:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barkley%2C_Shut_Up_and_Jam%3A_Gaiden",
+          "label": "Wikipedia: Barkley, Shut Up and Jam: Gaiden",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/34967/barkley-shut-up-and-jam-gaiden-chapter-1-of-the-hoopz-barkley-sa/",
+          "label": "MobyGames: Barkley, Shut Up and Jam: Gaiden",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Charles Barkley",
+      "kind": "person",
+      "description": "Basketball star blamed for the chaos dunk in the Barkley RPG.",
+      "timestamp": "46:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Charles_Barkley",
+          "label": "Wikipedia: Charles Barkley",
+          "source": "wikipedia",
+          "note": "American basketball player and analyst (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Magic Johnson",
+      "kind": "person",
+      "description": "Lakers star and Bird's famous rival.",
+      "timestamp": "02:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson",
+          "label": "Wikipedia: Magic Johnson",
+          "source": "wikipedia",
+          "note": "American basketball player and entrepreneur (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "LeBron James",
+      "kind": "person",
+      "description": "Modern star the hosts say would be the dream Jordan matchup; also had a Space Jam movie.",
+      "timestamp": "03:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LeBron_James",
+          "label": "Wikipedia: LeBron James",
+          "source": "wikipedia",
+          "note": "American basketball player (born 1984)"
+        }
+      ]
+    },
+    {
+      "name": "Kobe Bryant",
+      "kind": "person",
+      "description": "Mentioned in a James-versus-Bryant comparison for a modern dream matchup.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kobe_Bryant",
+          "label": "Wikipedia: Kobe Bryant",
+          "source": "wikipedia",
+          "note": "American basketball player (1978–2020)"
+        }
+      ]
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "Arcade basketball game famous for flair; Jordan is absent but the Clintons appear.",
+      "timestamp": "39:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        },
+        {
+          "url": "https://www.foxsports.com/stories/other/25-years-after-spurning-nba-jam-jordan-invests-in-esports",
+          "label": "25 years after spurning NBA Jam, Jordan invests in esports (Fox Sports)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Phoenix Wright: Ace Attorney",
+      "kind": "game",
+      "description": "Lawyer-simulator series joked about in connection with the court theme.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phoenix_Wright%3A_Ace_Attorney",
+          "label": "Wikipedia: Phoenix Wright: Ace Attorney",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cobra Triangle",
+      "kind": "game",
+      "description": "Earlier NES game used as an example of one game with many modes.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cobra_Triangle",
+          "label": "Wikipedia: Cobra Triangle",
+          "source": "wikipedia",
+          "note": "1989 NES game"
+        }
+      ],
+      "episode_key": "198-cobra-triangle",
+      "episode_title": "Cobra Triangle"
+    },
+    {
+      "name": "Track & Field II",
+      "kind": "game",
+      "description": "Earlier NES game with twelve minigames; its diving minigame was cited for hang time.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_II",
+          "label": "Wikipedia: Track & Field II",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared to its warm-up style replay of a level.",
+      "timestamp": "18:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Skate or Die!",
+      "kind": "game",
+      "description": "Cited as a game that used hang time on the half pipe for tricks.",
+      "timestamp": "26:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die!",
+          "label": "Wikipedia: Skate or Die!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "151-skate-or-die",
+      "episode_title": "Skate or Die"
+    },
+    {
+      "name": "Flying Dragon: The Secret Scroll",
+      "kind": "game",
+      "description": "Recent episode's game compared to Chaos in the Windy City.",
+      "timestamp": "45:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flying_Dragon%3A_The_Secret_Scroll",
+          "label": "Wikipedia: Flying Dragon: The Secret Scroll",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "208-flying-dragon-the-secret-scroll",
+      "episode_title": "Flying Dragon: The Secret Scroll"
+    },
+    {
+      "name": "Scottie Pippen",
+      "kind": "person",
+      "description": "Bulls teammate whose charity game kicks off Chaos in the Windy City.",
+      "timestamp": "44:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scottie_Pippen",
+          "label": "Wikipedia: Scottie Pippen",
+          "source": "wikipedia",
+          "note": "American basketball player (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "Chicago Bulls",
+      "kind": "team_or_league",
+      "description": "Jordan's team, saved in Chaos in the Windy City.",
+      "timestamp": "44:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chicago_Bulls",
+          "label": "Wikipedia: Chicago Bulls",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in Chicago, Illinois"
+        }
+      ]
+    },
+    {
+      "name": "NBA Street",
+      "kind": "game",
+      "description": "Cited as a later style-heavy sports game this one hints at.",
+      "timestamp": "49:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Street",
+          "label": "Wikipedia: NBA Street",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "NBA 2K",
+      "kind": "game",
+      "description": "Modern series that includes legacy players like Bird and has Jordan.",
+      "timestamp": "42:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_2K",
+          "label": "Wikipedia: NBA 2K",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "NBA Slam Dunk Contest",
+      "kind": "event_or_term",
+      "description": "The real-life contest the game's slam dunk mode imitates.",
+      "timestamp": "19:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slam_Dunk_Contest",
+          "label": "Wikipedia: Slam Dunk Contest",
+          "source": "wikipedia",
+          "note": "NBA basketball contest"
+        }
+      ]
+    },
+    {
+      "name": "NBA Three-Point Contest",
+      "kind": "event_or_term",
+      "description": "The real-life shootout the Larry Bird mode imitates.",
+      "timestamp": "27:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Three-Point_Contest",
+          "label": "Wikipedia: Three-Point Contest",
+          "source": "wikipedia",
+          "note": "Basketball event during NBA All-Star weekend"
+        }
+      ]
+    },
+    {
+      "name": "National Basketball Players Association",
+      "kind": "company",
+      "description": "Union whose licensing Jordan opted out of, explaining his absence from NBA games.",
+      "timestamp": "44:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Basketball_Players_Association",
+          "label": "Wikipedia: National Basketball Players Association",
+          "source": "wikipedia",
+          "note": "North American labor union"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Magazine whose staff voted Chaos in the Windy City one of the worst games ever.",
+      "timestamp": "44:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Adventures of Dino-Riki",
+      "kind": "game",
+      "description": "The next episode's game, with a debate over how to pronounce Riki.",
+      "timestamp": "53:11",
+      "links": [
+        {
+          "url": "https://www.hardcoregaming101.net/adventures-of-dino-riki-the/",
+          "label": "Hardcore Gaming 101: Adventures of Dino Riki",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Adventures_of_Dino_Riki",
+          "label": "StrategyWiki: Adventures of Dino Riki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "210-the-adventures-of-dino-riki",
+      "episode_title": "The Adventures of Dino Riki"
+    },
+    {
+      "name": "Bill Clinton",
+      "kind": "person",
+      "description": "Appears in NBA Jam, unlike Michael Jordan.",
+      "timestamp": "43:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bill_Clinton",
+          "label": "Wikipedia: Bill Clinton",
+          "source": "wikipedia",
+          "note": "President of the United States from 1993 to 2001"
+        }
+      ]
+    },
+    {
+      "name": "Hillary Clinton",
+      "kind": "person",
+      "description": "Also appears in NBA Jam.",
+      "timestamp": "43:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hillary_Clinton",
+          "label": "Wikipedia: Hillary Clinton",
+          "source": "wikipedia",
+          "note": "American politician and diplomat (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Shark Tank",
+      "kind": "film_tv_music",
+      "description": "TV show Joe imitated when voting not to invest.",
+      "timestamp": "51:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shark_Tank",
+          "label": "Wikipedia: Shark Tank",
+          "source": "wikipedia",
+          "note": "American reality television series"
+        }
+      ]
+    },
+    {
+      "name": "Ty Domi",
+      "kind": "person",
+      "description": "Hockey enforcer used in a joke about forgettable dream matchups.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tie_Domi",
+          "label": "Wikipedia: Tie Domi",
+          "source": "wikipedia",
+          "note": "Canadian-Albanian ice hockey player"
+        }
+      ]
+    },
+    {
+      "name": "Rob Ray",
+      "kind": "person",
+      "description": "Hockey enforcer paired with Domi in the same joke.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rob_Ray",
+          "label": "Wikipedia: Rob Ray",
+          "source": "wikipedia",
+          "note": "Canadian ice hockey player & broadcaster"
+        }
+      ]
+    },
+    {
+      "name": "Babe Ruth",
+      "kind": "person",
+      "description": "Compared to Barry Bonds as a baseball dream matchup that doesn't match.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Babe_Ruth",
+          "label": "Wikipedia: Babe Ruth",
+          "source": "wikipedia",
+          "note": "American baseball player (1895–1948)"
+        }
+      ]
+    },
+    {
+      "name": "Barry Bonds",
+      "kind": "person",
+      "description": "Baseball slugger in the Babe Ruth comparison.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barry_Bonds",
+          "label": "Wikipedia: Barry Bonds",
+          "source": "wikipedia",
+          "note": "American baseball player (born 1964)"
+        }
+      ]
+    }
+  ]
+}

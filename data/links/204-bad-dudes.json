@@ -1,0 +1,417 @@
+{
+  "episode": 204,
+  "title": "204 - Bad Dudes",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "dad244ed4af0",
+  "items": [
+    {
+      "name": "Bad Dudes",
+      "kind": "game",
+      "description": "The NES port of Data East's arcade beat-'em-up about rescuing the president from ninjas, this episode's game.",
+      "timestamp": "00:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bad_Dudes_Vs._DragonNinja",
+          "label": "Wikipedia: Bad Dudes Vs. DragonNinja",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/bad-dudes/",
+          "label": "Bad Dudes - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/1299/bad-dudes",
+          "label": "Bad Dudes - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Bad_Dudes/Table_of_Contents",
+          "label": "Bad Dudes - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer of Bad Dudes, known for B-movie-style arcade games.",
+      "timestamp": "01:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Olympus Has Fallen",
+      "kind": "film_tv_music",
+      "description": "Action movie about rescuing a kidnapped president, offered as a Bad Dudes-like film.",
+      "timestamp": "01:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Olympus_Has_Fallen",
+          "label": "Wikipedia: Olympus Has Fallen",
+          "source": "wikipedia",
+          "note": "2013 American action thriller film directed by Antoine Fuqua"
+        }
+      ]
+    },
+    {
+      "name": "Arnold Schwarzenegger",
+      "kind": "person",
+      "description": "Action star whose movies Data East games often imitated.",
+      "timestamp": "01:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+          "label": "Wikipedia: Arnold Schwarzenegger",
+          "source": "wikipedia",
+          "note": "Austrian and American bodybuilder, actor and politician (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Ronald Reagan",
+      "kind": "person",
+      "description": "The president rescued in the arcade version.",
+      "timestamp": "02:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ronald_Reagan",
+          "label": "Wikipedia: Ronald Reagan",
+          "source": "wikipedia",
+          "note": "President of the United States from 1981 to 1989"
+        }
+      ]
+    },
+    {
+      "name": "George H. W. Bush",
+      "kind": "person",
+      "description": "The president the NES version's kidnapped leader resembles.",
+      "timestamp": "02:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/George_H._W._Bush",
+          "label": "Wikipedia: George H. W. Bush",
+          "source": "wikipedia",
+          "note": "President of the United States from 1989 to 1993"
+        }
+      ]
+    },
+    {
+      "name": "Beat 'em up",
+      "kind": "event_or_term",
+      "description": "The genre the hosts debate Bad Dudes fits into.",
+      "timestamp": "03:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Beat_'em_up",
+          "label": "Wikipedia: Beat 'em up",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "game",
+      "description": "Other 2D TMNT beat-'em-ups mix screen-locked fights with continuous scrolling.",
+      "timestamp": "10:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(NES_video_game)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (NES video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Example of Japanese games swapping confirm and cancel buttons.",
+      "timestamp": "15:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "Beat-'em-up on the Essential Games List with environmental weapons.",
+      "timestamp": "20:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Essential-list series that evolves beyond its first stages.",
+      "timestamp": "27:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Karnov",
+      "kind": "game",
+      "description": "Data East game whose mascot appears as Bad Dudes' first boss.",
+      "timestamp": "29:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karnov",
+          "label": "Wikipedia: Karnov",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "090-karnov",
+      "episode_title": "KARNOV"
+    },
+    {
+      "name": "Power Rangers",
+      "kind": "film_tv_music",
+      "description": "Putty-like enemies resemble the Putty Patrollers.",
+      "timestamp": "24:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mighty_Morphin_Power_Rangers",
+          "label": "Wikipedia: Mighty Morphin Power Rangers",
+          "source": "wikipedia",
+          "note": "American superhero television series"
+        }
+      ]
+    },
+    {
+      "name": "Foot Clan",
+      "kind": "other",
+      "description": "The TMNT villain clan the hosts joke the fire enemy left.",
+      "timestamp": "25:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Foot_Clan",
+          "label": "Wikipedia: Foot Clan",
+          "source": "wikipedia",
+          "note": "Fictional ninja clan in the TMNT franchise"
+        }
+      ]
+    },
+    {
+      "name": "Konami Code",
+      "kind": "event_or_term",
+      "description": "The famous cheat code that Bad Dudes' second cheat resembles.",
+      "timestamp": "37:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami_Code",
+          "label": "Wikipedia: Konami Code",
+          "source": "wikipedia",
+          "note": "Cheat code, originally for Konami games"
+        }
+      ]
+    },
+    {
+      "name": "Kung Fu",
+      "kind": "game",
+      "description": "Earlier NES game that the host felt controlled more precisely.",
+      "timestamp": "49:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "010-kung-fu",
+      "episode_title": "KUNG FU*"
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese console whose DragonNinja version adds boss intermission screens.",
+      "timestamp": "41:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Marvel vs. Capcom",
+      "kind": "game",
+      "description": "Versus-fighting series used as a joke about the Bad Dudes title.",
+      "timestamp": "41:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel_vs._Capcom",
+          "label": "Wikipedia: Marvel vs. Capcom",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Two Crude",
+      "kind": "game",
+      "description": "Data East's 1990 follow-up, released for arcade and Sega Genesis.",
+      "timestamp": "42:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Two_Crude",
+          "label": "Wikipedia: Two Crude",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console that received Two Crude in 1990.",
+      "timestamp": "42:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Metal Wolf Chaos",
+      "kind": "game",
+      "description": "FromSoftware mech game where the president pilots a mech, remade for Xbox as XD.",
+      "timestamp": "44:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Wolf_Chaos",
+          "label": "Wikipedia: Metal Wolf Chaos",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        },
+        {
+          "url": "https://devolverdigital.com/games/metal-wolf-chaos-xd",
+          "label": "Metal Wolf Chaos XD - Devolver Digital",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Bad Dudes 2 Kickstarter",
+      "kind": "event_or_term",
+      "description": "A 2012 crowdfunding campaign for a Bad Dudes sequel that raised only $5,418 of $80,000.",
+      "timestamp": "44:35",
+      "links": [
+        {
+          "url": "https://kotaku.com/are-you-a-bad-enough-dude-to-back-a-bad-dudes-sequel-5926057",
+          "label": "Are you a bad enough dude to back a Bad Dudes sequel? - Kotaku",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games the hosts vote on.",
+      "timestamp": "44:35",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "The show's Patreon, home of the Famicom spinoff podcast NEStalgia Bites.",
+      "timestamp": "51:04",
+      "links": [
+        {
+          "url": "https://www.patreon.com/nestalgia",
+          "label": "NEStalgia on Patreon",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nuts & Milk",
+      "kind": "game",
+      "description": "Famicom game covered on NEStalgia Bites.",
+      "timestamp": "51:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nuts_%26_Milk",
+          "label": "Wikipedia: Nuts & Milk",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bugs Bunny Crazy Castle",
+      "kind": "game",
+      "description": "Next week's episode game, a Game Boy-style puzzle game.",
+      "timestamp": "51:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle",
+          "label": "Wikipedia: The Bugs Bunny Crazy Castle",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "205-the-bugs-bunny-crazy-castle",
+      "episode_title": "The Bugs Bunny Crazy Castle"
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that the Bugs Bunny Crazy Castle games first appeared on.",
+      "timestamp": "52:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    }
+  ]
+}

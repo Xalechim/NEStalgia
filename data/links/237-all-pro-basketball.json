@@ -1,0 +1,474 @@
+{
+  "episode": 237,
+  "title": "237 - All-Pro Basketball",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "90ebe1fa67d2",
+  "items": [
+    {
+      "name": "All-Pro Basketball",
+      "kind": "game",
+      "description": "This episode's game: a five-on-five NES basketball game with fictional teams and a flipping half-court view.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/All-Pro_Basketball",
+          "label": "Wikipedia: All-Pro Basketball",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/All-Pro_Basketball",
+          "label": "All Pro Basketball - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-493/",
+          "label": "All-Pro Basketball - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/All-Pro%20Basketball%20%28USA%29_text.pdf",
+          "label": "All-Pro Basketball manual (archive.org)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Watchmen",
+      "kind": "film_tv_music",
+      "description": "Joke that the fictitious league exists in the Watchmen universe.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Watchmen",
+          "label": "Wikipedia: Watchmen",
+          "source": "wikipedia",
+          "note": "Comic book series by Alan Moore and Dave Gibbons"
+        }
+      ]
+    },
+    {
+      "name": "New York Knicks",
+      "kind": "team_or_league",
+      "description": "The real team the New York Slicks are a pun on.",
+      "timestamp": "01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Knicks",
+          "label": "Wikipedia: New York Knicks",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in New York City"
+        }
+      ]
+    },
+    {
+      "name": "Chicago Bulls",
+      "kind": "team_or_league",
+      "description": "The real team the hosts say the Chicago Zephyrs fail to reference.",
+      "timestamp": "01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chicago_Bulls",
+          "label": "Wikipedia: Chicago Bulls",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in Chicago, Illinois"
+        }
+      ]
+    },
+    {
+      "name": "Boston Red Sox",
+      "kind": "team_or_league",
+      "description": "Joked as a possible source for the name Boston Redcoats.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boston_Red_Sox",
+          "label": "Wikipedia: Boston Red Sox",
+          "source": "wikipedia",
+          "note": "Major League Baseball franchise"
+        }
+      ]
+    },
+    {
+      "name": "Seattle SuperSonics",
+      "kind": "team_or_league",
+      "description": "The real team behind the game's Seattle Sonics.",
+      "timestamp": "01:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Seattle_SuperSonics",
+          "label": "Wikipedia: Seattle SuperSonics",
+          "source": "wikipedia",
+          "note": "American professional basketball team, 1967–2008"
+        }
+      ]
+    },
+    {
+      "name": "Boston Celtics",
+      "kind": "team_or_league",
+      "description": "The real Boston team, mentioned as what the Redcoats should be called.",
+      "timestamp": "02:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boston_Celtics",
+          "label": "Wikipedia: Boston Celtics",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in Boston, Massachusetts"
+        }
+      ]
+    },
+    {
+      "name": "Los Angeles Lakers",
+      "kind": "team_or_league",
+      "description": "Real team replaced by the Los Angeles Breakers; the name is a holdover from Minnesota.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Lakers",
+          "label": "Wikipedia: Los Angeles Lakers",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in Los Angeles, California"
+        }
+      ]
+    },
+    {
+      "name": "Dallas Mavericks",
+      "kind": "team_or_league",
+      "description": "Real team replaced by the Dallas Stallions in the game.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dallas_Mavericks",
+          "label": "Wikipedia: Dallas Mavericks",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in Dallas, Texas"
+        }
+      ]
+    },
+    {
+      "name": "Phoenix Suns",
+      "kind": "team_or_league",
+      "description": "Real team replaced by the Phoenix Wings in the game.",
+      "timestamp": "02:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Phoenix_Suns",
+          "label": "Wikipedia: Phoenix Suns",
+          "source": "wikipedia",
+          "note": "National Basketball Association team in Phoenix, Arizona"
+        }
+      ]
+    },
+    {
+      "name": "Icarus",
+      "kind": "other",
+      "description": "Greek myth of flying too close to the sun, joked as the source of the Phoenix Wings name.",
+      "timestamp": "02:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Icarus",
+          "label": "Wikipedia: Icarus",
+          "source": "wikipedia",
+          "note": "Greek mythological figure"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami's NES basketball game with a full side-view court and three-on-three play.",
+      "timestamp": "07:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7221/double-dribble/",
+          "label": "Double Dribble - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "Blades of Steel",
+      "kind": "game",
+      "description": "Konami's NES hockey game with a vertically scrolling rink, compared to this game's court.",
+      "timestamp": "09:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blades_of_Steel",
+          "label": "Wikipedia: Blades of Steel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "144-blades-of-steel",
+      "episode_title": "BLADES OF STEEL"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Used as an example of top-down design where action stays near screen center.",
+      "timestamp": "10:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Jordan vs. Bird: One on One",
+      "kind": "game",
+      "description": "Earlier NES basketball game with one-on-one play.",
+      "timestamp": "11:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jordan_vs._Bird%3A_One_on_One",
+          "label": "Wikipedia: Jordan vs. Bird: One on One",
+          "source": "wikipedia",
+          "note": "1988 sports video game"
+        }
+      ],
+      "episode_key": "209-jordan-vs-bird-one-on-one",
+      "episode_title": "Jordan VS Bird: One on One"
+    },
+    {
+      "name": "Hoops",
+      "kind": "game",
+      "description": "Earlier NES basketball game with one-on-one and two-on-two modes.",
+      "timestamp": "11:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hoops_(1988_video_game)",
+          "label": "Wikipedia: Hoops (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "188-hoops",
+      "episode_title": "HOOPS"
+    },
+    {
+      "name": "Ice Hockey",
+      "kind": "game",
+      "description": "Nintendo hockey game with three player archetypes, praised for distinct player types.",
+      "timestamp": "29:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Hockey_(1988_video_game)",
+          "label": "Wikipedia: Ice Hockey (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "096-ice-hockey",
+      "episode_title": "ICE HOCKEY"
+    },
+    {
+      "name": "Microsoft Encarta",
+      "kind": "other",
+      "description": "Encyclopedia that supposedly refers to the game's players as human basketball men.",
+      "timestamp": "31:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Encarta",
+          "label": "Wikipedia: Encarta",
+          "source": "wikipedia",
+          "note": "1993–2009 digital multimedia encyclopedia"
+        }
+      ]
+    },
+    {
+      "name": "American Sammy",
+      "kind": "company",
+      "description": "Publisher of Aicom's later NES basketball game, Ultimate Basketball.",
+      "timestamp": "31:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sammy_Corporation",
+          "label": "Wikipedia: Sammy Corporation",
+          "source": "wikipedia",
+          "note": "Developer and retailer of pachinko machines"
+        }
+      ]
+    },
+    {
+      "name": "Ultimate Basketball",
+      "kind": "game",
+      "description": "Aicom's 1990 NES basketball game, coming up in season six.",
+      "timestamp": "31:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultimate_Basketball",
+          "label": "Wikipedia: Ultimate Basketball",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://tcrf.net/Ultimate_Basketball_(NES)",
+          "label": "Ultimate Basketball (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "379-ultimate-basketball",
+      "episode_title": "Ultimate Basketball"
+    },
+    {
+      "name": "WWE 2K",
+      "kind": "game",
+      "description": "Wrestling game series joked about regarding a developer breaking from its publisher.",
+      "timestamp": "32:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE_2K",
+          "label": "Wikipedia: WWE 2K",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Archon: The Light and the Dark",
+      "kind": "game",
+      "description": "Next episode's game, a chess-like strategy game.",
+      "timestamp": "36:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Archon%3A_The_Light_and_the_Dark",
+          "label": "Wikipedia: Archon: The Light and the Dark",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/archon/",
+          "label": "Archon - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Archon:_The_Light_and_the_Dark",
+          "label": "Archon: The Light and the Dark - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Chess",
+      "kind": "other",
+      "description": "The board game Archon is compared to.",
+      "timestamp": "36:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chess",
+          "label": "Wikipedia: Chess",
+          "source": "wikipedia",
+          "note": "Traditional board game for two players"
+        }
+      ]
+    },
+    {
+      "name": "The Battle of Olympus",
+      "kind": "game",
+      "description": "Zelda II-style NES adventure that fans think could be essential.",
+      "timestamp": "36:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Battle_of_Olympus",
+          "label": "Wikipedia: The Battle of Olympus",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "239-the-battle-of-olympus",
+      "episode_title": "The Battle of Olympus"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Compared to The Battle of Olympus.",
+      "timestamp": "36:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Championship Bowling",
+      "kind": "game",
+      "description": "Episode 240's game, predicted to be the next essential pick.",
+      "timestamp": "36:37",
+      "links": [],
+      "episode_key": "240-championship-bowling",
+      "episode_title": "Championship Bowling"
+    },
+    {
+      "name": "Pac-Land",
+      "kind": "game",
+      "description": "Recent Famicom game covered on the NEStalgia Bites Patreon show.",
+      "timestamp": "37:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Land",
+          "label": "Wikipedia: Pac-Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Portopia Serial Murder Case",
+      "kind": "game",
+      "description": "Next NEStalgia Bites game, played through a fan translation.",
+      "timestamp": "37:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Portopia_Serial_Murder_Case",
+          "label": "Wikipedia: The Portopia Serial Murder Case",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://dvdtranslations.eludevisibility.org/portopia.html",
+          "label": "Portopia Serial Murder Case translation - DvD Translations",
+          "source": "other"
+        },
+        {
+          "url": "https://tcrf.net/Portopia_Renzoku_Satsujin_Jiken_(NES)",
+          "label": "Portopia Renzoku Satsujin Jiken (NES) - TCRF",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can join the Discord and NEStalgia Bites.",
+      "timestamp": "36:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}

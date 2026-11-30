@@ -1,0 +1,389 @@
+{
+  "episode": 236,
+  "title": "236 - To The Earth",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "5c4d72740fc3",
+  "items": [
+    {
+      "name": "To the Earth",
+      "kind": "game",
+      "description": "This week's game, a sci-fi Zapper shooter with a cockpit view, health points and boss fights.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/To_the_Earth",
+          "label": "Wikipedia: To the Earth",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8545/",
+          "label": "To the Earth - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-16148/",
+          "label": "To the Earth - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The light gun accessory every game in this stretch of episodes uses.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Cirque Verte",
+      "kind": "company",
+      "description": "The obscure developer of To the Earth, which never made another game.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://takeontheneslibrary.com/tag/verte/",
+          "label": "Take on the NES Library: Verte",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Published the game and keeps backing third-party Zapper titles.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's official magazine, which promoted Zapper games and ran the Nester comics.",
+      "timestamp": "01:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Freedom Force",
+      "kind": "game",
+      "description": "An earlier Zapper game, mentioned as a point of comparison; it had a grenade.",
+      "timestamp": "01:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Freedom_Force_(1988_video_game)",
+          "label": "Wikipedia: Freedom Force (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "098-freedom-force",
+      "episode_title": "FREEDOM FORCE"
+    },
+    {
+      "name": "Operation Wolf",
+      "kind": "game",
+      "description": "An earlier Zapper-style shooter the hosts compare against.",
+      "timestamp": "01:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_Wolf",
+          "label": "Wikipedia: Operation Wolf",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "182-operation-wolf",
+      "episode_title": "Operation Wolf"
+    },
+    {
+      "name": "Shooting Range",
+      "kind": "game",
+      "description": "The most recent Zapper game on the show, a mini-game collection from June 1989.",
+      "timestamp": "01:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shooting_Range_(video_game)",
+          "label": "Wikipedia: Shooting Range (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "193-shooting-range",
+      "episode_title": "Shooting Range"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The classic Zapper game used as the baseline for light gun play.",
+      "timestamp": "10:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Gumshoe",
+      "kind": "game",
+      "description": "A Zapper game where shooting at a man's feet makes him jump.",
+      "timestamp": "06:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gumshoe_(video_game)",
+          "label": "Wikipedia: Gumshoe (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "025-gumshoe",
+      "episode_title": "GUMSHOE"
+    },
+    {
+      "name": "Gun.Smoke",
+      "kind": "game",
+      "description": "Compared for its odd shooting setup, though it was never played for the show.",
+      "timestamp": "06:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gun.Smoke",
+          "label": "Wikipedia: Gun.Smoke",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "093-gun-smoke",
+      "episode_title": "GUN.SMOKE"
+    },
+    {
+      "name": "Missile Command",
+      "kind": "game",
+      "description": "The arcade classic the hosts liken this game to, as a first-person version.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Missile_Command",
+          "label": "Wikipedia: Missile Command",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ]
+    },
+    {
+      "name": "Goodfellas",
+      "kind": "film_tv_music",
+      "description": "A joke about Joe Pesci shooting at a man's feet to make him dance.",
+      "timestamp": "06:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goodfellas",
+          "label": "Wikipedia: Goodfellas",
+          "source": "wikipedia",
+          "note": "1990 film by Martin Scorsese"
+        }
+      ]
+    },
+    {
+      "name": "Joe Pesci",
+      "kind": "person",
+      "description": "Actor used in the Goodfellas joke.",
+      "timestamp": "06:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joe_Pesci",
+          "label": "Wikipedia: Joe Pesci",
+          "source": "wikipedia",
+          "note": "American actor (born 1943)"
+        }
+      ]
+    },
+    {
+      "name": "Dance Dance Revolution",
+      "kind": "game",
+      "description": "Used as an analogy: losing your place in a pattern means recalibrating.",
+      "timestamp": "33:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dance_Dance_Revolution",
+          "label": "Wikipedia: Dance Dance Revolution",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Nester",
+      "kind": "person",
+      "description": "The Nintendo Power comic character who appears at the end of the game as president of the Terrestrial Federation.",
+      "timestamp": "37:08",
+      "links": [
+        {
+          "url": "https://giantbomb.com/nester/3005-9446/",
+          "label": "Nester - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.comicsalliance.com/nintendo-power-comics-retrospective/",
+          "label": "Looking Back At The Comics Of Nintendo Power",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "event_or_term",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "39:56",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "All Pro Basketball",
+      "kind": "game",
+      "description": "Next week's game.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/All-Pro_Basketball",
+          "label": "Wikipedia: All-Pro Basketball",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "237-all-pro-basketball",
+      "episode_title": "All-Pro Basketball"
+    },
+    {
+      "name": "Archon",
+      "kind": "game",
+      "description": "The game coming in two weeks.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Archon%3A_The_Light_and_the_Dark",
+          "label": "Wikipedia: Archon: The Light and the Dark",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "238-archon",
+      "episode_title": "Archon"
+    },
+    {
+      "name": "The Battle of Olympus",
+      "kind": "game",
+      "description": "One of the upcoming heavy hitters.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Battle_of_Olympus",
+          "label": "Wikipedia: The Battle of Olympus",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "239-the-battle-of-olympus",
+      "episode_title": "The Battle of Olympus"
+    },
+    {
+      "name": "Dig Dug II",
+      "kind": "game",
+      "description": "An upcoming episode.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug_II",
+          "label": "Wikipedia: Dig Dug II",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ironsword: Wizards & Warriors II",
+      "kind": "game",
+      "description": "Mentioned as an upcoming episode (the hosts say Wizards and Warriors 2).",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ironsword%3A_Wizards_%26_Warriors_II",
+          "label": "Wikipedia: Ironsword: Wizards & Warriors II",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "243-ironsword-wizards-warriors-ii",
+      "episode_title": "Ironsword: Wizards & Warriors II"
+    },
+    {
+      "name": "Shadowgate",
+      "kind": "game",
+      "description": "An upcoming episode.",
+      "timestamp": "46:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadowgate",
+          "label": "Wikipedia: Shadowgate",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "246-shadowgate",
+      "episode_title": "Shadowgate"
+    },
+    {
+      "name": "RoboCop",
+      "kind": "game",
+      "description": "An upcoming movie-based game episode.",
+      "timestamp": "46:37",
+      "links": [],
+      "episode_key": "245-robocop",
+      "episode_title": "RoboCop"
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese console played on the bonus show NEStalgia Bites.",
+      "timestamp": "47:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    }
+  ]
+}

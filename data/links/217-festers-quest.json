@@ -1,0 +1,606 @@
+{
+  "episode": 217,
+  "title": "217 - Fester's Quest",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "c700bc340acc",
+  "items": [
+    {
+      "name": "Fester's Quest",
+      "kind": "game",
+      "description": "The 1989 Sunsoft NES game starring Uncle Fester, who fights an alien abduction of his city.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fester's_Quest",
+          "label": "Wikipedia: Fester's Quest",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/festers-quest/",
+          "label": "Fester's Quest - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/11116",
+          "label": "Fester's Quest - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Fester%27s%20Quest%20%28USA%29_text.pdf",
+          "label": "Fester's Quest manual (archive.org)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sunsoft",
+      "kind": "company",
+      "description": "Developer and publisher of Fester's Quest, also known for Blaster Master.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sun_Corporation",
+          "label": "Wikipedia: Sun Corporation",
+          "source": "wikipedia",
+          "note": "Japanese electronics company"
+        }
+      ]
+    },
+    {
+      "name": "The Addams Family (1964 TV series)",
+      "kind": "film_tv_music",
+      "description": "The 1960s sitcom the game is based on; the hosts never watched it.",
+      "timestamp": "00:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Addams_Family_(1964_TV_series)",
+          "label": "Wikipedia: The Addams Family (1964 TV series)",
+          "source": "wikipedia",
+          "note": "American sitcom (1964–1966)"
+        }
+      ]
+    },
+    {
+      "name": "Uncle Fester",
+      "kind": "person",
+      "description": "The balding Addams Family character the player controls in this game.",
+      "timestamp": "00:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Uncle_Fester",
+          "label": "Wikipedia: Uncle Fester",
+          "source": "wikipedia",
+          "note": "Character in The Addams Family"
+        }
+      ]
+    },
+    {
+      "name": "Blaster Master",
+      "kind": "game",
+      "description": "Sunsoft's NES game whose top-down sections resemble Fester's Quest; an essential game.",
+      "timestamp": "05:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blaster_Master",
+          "label": "Wikipedia: Blaster Master",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/blaster-master/amp/",
+          "label": "Blaster Master - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "135-blaster-master",
+      "episode_title": "BLASTER MASTER"
+    },
+    {
+      "name": "Doki Doki Panic",
+      "kind": "game",
+      "description": "The Japanese game that was reskinned into Super Mario Bros. 2, raised as a possible parallel.",
+      "timestamp": "05:37",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Games/Yume_Kojo_Doki_Doki_Panic",
+          "label": "Yume Kojo: Doki Doki Panic - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "The Western NES game that began as Doki Doki Panic.",
+      "timestamp": "05:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2015/08/mario_history_super_mario_bros_2_-_1988",
+          "label": "Mario History: Super Mario Bros. 2 (Nintendo Life)",
+          "source": "other"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "DuckTales",
+      "kind": "film_tv_music",
+      "description": "Cartoon behind the previous week's Scrooge McDuck game, compared to Addams Family as licensed material.",
+      "timestamp": "02:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DuckTales_(1987_TV_series)",
+          "label": "Wikipedia: DuckTales (1987 TV series)",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ],
+      "episode_key": "216-ducktales",
+      "episode_title": "DuckTales"
+    },
+    {
+      "name": "Castle Quest",
+      "kind": "game",
+      "description": "An earlier NES game Mike says never actually sent anyone on a quest.",
+      "timestamp": "21:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castle_Quest_(1985_video_game)",
+          "label": "Wikipedia: Castle Quest (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "215-castlequest",
+      "episode_title": "Castlequest"
+    },
+    {
+      "name": "Faxanadu",
+      "kind": "game",
+      "description": "Sunsoft-published NES action RPG cited as a semi-open exploration comparison.",
+      "timestamp": "16:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Faxanadu",
+          "label": "Wikipedia: Faxanadu",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "207-faxanadu",
+      "episode_title": "Faxanadu"
+    },
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "NES RPG used to compare Fester's tough early enemies to its slimes.",
+      "timestamp": "09:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "206-dragon-warrior",
+      "episode_title": "Dragon Warrior"
+    },
+    {
+      "name": "Goomba",
+      "kind": "other",
+      "description": "Mario's basic enemy, used as a comparison for Fester's first enemy.",
+      "timestamp": "09:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goomba",
+          "label": "Wikipedia: Goomba",
+          "source": "wikipedia",
+          "note": "Super Mario character"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Its final battle with Sephiroth on a black background compared to the boss screens.",
+      "timestamp": "37:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sephiroth",
+      "kind": "person",
+      "description": "Final Fantasy VII villain; the black-background duel is compared to Fester's bosses.",
+      "timestamp": "37:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sephiroth_(Final_Fantasy)",
+          "label": "Wikipedia: Sephiroth (Final Fantasy)",
+          "source": "wikipedia",
+          "note": "Final Fantasy character"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario RPG",
+      "kind": "game",
+      "description": "SNES game with cute art but a godlike secret boss, compared to Fester's bosses.",
+      "timestamp": "38:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_RPG",
+          "label": "Wikipedia: Super Mario RPG",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Run-and-gun NES game whose enemies the hosts say these bosses belong in.",
+      "timestamp": "38:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Doom",
+      "kind": "game",
+      "description": "Shooter referenced for the demonic bosses and first-person hallways.",
+      "timestamp": "36:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+          "label": "Wikipedia: Doom (1993 video game)",
+          "source": "wikipedia",
+          "note": "First-person shooter game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "Game with a Laguna flashback battle theme that the overworld music recalled.",
+      "timestamp": "49:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nobuo Uematsu",
+      "kind": "person",
+      "description": "Composer of Final Fantasy VIII's music, named for the Laguna battle theme.",
+      "timestamp": "49:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobuo_Uematsu",
+          "label": "Wikipedia: Nobuo Uematsu",
+          "source": "wikipedia",
+          "note": "Japanese composer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Cousin Itt",
+      "kind": "person",
+      "description": "Hairy Addams Family character who gives Fester an item.",
+      "timestamp": "44:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cousin_Itt",
+          "label": "Wikipedia: Cousin Itt",
+          "source": "wikipedia",
+          "note": "Fictional character in the television series The Addams Family"
+        }
+      ]
+    },
+    {
+      "name": "Thing",
+      "kind": "person",
+      "description": "The Addams Family's disembodied hand, used three times in the game.",
+      "timestamp": "43:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thing_(The_Addams_Family)",
+          "label": "Wikipedia: Thing (The Addams Family)",
+          "source": "wikipedia",
+          "note": "Fictional character in The Addams Family"
+        }
+      ]
+    },
+    {
+      "name": "Wednesday Addams",
+      "kind": "person",
+      "description": "Addams Family daughter who gives Fester the vice grips.",
+      "timestamp": "15:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wednesday_Addams",
+          "label": "Wikipedia: Wednesday Addams",
+          "source": "wikipedia",
+          "note": "Fictional character from The Addams Family"
+        }
+      ]
+    },
+    {
+      "name": "Pugsley Addams",
+      "kind": "person",
+      "description": "Addams Family son, playable in the later Pugsley's Scavenger Hunt.",
+      "timestamp": "52:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pugsley_Addams",
+          "label": "Wikipedia: Pugsley Addams",
+          "source": "wikipedia",
+          "note": "Fictional character"
+        }
+      ]
+    },
+    {
+      "name": "The Addams Family (1991 film)",
+      "kind": "film_tv_music",
+      "description": "Movie released after Fester's Quest that revived the franchise.",
+      "timestamp": "51:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Addams_Family_(1991_film)",
+          "label": "Wikipedia: The Addams Family (1991 film)",
+          "source": "wikipedia",
+          "note": "1991 film by Barry Sonnenfeld"
+        }
+      ]
+    },
+    {
+      "name": "The Addams Family (1992 video game)",
+      "kind": "game",
+      "description": "1992 SNES and Genesis platformer based on the 1991 movie.",
+      "timestamp": "51:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Addams_Family_(video_game)",
+          "label": "Wikipedia: The Addams Family (video game)",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Addams Family: Pugsley's Scavenger Hunt",
+      "kind": "game",
+      "description": "1993 NES game based on the second animated series, coming up on the show.",
+      "timestamp": "52:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Addams_Family%3A_Pugsley's_Scavenger_Hunt",
+          "label": "Wikipedia: The Addams Family: Pugsley's Scavenger Hunt",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/pugsleys-scavenger-hunt/",
+          "label": "Pugsley's Scavenger Hunt - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Addams Family Values",
+      "kind": "film_tv_music",
+      "description": "1993 sequel film to The Addams Family.",
+      "timestamp": "53:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Addams_Family_Values",
+          "label": "Wikipedia: Addams Family Values",
+          "source": "wikipedia",
+          "note": "1993 film by Barry Sonnenfeld"
+        }
+      ]
+    },
+    {
+      "name": "Addams Family Values (video game)",
+      "kind": "game",
+      "description": "1995 SNES and Genesis action RPG based on the film.",
+      "timestamp": "53:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Addams_Family_Values_(video_game)",
+          "label": "Wikipedia: Addams Family Values (video game)",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console that got the 1992 Addams Family game.",
+      "timestamp": "51:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console that also got the 1992 and 1995 Addams Family games.",
+      "timestamp": "51:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "NES Advantage turbo controller",
+      "kind": "hardware",
+      "description": "Turbo controller the manual suggests for Fester's Quest's rapid shooting.",
+      "timestamp": "12:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Advantage",
+          "label": "Wikipedia: NES Advantage",
+          "source": "wikipedia",
+          "note": "Accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "Friday the 13th",
+      "kind": "game",
+      "description": "NES game Mike notes also shows up on worst-games lists, though he liked it.",
+      "timestamp": "57:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Friday_the_13th_(1989_video_game)",
+          "label": "Wikipedia: Friday the 13th (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "161-friday-the-13th",
+      "episode_title": "Friday the 13th"
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where the show's bonus content and NEStalgia Bites episodes live.",
+      "timestamp": "59:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Dig Dug",
+      "kind": "game",
+      "description": "Arcade game the hosts will play on the Famicom for NEStalgia Bites.",
+      "timestamp": "59:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug",
+          "label": "Wikipedia: Dig Dug",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hollywood Squares",
+      "kind": "game",
+      "description": "The NES game coming next week, based on the TV game show.",
+      "timestamp": "1:00:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hollywood_Squares",
+          "label": "Wikipedia: Hollywood Squares",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "218-hollywood-squares",
+      "episode_title": "Hollywood Squares"
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "game",
+      "description": "Earlier episode's NES game for which the hosts did something fun.",
+      "timestamp": "1:00:32",
+      "links": [],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "game",
+      "description": "NES game from an earlier episode that the hosts did nothing fun for.",
+      "timestamp": "1:00:32",
+      "links": [],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Math Blaster",
+      "kind": "game",
+      "description": "Computer educational game Mike mixed up with Blaster Master.",
+      "timestamp": "59:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Math_Blaster!",
+          "label": "Wikipedia: Math Blaster!",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Master Chief",
+      "kind": "person",
+      "description": "Halo hero, part of Mike's joke about the name Master Blaster.",
+      "timestamp": "59:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_Chief_(Halo)",
+          "label": "Wikipedia: Master Chief (Halo)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games, which Fester's Quest was voted off.",
+      "timestamp": "55:15",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

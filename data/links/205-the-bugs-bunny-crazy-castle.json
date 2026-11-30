@@ -1,0 +1,542 @@
+{
+  "episode": 205,
+  "title": "205 - The Bugs Bunny Crazy Castle",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "e05f11e402a3",
+  "items": [
+    {
+      "name": "The Bugs Bunny Crazy Castle",
+      "kind": "game",
+      "description": "The episode's game: a Kemco puzzle game where Bugs collects carrots on each floor of a castle.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle",
+          "label": "Wikipedia: The Bugs Bunny Crazy Castle",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/The_Bugs_Bunny_Crazy_Castle",
+          "label": "StrategyWiki: The Bugs Bunny Crazy Castle",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/The_Bugs_Bunny_Crazy_Castle_(NES)",
+          "label": "The Cutting Room Floor: The Bugs Bunny Crazy Castle (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/The_Bugs_Bunny_Crazy_Castle",
+          "label": "Giant Bomb: The Bugs Bunny Crazy Castle",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Bugs Bunny",
+      "kind": "other",
+      "description": "The Looney Tunes star the game was reskinned around.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bugs_Bunny",
+          "label": "Wikipedia: Bugs Bunny",
+          "source": "wikipedia",
+          "note": "Cartoon character; mascot of Warner Bros."
+        }
+      ]
+    },
+    {
+      "name": "Looney Tunes",
+      "kind": "film_tv_music",
+      "description": "The Warner Bros. cartoon franchise the hosts compare the game's tone against.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Looney_Tunes",
+          "label": "Wikipedia: Looney Tunes",
+          "source": "wikipedia",
+          "note": "Animated short film series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Lola Bunny",
+      "kind": "other",
+      "description": "Looney Tunes character from Space Jam, not yet created when this game came out.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lola_Bunny",
+          "label": "Wikipedia: Lola Bunny",
+          "source": "wikipedia",
+          "note": "Warner Bros. theatrical cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Space Jam",
+      "kind": "film_tv_music",
+      "description": "1996 film that introduced Lola Bunny.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Jam",
+          "label": "Wikipedia: Space Jam",
+          "source": "wikipedia",
+          "note": "1996 film by Joe Pytka"
+        }
+      ]
+    },
+    {
+      "name": "The Looney Tunes Show",
+      "kind": "film_tv_music",
+      "description": "Cartoon Network series with its own version of Lola Bunny.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Looney_Tunes_Show",
+          "label": "Wikipedia: The Looney Tunes Show",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Cartoon Network",
+      "kind": "company",
+      "description": "Channel that aired The Looney Tunes Show.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cartoon_Network",
+          "label": "Wikipedia: Cartoon Network",
+          "source": "wikipedia",
+          "note": "American cable television network"
+        }
+      ]
+    },
+    {
+      "name": "Crazy Castle",
+      "kind": "game",
+      "description": "The series of Kemco puzzle games starring licensed characters.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crazy_Castle",
+          "label": "Wikipedia: Crazy Castle",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo handheld where Joe and Sean played Crazy Castle games.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Sylvester the Cat",
+      "kind": "other",
+      "description": "Enemy in the game, appearing in several colors.",
+      "timestamp": "04:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sylvester_the_Cat",
+          "label": "Wikipedia: Sylvester the Cat",
+          "source": "wikipedia",
+          "note": "Warner Bros. theatrical cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Daffy Duck",
+      "kind": "other",
+      "description": "Looney Tunes character who is one of the enemies.",
+      "timestamp": "04:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daffy_Duck",
+          "label": "Wikipedia: Daffy Duck",
+          "source": "wikipedia",
+          "note": "Warner Bros. theatrical cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Yosemite Sam",
+      "kind": "other",
+      "description": "Looney Tunes enemy in the game.",
+      "timestamp": "04:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yosemite_Sam",
+          "label": "Wikipedia: Yosemite Sam",
+          "source": "wikipedia",
+          "note": "Warner Bros. theatrical cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Wile E. Coyote and the Road Runner",
+      "kind": "other",
+      "description": "Wile E. Coyote appears as an enemy; he usually chases the Road Runner.",
+      "timestamp": "04:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wile_E._Coyote_and_the_Road_Runner",
+          "label": "Wikipedia: Wile E. Coyote and the Road Runner",
+          "source": "wikipedia",
+          "note": "Warner Bros. cartoon characters"
+        }
+      ]
+    },
+    {
+      "name": "Elmer Fudd",
+      "kind": "other",
+      "description": "Bugs' classic enemy, missing from the game.",
+      "timestamp": "05:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elmer_Fudd",
+          "label": "Wikipedia: Elmer Fudd",
+          "source": "wikipedia",
+          "note": "Warner Bros. theatrical cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Warner Bros.",
+      "kind": "company",
+      "description": "The company that owns the Looney Tunes licenses.",
+      "timestamp": "06:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Warner_Bros.",
+          "label": "Wikipedia: Warner Bros.",
+          "source": "wikipedia",
+          "note": "Brand and corporate history article"
+        }
+      ]
+    },
+    {
+      "name": "Kemco",
+      "kind": "company",
+      "description": "Developer of the Crazy Castle series.",
+      "timestamp": "32:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kemco",
+          "label": "Wikipedia: Kemco",
+          "source": "wikipedia",
+          "note": "Japanese video game development studio"
+        }
+      ]
+    },
+    {
+      "name": "Mickey Mouse",
+      "kind": "other",
+      "description": "Starred in the Japanese version of the first Crazy Castle.",
+      "timestamp": "10:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Mouse",
+          "label": "Wikipedia: Mickey Mouse",
+          "source": "wikipedia",
+          "note": "Disney cartoon character and mascot"
+        }
+      ]
+    },
+    {
+      "name": "Adventures of Lolo",
+      "kind": "game",
+      "description": "Puzzle game the hosts say demanded more real thinking.",
+      "timestamp": "15:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Arcade game the hosts compare to the enemy chase dynamics.",
+      "timestamp": "18:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "NES puzzle game with levels where you chase a high score.",
+      "timestamp": "26:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Roger Rabbit",
+      "kind": "other",
+      "description": "Character who starred in another version of the first Crazy Castle.",
+      "timestamp": "25:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roger_Rabbit",
+          "label": "Wikipedia: Roger Rabbit",
+          "source": "wikipedia",
+          "note": "Fictional book and film character"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street 1, 2, 3",
+      "kind": "game",
+      "description": "Kids' NES game the hosts discuss as a precedent for the Essential list vote.",
+      "timestamp": "29:25",
+      "links": [],
+      "episode_key": "156-sesame-street-123",
+      "episode_title": "Sesame Street 123"
+    },
+    {
+      "name": "Bugs Bunny Crazy Castle 2",
+      "kind": "game",
+      "description": "Game Boy sequel.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle_2",
+          "label": "Wikipedia: The Bugs Bunny Crazy Castle 2",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bugs Bunny in Crazy Castle 4",
+      "kind": "game",
+      "description": "Fourth Crazy Castle game, with the grammatically odd title.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bugs_Bunny_in_Crazy_Castle_4",
+          "label": "Wikipedia: Bugs Bunny in Crazy Castle 4",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Advance",
+      "kind": "hardware",
+      "description": "Handheld the fifth Crazy Castle game was on.",
+      "timestamp": "33:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+          "label": "Wikipedia: Game Boy Advance",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Garfield",
+      "kind": "other",
+      "description": "Cartoon cat who starred in a Crazy Castle game.",
+      "timestamp": "34:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Garfield",
+          "label": "Wikipedia: Garfield",
+          "source": "wikipedia",
+          "note": "Comic strip created by Jim Davis"
+        }
+      ]
+    },
+    {
+      "name": "The Real Ghostbusters",
+      "kind": "film_tv_music",
+      "description": "Cartoon series that was a European Crazy Castle license.",
+      "timestamp": "34:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Real_Ghostbusters",
+          "label": "Wikipedia: The Real Ghostbusters",
+          "source": "wikipedia",
+          "note": "American animated television series (1986–1991)"
+        }
+      ]
+    },
+    {
+      "name": "The Simpsons",
+      "kind": "film_tv_music",
+      "description": "Suggested license for a modern Crazy Castle.",
+      "timestamp": "35:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons",
+          "label": "Wikipedia: The Simpsons",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Family Guy",
+      "kind": "film_tv_music",
+      "description": "Suggested license for a modern Crazy Castle.",
+      "timestamp": "35:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Family_Guy",
+          "label": "Wikipedia: Family Guy",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        }
+      ]
+    },
+    {
+      "name": "SpongeBob SquarePants",
+      "kind": "film_tv_music",
+      "description": "Suggested license for a modern Crazy Castle.",
+      "timestamp": "35:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+          "label": "Wikipedia: SpongeBob SquarePants",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Platform where the hosts imagine a modern Crazy Castle.",
+      "timestamp": "35:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games, voted on each episode.",
+      "timestamp": "36:08",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "Next week's episode.",
+      "timestamp": "39:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "206-dragon-warrior",
+      "episode_title": "Dragon Warrior"
+    },
+    {
+      "name": "Monster Rancher",
+      "kind": "game",
+      "description": "Series joked about in relation to Dragon Warrior Monsters.",
+      "timestamp": "39:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monster_Rancher",
+          "label": "Wikipedia: Monster Rancher",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese version of the NES, covered by the spinoff show.",
+      "timestamp": "39:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nuts & Milk",
+      "kind": "game",
+      "description": "Famicom puzzle platformer, the first spinoff-show episode.",
+      "timestamp": "39:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nuts_%26_Milk",
+          "label": "Wikipedia: Nuts & Milk",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can support the show and access the spinoff podcast.",
+      "timestamp": "39:54",
+      "links": [
+        {
+          "url": "https://www.patreon.com/nestalgia",
+          "label": "NEStalgia on Patreon",
+          "source": "other"
+        }
+      ]
+    }
+  ]
+}

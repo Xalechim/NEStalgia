@@ -1,0 +1,508 @@
+{
+  "episode": 224,
+  "title": "224 - Who Framed Roger Rabbit?",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1ed7ed0b2e20",
+  "items": [
+    {
+      "name": "Who Framed Roger Rabbit (NES)",
+      "kind": "game",
+      "description": "The episode's game: Rare's 1989 LJN adventure where you play detective Eddie Valiant, searching buildings for clues.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit_(1989_video_game)",
+          "label": "Wikipedia: Who Framed Roger Rabbit (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/who-framed-roger-rabbit-nes-1989/amp/",
+          "label": "Who Framed Roger Rabbit (NES, 1989) - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/who-framed-roger-rabbit/3030-4274/releases/",
+          "label": "Who Framed Roger Rabbit - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.gamesdatabase.org/game/nintendo-nes/who-framed-roger-rabbit-",
+          "label": "Who Framed Roger Rabbit? - Nintendo NES",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Who Framed Roger Rabbit (film)",
+      "kind": "film_tv_music",
+      "description": "The 1988 Robert Zemeckis film the game is based on.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+          "label": "Wikipedia: Who Framed Roger Rabbit",
+          "source": "wikipedia",
+          "note": "1988 film by Robert Zemeckis"
+        }
+      ]
+    },
+    {
+      "name": "Robert Zemeckis",
+      "kind": "person",
+      "description": "Director of the movie and of Back to the Future; the hosts wonder whether he disliked the games.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_Zemeckis",
+          "label": "Wikipedia: Robert Zemeckis",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1951)"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Another Zemeckis film that got an LJN NES game.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "Publisher known for licensed movie games, which hired Rare to develop this one.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future (NES game)",
+      "kind": "game",
+      "description": "The LJN NES game based on the film, compared to Roger Rabbit throughout.",
+      "timestamp": "01:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_(1989_video_game)",
+          "label": "Wikipedia: Back to the Future (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jessica Rabbit",
+      "kind": "film_tv_music",
+      "description": "Roger's wife in the film; in the game she gives clues if you bring her a rose.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jessica_Rabbit",
+          "label": "Wikipedia: Jessica Rabbit",
+          "source": "wikipedia",
+          "note": "Fictional character in Who Censored Roger Rabbit? and Who Framed Roger Rabbit"
+        }
+      ]
+    },
+    {
+      "name": "Bugs Bunny",
+      "kind": "film_tv_music",
+      "description": "Appears with Mickey Mouse in one shot in the film, a first for the hosts.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bugs_Bunny",
+          "label": "Wikipedia: Bugs Bunny",
+          "source": "wikipedia",
+          "note": "Cartoon character; mascot of Warner Bros."
+        }
+      ]
+    },
+    {
+      "name": "Mickey Mouse",
+      "kind": "film_tv_music",
+      "description": "Shares a shot with Bugs Bunny in the movie.",
+      "timestamp": "02:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Mouse",
+          "label": "Wikipedia: Mickey Mouse",
+          "source": "wikipedia",
+          "note": "Disney cartoon character and mascot"
+        }
+      ]
+    },
+    {
+      "name": "Eddie Valiant",
+      "kind": "film_tv_music",
+      "description": "The private detective you control in the game.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eddie_Valiant",
+          "label": "Wikipedia: Eddie Valiant",
+          "source": "wikipedia",
+          "note": "Fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Roger Rabbit",
+      "kind": "film_tv_music",
+      "description": "The cartoon star who follows you around but is not playable in the NES game.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roger_Rabbit",
+          "label": "Wikipedia: Roger Rabbit",
+          "source": "wikipedia",
+          "note": "Fictional book and film character"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Used in a would-you-rather comparison about playing as versus hanging out with a character.",
+      "timestamp": "04:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog",
+          "label": "Wikipedia: Sonic the Hedgehog",
+          "source": "wikipedia",
+          "note": "Video game and media franchise"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Bugs Bunny's Crazy Castle",
+      "kind": "game",
+      "description": "Platformer the hosts say a Roger Rabbit game could have resembled.",
+      "timestamp": "05:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bugs_Bunny_Crazy_Castle",
+          "label": "Wikipedia: The Bugs Bunny Crazy Castle",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "L.A. Noire",
+      "kind": "game",
+      "description": "Rockstar detective game with interrogations, contrasted with this game's clue searching.",
+      "timestamp": "07:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/L.A._Noire",
+          "label": "Wikipedia: L.A. Noire",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spy vs. Spy",
+      "kind": "game",
+      "description": "Compared for its hidden-trap play; Roger Rabbit's random item placement lacks that design.",
+      "timestamp": "15:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_vs._Spy_(1984_video_game)",
+          "label": "Wikipedia: Spy vs. Spy (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "132-spy-vs-spy",
+      "episode_title": "SPY VS SPY"
+    },
+    {
+      "name": "Judge Doom",
+      "kind": "film_tv_music",
+      "description": "The film's villain, whose weasel henchmen and final boss fight appear in the game.",
+      "timestamp": "18:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Judge_Doom",
+          "label": "Wikipedia: Judge Doom",
+          "source": "wikipedia",
+          "note": "Character in Who Framed Roger Rabbit"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "British developer LJN hired to make the game, before its later fame.",
+      "timestamp": "22:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Jaws (NES game)",
+      "kind": "game",
+      "description": "Another LJN game with wild ideas, mentioned as typical LJN design.",
+      "timestamp": "23:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "A Rare NES game the hosts call technically impressive but not a favorite.",
+      "timestamp": "24:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "An earlier Rare NES game mentioned alongside Wizards and Warriors.",
+      "timestamp": "24:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Compared: leaving Midgar opens up the world, as the hosts guess Rare hoped the will search would.",
+      "timestamp": "28:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Where a host looked up what to do next in the game.",
+      "timestamp": "30:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Cited for using cutscenes to tell the player where to go next.",
+      "timestamp": "31:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Cited as later open-world games that learned from early nonlinear attempts.",
+      "timestamp": "34:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Reply All",
+      "kind": "website_or_article",
+      "description": "Podcast with an episode on why old 800 numbers became sex hotlines, like Jessica Rabbit's hint line.",
+      "timestamp": "45:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Reply_All_(podcast)",
+          "label": "Wikipedia: Reply All (podcast)",
+          "source": "wikipedia",
+          "note": "American podcast from Gimlet Media"
+        }
+      ]
+    },
+    {
+      "name": "Who Censored Roger Rabbit?",
+      "kind": "other",
+      "description": "The 1981 Gary K. Wolf crime novel that the film is based on.",
+      "timestamp": "46:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Censored_Roger_Rabbit%3F",
+          "label": "Wikipedia: Who Censored Roger Rabbit?",
+          "source": "wikipedia",
+          "note": "1981 novel by Gary K. Wolf"
+        }
+      ]
+    },
+    {
+      "name": "Who Framed Roger Rabbit (1988 computer game)",
+      "kind": "game",
+      "description": "The earlier computer game where you play Roger, mostly driving Benny the Cab.",
+      "timestamp": "48:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit_(1988_video_game)",
+          "label": "Wikipedia: Who Framed Roger Rabbit (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://giantbomb.com/who-framed-roger-rabbit/3030-4274/",
+          "label": "Who Framed Roger Rabbit - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Who Framed Roger Rabbit (Game Boy)",
+      "kind": "game",
+      "description": "The separate 1991 Capcom Game Boy game where you play Roger and collect items.",
+      "timestamp": "49:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit_(1991_video_game)",
+          "label": "Wikipedia: Who Framed Roger Rabbit (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/4346/hare-raising-havoc/releases/",
+          "label": "Hare Raising Havoc - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Hare Raising Havoc",
+      "kind": "game",
+      "description": "The 1991 DOS and Amiga game where Roger escapes rooms to catch Baby Herman.",
+      "timestamp": "50:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hare_Raising_Havoc",
+          "label": "Wikipedia: Hare Raising Havoc",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's list of essential NES games; this game was voted off.",
+      "timestamp": "52:06",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Batman Begins (video game)",
+      "kind": "game",
+      "description": "The PS2 and Xbox movie tie-in game the hosts wonder about.",
+      "timestamp": "54:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman_Begins_(video_game)",
+          "label": "Wikipedia: Batman Begins (video game)",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Christopher Nolan",
+      "kind": "person",
+      "description": "Director of Batman Begins, the film behind the movie game.",
+      "timestamp": "54:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+          "label": "Wikipedia: Christopher Nolan",
+          "source": "wikipedia",
+          "note": "British and American filmmaker (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "David Fincher",
+      "kind": "person",
+      "description": "Director of The Social Network and Zodiac, joked about as film-game adaptations.",
+      "timestamp": "56:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Fincher",
+          "label": "Wikipedia: David Fincher",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1962)"
+        }
+      ]
+    }
+  ]
+}

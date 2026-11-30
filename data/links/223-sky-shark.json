@@ -1,0 +1,504 @@
+{
+  "episode": 223,
+  "title": "223 - Sky Shark",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "4267af1d14e0",
+  "items": [
+    {
+      "name": "Sky Shark",
+      "kind": "game",
+      "description": "The episode's game: Taito's vertical biplane shmup for the NES, a rebuilt port of the Flying Shark arcade game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flying_Shark",
+          "label": "Wikipedia: Flying Shark",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1313",
+          "label": "Sky Shark - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/sky-shark/3030-6813/releases/",
+          "label": "Sky Shark - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Sky%20Shark%20%28USA%29_text.pdf",
+          "label": "Sky Shark (USA) manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Flying Shark",
+      "kind": "game",
+      "description": "The 1987 arcade original, which scrolls slightly side to side, unlike the NES port.",
+      "timestamp": "00:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flying_Shark",
+          "label": "Wikipedia: Flying Shark",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.pressreader.com/uk/retro-gamer/20171228/281565176112512",
+          "label": "Ultimate Guide: Flying Shark - Retro Gamer",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Fire Shark",
+      "kind": "game",
+      "description": "The Mega Drive sequel, known in Japan as Same! Same! Same!, with a screen-clearing flamethrower power-up.",
+      "timestamp": "30:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Shark",
+          "label": "Wikipedia: Fire Shark",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/fire-shark/",
+          "label": "Fire Shark - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://segaretro.org/6103",
+          "label": "Fire Shark - Sega Retro",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tim Follin",
+      "kind": "person",
+      "description": "The British composer of the Sky Shark soundtrack, known for pushing 8-bit hardware to its limits.",
+      "timestamp": "27:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tim_Follin",
+          "label": "Wikipedia: Tim Follin",
+          "source": "wikipedia",
+          "note": "English video game music composer"
+        },
+        {
+          "url": "https://medium.com/@backdash/game-composer-retrospective-tim-follin-78ab595eb80a",
+          "label": "Game Composer Retrospective: Tim Follin",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "Capcom's vertical shmup, named as a similar World War II style game.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "1943: The Battle of Midway",
+      "kind": "game",
+      "description": "Capcom's sequel whose battleships and red-plane power-up formations resemble Sky Shark's.",
+      "timestamp": "03:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1943%3A_The_Battle_of_Midway",
+          "label": "Wikipedia: 1943: The Battle of Midway",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "122-1943-the-battle-of-midway",
+      "episode_title": "1943: The Battle of Midway"
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "The arcade company that made Flying Shark and published Sky Shark on the NES.",
+      "timestamp": "14:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "The developer of 1943, whose assets Sky Shark seems to echo.",
+      "timestamp": "16:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "An earlier NES shmup the hosts tried to recall for its ground-targeting weapon.",
+      "timestamp": "25:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Used as an example of a series with poetic titles instead of numbers.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda",
+          "label": "Wikipedia: The Legend of Zelda",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "The one Zelda sequel not titled The Legend of Zelda 2.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "One of the poetically titled Zelda games named in the title discussion.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: The Wind Waker",
+      "kind": "game",
+      "description": "Another Zelda game with a poetic title.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_The_Wind_Waker",
+          "label": "Wikipedia: The Legend of Zelda: The Wind Waker",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Phantom Hourglass",
+      "kind": "game",
+      "description": "Another Zelda game with a poetic title.",
+      "timestamp": "02:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Phantom_Hourglass",
+          "label": "Wikipedia: The Legend of Zelda: Phantom Hourglass",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cuphead",
+      "kind": "game",
+      "description": "Cited as a hard game whose patterns feel fair, unlike Sky Shark.",
+      "timestamp": "12:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cuphead",
+          "label": "Wikipedia: Cuphead",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Elden Ring",
+      "kind": "game",
+      "description": "Cited as a hard game with fair, recognizable challenges.",
+      "timestamp": "12:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elden_Ring",
+          "label": "Wikipedia: Elden Ring",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nuzlocke challenge",
+      "kind": "event_or_term",
+      "description": "A self-imposed Pokemon rule set, compared to the challenge of surviving Sky Shark.",
+      "timestamp": "18:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nuzlocke",
+          "label": "Wikipedia: Nuzlocke",
+          "source": "wikipedia",
+          "note": "Fan-created challenge for the Pokémon franchise"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts II",
+      "kind": "game",
+      "description": "Its Critical Mode was cited as a systems-based challenge.",
+      "timestamp": "19:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_II",
+          "label": "Wikipedia: Kingdom Hearts II",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary",
+      "kind": "game",
+      "description": "The NES game whose music the hosts know from Tim Follin.",
+      "timestamp": "27:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+          "label": "Wikipedia: Pictionary (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Solstice",
+      "kind": "game",
+      "description": "An NES game with a Tim Follin soundtrack.",
+      "timestamp": "28:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solstice_(1990_video_game)",
+          "label": "Wikipedia: Solstice (1990 video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "332-solstice",
+      "episode_title": "Solstice"
+    },
+    {
+      "name": "The Silver Surfer",
+      "kind": "game",
+      "description": "An NES game Tim Follin also scored.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silver_Surfer_(video_game)",
+          "label": "Wikipedia: Silver Surfer (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "399-the-silver-surfer",
+      "episode_title": "The Silver Surfer"
+    },
+    {
+      "name": "Yngwie Malmsteen",
+      "kind": "person",
+      "description": "The virtuoso guitarist compared to Tim Follin as an 8-bit music master.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yngwie_Malmsteen",
+          "label": "Wikipedia: Yngwie Malmsteen",
+          "source": "wikipedia",
+          "note": "Swedish-American guitarist (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Wolfgang Amadeus Mozart",
+      "kind": "person",
+      "description": "The composer used to describe Follin as the newest Mozart of game music.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart",
+          "label": "Wikipedia: Wolfgang Amadeus Mozart",
+          "source": "wikipedia",
+          "note": "Composer and musician (1756–1791)"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "Console that got Fire Shark, called the Mega Drive in Japan.",
+      "timestamp": "30:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console whose games the show covers; its hardware limits shaped this port.",
+      "timestamp": "14:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "GameStop",
+      "kind": "company",
+      "description": "Retailer mentioned when recalling shopping by game title on the shelf.",
+      "timestamp": "01:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameStop",
+          "label": "Wikipedia: GameStop",
+          "source": "wikipedia",
+          "note": "American video game retailer"
+        }
+      ]
+    },
+    {
+      "name": "Who Framed Roger Rabbit",
+      "kind": "film_tv_music",
+      "description": "The 1988 movie behind the next episode's NES game.",
+      "timestamp": "35:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+          "label": "Wikipedia: Who Framed Roger Rabbit",
+          "source": "wikipedia",
+          "note": "1988 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "224-who-framed-roger-rabbit",
+      "episode_title": "Who Framed Roger Rabbit?"
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Example of a movie game that only borrows characters and situations.",
+      "timestamp": "35:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Dig Dug",
+      "kind": "game",
+      "description": "The most recent game covered on the Patreon show NEStalgia Bites.",
+      "timestamp": "36:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug",
+          "label": "Wikipedia: Dig Dug",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Tower of Druaga",
+      "kind": "game",
+      "description": "The next game for NEStalgia Bites on Patreon.",
+      "timestamp": "36:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Tower_of_Druaga",
+          "label": "Wikipedia: The Tower of Druaga",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where the hosts run their bonus show NEStalgia Bites.",
+      "timestamp": "36:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "episode": 222,
+  "title": "222 - Sesame Street Abc",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ea02989c6814",
+  "items": [
+    {
+      "name": "Sesame Street ABC",
+      "kind": "game",
+      "description": "The episode's game: an NES educational cartridge with two games, Letter Go Round and Ernie's Big Splash.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Games/Sesame_Street_A_B_C/Releases",
+          "label": "Sesame Street A B C - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Sesame%20Street%20ABC%20%26%20123%20%28USA%29_text.pdf",
+          "label": "Sesame Street ABC & 123 manual - Internet Archive",
+          "source": "reference"
+        },
+        {
+          "url": "https://datacrystal.tcrf.net/wiki/Sesame_Street_ABC",
+          "label": "Sesame Street ABC - Data Crystal",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street",
+      "kind": "film_tv_music",
+      "description": "The long-running children's TV show whose characters and theme song feature in the game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sesame_Street",
+          "label": "Wikipedia: Sesame Street",
+          "source": "wikipedia",
+          "note": "American children's television show"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street 123",
+      "kind": "game",
+      "description": "The earlier NES numbers game from January 1989, with the same menu the hosts criticize.",
+      "timestamp": "02:03",
+      "links": [],
+      "episode_key": "156-sesame-street-123",
+      "episode_title": "Sesame Street 123"
+    },
+    {
+      "name": "Big Bird",
+      "kind": "other",
+      "description": "The Sesame Street character who teaches the alphabet in the game and appears in its celebration animations.",
+      "timestamp": "04:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Bird",
+          "label": "Wikipedia: Big Bird",
+          "source": "wikipedia",
+          "note": "Sesame Street character"
+        }
+      ]
+    },
+    {
+      "name": "Ernie's Big Splash",
+      "kind": "game",
+      "description": "The second game on the cartridge: build a tile path to get Ernie's rubber duck to Ernie.",
+      "timestamp": "04:40",
+      "links": [
+        {
+          "url": "https://muppet.fandom.com/wiki/Ernie%27s_Big_Splash",
+          "label": "Ernie's Big Splash - Muppet Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Cookie Monster",
+      "kind": "other",
+      "description": "Sesame Street character whose transparent sprite shows the background through his mouth.",
+      "timestamp": "15:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cookie_Monster",
+          "label": "Wikipedia: Cookie Monster",
+          "source": "wikipedia",
+          "note": "Sesame Street character"
+        }
+      ]
+    },
+    {
+      "name": "Elmo",
+      "kind": "other",
+      "description": "Sesame Street character mentioned among the celebration animations (though the hosts say it is not Elmo).",
+      "timestamp": "14:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Elmo",
+          "label": "Wikipedia: Elmo",
+          "source": "wikipedia",
+          "note": "Muppet character on Sesame Street"
+        }
+      ]
+    },
+    {
+      "name": "Ernie and Bert",
+      "kind": "other",
+      "description": "The Sesame Street duo; Ernie stars in the second game and Bert helps add letters to the wheel.",
+      "timestamp": "04:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bert_and_Ernie",
+          "label": "Wikipedia: Bert and Ernie",
+          "source": "wikipedia",
+          "note": "Sesame Street characters"
+        }
+      ]
+    },
+    {
+      "name": "Oscar the Grouch",
+      "kind": "other",
+      "description": "Sesame Street character and Mike's childhood favorite, joked about as a villain.",
+      "timestamp": "22:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Oscar_the_Grouch",
+          "label": "Wikipedia: Oscar the Grouch",
+          "source": "wikipedia",
+          "note": "Muppet character on the television program Sesame Street"
+        }
+      ]
+    },
+    {
+      "name": "Grover",
+      "kind": "other",
+      "description": "Sesame Street character the duck can also be delivered to in Ernie's Big Splash.",
+      "timestamp": "29:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grover",
+          "label": "Wikipedia: Grover",
+          "source": "wikipedia",
+          "note": "Sesame Street character"
+        }
+      ]
+    },
+    {
+      "name": "Jim Henson",
+      "kind": "person",
+      "description": "Creator of the Muppets, joked about as approving Cookie Monster's accidental teeth.",
+      "timestamp": "28:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jim_Henson",
+          "label": "Wikipedia: Jim Henson",
+          "source": "wikipedia",
+          "note": "American puppeteer (1936–1990)"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Compared to the game's ominous fail music and its slot-machine style timing.",
+      "timestamp": "19:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Dark Souls",
+      "kind": "game",
+      "description": "Joked comparison for anticipating and executing the letter timing.",
+      "timestamp": "26:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dark_Souls",
+          "label": "Wikipedia: Dark Souls",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Universal Paperclips",
+      "kind": "game",
+      "description": "Joked comparison to the idle browser game about making paperclips.",
+      "timestamp": "26:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Universal_Paperclips",
+          "label": "Wikipedia: Universal Paperclips",
+          "source": "wikipedia",
+          "note": "2017 browser-based video game"
+        }
+      ]
+    },
+    {
+      "name": "Hangman",
+      "kind": "event_or_term",
+      "description": "Word-guessing game the hosts compare Spell the Secret Word to.",
+      "timestamp": "20:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hangman_(game)",
+          "label": "Wikipedia: Hangman (game)",
+          "source": "wikipedia",
+          "note": "Word game"
+        }
+      ]
+    },
+    {
+      "name": "I spy",
+      "kind": "event_or_term",
+      "description": "Observation guessing game compared to Spell the Secret Word.",
+      "timestamp": "20:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/I_spy",
+          "label": "Wikipedia: I spy",
+          "source": "wikipedia",
+          "note": "Children's guessing game"
+        }
+      ]
+    },
+    {
+      "name": "TikTok dances",
+      "kind": "event_or_term",
+      "description": "Joke about the characters' static bouncing animations resembling TikTok dances.",
+      "timestamp": "15:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TikTok",
+          "label": "Wikipedia: TikTok",
+          "source": "wikipedia",
+          "note": "Chinese social media platform"
+        }
+      ]
+    },
+    {
+      "name": "Floss dance",
+      "kind": "event_or_term",
+      "description": "Dance move joked about when describing the characters' celebration animation.",
+      "timestamp": "16:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Floss_(dance)",
+          "label": "Wikipedia: Floss (dance)",
+          "source": "wikipedia",
+          "note": "Dance move and Internet meme"
+        }
+      ]
+    },
+    {
+      "name": "Rube Goldberg machine",
+      "kind": "event_or_term",
+      "description": "Complicated chain-reaction machine, compared to Ernie's Big Splash.",
+      "timestamp": "31:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rube_Goldberg_machine",
+          "label": "Wikipedia: Rube Goldberg machine",
+          "source": "wikipedia",
+          "note": "Deliberately complex contraption"
+        }
+      ]
+    },
+    {
+      "name": "Pokemon Red and Blue",
+      "kind": "game",
+      "description": "Bulbasaur and Charizard starter choice used as a joke comparing numbers and letters.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+          "label": "Wikipedia: Pokémon Red, Blue, and Yellow",
+          "source": "wikipedia",
+          "note": "1996 video games"
+        }
+      ]
+    },
+    {
+      "name": "Glengarry Glen Ross",
+      "kind": "film_tv_music",
+      "description": "Source of the 'always be closing' line used to remember the alphabet.",
+      "timestamp": "01:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Glengarry_Glen_Ross_(film)",
+          "label": "Wikipedia: Glengarry Glen Ross (film)",
+          "source": "wikipedia",
+          "note": "1992 American drama by James Foley"
+        }
+      ]
+    },
+    {
+      "name": "Sesame Street: Big Bird's Hide and Speak",
+      "kind": "game",
+      "description": "The next Sesame Street NES game, due in October 1990 and the hosts' hoped-for improvement.",
+      "timestamp": "34:19",
+      "links": [
+        {
+          "url": "https://www.video-games-museum.com/en/faqs/Nes/6661-Sesame-Street-ABC-&-123.pdf",
+          "label": "Sesame Street ABC & 123 FAQ",
+          "source": "other"
+        }
+      ],
+      "episode_key": "387-sesame-street-big-birds-hide-speak",
+      "episode_title": "Sesame Street Big Bird's Hide & Speak"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games, voted on each episode.",
+      "timestamp": "34:19",
+      "links": [
+        {
+          "url": "https://www.giantbomb.com/wd/3030-16122",
+          "label": "Big Bird's Hide and Speak - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Sesame_Street:_Big_Bird%27s_Hide_%26_Speak",
+          "label": "Big Bird's Hide & Speak - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Joe's hope for the Best of 1989 Essential Games list.",
+      "timestamp": "38:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Sky Shark",
+      "kind": "game",
+      "description": "Next week's episode: the NES shooter, known as Flying Shark in the arcade.",
+      "timestamp": "38:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flying_Shark",
+          "label": "Wikipedia: Flying Shark",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "223-sky-shark",
+      "episode_title": "SKY SHARK"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "Franchise that has a character named Sky Shark, which confused the host's notes.",
+      "timestamp": "38:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1313",
+          "label": "Sky Shark - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Sky%20Shark%20%28USA%29_text.pdf",
+          "label": "Sky Shark manual - Internet Archive",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    }
+  ]
+}

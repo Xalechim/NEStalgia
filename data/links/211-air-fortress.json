@@ -1,0 +1,416 @@
+{
+  "episode": 211,
+  "title": "211 - Air Fortress",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "9e6fa478a88f",
+  "items": [
+    {
+      "name": "Air Fortress",
+      "kind": "game",
+      "description": "This episode's game: a half-shmup, half-action-adventure about blowing up eight air fortresses and escaping.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Air_Fortress",
+          "label": "Wikipedia: Air Fortress",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/11663/air-fortress/credits/",
+          "label": "Air Fortress - MobyGames credits",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-4526/",
+          "label": "Air Fortress - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Air%20Fortress%20%28USA%29_text.pdf",
+          "label": "Air Fortress (USA) manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "HAL Laboratory",
+      "kind": "company",
+      "description": "The developer of Air Fortress, which works closely with Nintendo to this day.",
+      "timestamp": "00:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/HAL_Laboratory",
+          "label": "Wikipedia: HAL Laboratory",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/HAL_America",
+          "label": "HAL America - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Guardian Legend",
+      "kind": "game",
+      "description": "An earlier NES game that also mixed shmup and action-adventure, compared to Air Fortress.",
+      "timestamp": "01:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Guardian_Legend",
+          "label": "Wikipedia: The Guardian Legend",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "176-the-guardian-legend",
+      "episode_title": "The Guardian Legend"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Compared for its escape-the-planet ending after defeating Mother Brain, and for Metroidvania design.",
+      "timestamp": "04:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Metroidvania",
+      "kind": "event_or_term",
+      "description": "Genre term for exploration games where new gear unlocks old areas; the hosts debate whether Air Fortress fits.",
+      "timestamp": "28:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroidvania",
+          "label": "Wikipedia: Metroidvania",
+          "source": "wikipedia",
+          "note": "Video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The shmup genre, which the hosts discuss at length for the ship sections.",
+      "timestamp": "07:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Hotline Miami",
+      "kind": "game",
+      "description": "A modern game the hosts compared to Air Fortress for its quick go-in, find-the-route, get-out feel.",
+      "timestamp": "28:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hotline_Miami",
+          "label": "Wikipedia: Hotline Miami",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "An essential NES game that is simple and never evolves, used as a comparison.",
+      "timestamp": "29:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Star Fox",
+      "kind": "game",
+      "description": "Its stage map showing every planet reminded the hosts of Air Fortress's fortress screen.",
+      "timestamp": "30:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+          "label": "Wikipedia: Star Fox (1993 video game)",
+          "source": "wikipedia",
+          "note": "On-rails shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Deadly Towers",
+      "kind": "game",
+      "description": "An earlier NES game where every room looks the same, contrasted with Air Fortress's readable maps.",
+      "timestamp": "30:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadly_Towers",
+          "label": "Wikipedia: Deadly Towers",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "060-deadly-towers",
+      "episode_title": "DEADLY TOWERS"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned as a widely acclaimed game, and its fire bars compared to an Air Fortress enemy.",
+      "timestamp": "54:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "One 3D-looking enemy made a host think it belonged on the SNES.",
+      "timestamp": "54:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Joe would like to see a Switch sequel evolve the Air Fortress idea.",
+      "timestamp": "1:00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Wii U",
+      "kind": "hardware",
+      "description": "Cited as where some old games' sequels eventually appeared.",
+      "timestamp": "58:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_U",
+          "label": "Wikipedia: Wii U",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Jordan vs. Bird: One on One",
+      "kind": "game",
+      "description": "Released around the same time as Air Fortress and possibly competing with it for kids' attention.",
+      "timestamp": "57:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jordan_vs._Bird%3A_One_on_One",
+          "label": "Wikipedia: Jordan vs. Bird: One on One",
+          "source": "wikipedia",
+          "note": "1988 sports video game"
+        }
+      ],
+      "episode_key": "209-jordan-vs-bird-one-on-one",
+      "episode_title": "Jordan VS Bird: One on One"
+    },
+    {
+      "name": "Town & Country Surf Designs: Wood and Water Rage",
+      "kind": "game",
+      "description": "An NES game that got a sequel, which the hosts will have to play.",
+      "timestamp": "57:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Town_%26_Country_Surf_Designs%3A_Wood_%26_Water_Rage",
+          "label": "Wikipedia: Town & Country Surf Designs: Wood & Water Rage",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "094-town-country-surf-designs-wood-and-water-rage",
+      "episode_title": "TOWN & COUNTRY SURF DESIGNS: WOOD AND WATER RAGE"
+    },
+    {
+      "name": "Baseball Stars",
+      "kind": "game",
+      "description": "A sports game on the Essential list that people still talk about today.",
+      "timestamp": "1:08:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_Stars",
+          "label": "Wikipedia: Baseball Stars",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "197-baseball-stars",
+      "episode_title": "Baseball Stars"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Mentioned as an acclaimed game, and as something Air Fortress could have been like.",
+      "timestamp": "29:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Joked about as a game not on the Essential Games list.",
+      "timestamp": "1:09:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Color a Dinosaur",
+      "kind": "game",
+      "description": "Joked about as a possible future Essential Games list pick.",
+      "timestamp": "1:09:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Color_a_Dinosaur",
+          "label": "Wikipedia: Color a Dinosaur",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "game",
+      "description": "Next week's game, which the hosts will play blind.",
+      "timestamp": "1:12:30",
+      "links": [],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "The movie that next week's NES game is based on.",
+      "timestamp": "1:12:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Formation Z",
+      "kind": "game",
+      "description": "The other Famicom game in the upcoming Patreon bonus double feature.",
+      "timestamp": "1:11:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Formation_Z",
+          "label": "Wikipedia: Formation Z",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "The cheat cartridge joked about as unnecessary for visiting the website.",
+      "timestamp": "1:11:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners support the show and get Discord access and the bonus show.",
+      "timestamp": "1:10:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Discord",
+      "kind": "website_or_article",
+      "description": "The chat platform patrons can use to talk directly with the hosts.",
+      "timestamp": "1:10:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Discord",
+          "label": "Wikipedia: Discord",
+          "source": "wikipedia",
+          "note": "American online communication software"
+        },
+        {
+          "url": "https://www.patreon.com/nestalgia",
+          "label": "NEStalgia on Patreon",
+          "source": "other"
+        }
+      ]
+    }
+  ]
+}

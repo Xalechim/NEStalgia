@@ -1,0 +1,593 @@
+{
+  "episode": 206,
+  "title": "206 - Dragon Warrior",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "b8deafa80da4",
+  "items": [
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "The episode's game: the first JRPG on the NES, released by Nintendo of America in 1989 as the localized Dragon Quest.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/dragon-quest/",
+          "label": "Dragon Quest - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/9223/dragon-warrior/reviews/nes/",
+          "label": "Dragon Warrior (NES) - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Dragon_Warrior",
+          "label": "Dragon Warrior - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest",
+      "kind": "game",
+      "description": "The Japanese Famicom series Dragon Warrior came from, a huge hit in Japan where people took days off for releases.",
+      "timestamp": "01:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest",
+          "label": "Wikipedia: Dragon Quest",
+          "source": "wikipedia",
+          "note": "Japanese video game franchise"
+        },
+        {
+          "url": "https://www.giantbomb.com/dragon-warrior/3030-16305",
+          "label": "Dragon Warrior - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Compared as the hit in Japan and North America that Enix and Nintendo hoped Dragon Warrior would repeat.",
+      "timestamp": "01:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Pokémon Red and Blue",
+      "kind": "game",
+      "description": "Mentioned as the hosts' generation's introduction to turn-based battles.",
+      "timestamp": "02:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red%2C_Blue%2C_and_Yellow",
+          "label": "Wikipedia: Pokémon Red, Blue, and Yellow",
+          "source": "wikipedia",
+          "note": "1996 video games"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "The JRPG series the hosts compare against, including the NES original that followed Dragon Warrior.",
+      "timestamp": "02:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Ultima: Exodus",
+      "kind": "game",
+      "description": "The earlier Western computer RPG on the NES that the hosts compare to Dragon Warrior.",
+      "timestamp": "03:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_III%3A_Exodus",
+          "label": "Wikipedia: Ultima III: Exodus",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "165-ultima-exodus",
+      "episode_title": "Ultima Exodus"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared for how it lets players explore without a tutorial, versus Dragon Warrior's locked starting room.",
+      "timestamp": "07:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "Cited for showing enemies on screen instead of random encounters; Akira Toriyama also worked on it.",
+      "timestamp": "26:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "One of the Final Fantasy games whose random encounters a host tolerates.",
+      "timestamp": "29:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "Replayed by a host during a recent Final Fantasy kick.",
+      "timestamp": "29:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy IX",
+      "kind": "game",
+      "description": "Played for the first time by a host during that Final Fantasy kick.",
+      "timestamp": "29:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_IX",
+          "label": "Wikipedia: Final Fantasy IX",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy X",
+      "kind": "game",
+      "description": "Loved by a host but too linear, with random encounters that feel like homework.",
+      "timestamp": "29:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_X",
+          "label": "Wikipedia: Final Fantasy X",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Persona 5",
+      "kind": "game",
+      "description": "The modern JRPG with visible enemies that a host did not enjoy.",
+      "timestamp": "33:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Persona_5",
+          "label": "Wikipedia: Persona 5",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Compared for needing to talk to everyone, though Dragon Warrior's NPCs are clearer.",
+      "timestamp": "41:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Dragon Quest Builders",
+      "kind": "game",
+      "description": "2016 spinoff, a Minecraft-like game that follows the bad ending where the hero joins the Dragon Lord.",
+      "timestamp": "1:15:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_Builders",
+          "label": "Wikipedia: Dragon Quest Builders",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Minecraft",
+      "kind": "game",
+      "description": "Used to describe Dragon Quest Builders.",
+      "timestamp": "1:15:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Minecraft",
+          "label": "Wikipedia: Minecraft",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest XI",
+      "kind": "game",
+      "description": "Latest mainline game mentioned, whose hero resembles Trunks from Dragon Ball.",
+      "timestamp": "1:10:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_XI",
+          "label": "Wikipedia: Dragon Quest XI",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest II",
+      "kind": "game",
+      "description": "The NES sequel the hosts will cover, along with III and IV.",
+      "timestamp": "1:12:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_II",
+          "label": "Wikipedia: Dragon Quest II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest III",
+      "kind": "game",
+      "description": "The next NES sequel in the series after Dragon Warrior II.",
+      "timestamp": "1:12:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_III",
+          "label": "Wikipedia: Dragon Quest III",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest IV",
+      "kind": "game",
+      "description": "The fourth NES entry, expected to release before Final Fantasy IV.",
+      "timestamp": "1:12:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_IV",
+          "label": "Wikipedia: Dragon Quest IV",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Quest I and II (Super Famicom)",
+      "kind": "game",
+      "description": "The 16-bit remake the host calls the definitive version; it needs a fan translation to play in English.",
+      "timestamp": "1:19:45",
+      "links": [
+        {
+          "url": "https://dragon-quest.org/wiki/List_of_Dragon_Quest_fan_translations",
+          "label": "List of Dragon Quest fan translations",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "MSX",
+      "kind": "hardware",
+      "description": "The home computer that also received a Dragon Quest port, which the host does not recommend.",
+      "timestamp": "1:17:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MSX",
+          "label": "Wikipedia: MSX",
+          "source": "wikipedia",
+          "note": "Family of standardized home computer architectures released between 1983 and 1992"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console where the NES version can be downloaded as a standalone game.",
+      "timestamp": "1:17:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "The Japanese NES, where the Dragon Quest series began and had password saves.",
+      "timestamp": "01:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The 16-bit console where later Final Fantasy games appeared.",
+      "timestamp": "12:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Enix",
+      "kind": "company",
+      "description": "Japanese publisher of Dragon Quest; also a name that gives strong defense when entered as the hero's name.",
+      "timestamp": "38:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Enix",
+          "label": "Wikipedia: Enix",
+          "source": "wikipedia",
+          "note": "Japanese video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Square",
+      "kind": "company",
+      "description": "The developer of Chrono Trigger and Final Fantasy, later merged with Enix.",
+      "timestamp": "1:11:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Square_(video_game_company)",
+          "label": "Wikipedia: Square (video game company)",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Akira Toriyama",
+      "kind": "person",
+      "description": "Dragon Ball creator who designed Dragon Quest's characters and monsters, uncredited on the Western box.",
+      "timestamp": "1:09:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Akira_Toriyama",
+          "label": "Wikipedia: Akira Toriyama",
+          "source": "wikipedia",
+          "note": "Japanese manga artist (1955–2024)"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Ball",
+      "kind": "film_tv_music",
+      "description": "Toriyama's famous series, whose style shows up in Dragon Quest and Chrono Trigger.",
+      "timestamp": "1:09:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Ball",
+          "label": "Wikipedia: Dragon Ball",
+          "source": "wikipedia",
+          "note": "Japanese media franchise created by Akira Toriyama"
+        }
+      ]
+    },
+    {
+      "name": "Goku",
+      "kind": "film_tv_music",
+      "description": "Dragon Ball hero whose hair Chrono is said to resemble.",
+      "timestamp": "1:10:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goku",
+          "label": "Wikipedia: Goku",
+          "source": "wikipedia",
+          "note": "Fictional character and protagonist of the Dragon Ball series"
+        }
+      ]
+    },
+    {
+      "name": "Trunks (Dragon Ball)",
+      "kind": "film_tv_music",
+      "description": "Dragon Ball character the hosts joke Dragon Quest XI's hero looks like.",
+      "timestamp": "1:10:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trunks_(Dragon_Ball)",
+          "label": "Wikipedia: Trunks (Dragon Ball)",
+          "source": "wikipedia",
+          "note": "Fictional character from Dragon Ball"
+        }
+      ]
+    },
+    {
+      "name": "My Life as a Teenage Robot",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon show whose hero XJ9 came up when the hosts joked about character names.",
+      "timestamp": "39:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/My_Life_as_a_Teenage_Robot",
+          "label": "Wikipedia: My Life as a Teenage Robot",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Survivor",
+      "kind": "film_tv_music",
+      "description": "The reality TV show a host jokes about when thinking about cursed items.",
+      "timestamp": "1:00:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+          "label": "Wikipedia: Survivor (American TV series)",
+          "source": "wikipedia",
+          "note": "American reality television series"
+        }
+      ]
+    },
+    {
+      "name": "Dragon Power",
+      "kind": "game",
+      "description": "Earlier NES episode game based on Dragon Ball, referenced for the Garbanzo Chronicles joke.",
+      "timestamp": "1:11:41",
+      "links": [],
+      "episode_key": "095-dragon-power",
+      "episode_title": "DRAGON POWER"
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "film_tv_music",
+      "description": "Nintendo's magazine, which gave free copies of Dragon Warrior to subscribers, explaining its many copies.",
+      "timestamp": "1:14:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Used as an example of a historically important game that wouldn't make an essential list today.",
+      "timestamp": "1:26:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spy vs. Spy",
+      "kind": "game",
+      "description": "The game a host would drop everything to play if found in a bar.",
+      "timestamp": "1:28:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_vs._Spy_(1984_video_game)",
+          "label": "Wikipedia: Spy vs. Spy (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.speedrun.com/dw1",
+          "label": "Dragon Warrior speedrun.com leaderboards",
+          "source": "other"
+        }
+      ],
+      "episode_key": "132-spy-vs-spy",
+      "episode_title": "SPY VS SPY"
+    },
+    {
+      "name": "Faxanadu",
+      "kind": "game",
+      "description": "Next week's episode, with the hosts joking about how to pronounce the title.",
+      "timestamp": "1:28:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Faxanadu",
+          "label": "Wikipedia: Faxanadu",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "207-faxanadu",
+      "episode_title": "Faxanadu"
+    },
+    {
+      "name": "Stadium Events",
+      "kind": "game",
+      "description": "The rare NES game a host jokes about owning.",
+      "timestamp": "1:03:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "069-stadium-events",
+      "episode_title": "STADIUM EVENTS"
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "episode": 218,
+  "title": "218 - Hollywood Squares",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "0e5ad12d9eea",
+  "items": [
+    {
+      "name": "Hollywood Squares (NES)",
+      "kind": "game",
+      "description": "The episode's game: a tic-tac-toe trivia game based on the TV show, developed by Rare.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hollywood_Squares_(video_game)",
+          "label": "Wikipedia: Hollywood Squares (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/nes/hollywood-squares",
+          "label": "Hollywood Squares - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-18402/",
+          "label": "Hollywood Squares - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.timeextension.com/games/nes/hollywood_squares",
+          "label": "Hollywood Squares - Time Extension",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Hollywood Squares (TV show)",
+      "kind": "film_tv_music",
+      "description": "The classic TV game show the game and the episode format are based on.",
+      "timestamp": "00:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hollywood_Squares",
+          "label": "Wikipedia: Hollywood Squares",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Hollywood Squares (Wii)",
+      "kind": "game",
+      "description": "The only sequel, a 2010 Wii release with real celebrities like Kathy Griffin and Jeffrey Tambor.",
+      "timestamp": "11:50",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/ps3/hollywood-squares_",
+          "label": "The Hollywood Squares - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://digitalchumps.com/2010/10/06/ubisoft-releases-hollywood-squares-video-game-for-the-wii",
+          "label": "Ubisoft Releases Hollywood Squares Video Game for the Wii",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The British developer of this game, better known for bears and apes, and of the other NES game show games.",
+      "timestamp": "18:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        },
+        {
+          "url": "https://www.nesdev.org/wiki/Rare",
+          "label": "Rare - NESdev Wiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Wii",
+      "kind": "hardware",
+      "description": "The console that got the only Hollywood Squares sequel.",
+      "timestamp": "10:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii",
+          "label": "Wikipedia: Wii",
+          "source": "wikipedia",
+          "note": "Home video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 3",
+      "kind": "hardware",
+      "description": "Console that got the Hollywood Squares sequel as a digital download.",
+      "timestamp": "11:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_3",
+          "label": "Wikipedia: PlayStation 3",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "N-Gage",
+      "kind": "hardware",
+      "description": "Nokia's phone-handheld, Sean's joke answer for a sequel console.",
+      "timestamp": "10:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/N-Gage",
+          "label": "Wikipedia: N-Gage",
+          "source": "wikipedia",
+          "note": "Mobile phone and handheld game system"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "film_tv_music",
+      "description": "An earlier game show episode whose fake prizes, like trips and cars, were compared to this game's.",
+      "timestamp": "07:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+          "label": "Wikipedia: Wheel of Fortune (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "The earlier NES game show episode, and the TV show, used as comparison for format and typed answers.",
+      "timestamp": "19:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's magazine, where players mailed in screens to redeem prizes in some games.",
+      "timestamp": "07:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Cash Cab",
+      "kind": "film_tv_music",
+      "description": "Game show where contestants answer questions in a taxi; the correct answer to the car question.",
+      "timestamp": "06:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cash_Cab",
+          "label": "Wikipedia: Cash Cab",
+          "source": "wikipedia",
+          "note": "UK game show"
+        }
+      ]
+    },
+    {
+      "name": "Carpool Karaoke",
+      "kind": "other",
+      "description": "Joke answer to the game show question about answering questions in a car.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Carpool_Karaoke",
+          "label": "Wikipedia: Carpool Karaoke",
+          "source": "wikipedia",
+          "note": "Segment on The Late Late Show with James Corden"
+        }
+      ]
+    },
+    {
+      "name": "Cops",
+      "kind": "film_tv_music",
+      "description": "Reality TV show, Mike's other joke answer to the car game show question.",
+      "timestamp": "05:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cops_(TV_program)",
+          "label": "Wikipedia: Cops (TV program)",
+          "source": "wikipedia",
+          "note": "American reality documentary police series"
+        }
+      ]
+    },
+    {
+      "name": "Mafia (party game)",
+      "kind": "event_or_term",
+      "description": "Hidden-liar party game Joe thought Hollywood Squares might resemble.",
+      "timestamp": "01:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mafia_(party_game)",
+          "label": "Wikipedia: Mafia (party game)",
+          "source": "wikipedia",
+          "note": "Social deduction game"
+        }
+      ]
+    },
+    {
+      "name": "Tic-tac-toe",
+      "kind": "event_or_term",
+      "description": "The pen-and-paper game Hollywood Squares is built on.",
+      "timestamp": "00:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tic-tac-toe",
+          "label": "Wikipedia: Tic-tac-toe",
+          "source": "wikipedia",
+          "note": "Paper-and-pencil game for two players"
+        }
+      ]
+    },
+    {
+      "name": "Xbox 360",
+      "kind": "hardware",
+      "description": "Microsoft console during whose run 1 vs. 100 was a hit.",
+      "timestamp": "14:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_360",
+          "label": "Wikipedia: Xbox 360",
+          "source": "wikipedia",
+          "note": "Microsoft video game console"
+        }
+      ]
+    },
+    {
+      "name": "1 vs. 100",
+      "kind": "film_tv_music",
+      "description": "Xbox Live game show game where one player faces a crowd of 100; a model for a modern Hollywood Squares.",
+      "timestamp": "14:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1_vs._100_(American_game_show)",
+          "label": "Wikipedia: 1 vs. 100 (American game show)",
+          "source": "wikipedia",
+          "note": "2006–2008; 2010–2011 American TV game show"
+        }
+      ]
+    },
+    {
+      "name": "Xbox Live",
+      "kind": "event_or_term",
+      "description": "Microsoft's online service where 1 vs. 100 was played.",
+      "timestamp": "14:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_network",
+          "label": "Wikipedia: Xbox network",
+          "source": "wikipedia",
+          "note": "Online multiplayer gaming and digital media delivery service by Microsoft"
+        }
+      ]
+    },
+    {
+      "name": "Kathy Griffin",
+      "kind": "person",
+      "description": "Real celebrity featured in the Wii version.",
+      "timestamp": "13:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kathy_Griffin",
+          "label": "Wikipedia: Kathy Griffin",
+          "source": "wikipedia",
+          "note": "American comedian and actress (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Jeffrey Tambor",
+      "kind": "person",
+      "description": "Real celebrity featured in the Wii version.",
+      "timestamp": "13:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeffrey_Tambor",
+          "label": "Wikipedia: Jeffrey Tambor",
+          "source": "wikipedia",
+          "note": "American actor (born 1944)"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Yearly sports series Joe compared to annual Hollywood Squares updates.",
+      "timestamp": "12:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Mii",
+      "kind": "game",
+      "description": "Wii avatars, suggested as celebrity squares in a Wii game.",
+      "timestamp": "13:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mii",
+          "label": "Wikipedia: Mii",
+          "source": "wikipedia",
+          "note": "Avatar on several Nintendo video game consoles and mobile apps"
+        }
+      ]
+    },
+    {
+      "name": "Arnold Schwarzenegger",
+      "kind": "person",
+      "description": "Example of a celebrity a parody lookalike could imitate.",
+      "timestamp": "18:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arnold_Schwarzenegger",
+          "label": "Wikipedia: Arnold Schwarzenegger",
+          "source": "wikipedia",
+          "note": "Austrian and American bodybuilder, actor and politician (born 1947)"
+        }
+      ]
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "Rare's skiing NES game, source of the \"slalom butt guy\" joke.",
+      "timestamp": "19:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/wizards-and-warriors/",
+          "label": "Wizards & Warriors - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "Rare NES game whose characters could have been used as squares.",
+      "timestamp": "19:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Site where someone listed every question and answer in the NES game.",
+      "timestamp": "22:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Where Mike would share a photo of the diddled question.",
+      "timestamp": "23:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "1992 Summer Olympics",
+      "kind": "other",
+      "description": "The answer to the question about what Paris would host in 1992 (hosts mention an Olympics).",
+      "timestamp": "25:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1992_Summer_Olympics",
+          "label": "Wikipedia: 1992 Summer Olympics",
+          "source": "wikipedia",
+          "note": "Multi-sport event in Barcelona, Catalonia, Spain"
+        }
+      ]
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Joe asks about its status on the Essential Games List.",
+      "timestamp": "31:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Game Show Network",
+      "kind": "company",
+      "description": "TV channel that airs old game shows around the clock.",
+      "timestamp": "32:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Show_Network",
+          "label": "Wikipedia: Game Show Network",
+          "source": "wikipedia",
+          "note": "American pay television channel"
+        }
+      ]
+    },
+    {
+      "name": "Match Game",
+      "kind": "film_tv_music",
+      "description": "Game show the hosts recall airing on Game Show Network as Match Game 76.",
+      "timestamp": "32:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Match_Game",
+          "label": "Wikipedia: Match Game",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "The Price Is Right",
+      "kind": "film_tv_music",
+      "description": "TV game show with lights, prizes and a roaring audience, and spay/neuter reminders.",
+      "timestamp": "33:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Price_Is_Right",
+          "label": "Wikipedia: The Price Is Right",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Dig Dug",
+      "kind": "game",
+      "description": "Arcade game featured in NEStalgia Bites on Patreon, only on Famicom.",
+      "timestamp": "34:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug",
+          "label": "Wikipedia: Dig Dug",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where the NEStalgia Bites bonus episodes live.",
+      "timestamp": "34:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japan's version of the NES, where Dig Dug was played.",
+      "timestamp": "34:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "King's Knight",
+      "kind": "game",
+      "description": "Next week's game on the show.",
+      "timestamp": "34:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King's_Knight",
+          "label": "Wikipedia: King's Knight",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "219-kings-knight",
+      "episode_title": "King's Knight"
+    }
+  ]
+}
