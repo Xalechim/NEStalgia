@@ -16,7 +16,7 @@ Irem made the arcade original, and Data East handled the NES port, which is the 
 - **Secrets nobody could find.** The bonus rooms hold extra lives and power-ups, but nothing in the game or the manual points you to them. One only works in the Famicom version, where you squat on the Buddha's lap and yell into the controller's microphone.
 - **Power-ups are murky.** The manual and the wiki disagree about which bell does what, and we gave up deciding who was right. You rarely see them anyway.
 - **One-hit deaths.** The Princess Doll gives you one extra hit, and we thought the game should have had that from the start.
-- **A late spike and a long finale.** The final stretch is suddenly much harder after a very easy game. Stage seven ends with a Stone Wizard fight that feels like the finale, then stage eight makes you fight him again several times, ending with a bat form. All three of us beat it, and we remembered the last fights completely differently.
+- **A late spike and a long finale.** The final stretch is suddenly much harder after a very easy game. Stage seven ends with a Stone Wizard fight that feels like the finale, then stage eight makes you fight him again several times, ending with a bat form. We all beat it, and we remembered the last fights completely differently.
 - **Smaller irritations.** The overworld map is decorative, since you have no control over it, and it goes around the outside in an N shape. The music repeats across three stages at a time, then restarts from the beginning every time you unpause. A turbo button breaks the sword, because it fires too fast to register hits.
 
 ### Odds and ends

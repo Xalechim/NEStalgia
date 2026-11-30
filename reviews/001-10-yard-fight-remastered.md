@@ -25,4 +25,4 @@ We only played against the computer, and the controls may be more fun when they 
 
 ### The bottom line
 
-Not essential. All four of us voted it off the Essential Games List. It is competent, it is football, and it is a fair blueprint for what came next, but we do not think it directly shaped Madden. With better retro football games out there, it is a jank-folder game for when friends are over and bored, not a definitive football or NES experience. We don't think it is bad, just not required, and it is worth a look if you care how games developed.
+Not essential. Nobody voted it onto the Essential Games List. It is competent, it is football, and it is a fair blueprint for what came next, but we do not think it directly shaped Madden. With better retro football games out there, it is a jank-folder game for when friends are over and bored, not a definitive football or NES experience. We don't think it is bad, just not required, and it is worth a look if you care how games developed.

@@ -1,6 +1,6 @@
 # 086 - Top Gun
 
-Konami's Top Gun puts you in Maverick's cockpit for four missions of pseudo-3D dogfighting, then asks you to land on an aircraft carrier. There was an earlier wireframe Top Gun on PC with a fussier interface, but this one is a sprite-based arcade game that only dresses up as a flight simulator. Most of us had not seen the movie, which did not matter.
+Konami's Top Gun puts you in Maverick's cockpit for four missions of pseudo-3D dogfighting, then asks you to land on an aircraft carrier. There was an earlier wireframe Top Gun on PC with a fussier interface, but this one is a sprite-based arcade game that only dresses up as a flight simulator. Not everyone had seen the movie, which did not matter.
 
 ### What it gets right
 

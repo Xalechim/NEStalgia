@@ -28,4 +28,4 @@ Past this game, the franchise went on without us: a Part 3 with John Kreese, The
 
 ### The bottom line
 
-Not essential. All three of us voted no. It is too bad in nearly every regard, and the one thing we kept coming back to was the fly-catching game, which we would play by itself. The case for it is that it is just playable enough that we kept going out of spite, but beating it felt like a chore and was not fun. If you want this kind of game, we would point you to Kung Fu, head and shoulders, and not this.
+Not essential. Nobody voted it in. It is too bad in nearly every regard, and the one thing we kept coming back to was the fly-catching game, which we would play by itself. The case for it is that it is just playable enough that we kept going out of spite, but beating it felt like a chore and was not fun. If you want this kind of game, we would point you to Kung Fu, head and shoulders, and not this.

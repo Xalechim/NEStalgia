@@ -25,4 +25,4 @@ Both were Japan only. Super Star Force in 1986 on the Famicom adds time travel, 
 
 ### The bottom line
 
-Skip it. All voted no, and nobody voted it onto the Essential Games List. Even people who like shmups may have a mediocre time, and anyone else will like it less. We can see a shmup purist enjoying the bare-bones design. But the game does very little, and its sequel sounds more interesting than it is.
+Skip it. Nobody voted it onto the Essential Games List. Even people who like shmups may have a mediocre time, and anyone else will like it less. We can see a shmup purist enjoying the bare-bones design. But the game does very little, and its sequel sounds more interesting than it is.

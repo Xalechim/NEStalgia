@@ -23,4 +23,4 @@ The manual's lingo ("laying back tall," "skate the lip") left us guessing, and s
 
 ### The bottom line
 
-Not essential. All voted no, and nobody voted it onto the Essential Games List. The surf mode is jank, the skate mode is handled fine but has nothing interesting in it, and the whole thing plays like a commercial or a toy that comes free with a shirt. It would be more fun to go outside and surf yourself.
+Not essential. Nobody voted it onto the Essential Games List. The surf mode is jank, the skate mode is handled fine but has nothing interesting in it, and the whole thing plays like a commercial or a toy that comes free with a shirt. It would be more fun to go outside and surf yourself.

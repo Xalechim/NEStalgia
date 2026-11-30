@@ -27,4 +27,4 @@ Doug Smith wrote the original on his own in the summer of 1982, and Broderbund p
 
 ### The bottom line
 
-Not essential. Nobody voted it onto the Essential Games List, four votes to none. It does what it set out to do and the controls are good, but there is not enough variety to carry 50 levels, and the NES version is not even the best way to play it. Pac-Man is still around for anyone to play, but nobody is hunting down an Apple II to play Lode Runner. It was probably great in 1983, and today it is mostly a history lesson.
+Not essential. Nobody voted it onto the Essential Games List. It does what it set out to do and the controls are good, but there is not enough variety to carry 50 levels, and the NES version is not even the best way to play it. Pac-Man is still around for anyone to play, but nobody is hunting down an Apple II to play Lode Runner. It was probably great in 1983, and today it is mostly a history lesson.

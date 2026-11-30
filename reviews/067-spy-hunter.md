@@ -14,7 +14,7 @@ Bally Midway released the arcade original in 1983 and the NES version followed i
 - **Too few power-ups, and they overlap.** There are only three. The oil slick and the smoke screen both deal with whatever is behind you, and the missiles only work on helicopters, which were not that hard to handle anyway. Nothing helps with what is in front of you, and we wanted something like a turbo.
 - **Spamming the guns is dull.** Because the view is top-down and you are stuck on the road, shooting ahead is not dynamic the way it would be in a shooter. We liked the game best when we leaned on the power-ups instead of the guns.
 - **Shot cars can still kill you.** An enemy car breaks down before it explodes and disappears, so you can run into it and die.
-- **Top speed is a trap.** Nobody was supposed to play at max speed, and most of us could not. Our lizard brains wanted to go faster anyway, and it felt odd to hold back near the speed limit.
+- **Top speed is a trap.** Nobody was supposed to play at max speed, and we mostly could not. Our lizard brains wanted to go faster anyway, and it felt odd to hold back near the speed limit.
 - **Civilians barely matter.** You lose points for a few seconds after hitting one. For a game built on scoring, that is a light penalty.
 - **There is no end.** You are on the highway forever, with no "you beat the game." That suits a quarter in an arcade. In the living room, how long before the points stop mattering?
 
