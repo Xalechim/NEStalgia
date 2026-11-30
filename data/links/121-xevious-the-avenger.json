@@ -1,0 +1,577 @@
+{
+  "episode": 121,
+  "title": "121 - Xevious: The Avenger",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "b8c72f15620f",
+  "items": [
+    {
+      "name": "Xevious: The Avenger",
+      "kind": "game",
+      "description": "The episode's game: Namco's 1983 vertical shmup, ported to the NES in 1988 with almost no changes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xevious",
+          "label": "Wikipedia: Xevious",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/xevious/amp/",
+          "label": "Xevious - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Xevious",
+          "label": "Xevious - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Xevious%20-%20The%20Avenger%20%28USA%29_text.pdf",
+          "label": "Xevious: The Avenger NES manual",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Xevious: Fardraut Saga",
+      "kind": "game",
+      "description": "MSX2 version from 1988 that added power-ups and new enemies, with a three-part novelization.",
+      "timestamp": "30:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xevious%3A_Fardraut_Saga",
+          "label": "Wikipedia: Xevious: Fardraut Saga",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/xevious-fardraut-saga/",
+          "label": "Xevious: Fardraut Saga - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Xevious 3D/G",
+      "kind": "game",
+      "description": "PlayStation sequel that uses low-poly graphics and takes place in space.",
+      "timestamp": "32:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xevious_3D%2FG",
+          "label": "Wikipedia: Xevious 3D/G",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Xevious (2002 CGI film)",
+      "kind": "film_tv_music",
+      "description": "Lost 2002 CG Xevious film that was never released on home video.",
+      "timestamp": "33:28",
+      "links": [
+        {
+          "url": "https://lostmediawiki.com/Xevious_(CGI-film;_2002)",
+          "label": "Xevious CGI film (2002) - Lost Media Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "NES shmup where you can shoot ground targets, compared to Xevious. Judged not essential.",
+      "timestamp": "04:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "Stinger",
+      "kind": "game",
+      "description": "NES shmup that lets you attack both air and ground; on the Essential Games List.",
+      "timestamp": "05:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stinger_(1983_video_game)",
+          "label": "Wikipedia: Stinger (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "071-stinger",
+      "episode_title": "STINGER"
+    },
+    {
+      "name": "Galaga: Demons of Death",
+      "kind": "game",
+      "description": "Earlier NES episode, another early arcade shmup port with a new subtitle.",
+      "timestamp": "01:14",
+      "links": [],
+      "episode_key": "114-galaga-demons-of-death",
+      "episode_title": "Galaga: Demons of Death"
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "Mentioned as a shmup-style take on the Wheel of Fortune Porsche prize.",
+      "timestamp": "03:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Star Force",
+      "kind": "game",
+      "description": "Earlier NES shmup episode with no power-ups, compared to Xevious.",
+      "timestamp": "16:07",
+      "links": [],
+      "episode_key": "084-star-force",
+      "episode_title": "STAR FORCE"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Side-scrolling Konami shmup whose missiles hit ground enemies, unlike Xevious bombs.",
+      "timestamp": "12:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Life Force",
+      "kind": "game",
+      "description": "Konami shmup, grouped with Gradius for its side-view missiles.",
+      "timestamp": "12:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Salamander_(video_game)",
+          "label": "Wikipedia: Salamander (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "111-life-force",
+      "episode_title": "LIFE FORCE"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Nintendo's NES port of the arcade game is missing an entire stage.",
+      "timestamp": "09:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Scramble",
+      "kind": "game",
+      "description": "Konami arcade shmup that Namco's Xevious was an answer to.",
+      "timestamp": "27:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scramble_(video_game)",
+          "label": "Wikipedia: Scramble (video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Developer of Xevious, which was a huge success for them in Japan.",
+      "timestamp": "27:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Maker of Scramble and the good NES shmups the hosts prefer.",
+      "timestamp": "27:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Arcade hit whose success Xevious was compared to in Japan and America.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Battlestar Galactica",
+      "kind": "film_tv_music",
+      "description": "Sci-fi series said to have inspired some Xevious ship designs.",
+      "timestamp": "24:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battlestar_Galactica_(1978_TV_series)",
+          "label": "Wikipedia: Battlestar Galactica (1978 TV series)",
+          "source": "wikipedia",
+          "note": "Sci-fi television series (1978–1979)"
+        }
+      ]
+    },
+    {
+      "name": "2001: A Space Odyssey",
+      "kind": "film_tv_music",
+      "description": "Film whose monoliths the tumbling gray rectangles resemble.",
+      "timestamp": "26:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2001%3A_A_Space_Odyssey",
+          "label": "Wikipedia: 2001: A Space Odyssey",
+          "source": "wikipedia",
+          "note": "1968 film by Stanley Kubrick"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "Console Joe owned; Xevious reminds him of its clean graphics.",
+      "timestamp": "15:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Tetsuya Nomura",
+      "kind": "person",
+      "description": "Kingdom Hearts director, joked about because of the Xevious 3D/G name.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tetsuya_Nomura",
+          "label": "Wikipedia: Tetsuya Nomura",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Series Nomura directed, joked about in the Xevious 3D/G discussion.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
+          "label": "Wikipedia: Kingdom Hearts (video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Compared to Xevious 3D/G for its low-poly, untextured look.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Console that got Xevious 3D/G.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "MSX",
+      "kind": "hardware",
+      "description": "Japanese computer standard that got Fardraut Saga in 1988.",
+      "timestamp": "30:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MSX",
+          "label": "Wikipedia: MSX",
+          "source": "wikipedia",
+          "note": "Family of standardized home computer architectures released between 1983 and 1992"
+        }
+      ]
+    },
+    {
+      "name": "1943: The Battle of Midway",
+      "kind": "game",
+      "description": "Next week's NES game, sequel to 1942.",
+      "timestamp": "40:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1943%3A_The_Battle_of_Midway",
+          "label": "Wikipedia: 1943: The Battle of Midway",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "122-1943-the-battle-of-midway",
+      "episode_title": "1943: The Battle of Midway"
+    },
+    {
+      "name": "1942",
+      "kind": "game",
+      "description": "The first game in the series that 1943 follows.",
+      "timestamp": "40:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1942_(video_game)",
+          "label": "Wikipedia: 1942 (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "032-1942",
+      "episode_title": "1942"
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Official Nintendo magazine; the post-show covers the September/October 1988 issue.",
+      "timestamp": "41:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        },
+        {
+          "url": "https://library.gamehistory.org/repositories/2/digital_objects/12190",
+          "label": "Nintendo Power, Sept/Oct 1988 - VGHF Library",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Cover game of Nintendo Power issue 2.",
+      "timestamp": "41:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Simon Belmont",
+      "kind": "person",
+      "description": "Castlevania hero shown on the magazine cover holding Dracula's head.",
+      "timestamp": "43:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Belmont",
+          "label": "Wikipedia: Simon Belmont",
+          "source": "wikipedia",
+          "note": "Castlevania series character"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Fan favorite ranked in the magazine's top five; the hosts joke about its pronunciation.",
+      "timestamp": "47:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Mike Tyson's Punch-Out!!",
+      "kind": "game",
+      "description": "Inspired a reader's poem and ranked number two in the fans' top five.",
+      "timestamp": "49:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ],
+      "episode_key": "076-mike-tysons-punch-out",
+      "episode_title": "MIKE TYSON'S PUNCH-OUT"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Number one on the magazine's fan top-five list.",
+      "timestamp": "50:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Number three on the fans' top five list.",
+      "timestamp": "50:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Number four on the fans' top five list.",
+      "timestamp": "50:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "R.B.I. Baseball",
+      "kind": "game",
+      "description": "Dealers' number one NES game in the magazine's rankings.",
+      "timestamp": "51:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.B.I._Baseball",
+          "label": "Wikipedia: R.B.I. Baseball",
+          "source": "wikipedia",
+          "note": "Baseball video game series"
+        }
+      ],
+      "episode_key": "105-r-b-i-baseball",
+      "episode_title": "R.B.I BASEBALL"
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Joked about as a scam to get veteran gamers' money.",
+      "timestamp": "30:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox 64",
+      "kind": "game",
+      "description": "Joe designed his own childhood game based on it.",
+      "timestamp": "46:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_64",
+          "label": "Wikipedia: Star Fox 64",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    }
+  ]
+}

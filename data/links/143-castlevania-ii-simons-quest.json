@@ -1,0 +1,499 @@
+{
+  "episode": 143,
+  "title": "143 - Castlevania Ii: Simon'S Quest",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "be8422da3dd2",
+  "items": [
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "The episode's main game, a Halloween-night look at Simon Belmont's quest for Dracula's body parts.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10125/castlevania-ii-simons-quest",
+          "label": "MobyGames: Castlevania II: Simon's Quest",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Castlevania_II:_Simon%27s_Quest",
+          "label": "StrategyWiki: Castlevania II: Simon's Quest",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Castlevania_II:_Simon's_Quest",
+          "label": "The Cutting Room Floor: Castlevania II: Simon's Quest",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "The first game, which the hosts compare to constantly; its back-of-box copy is mocked.",
+      "timestamp": "01:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Dracula",
+      "kind": "other",
+      "description": "Villain whose body parts Simon must collect; the hosts joke about his Halloween schedule.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Count_Dracula",
+          "label": "Wikipedia: Count Dracula",
+          "source": "wikipedia",
+          "note": "Title character of Bram Stoker's Dracula"
+        }
+      ]
+    },
+    {
+      "name": "Bela Lugosi",
+      "kind": "person",
+      "description": "Actor said to appear in the original Castlevania's ending reveal.",
+      "timestamp": "02:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bela_Lugosi",
+          "label": "Wikipedia: Bela Lugosi",
+          "source": "wikipedia",
+          "note": "Hungarian actor (1882–1956)"
+        }
+      ]
+    },
+    {
+      "name": "The Nightmare Before Christmas",
+      "kind": "film_tv_music",
+      "description": "Tim Burton film the hosts imagine crossing over with Dracula.",
+      "timestamp": "03:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Nightmare_Before_Christmas",
+          "label": "Wikipedia: The Nightmare Before Christmas",
+          "source": "wikipedia",
+          "note": "1993 film by Henry Selick"
+        }
+      ]
+    },
+    {
+      "name": "Halloween",
+      "kind": "event_or_term",
+      "description": "The holiday on which the episode was recorded.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halloween",
+          "label": "Wikipedia: Halloween",
+          "source": "wikipedia",
+          "note": "Annual celebration held on 31 October"
+        }
+      ]
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Another NES sequel that changed formula; the hosts hope it will be like this.",
+      "timestamp": "05:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Cited as a sequel that was different but good underneath.",
+      "timestamp": "05:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Castlevania: Symphony of the Night",
+      "kind": "game",
+      "description": "The PS1 Castlevania game Sam knows of.",
+      "timestamp": "06:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania%3A_Symphony_of_the_Night",
+          "label": "Wikipedia: Castlevania: Symphony of the Night",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Angry Video Game Nerd",
+      "kind": "film_tv_music",
+      "description": "Web series whose first episode reviewed this game and shaped its reputation.",
+      "timestamp": "06:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Angry_Video_Game_Nerd",
+          "label": "Wikipedia: Angry Video Game Nerd",
+          "source": "wikipedia",
+          "note": "American retro gaming review comedy web series"
+        },
+        {
+          "url": "https://cinemassacre.com/castlevania-ii-simons-quest-nes-angry-video-game-nerd-avgn-episode-1/",
+          "label": "AVGN Episode 1: Castlevania II: Simon's Quest",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Simon Belmont",
+      "kind": "other",
+      "description": "The series' whip-wielding hero and playable character.",
+      "timestamp": "06:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Belmont",
+          "label": "Wikipedia: Simon Belmont",
+          "source": "wikipedia",
+          "note": "Castlevania series character"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Compared as an RPG hybrid influence on this game's design.",
+      "timestamp": "10:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "The Legend of Zelda: A Link to the Past",
+      "kind": "game",
+      "description": "Joked as having done the light and dark world idea later.",
+      "timestamp": "11:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_A_Link_to_the_Past",
+          "label": "Wikipedia: The Legend of Zelda: A Link to the Past",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Silent Hill",
+      "kind": "game",
+      "description": "The fog-to-otherworld shift reminded a host of the day-night change.",
+      "timestamp": "11:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Hill_(video_game)",
+          "label": "Wikipedia: Silent Hill (video game)",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Bombing walls for secrets is compared to this game's hidden spots.",
+      "timestamp": "20:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Magazine where a strategy guide might be found.",
+      "timestamp": "16:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII",
+      "kind": "game",
+      "description": "Example of a JRPG that can be beaten without a guide.",
+      "timestamp": "24:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+          "label": "Wikipedia: Final Fantasy VII",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "Another JRPG where a guide helps find summons.",
+      "timestamp": "25:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kingdom Hearts",
+      "kind": "game",
+      "description": "Repeated talk of hearts reminded a host of this series.",
+      "timestamp": "28:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kingdom_Hearts",
+          "label": "Wikipedia: Kingdom Hearts",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Doom",
+      "kind": "game",
+      "description": "The new Doom games drop health and ammo when enemies die certain ways.",
+      "timestamp": "30:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doom_(1993_video_game)",
+          "label": "Wikipedia: Doom (1993 video game)",
+          "source": "wikipedia",
+          "note": "First-person shooter game"
+        }
+      ]
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Mentioned as handling leveling in an action game better.",
+      "timestamp": "31:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Simon's Holy Water throw recalled playing Simon in Smash.",
+      "timestamp": "34:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Its time-based multiple endings are compared to this game's.",
+      "timestamp": "49:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "The Maze of Galious",
+      "kind": "game",
+      "description": "Konami MSX game the developers credit as the inspiration for Simon's Quest.",
+      "timestamp": "52:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Maze_of_Galious",
+          "label": "Wikipedia: The Maze of Galious",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/knightmare-ii-the-maze-of-galious/",
+          "label": "Hardcore Gaming 101: Knightmare II: The Maze of Galious",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Hitoshi Akamatsu",
+      "kind": "person",
+      "description": "Simon's Quest developer quoted about Maze of Galious rather than Metroid.",
+      "timestamp": "52:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hitoshi_Akamatsu",
+          "label": "Wikipedia: Hitoshi Akamatsu",
+          "source": "wikipedia",
+          "note": "Japanese video game designer"
+        },
+        {
+          "url": "https://wireframe.raspberrypi.com/articles/tracking-down-the-obscure-mind-behind-castlevania",
+          "label": "Tracking down the obscure mind behind Castlevania",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer and publisher of Castlevania and Maze of Galious.",
+      "timestamp": "52:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Famicom Disk System",
+      "kind": "hardware",
+      "description": "Japanese version saved progress but had worse music.",
+      "timestamp": "53:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Famicom_Disk_System",
+          "label": "Wikipedia: Famicom Disk System",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Kid Icarus",
+      "kind": "game",
+      "description": "Its Famicom Disk System version had an extra beat of music.",
+      "timestamp": "54:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Icarus",
+          "label": "Wikipedia: Kid Icarus",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "048-kid-icarus",
+      "episode_title": "KID ICARUS"
+    },
+    {
+      "name": "Worlds of Power",
+      "kind": "other",
+      "description": "Scholastic book series novelizing NES games, including a Simon's Quest book.",
+      "timestamp": "54:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Worlds_of_Power",
+          "label": "Wikipedia: Worlds of Power",
+          "source": "wikipedia",
+          "note": "Video game themed book series"
+        },
+        {
+          "url": "https://gamebooks.org/Item/3635",
+          "label": "Worlds of Power #4: Castlevania II: Simon's Quest",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Tiger Electronics",
+      "kind": "company",
+      "description": "Maker of an LCD handheld and a wristwatch of Simon's Quest.",
+      "timestamp": "54:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger_Electronics",
+          "label": "Wikipedia: Tiger Electronics",
+          "source": "wikipedia",
+          "note": "American toy manufacturer"
+        },
+        {
+          "url": "https://vgmuseum.com/mrp/NewCV/box-cv2lcd.htm",
+          "label": "Tiger LCD Simon's Quest box",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's recurring vote on whether a game is essential.",
+      "timestamp": "55:54",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

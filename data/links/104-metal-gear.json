@@ -1,0 +1,506 @@
+{
+  "episode": 104,
+  "title": "104 - Metal Gear",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "abcdb095005d",
+  "items": [
+    {
+      "name": "Metal Gear (NES)",
+      "kind": "game",
+      "description": "The episode's game: the Konami NES port of the stealth classic, with Solid Snake infiltrating Outer Heaven.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Metal_Gear_(NES)",
+          "label": "Metal Gear (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/3092/metal-gear/releases/nes/",
+          "label": "Metal Gear Releases - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/metal-gear/",
+          "label": "Metal Gear - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear (MSX2 original)",
+      "kind": "game",
+      "description": "Kojima's original 1987 version, which the hosts say is far superior and lacks the NES port's glitches.",
+      "timestamp": "08:37",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Metal_Gear",
+          "label": "Metal Gear - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://thesnakesoup.org/myth-articles/myth-metal-gear-msx-nes/",
+          "label": "Metal Gear on MSX and NES are not the same - The Snake Soup",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid",
+      "kind": "game",
+      "description": "The 3D sequel the hosts keep referencing for cigarettes and laser beams.",
+      "timestamp": "05:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)",
+          "label": "Wikipedia: Metal Gear Solid (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/metal-gear-solid/",
+          "label": "Metal Gear Solid - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid 3: Snake Eater",
+      "kind": "game",
+      "description": "Source of the famously long ladder meme.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid_3%3A_Snake_Eater",
+          "label": "Wikipedia: Metal Gear Solid 3: Snake Eater",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        },
+        {
+          "url": "https://www.metalgearinformer.com/?p=37616",
+          "label": "MGS3's famous ladder scene gets fan remake",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid: The Twin Snakes",
+      "kind": "game",
+      "description": "GameCube remake of Metal Gear Solid, mistaken for a remake of Metal Gear.",
+      "timestamp": "50:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid%3A_The_Twin_Snakes",
+          "label": "Wikipedia: Metal Gear Solid: The Twin Snakes",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/metal-gear-solid-the-twin-snakes/",
+          "label": "Twin Snakes - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Snake's Revenge",
+      "kind": "game",
+      "description": "The unofficial NES sequel Konami made for Western audiences, coming up on the show.",
+      "timestamp": "52:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snake's_Revenge",
+          "label": "Wikipedia: Snake's Revenge",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7333/snakes-revenge/",
+          "label": "Snake's Revenge - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "301-snakes-revenge",
+      "episode_title": "Snake's Revenge"
+    },
+    {
+      "name": "Metal Gear Survive",
+      "kind": "game",
+      "description": "A recent spin-off the hosts mention when listing Metal Gear games.",
+      "timestamp": "48:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Survive",
+          "label": "Wikipedia: Metal Gear Survive",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Rising: Revengeance",
+      "kind": "game",
+      "description": "Platinum Games action spin-off starring Raiden.",
+      "timestamp": "48:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Rising%3A_Revengeance",
+          "label": "Wikipedia: Metal Gear Rising: Revengeance",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/metal-gear-rising-revengeance/",
+          "label": "Metal Gear Rising - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Acid",
+      "kind": "game",
+      "description": "A card-based PSP spin-off the hosts mention but never played.",
+      "timestamp": "49:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Acid",
+          "label": "Wikipedia: Metal Gear Acid",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Death Stranding",
+      "kind": "game",
+      "description": "Kojima's later game, joked about for its ability to have very long ladders.",
+      "timestamp": "01:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Death_Stranding",
+          "label": "Wikipedia: Death Stranding",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Metroid's Justin Bailey password and missiles come up as comparisons.",
+      "timestamp": "43:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Justin Bailey",
+      "kind": "event_or_term",
+      "description": "Metroid password that shows Samus in a swimsuit, tied to Metal Gear passwords.",
+      "timestamp": "43:11",
+      "links": [
+        {
+          "url": "https://www.thrillingtalesofoldvideogames.com/blog/metroid-justin-bailey-origin",
+          "label": "Metroid, Justin Bailey and the Need for Meaning",
+          "source": "other"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/519689-metroid/answers/375111-who-is-justin-bailey",
+          "label": "Who is Justin Bailey? - GameFAQs",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared to Metal Gear's rank and health upgrades, and Ganon.",
+      "timestamp": "25:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "A listener memory of the arcade co-op ending came up.",
+      "timestamp": "36:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon",
+          "label": "Wikipedia: Double Dragon",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Raid on Bungeling Bay",
+      "kind": "game",
+      "description": "Will Wright's game, mentioned when discussing famous designers.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        }
+      ],
+      "episode_key": "063-raid-on-bungeling-bay",
+      "episode_title": "RAID ON BUNGELING BAY"
+    },
+    {
+      "name": "Rambo",
+      "kind": "film_tv_music",
+      "description": "Compared for storytelling and the jungle start of the NES version.",
+      "timestamp": "37:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo%3A_First_Blood_Part_II",
+          "label": "Wikipedia: Rambo: First Blood Part II",
+          "source": "wikipedia",
+          "note": "1985 film by George P. Cosmatos"
+        }
+      ],
+      "episode_key": "102-rambo",
+      "episode_title": "RAMBO"
+    },
+    {
+      "name": "Skyrim",
+      "kind": "game",
+      "description": "A host's glitch story used to explain feeling about broken games.",
+      "timestamp": "59:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used in a joke comparing controlling a fireball.",
+      "timestamp": "32:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Samus Aran",
+      "kind": "other",
+      "description": "Metroid heroine, used for missile comparisons.",
+      "timestamp": "33:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Samus_Aran",
+          "label": "Wikipedia: Samus Aran",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Hideo Kojima",
+      "kind": "person",
+      "description": "Creator of Metal Gear who disowned the NES version.",
+      "timestamp": "02:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hideo_Kojima",
+          "label": "Wikipedia: Hideo Kojima",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Shigeru Miyamoto",
+      "kind": "person",
+      "description": "Named as one of the most important names in video games.",
+      "timestamp": "02:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shigeru_Miyamoto",
+          "label": "Wikipedia: Shigeru Miyamoto",
+          "source": "wikipedia",
+          "note": "Japanese video game designer (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Satoru Iwata",
+      "kind": "person",
+      "description": "Nintendo president named among important game figures.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Satoru_Iwata",
+          "label": "Wikipedia: Satoru Iwata",
+          "source": "wikipedia",
+          "note": "Japanese video game executive (1959–2015)"
+        }
+      ]
+    },
+    {
+      "name": "Nobuo Uematsu",
+      "kind": "person",
+      "description": "Composer previously discussed on the show.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobuo_Uematsu",
+          "label": "Wikipedia: Nobuo Uematsu",
+          "source": "wikipedia",
+          "note": "Japanese composer (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Will Wright",
+      "kind": "person",
+      "description": "Designer of Raid on Bungeling Bay.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Will_Wright_(game_designer)",
+          "label": "Wikipedia: Will Wright (game designer)",
+          "source": "wikipedia",
+          "note": "American video game designer and entrepreneur (born 1960)"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Publisher and developer of Metal Gear.",
+      "timestamp": "42:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "Toy company joked about as publisher of a previous episode's game.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Leonard Nimoy",
+      "kind": "person",
+      "description": "Joke after saying LJN.",
+      "timestamp": "03:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leonard_Nimoy",
+          "label": "Wikipedia: Leonard Nimoy",
+          "source": "wikipedia",
+          "note": "American actor (1931–2015)"
+        }
+      ]
+    },
+    {
+      "name": "Platinum Games",
+      "kind": "company",
+      "description": "Studio behind Metal Gear Rising: Revengeance.",
+      "timestamp": "48:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlatinumGames",
+          "label": "Wikipedia: PlatinumGames",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "MSX",
+      "kind": "hardware",
+      "description": "Japanese home computer platform of the original Metal Gear.",
+      "timestamp": "08:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MSX",
+          "label": "Wikipedia: MSX",
+          "source": "wikipedia",
+          "note": "Family of standardized home computer architectures released between 1983 and 1992"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese version of the NES that also got Metal Gear.",
+      "timestamp": "46:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Solid Snake",
+      "kind": "other",
+      "description": "The protagonist of Metal Gear.",
+      "timestamp": "04:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solid_Snake",
+          "label": "Wikipedia: Solid Snake",
+          "source": "wikipedia",
+          "note": "Fictional character from the Metal Gear series"
+        }
+      ]
+    }
+  ]
+}

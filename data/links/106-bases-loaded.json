@@ -1,0 +1,555 @@
+{
+  "episode": 106,
+  "title": "106 - Bases Loaded",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "6913d1c957fe",
+  "items": [
+    {
+      "name": "Bases Loaded",
+      "kind": "game",
+      "description": "The episode's main game: Jaleco's 1988 NES baseball game with a TV-style behind-the-pitcher camera.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_(video_game)",
+          "label": "Wikipedia: Bases Loaded (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/bases-loaded/3030-8283/",
+          "label": "Bases Loaded - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7374",
+          "label": "Bases Loaded - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Bases%20Loaded%20%28USA%29_text.pdf",
+          "label": "Bases Loaded NES manual (text)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "Publisher of Bases Loaded; the hosts wonder what happened to the company over the series.",
+      "timestamp": "00:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Major League Baseball",
+      "kind": "team_or_league",
+      "description": "The real league whose broadcasts the game imitates; the game has no MLB license.",
+      "timestamp": "01:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Baseball",
+          "label": "Wikipedia: Major League Baseball",
+          "source": "wikipedia",
+          "note": "North American professional baseball league"
+        }
+      ],
+      "episode_key": "100-major-league-baseball",
+      "episode_title": "MAJOR LEAGUE BASEBALL"
+    },
+    {
+      "name": "R.B.I. Baseball",
+      "kind": "game",
+      "description": "The previous episode's baseball game, used as the hosts' main comparison.",
+      "timestamp": "05:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.B.I._Baseball",
+          "label": "Wikipedia: R.B.I. Baseball",
+          "source": "wikipedia",
+          "note": "Baseball video game series"
+        }
+      ],
+      "episode_key": "105-r-b-i-baseball",
+      "episode_title": "R.B.I BASEBALL"
+    },
+    {
+      "name": "Blitz: The League",
+      "kind": "game",
+      "description": "Football game with made-up teams and players, compared to the fictional rosters here.",
+      "timestamp": "06:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blitz%3A_The_League",
+          "label": "Wikipedia: Blitz: The League",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Gretzky's 3D Hockey",
+      "kind": "game",
+      "description": "N64 sports game whose password save reminded Mike of Bases Loaded's season passwords.",
+      "timestamp": "09:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey",
+          "label": "Wikipedia: Wayne Gretzky's 3D Hockey",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Console with sports games that used passwords when no memory card was available.",
+      "timestamp": "09:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Baseball",
+      "kind": "game",
+      "description": "Earlier NES baseball game from the same run of baseball episodes.",
+      "timestamp": "09:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "002-baseball",
+      "episode_title": "BASEBALL"
+    },
+    {
+      "name": "Ric Flair",
+      "kind": "person",
+      "description": "Wrestler name joked about when the hosts discuss 'flair' in the game's presentation.",
+      "timestamp": "04:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ric_Flair",
+          "label": "Wikipedia: Ric Flair",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1949)"
+        }
+      ]
+    },
+    {
+      "name": "Master Hand",
+      "kind": "other",
+      "description": "Super Smash Bros. boss compared to the all-powerful home plate umpire, Yuck.",
+      "timestamp": "16:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_Hand",
+          "label": "Wikipedia: Master Hand",
+          "source": "wikipedia",
+          "note": "Super Smash Bros. antagonist"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Franchise featuring Master Hand, invoked as a joke about the umpire.",
+      "timestamp": "16:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Tie goes to the runner",
+      "kind": "event_or_term",
+      "description": "Baseball saying about close plays that the game does not follow.",
+      "timestamp": "16:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tie_goes_to_the_runner",
+          "label": "Wikipedia: Tie goes to the runner",
+          "source": "wikipedia",
+          "note": "Term used in baseball"
+        }
+      ]
+    },
+    {
+      "name": "Charging the mound",
+      "kind": "event_or_term",
+      "description": "When an angry batter rushes the pitcher, which the game includes after a beanball.",
+      "timestamp": "18:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bench-clearing_brawl",
+          "label": "Wikipedia: Bench-clearing brawl",
+          "source": "wikipedia",
+          "note": "Fight involving most players on a sports team"
+        }
+      ]
+    },
+    {
+      "name": "New York Mets",
+      "kind": "team_or_league",
+      "description": "Mike's favorite team, known for being aggressive in the 1980s.",
+      "timestamp": "19:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Mets",
+          "label": "Wikipedia: New York Mets",
+          "source": "wikipedia",
+          "note": "Major League Baseball franchise"
+        }
+      ]
+    },
+    {
+      "name": "Changeup",
+      "kind": "event_or_term",
+      "description": "The pitch Joe was thinking of when describing his slow pitch strategy.",
+      "timestamp": "23:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Changeup",
+          "label": "Wikipedia: Changeup",
+          "source": "wikipedia",
+          "note": "Baseball and softball pitch"
+        }
+      ]
+    },
+    {
+      "name": "Mandela effect",
+      "kind": "event_or_term",
+      "description": "Used jokingly about the hosts' conflicting memories of the nine-game versus 162-game season.",
+      "timestamp": "32:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/False_memory",
+          "label": "Wikipedia: False memory",
+          "source": "wikipedia",
+          "note": "Psychological occurrence"
+        }
+      ]
+    },
+    {
+      "name": "Take Me Out to the Ball Game",
+      "kind": "film_tv_music",
+      "description": "Classic baseball song the hosts say is missing from the game's music.",
+      "timestamp": "33:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Take_Me_Out_to_the_Ball_Game",
+          "label": "Wikipedia: Take Me Out to the Ball Game",
+          "source": "wikipedia",
+          "note": "Song by Albert von Tilzer"
+        }
+      ]
+    },
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "NES racing game whose car image appears in the R.B.I. Baseball manual, as Joe vaguely recalls.",
+      "timestamp": "34:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "077-rad-racer",
+      "episode_title": "RAD RACER"
+    },
+    {
+      "name": "Bases Loaded II: Second Season",
+      "kind": "game",
+      "description": "The first sequel, which broke from numbering with the 'Second Season' subtitle.",
+      "timestamp": "34:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_II%3A_Second_Season",
+          "label": "Wikipedia: Bases Loaded II: Second Season",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Bases_Loaded_II:_Second_Season",
+          "label": "Bases Loaded II: Second Season - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "252-bases-loaded-ii-the-second-season",
+      "episode_title": "Bases Loaded II - The Second Season"
+    },
+    {
+      "name": "Bases Loaded 3",
+      "kind": "game",
+      "description": "Third NES Bases Loaded game, coming up in a later episode.",
+      "timestamp": "34:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_3",
+          "label": "Wikipedia: Bases Loaded 3",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bases Loaded 4",
+      "kind": "game",
+      "description": "Fourth NES Bases Loaded game, coming up in a later episode.",
+      "timestamp": "34:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_4",
+          "label": "Wikipedia: Bases Loaded 4",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that received a Bases Loaded version.",
+      "timestamp": "35:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Bases Loaded",
+      "kind": "game",
+      "description": "First SNES entry in the series.",
+      "timestamp": "35:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bases_Loaded",
+          "label": "Wikipedia: Super Bases Loaded",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/50309",
+          "label": "Super Bases Loaded - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Bases Loaded 2",
+      "kind": "game",
+      "description": "Second SNES entry in the series.",
+      "timestamp": "35:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bases_Loaded_2",
+          "label": "Wikipedia: Super Bases Loaded 2",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Bases Loaded 3",
+      "kind": "game",
+      "description": "Third SNES entry in the series.",
+      "timestamp": "35:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Bases_Loaded_3",
+          "label": "Wikipedia: Super Bases Loaded 3",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console that continued the series with Super Bases Loaded games.",
+      "timestamp": "35:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Bases Loaded '96: Double Header",
+      "kind": "game",
+      "description": "Final series entry on Sega Saturn and PlayStation, which the hosts say looks bad.",
+      "timestamp": "35:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_'96%3A_Double_Header",
+          "label": "Wikipedia: Bases Loaded '96: Double Header",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/49785",
+          "label": "Bases Loaded '96: Double Header - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "One of the two consoles that got the last Bases Loaded game.",
+      "timestamp": "35:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "One of the two consoles that got the last Bases Loaded game.",
+      "timestamp": "35:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Los Angeles Dodgers",
+      "kind": "team_or_league",
+      "description": "Joe notes they won the 1988 World Series.",
+      "timestamp": "39:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Los_Angeles_Dodgers",
+          "label": "Wikipedia: Los Angeles Dodgers",
+          "source": "wikipedia",
+          "note": "Major League Baseball franchise"
+        }
+      ]
+    },
+    {
+      "name": "1988 World Series",
+      "kind": "event_or_term",
+      "description": "Championship won by the Dodgers, mentioned as the year's baseball spoiler.",
+      "timestamp": "39:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1988_World_Series",
+          "label": "Wikipedia: 1988 World Series",
+          "source": "wikipedia",
+          "note": "85th edition of Major League Baseball's championship series"
+        }
+      ]
+    },
+    {
+      "name": "Wario",
+      "kind": "other",
+      "description": "Nintendo character Sean jokes should get a Valentine's Day card.",
+      "timestamp": "40:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wario",
+          "label": "Wikipedia: Wario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Bowser",
+      "kind": "other",
+      "description": "Mario villain also jokingly offered a Valentine's card.",
+      "timestamp": "40:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Necco Sweethearts",
+      "kind": "other",
+      "description": "Candy hearts the hosts joke about making NEStalgia-themed versions of.",
+      "timestamp": "40:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Necco",
+          "label": "Wikipedia: Necco",
+          "source": "wikipedia",
+          "note": "Candy manufacturer"
+        }
+      ]
+    },
+    {
+      "name": "Defender II",
+      "kind": "game",
+      "description": "Next week's game on the show.",
+      "timestamp": "41:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stargate_(1981_video_game)",
+          "label": "Wikipedia: Stargate (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "107-defender-ii",
+      "episode_title": "DEFENDER II"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list that the hosts vote on after each game.",
+      "timestamp": "36:26",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

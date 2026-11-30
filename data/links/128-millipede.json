@@ -1,0 +1,533 @@
+{
+  "episode": 128,
+  "title": "128 - Millipede",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a1bfabe711d0",
+  "items": [
+    {
+      "name": "Millipede",
+      "kind": "game",
+      "description": "The episode's NES game, HAL Laboratory's port of Atari's arcade sequel to Centipede.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Millipede_(video_game)",
+          "label": "Wikipedia: Millipede (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "https://tcrf.net/Millipede_(NES,_HAL_Laboratory)",
+          "label": "Millipede (NES, HAL Laboratory) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/millipede/3030-2773/releases/",
+          "label": "Millipede - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/millipede",
+          "label": "Millipede - NES Guide",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "HAL Laboratory",
+      "kind": "company",
+      "description": "The developer of Millipede, best known for Kirby, and made a Nintendo second party after near bankruptcy.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/HAL_Laboratory",
+          "label": "Wikipedia: HAL Laboratory",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Satoru Iwata",
+      "kind": "person",
+      "description": "HAL programmer who became its president in 1993, and later president of Nintendo.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Satoru_Iwata",
+          "label": "Wikipedia: Satoru Iwata",
+          "source": "wikipedia",
+          "note": "Japanese video game executive (1959–2015)"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2012/11/iwata_explains_where_the_name_hal_laboratory_came_from",
+          "label": "Iwata explains where the name HAL Laboratory came from",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "HAL 9000",
+      "kind": "film_tv_music",
+      "description": "The computer from 2001: A Space Odyssey, which Iwata said inspired the HAL name.",
+      "timestamp": "04:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/HAL_9000",
+          "label": "Wikipedia: HAL 9000",
+          "source": "wikipedia",
+          "note": "Space Odyssey character"
+        }
+      ]
+    },
+    {
+      "name": "2001: A Space Odyssey",
+      "kind": "film_tv_music",
+      "description": "The Kubrick film, source of the HAL 9000 computer the hosts compare to HAL Laboratory.",
+      "timestamp": "04:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/2001%3A_A_Space_Odyssey",
+          "label": "Wikipedia: 2001: A Space Odyssey",
+          "source": "wikipedia",
+          "note": "1968 film by Stanley Kubrick"
+        }
+      ]
+    },
+    {
+      "name": "IBM",
+      "kind": "company",
+      "description": "Computer company whose letters supposedly sit one behind HAL, in the hosts' name joke.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IBM",
+          "label": "Wikipedia: IBM",
+          "source": "wikipedia",
+          "note": "American multinational technology company"
+        }
+      ]
+    },
+    {
+      "name": "Millipede memory",
+      "kind": "other",
+      "description": "IBM's experimental probe-based data storage, which shared the Millipede name.",
+      "timestamp": "04:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Millipede_memory",
+          "label": "Wikipedia: Millipede memory",
+          "source": "wikipedia",
+          "note": "Novel type of computer memory"
+        },
+        {
+          "url": "https://research.ibm.com/publications/integrating-nanotechnology-into-a-working-storage-device",
+          "label": "IBM Research: Integrating nanotechnology into a working storage device",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Kirby",
+      "kind": "other",
+      "description": "HAL's best-known franchise, created by the company.",
+      "timestamp": "03:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby_(series)",
+          "label": "Wikipedia: Kirby (series)",
+          "source": "wikipedia",
+          "note": "Multimedia franchise owned by HAL Laboratory"
+        }
+      ]
+    },
+    {
+      "name": "Mother (EarthBound series)",
+      "kind": "other",
+      "description": "The Mother series, one of the franchises the hosts associate with HAL.",
+      "timestamp": "03:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mother_(video_game_series)",
+          "label": "Wikipedia: Mother (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Nintendo fighting series developed by HAL's team, which the hosts recognize the company from.",
+      "timestamp": "03:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Joust",
+      "kind": "game",
+      "description": "Earlier arcade port from HAL, covered in a previous episode.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joust_(video_game)",
+          "label": "Wikipedia: Joust (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "125-joust",
+      "episode_title": "JOUST"
+    },
+    {
+      "name": "Galaga",
+      "kind": "game",
+      "description": "Namco arcade hit released on the NES in the same stretch of arcade ports.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Xevious",
+      "kind": "game",
+      "description": "Another Namco arcade game released on the NES in fall 1988.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xevious",
+          "label": "Wikipedia: Xevious",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Nintendo re-released its Donkey Kong arcade classics on the NES.",
+      "timestamp": "02:03",
+      "links": [],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Next week's episode, the Tengen NES version of the iconic arcade game.",
+      "timestamp": "06:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Tengen",
+      "kind": "company",
+      "description": "Publisher of the NES Pac-Man the hosts cover next.",
+      "timestamp": "06:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tengen_(company)",
+          "label": "Wikipedia: Tengen (company)",
+          "source": "wikipedia",
+          "note": "American video game publisher and developer"
+        }
+      ]
+    },
+    {
+      "name": "Centipede",
+      "kind": "game",
+      "description": "The original Atari arcade game that Millipede is a sequel to.",
+      "timestamp": "23:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Centipede_(video_game)",
+          "label": "Wikipedia: Centipede (video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Centipede",
+          "label": "Centipede - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Fixed shooter the hosts compare Millipede to, noting the invaders ending the game if they reach the bottom.",
+      "timestamp": "07:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Silent Hills",
+      "kind": "game",
+      "description": "Cancelled horror game; a joke about a Millipede crossover.",
+      "timestamp": "01:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/P.T._(video_game)",
+          "label": "Wikipedia: P.T. (video game)",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Trackball",
+      "kind": "hardware",
+      "description": "The controller used by the Millipede arcade cabinet, which the NES version lacked.",
+      "timestamp": "13:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trackball",
+          "label": "Wikipedia: Trackball",
+          "source": "wikipedia",
+          "note": "Pointing device"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "NES game that also used a framed mortise screen in its first-person sections.",
+      "timestamp": "17:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Centipede (1998)",
+      "kind": "game",
+      "description": "Atari's 1998 3D remake of Centipede, which the hosts call a scary third-person shooter.",
+      "timestamp": "26:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Centipede_(1998_video_game)",
+          "label": "Wikipedia: Centipede (1998 video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1179/centipede/credits/",
+          "label": "Centipede (1998) - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Centipede: Infestation",
+      "kind": "game",
+      "description": "2011 Wii twin-stick reimagining of Centipede in a post-apocalyptic desert.",
+      "timestamp": "27:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Centipede%3A_Infestation",
+          "label": "Wikipedia: Centipede: Infestation",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/53577/centipede-infestation/",
+          "label": "Centipede: Infestation - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Honey, I Shrunk the Kids",
+      "kind": "film_tv_music",
+      "description": "Joked as a shrinking-themed Micropede game idea.",
+      "timestamp": "25:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Honey%2C_I_Shrunk_the_Kids",
+          "label": "Wikipedia: Honey, I Shrunk the Kids",
+          "source": "wikipedia",
+          "note": "1989 science fiction comedy film"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "NES educational game the hosts compare to an imagined Centipede learning game.",
+      "timestamp": "25:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Encyclopædia Britannica",
+      "kind": "other",
+      "description": "Joked source of random facts in an imagined educational Millipede.",
+      "timestamp": "25:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica",
+          "label": "Wikipedia: Encyclopædia Britannica",
+          "source": "wikipedia",
+          "note": "General-knowledge encyclopaedia"
+        }
+      ]
+    },
+    {
+      "name": "Snood",
+      "kind": "game",
+      "description": "Addictive puzzle game Joe's family played, used to explain his view of arcade-style games.",
+      "timestamp": "30:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snood_(video_game)",
+          "label": "Wikipedia: Snood (video game)",
+          "source": "wikipedia",
+          "note": "Puzzle video game first released in 1996"
+        }
+      ]
+    },
+    {
+      "name": "Flappy Bird",
+      "kind": "game",
+      "description": "Recent one-mechanic mobile game given as an example of arcade-style design.",
+      "timestamp": "31:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Flappy_Bird",
+          "label": "Wikipedia: Flappy Bird",
+          "source": "wikipedia",
+          "note": "2013 mobile game"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles (arcade game)",
+      "kind": "game",
+      "description": "Arcade beat-em-up cited as an arcade game unlike Millipede.",
+      "timestamp": "31:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(arcade_game)",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles (arcade game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Dave & Buster's",
+      "kind": "company",
+      "description": "Arcade chain used as shorthand for modern gimmick-driven arcades.",
+      "timestamp": "31:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dave_%26_Buster's",
+          "label": "Wikipedia: Dave & Buster's",
+          "source": "wikipedia",
+          "note": "American restaurant and entertainment business"
+        }
+      ]
+    },
+    {
+      "name": "Super Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "Console the hosts say couldn't run some powerful arcade games.",
+      "timestamp": "31:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+          "label": "Wikipedia: Super Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Big NES game the hosts say they gave a longer episode than Pac-Man will get.",
+      "timestamp": "34:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Another big NES game with a longer episode.",
+      "timestamp": "34:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Billy Mitchell",
+      "kind": "person",
+      "description": "Pac-Man record-holder joked about as a guest on the next episode.",
+      "timestamp": "34:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Billy_Mitchell_(gamer)",
+          "label": "Wikipedia: Billy Mitchell (gamer)",
+          "source": "wikipedia",
+          "note": "American video game player (born 1965)"
+        }
+      ]
+    }
+  ]
+}

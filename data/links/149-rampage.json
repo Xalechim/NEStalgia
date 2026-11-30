@@ -1,0 +1,650 @@
+{
+  "episode": 149,
+  "title": "149 - Rampage",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "5d904121766d",
+  "items": [
+    {
+      "name": "Rampage",
+      "kind": "game",
+      "description": "This week's game: the NES port of the Bally Midway arcade game where giant monsters smash buildings.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_(video_game)",
+          "label": "Wikipedia: Rampage (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Rampage%20%28USA%29_text.pdf",
+          "label": "Rampage (USA) NES manual text",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/124/",
+          "label": "Rampage - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Rampage",
+          "label": "Rampage - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rampage World Tour",
+      "kind": "game",
+      "description": "The first sequel, from the original designers, with more destructible environments; Mike played it on N64.",
+      "timestamp": "06:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_World_Tour",
+          "label": "Wikipedia: Rampage World Tour",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Rampage_World_Tour",
+          "label": "Rampage: World Tour - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rampage 2: Universal Tour",
+      "kind": "game",
+      "description": "Sequel where the monsters are captured, new monsters like Ruby the lobster appear, and aliens invade.",
+      "timestamp": "06:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_2%3A_Universal_Tour",
+          "label": "Wikipedia: Rampage 2: Universal Tour",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rampage Through Time",
+      "kind": "game",
+      "description": "PlayStation entry that looks like an action platformer, starring the three new monsters.",
+      "timestamp": "43:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_Through_Time",
+          "label": "Wikipedia: Rampage Through Time",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        },
+        {
+          "url": "https://articles.retroware.com/2021/05/20/rampage-series-retrospective/",
+          "label": "Rampage Series Retrospective",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rampage Puzzle Attack",
+      "kind": "game",
+      "description": "Game Boy Advance puzzle spinoff of the series.",
+      "timestamp": "44:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_Puzzle_Attack",
+          "label": "Wikipedia: Rampage Puzzle Attack",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rampage: Total Destruction",
+      "kind": "game",
+      "description": "Return-to-form entry on PS2, GameCube and Xbox, with new monsters.",
+      "timestamp": "44:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage%3A_Total_Destruction",
+          "label": "Wikipedia: Rampage: Total Destruction",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rampage (2018 film)",
+      "kind": "film_tv_music",
+      "description": "Dwayne Johnson movie based on the game, which also led to a Dave and Buster's arcade game.",
+      "timestamp": "45:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rampage_(2018_film)",
+          "label": "Wikipedia: Rampage (2018 film)",
+          "source": "wikipedia",
+          "note": "2018 American film by Brad Peyton"
+        }
+      ]
+    },
+    {
+      "name": "Dave & Buster's",
+      "kind": "company",
+      "description": "The arcade chain where the 2018 movie-based Rampage game is exclusively available.",
+      "timestamp": "45:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dave_%26_Buster's",
+          "label": "Wikipedia: Dave & Buster's",
+          "source": "wikipedia",
+          "note": "American restaurant and entertainment business"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla",
+      "kind": "film_tv_music",
+      "description": "Giant movie monster franchise that the hosts compare Rampage's monsters to.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(franchise)",
+          "label": "Wikipedia: Godzilla (franchise)",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Gojira (1954 film)",
+      "kind": "film_tv_music",
+      "description": "The original Japanese Godzilla film.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(1954_film)",
+          "label": "Wikipedia: Godzilla (1954 film)",
+          "source": "wikipedia",
+          "note": "Japanese monster film by Ishirō Honda"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla vs. Mechagodzilla",
+      "kind": "film_tv_music",
+      "description": "Campy Godzilla sequel mentioned as a fan favorite.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_vs._Mechagodzilla",
+          "label": "Wikipedia: Godzilla vs. Mechagodzilla",
+          "source": "wikipedia",
+          "note": "1974 film by Jun Fukuda"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla (1998 film)",
+      "kind": "film_tv_music",
+      "description": "The Matthew Broderick Godzilla movie, a hosts' introduction to the monster.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(1998_film)",
+          "label": "Wikipedia: Godzilla (1998 film)",
+          "source": "wikipedia",
+          "note": "American film by Roland Emmerich"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla 2000",
+      "kind": "film_tv_music",
+      "description": "Japanese Godzilla film from 1999 that one host associates with a childhood egg toy.",
+      "timestamp": "02:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_2000",
+          "label": "Wikipedia: Godzilla 2000",
+          "source": "wikipedia",
+          "note": "1999 film directed by Takao Okawara"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla (2014 film)",
+      "kind": "film_tv_music",
+      "description": "Legendary reboot that two hosts fell asleep in at the theater.",
+      "timestamp": "04:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(2014_film)",
+          "label": "Wikipedia: Godzilla (2014 film)",
+          "source": "wikipedia",
+          "note": "Film by Gareth Edwards"
+        }
+      ]
+    },
+    {
+      "name": "Pacific Rim",
+      "kind": "film_tv_music",
+      "description": "Guillermo del Toro kaiju movie the hosts enjoy.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pacific_Rim_(film)",
+          "label": "Wikipedia: Pacific Rim (film)",
+          "source": "wikipedia",
+          "note": "2013 film by Guillermo del Toro"
+        }
+      ]
+    },
+    {
+      "name": "King Kong",
+      "kind": "film_tv_music",
+      "description": "Classic giant ape movie monster, inspiration for George in Rampage.",
+      "timestamp": "01:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_Kong",
+          "label": "Wikipedia: King Kong",
+          "source": "wikipedia",
+          "note": "Fictional monster"
+        }
+      ]
+    },
+    {
+      "name": "Kaiju",
+      "kind": "event_or_term",
+      "description": "Japanese term for giant movie monsters.",
+      "timestamp": "01:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kaiju",
+          "label": "Wikipedia: Kaiju",
+          "source": "wikipedia",
+          "note": "Japanese media genre"
+        }
+      ]
+    },
+    {
+      "name": "Jurassic Park III",
+      "kind": "film_tv_music",
+      "description": "Movie that one host keeps mixing up with a Godzilla egg toy.",
+      "timestamp": "03:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jurassic_Park_III",
+          "label": "Wikipedia: Jurassic Park III",
+          "source": "wikipedia",
+          "note": "2001 film by Joe Johnston"
+        }
+      ]
+    },
+    {
+      "name": "Bryan Cranston",
+      "kind": "person",
+      "description": "Actor in Godzilla (2014) who is in the film only briefly.",
+      "timestamp": "04:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bryan_Cranston",
+          "label": "Wikipedia: Bryan Cranston",
+          "source": "wikipedia",
+          "note": "American actor (born 1956)"
+        }
+      ]
+    },
+    {
+      "name": "Ken Watanabe",
+      "kind": "person",
+      "description": "Actor in Godzilla (2014) whose name the hosts try to recall.",
+      "timestamp": "04:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ken_Watanabe",
+          "label": "Wikipedia: Ken Watanabe",
+          "source": "wikipedia",
+          "note": "Japanese actor (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Kyle Chandler",
+      "kind": "person",
+      "description": "Friday Night Lights coach actor who starred in the Godzilla sequel.",
+      "timestamp": "04:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kyle_Chandler",
+          "label": "Wikipedia: Kyle Chandler",
+          "source": "wikipedia",
+          "note": "American actor (born 1965)"
+        }
+      ]
+    },
+    {
+      "name": "The Incredible Hulk: Ultimate Destruction",
+      "kind": "game",
+      "description": "PS2 game praised for its environmental destruction.",
+      "timestamp": "15:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Incredible_Hulk%3A_Ultimate_Destruction",
+          "label": "Wikipedia: The Incredible Hulk: Ultimate Destruction",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Cloverfield",
+      "kind": "film_tv_music",
+      "description": "Monster movie where the military attacks the creature with missiles.",
+      "timestamp": "20:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cloverfield",
+          "label": "Wikipedia: Cloverfield",
+          "source": "wikipedia",
+          "note": "2008 film by Matt Reeves"
+        }
+      ]
+    },
+    {
+      "name": "The Iron Giant",
+      "kind": "film_tv_music",
+      "description": "Animated film that, like Cloverfield, ends with a military attack on a giant.",
+      "timestamp": "20:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Iron_Giant",
+          "label": "Wikipedia: The Iron Giant",
+          "source": "wikipedia",
+          "note": "1999 animated film by Brad Bird"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer of the NES version of Rampage; did not own the arcade game.",
+      "timestamp": "38:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Midway Games",
+      "kind": "company",
+      "description": "Bally Midway, the arcade game's maker and developer of the sequels.",
+      "timestamp": "24:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Midway_Games",
+          "label": "Wikipedia: Midway Games",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Brian Colin",
+      "kind": "person",
+      "description": "Rampage co-designer, quoted about why the arcade game ends at 768 days.",
+      "timestamp": "34:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Brian_Colin",
+          "label": "Wikipedia: Brian Colin",
+          "source": "wikipedia",
+          "note": "American video-game designer, artist and animator"
+        },
+        {
+          "url": "https://sega-addicts.com/?p=41457",
+          "label": "The Brian Colin Interview: Rampage, Spy Hunter and General Chaos II",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Wreck-It Ralph",
+      "kind": "film_tv_music",
+      "description": "Disney film whose hero is said to be named after Ralph the Wolf from Rampage.",
+      "timestamp": "36:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wreck-It_Ralph",
+          "label": "Wikipedia: Wreck-It Ralph",
+          "source": "wikipedia",
+          "note": "2012 animated film by Rich Moore"
+        }
+      ]
+    },
+    {
+      "name": "Atari Lynx",
+      "kind": "hardware",
+      "description": "Handheld that got a Rampage version with a fourth monster, Larry the rat.",
+      "timestamp": "36:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Lynx",
+          "label": "Wikipedia: Atari Lynx",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Compared as an arcade game whose NES port is closer to the original, and for its kill screen.",
+      "timestamp": "08:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "War of the Monsters",
+      "kind": "game",
+      "description": "Sean's PS2 recommendation: a 3D monster brawler with destructible cities.",
+      "timestamp": "50:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/War_of_the_Monsters",
+          "label": "Wikipedia: War of the Monsters",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        },
+        {
+          "url": "https://www.gamespot.com/articles/war-of-the-monsters-preview/1100-2897740",
+          "label": "War of the Monsters Preview - GameSpot",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Godzilla: Destroy All Monsters Melee",
+      "kind": "game",
+      "description": "Monster fighting game where Sam enjoyed destroying buildings.",
+      "timestamp": "52:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Godzilla%3A_Destroy_All_Monsters_Melee",
+          "label": "Wikipedia: Godzilla: Destroy All Monsters Melee",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-2806/",
+          "label": "Godzilla: Destroy All Monsters Melee - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "Another Midway game said to be stuck in movie limbo with Dwayne Johnson.",
+      "timestamp": "46:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Knack",
+      "kind": "game",
+      "description": "PlayStation game jokingly mentioned with a Knack movie.",
+      "timestamp": "46:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knack_(video_game)",
+          "label": "Wikipedia: Knack (video game)",
+          "source": "wikipedia",
+          "note": "2013 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pixels (2015 film)",
+      "kind": "film_tv_music",
+      "description": "Video game movie the hosts expect Rampage to resemble in quality.",
+      "timestamp": "46:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pixels_(2015_film)",
+          "label": "Wikipedia: Pixels (2015 film)",
+          "source": "wikipedia",
+          "note": "Film by Chris Columbus"
+        }
+      ]
+    },
+    {
+      "name": "Alone in the Dark (2005 film)",
+      "kind": "film_tv_music",
+      "description": "Uwe Boll movie called terrible and unrelated to the game.",
+      "timestamp": "48:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alone_in_the_Dark_(2005_film)",
+          "label": "Wikipedia: Alone in the Dark (2005 film)",
+          "source": "wikipedia",
+          "note": "2005 film by Uwe Boll"
+        }
+      ]
+    },
+    {
+      "name": "Paperboy",
+      "kind": "game",
+      "description": "Arcade game Mike would put ahead of Rampage in an arcade hall of fame.",
+      "timestamp": "53:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "147-paperboy",
+      "episode_title": "Paperboy"
+    },
+    {
+      "name": "RoboWarrior",
+      "kind": "game",
+      "description": "Next week's episode, a Jaleco NES game.",
+      "timestamp": "54:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/RoboWarrior",
+          "label": "Wikipedia: RoboWarrior",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/RoboWarrior",
+          "label": "RoboWarrior - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/RoboWarrior",
+          "label": "RoboWarrior - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/nes/robowarrior",
+          "label": "RoboWarrior - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "150-robowarrior",
+      "episode_title": "ROBOWARRIOR"
+    },
+    {
+      "name": "Bionic Commando",
+      "kind": "game",
+      "description": "Capcom game the hosts compare to RoboWarrior by name.",
+      "timestamp": "54:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bionic_Commando_(1987_video_game)",
+          "label": "Wikipedia: Bionic Commando (1987 video game)",
+          "source": "wikipedia",
+          "note": "Platform video game"
+        }
+      ],
+      "episode_key": "141-bionic-commando",
+      "episode_title": "Bionic Commando"
+    },
+    {
+      "name": "Skate or Die!",
+      "kind": "game",
+      "description": "The Christmas Day episode after RoboWarrior.",
+      "timestamp": "54:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die!",
+          "label": "Wikipedia: Skate or Die!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "151-skate-or-die",
+      "episode_title": "Skate or Die"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list that each episode votes on.",
+      "timestamp": "48:02",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

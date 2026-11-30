@@ -1,0 +1,476 @@
+{
+  "episode": 120,
+  "title": "120 - Wheel Of Fortune",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "525cd3cadcec",
+  "items": [
+    {
+      "name": "Wheel of Fortune (NES)",
+      "kind": "game",
+      "description": "The episode's game: Rare's 1988 NES version of the TV game show, published by GameTek.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_video_games",
+          "label": "Wikipedia: Wheel of Fortune video games",
+          "source": "wikipedia",
+          "note": "Video game series"
+        },
+        {
+          "url": "https://www.mobygames.com/game/16631/wheel-of-fortune/",
+          "label": "Wheel of Fortune - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/wheel-of-fortune-nes-hiresscans/Wheel%20of%20Fortune%20-%20Manual.pdf",
+          "label": "Wheel of Fortune NES manual (hi-res scan)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "film_tv_music",
+      "description": "The long-running TV game show, described as Hangman with a money wheel.",
+      "timestamp": "00:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+          "label": "Wikipedia: Wheel of Fortune (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "The Price Is Right",
+      "kind": "film_tv_music",
+      "description": "One of the four hugely accessible TV game shows the hosts compare.",
+      "timestamp": "01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Price_Is_Right",
+          "label": "Wikipedia: The Price Is Right",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Family Feud",
+      "kind": "film_tv_music",
+      "description": "Game show a host loved; they hope it got a game and note a PlayStation version exists.",
+      "timestamp": "01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Family_Feud",
+          "label": "Wikipedia: Family Feud",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "Game show airing back to back with Wheel of Fortune; also the previous GameTek and Rare NES game.",
+      "timestamp": "01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "GameTek",
+      "kind": "company",
+      "description": "Publisher that acquired electronic licensing rights to game shows of the late 80s.",
+      "timestamp": "01:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameTek",
+          "label": "Wikipedia: GameTek",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        },
+        {
+          "url": "https://tedium.co/2020/06/26/video-game-game-shows-history",
+          "label": "Tedium: the history of video game game shows",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "The developer making these GameTek game show games.",
+      "timestamp": "01:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        },
+        {
+          "url": "https://www.giantbomb.com/gametek-inc/3010-505/",
+          "label": "GameTek - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Hollywood Squares",
+      "kind": "film_tv_music",
+      "description": "Another game show whose electronic rights GameTek held.",
+      "timestamp": "02:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hollywood_Squares",
+          "label": "Wikipedia: Hollywood Squares",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "218-hollywood-squares",
+      "episode_title": "Hollywood Squares"
+    },
+    {
+      "name": "Vanna White",
+      "kind": "person",
+      "description": "The show's hostess who reveals letters; the game's manual sells her pixelated likeness.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vanna_White",
+          "label": "Wikipedia: Vanna White",
+          "source": "wikipedia",
+          "note": "American game show personality (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Pat Sajak",
+      "kind": "person",
+      "description": "Longtime host of Wheel of Fortune, compared with Alex Trebek.",
+      "timestamp": "04:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pat_Sajak",
+          "label": "Wikipedia: Pat Sajak",
+          "source": "wikipedia",
+          "note": "American television host (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Alex Trebek",
+      "kind": "person",
+      "description": "Jeopardy! host, contrasted with Pat Sajak.",
+      "timestamp": "04:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alex_Trebek",
+          "label": "Wikipedia: Alex Trebek",
+          "source": "wikipedia",
+          "note": "Canadian-American TV personality (1940–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Hangman",
+      "kind": "event_or_term",
+      "description": "The paper-and-pencil word game the hosts say Wheel of Fortune amounts to.",
+      "timestamp": "02:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hangman_(game)",
+          "label": "Wikipedia: Hangman (game)",
+          "source": "wikipedia",
+          "note": "Word game"
+        }
+      ]
+    },
+    {
+      "name": "QWERTY keyboard",
+      "kind": "event_or_term",
+      "description": "The keyboard layout used for letter entry in Jeopardy but not in this game.",
+      "timestamp": "06:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/QWERTY",
+          "label": "Wikipedia: QWERTY",
+          "source": "wikipedia",
+          "note": "Keyboard layout for Latin-script alphabets"
+        }
+      ]
+    },
+    {
+      "name": "Porsche",
+      "kind": "company",
+      "description": "Car brand offered as a bonus-round prize, as product placement.",
+      "timestamp": "16:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Porsche",
+          "label": "Wikipedia: Porsche",
+          "source": "wikipedia",
+          "note": "German automobile manufacturer"
+        }
+      ]
+    },
+    {
+      "name": "Who Wants to Be a Millionaire",
+      "kind": "film_tv_music",
+      "description": "Game show whose PC version a Reddit poster played as a child, expecting the printer to print money.",
+      "timestamp": "17:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire_(American_game_show)",
+          "label": "Wikipedia: Who Wants to Be a Millionaire (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Texas hold 'em",
+      "kind": "event_or_term",
+      "description": "Poker game used to illustrate the problem of playing without real stakes.",
+      "timestamp": "14:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Texas_hold_'em",
+          "label": "Wikipedia: Texas hold 'em",
+          "source": "wikipedia",
+          "note": "Variation of the card game of poker"
+        }
+      ]
+    },
+    {
+      "name": "Game Genie",
+      "kind": "hardware",
+      "description": "Cheat device joked about as a way to enhance the game.",
+      "timestamp": "20:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Genie",
+          "label": "Wikipedia: Game Genie",
+          "source": "wikipedia",
+          "note": "Line of video game cheat cartridges"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune: Junior Edition",
+      "kind": "game",
+      "description": "The second Wheel of Fortune NES game, coming up in the series.",
+      "timestamp": "20:36",
+      "links": [],
+      "episode_key": "233-wheel-of-fortune-junior-edition",
+      "episode_title": "Wheel of Fortune Junior Edition"
+    },
+    {
+      "name": "Wheel of Fortune: Family Edition",
+      "kind": "game",
+      "description": "The third Wheel of Fortune NES game, coming up in the series.",
+      "timestamp": "20:36",
+      "links": [
+        {
+          "url": "https://archive.org/download/NESManuals/Wheel%20of%20Fortune%20-%20Junior%20Edition%20%28USA%29_text.pdf",
+          "label": "Wheel of Fortune Junior Edition manual",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "293-wheel-of-fortune-family-edition",
+      "episode_title": "Wheel of Fortune: Family Edition"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Joked about as a game this one is nothing like, with blocks and King Koopa.",
+      "timestamp": "22:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Wheel%20of%20Fortune%20-%20Family%20Edition%20%28USA%29_text.pdf",
+          "label": "Wheel of Fortune Family Edition manual",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Bowser",
+      "kind": "person",
+      "description": "Called King Koopa in the joke about Mario having a villain and Wheel of Fortune not.",
+      "timestamp": "22:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bowser",
+          "label": "Wikipedia: Bowser",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Baseball",
+      "kind": "game",
+      "description": "Kid-version sports series compared to the junior editions of game shows.",
+      "timestamp": "24:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Backyard_Baseball",
+          "label": "Wikipedia: Backyard Baseball",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japanese console whose controller had a built-in microphone, joked about for cheering.",
+      "timestamp": "26:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "NES Four Score",
+      "kind": "hardware",
+      "description": "Multi-tap accessory joked about for a fourth player to do the cheering.",
+      "timestamp": "26:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Four_Score_and_Satellite",
+          "label": "Wikipedia: NES Four Score and Satellite",
+          "source": "wikipedia",
+          "note": "Video game console multiplayer peripherals"
+        }
+      ]
+    },
+    {
+      "name": "Xevious",
+      "kind": "game",
+      "description": "Next episode's game, closing out September 1988.",
+      "timestamp": "27:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xevious",
+          "label": "Wikipedia: Xevious",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island",
+      "kind": "game",
+      "description": "Hudson game from the September 1988 recap, the lost episode.",
+      "timestamp": "27:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_(video_game)",
+          "label": "Wikipedia: Adventure Island (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "113-adventure-island",
+      "episode_title": "Adventure Island"
+    },
+    {
+      "name": "Galaga: Demons of Death",
+      "kind": "game",
+      "description": "September 1988 game, bookended with Xevious by the same company.",
+      "timestamp": "27:02",
+      "links": [],
+      "episode_key": "114-galaga-demons-of-death",
+      "episode_title": "Galaga: Demons of Death"
+    },
+    {
+      "name": "Golgo 13: Top Secret Episode",
+      "kind": "game",
+      "description": "September 1988 game made by Vic Tokai.",
+      "timestamp": "27:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Golgo_13%3A_Top_Secret_Episode",
+          "label": "Wikipedia: Golgo 13: Top Secret Episode",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "115-golgo-13-top-secret-episode",
+      "episode_title": "GOLGO 13: TOP SECRET EPISODE"
+    },
+    {
+      "name": "Jackal",
+      "kind": "game",
+      "description": "Konami game from September 1988 that the hosts liked.",
+      "timestamp": "27:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackal_(video_game)",
+          "label": "Wikipedia: Jackal (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "116-jackal",
+      "episode_title": "JACKAL"
+    },
+    {
+      "name": "Milon's Secret Castle",
+      "kind": "game",
+      "description": "Hudson Soft game from September 1988, paired with Adventure Island.",
+      "timestamp": "27:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Milon's_Secret_Castle",
+          "label": "Wikipedia: Milon's Secret Castle",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "119-milons-secret-castle",
+      "episode_title": "MILON'S SECRET CASTLE"
+    },
+    {
+      "name": "Lee Trevino's Fighting Golf",
+      "kind": "game",
+      "description": "Earlier episode's game, whose hype the hosts joke about toning down.",
+      "timestamp": "27:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fighting_Golf",
+          "label": "Wikipedia: Fighting Golf",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "118-lee-trevinos-fighting-golf",
+      "episode_title": "LEE TREVINO'S FIGHTING GOLF"
+    }
+  ]
+}

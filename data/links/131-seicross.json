@@ -1,0 +1,543 @@
+{
+  "episode": 131,
+  "title": "131 - Seicross",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "138d4f521f20",
+  "items": [
+    {
+      "name": "Seicross",
+      "kind": "game",
+      "description": "This week's game, a Nichibutsu arcade motorcycle shooter ported to the NES by FCI; the hosts debate how to pronounce it.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Seicross",
+          "label": "Wikipedia: Seicross",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Seicross",
+          "label": "Seicross - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/15184/seicross/specs/",
+          "label": "Seicross - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Seicross%20%28USA%29_text.pdf",
+          "label": "Seicross (USA) NES manual",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "MagMax",
+      "kind": "game",
+      "description": "Earlier Nichibutsu shooter the hosts remember; the Seicross poster claims it is a sister game.",
+      "timestamp": "01:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MagMax",
+          "label": "Wikipedia: MagMax",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-18881/",
+          "label": "MagMax - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Magmax%20%28USA%29_text.pdf",
+          "label": "MagMax (USA) NES manual",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "126-magmax",
+      "episode_title": "MAGMAX"
+    },
+    {
+      "name": "Nichibutsu (Nihon Bussan)",
+      "kind": "company",
+      "description": "Japanese developer behind both MagMax and Seicross; it never talks about its games.",
+      "timestamp": "01:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nichibutsu",
+          "label": "Wikipedia: Nichibutsu",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        },
+        {
+          "url": "https://www.mobygames.com/company/5022/",
+          "label": "Nichibutsu - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "FCI",
+      "kind": "company",
+      "description": "Publisher that brought Seicross to North America.",
+      "timestamp": "22:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pony_Canyon",
+          "label": "Wikipedia: Pony Canyon",
+          "source": "wikipedia",
+          "note": "Japanese publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Tron",
+      "kind": "film_tv_music",
+      "description": "Joe says the bikes and look remind him of the light cycles from this film.",
+      "timestamp": "02:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tron",
+          "label": "Wikipedia: Tron",
+          "source": "wikipedia",
+          "note": "1982 film by Steven Lisberger"
+        }
+      ]
+    },
+    {
+      "name": "Vespa",
+      "kind": "hardware",
+      "description": "Sean compares the game's little bike to this Italian scooter.",
+      "timestamp": "02:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vespa",
+          "label": "Wikipedia: Vespa",
+          "source": "wikipedia",
+          "note": "Italian scooter"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "Genre the hosts call a shmup, which Seicross partly resembles and partly subverts.",
+      "timestamp": "02:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "F-Zero",
+      "kind": "game",
+      "description": "Compared to Seicross's energy pickups, like riding in zones that boost your energy.",
+      "timestamp": "04:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/F-Zero",
+          "label": "Wikipedia: F-Zero",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Cars (film)",
+      "kind": "film_tv_music",
+      "description": "Joke about saying 'I am speed' and 'kachow' while pretending to race.",
+      "timestamp": "03:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cars_(film)",
+          "label": "Wikipedia: Cars (film)",
+          "source": "wikipedia",
+          "note": "2006 film by John Lasseter"
+        }
+      ]
+    },
+    {
+      "name": "Turok: Dinosaur Hunter",
+      "kind": "game",
+      "description": "Mike wonders whether the mechanized dinosaurs are a prequel to this dinosaur franchise.",
+      "timestamp": "13:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Turok%3A_Dinosaur_Hunter",
+          "label": "Wikipedia: Turok: Dinosaur Hunter",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Horizon Zero Dawn",
+      "kind": "game",
+      "description": "PS4 game with robot animals, compared to the game's mechanized dinosaurs.",
+      "timestamp": "13:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn",
+          "label": "Wikipedia: Horizon Zero Dawn",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "King of the Hill",
+      "kind": "film_tv_music",
+      "description": "The player character is said to look like he is straight out of this animated show.",
+      "timestamp": "17:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_of_the_Hill",
+          "label": "Wikipedia: King of the Hill",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Civilization",
+      "kind": "game",
+      "description": "Sean compares the Basra tribe to the barbarians in these strategy games.",
+      "timestamp": "16:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_(series)",
+          "label": "Wikipedia: Civilization (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "War of the Worlds (2005 film)",
+      "kind": "film_tv_music",
+      "description": "Joke about aliens living underground, like in the Spielberg film with Tom Cruise and Dakota Fanning.",
+      "timestamp": "18:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/War_of_the_Worlds_(2005_film)",
+          "label": "Wikipedia: War of the Worlds (2005 film)",
+          "source": "wikipedia",
+          "note": "2005 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Steven Spielberg",
+      "kind": "person",
+      "description": "Director of the 2005 War of the Worlds, cited for the underground aliens joke.",
+      "timestamp": "18:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+          "label": "Wikipedia: Steven Spielberg",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Tom Cruise",
+      "kind": "person",
+      "description": "Star of the 2005 War of the Worlds.",
+      "timestamp": "18:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Cruise",
+          "label": "Wikipedia: Tom Cruise",
+          "source": "wikipedia",
+          "note": "American actor and film producer (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Dakota Fanning",
+      "kind": "person",
+      "description": "Co-star of the 2005 War of the Worlds.",
+      "timestamp": "18:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dakota_Fanning",
+          "label": "Wikipedia: Dakota Fanning",
+          "source": "wikipedia",
+          "note": "American actress (born 1994)"
+        }
+      ]
+    },
+    {
+      "name": "Psy",
+      "kind": "person",
+      "description": "Korean pop star, brought up in a joke about pronouncing the title 'Psycross'.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Psy",
+          "label": "Wikipedia: Psy",
+          "source": "wikipedia",
+          "note": "South Korean singer (born 1977)"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Joke that 'Psycross' would imply a psychic-type Pokemon.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Racket Attack",
+      "kind": "game",
+      "description": "The previous episode's game, whose long and varied soundtrack is a tough act to follow.",
+      "timestamp": "25:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Racket_Attack",
+          "label": "Wikipedia: Racket Attack",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/10306",
+          "label": "Racket Attack - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Racket%20Attack%20%28USA%29_text.pdf",
+          "label": "Racket Attack (USA) NES manual",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "130-racket-attack",
+      "episode_title": "RACKET ATTACK"
+    },
+    {
+      "name": "Red Dead Redemption 2",
+      "kind": "game",
+      "description": "Joke about fishing, which this game has and Seicross does not.",
+      "timestamp": "25:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+          "label": "Wikipedia: Red Dead Redemption 2",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jet Moto",
+      "kind": "game",
+      "description": "Sean says Seicross is number one on the essential list of games he hoped would be like this game but was not.",
+      "timestamp": "27:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jet_Moto",
+          "label": "Wikipedia: Jet Moto",
+          "source": "wikipedia",
+          "note": "Series of futuristic racing games for the PlayStation video game console"
+        }
+      ]
+    },
+    {
+      "name": "Açaí",
+      "kind": "other",
+      "description": "Joe's joke spelling of the title, 'acai cross', after the Brazilian berry.",
+      "timestamp": "28:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A%C3%A7a%C3%AD_palm",
+          "label": "Wikipedia: Açaí palm",
+          "source": "wikipedia",
+          "note": "Palm tree with many uses, mainly fruit as cash crop"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Cited as an arcade port that changed nothing for the NES but was still good.",
+      "timestamp": "30:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "description": "Joke about discovering a 'gigantic mechanical monster Babylon' the way you discover dragons.",
+      "timestamp": "30:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bethesda Softworks",
+      "kind": "company",
+      "description": "Skyrim's publisher, called on to add the monster to an Elder Scrolls game.",
+      "timestamp": "30:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bethesda_Softworks",
+          "label": "Wikipedia: Bethesda Softworks",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Todd Howard",
+      "kind": "person",
+      "description": "Bethesda game director the hosts jokingly address ('Todd, we know you're listening').",
+      "timestamp": "30:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Todd_Howard",
+          "label": "Wikipedia: Todd Howard",
+          "source": "wikipedia",
+          "note": "American video game designer (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Crowdfunding site the hosts joke about for exclusive Skyrim readings.",
+      "timestamp": "31:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Spy vs. Spy",
+      "kind": "game",
+      "description": "Next week's NES game, based on the Mad Magazine comic strip.",
+      "timestamp": "32:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_vs._Spy_(1984_video_game)",
+          "label": "Wikipedia: Spy vs. Spy (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "132-spy-vs-spy",
+      "episode_title": "SPY VS SPY"
+    },
+    {
+      "name": "Mad (magazine)",
+      "kind": "website_or_article",
+      "description": "Humor magazine that Spy vs. Spy comes from; Mike promises to read an issue.",
+      "timestamp": "32:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_(magazine)",
+          "label": "Wikipedia: Mad (magazine)",
+          "source": "wikipedia",
+          "note": "American humor magazine"
+        },
+        {
+          "url": "https://mobygames.com/game/7332/spy-vs-spy",
+          "label": "Spy vs Spy - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-35895/",
+          "label": "Spy vs. Spy - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Spy vs. Spy (comic strip)",
+      "kind": "other",
+      "description": "The two cone-headed spies from Mad Magazine that the game is based on.",
+      "timestamp": "33:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_vs._Spy",
+          "label": "Wikipedia: Spy vs. Spy",
+          "source": "wikipedia",
+          "note": "Comic strip created by Antonio Prohías"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Where the hosts ask listeners to like and engage with their posts.",
+      "timestamp": "33:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "Jeff Bezos",
+      "kind": "person",
+      "description": "Joked about as the recipient of the podcast's proceeds, with a mispronunciation gag.",
+      "timestamp": "33:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+          "label": "Wikipedia: Jeff Bezos",
+          "source": "wikipedia",
+          "note": "American businessman (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running vote on which NES games are essential.",
+      "timestamp": "26:41",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

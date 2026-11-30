@@ -1,0 +1,653 @@
+{
+  "episode": 102,
+  "title": "102 - Rambo",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "dff9bbda57c2",
+  "items": [
+    {
+      "name": "Rambo",
+      "kind": "game",
+      "description": "The NES adaptation of Rambo: First Blood Part II by Pack-In-Video, this episode's game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1987_video_game)",
+          "label": "Wikipedia: Rambo (1987 video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/rambo-nes/",
+          "label": "Hardcore Gaming 101: Rambo (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Rambo_(NES)",
+          "label": "StrategyWiki: Rambo (NES)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rambo: First Blood Part II",
+      "kind": "film_tv_music",
+      "description": "The 1985 movie the NES game follows; the hosts note the first film is simply First Blood.",
+      "timestamp": "02:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo%3A_First_Blood_Part_II",
+          "label": "Wikipedia: Rambo: First Blood Part II",
+          "source": "wikipedia",
+          "note": "1985 film by George P. Cosmatos"
+        }
+      ]
+    },
+    {
+      "name": "First Blood",
+      "kind": "film_tv_music",
+      "description": "The 1982 first Rambo film, which has no Rambo in its title.",
+      "timestamp": "02:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/First_Blood",
+          "label": "Wikipedia: First Blood",
+          "source": "wikipedia",
+          "note": "1982 film by Ted Kotcheff"
+        }
+      ]
+    },
+    {
+      "name": "Sylvester Stallone",
+      "kind": "person",
+      "description": "The actor who plays Rambo, joked about as a possible guest.",
+      "timestamp": "00:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sylvester_Stallone",
+          "label": "Wikipedia: Sylvester Stallone",
+          "source": "wikipedia",
+          "note": "American actor and filmmaker (born 1946)"
+        }
+      ]
+    },
+    {
+      "name": "Pack-In-Video",
+      "kind": "company",
+      "description": "The Japanese developer and publisher behind the NES Rambo, Predator, Die Hard and more.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pack-In-Video",
+          "label": "Wikipedia: Pack-In-Video",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        },
+        {
+          "url": "https://www.mobygames.com/company/3771/",
+          "label": "MobyGames: Pack-In-Video",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Predator",
+      "kind": "game",
+      "description": "Another Pack-In-Video NES movie tie-in, based on the Schwarzenegger film.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_(video_game)",
+          "label": "Wikipedia: Predator (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "180-predator",
+      "episode_title": "Predator"
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "game",
+      "description": "A Pack-In-Video TV tie-in game the hosts mention alongside Rambo.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1988_video_game)",
+          "label": "Wikipedia: Knight Rider (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game for the NES"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "Knight Rider",
+      "kind": "film_tv_music",
+      "description": "The TV show with the talking car, played by David Hasselhoff.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+          "label": "Wikipedia: Knight Rider (1982 TV series)",
+          "source": "wikipedia",
+          "note": "American crime drama television series (1982–1986)"
+        }
+      ],
+      "episode_key": "244-knight-rider",
+      "episode_title": "Knight Rider"
+    },
+    {
+      "name": "David Hasselhoff",
+      "kind": "person",
+      "description": "Star of Knight Rider, joked about by the hosts.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/David_Hasselhoff",
+          "label": "Wikipedia: David Hasselhoff",
+          "source": "wikipedia",
+          "note": "American actor, singer, and television personality (born 1952)"
+        }
+      ]
+    },
+    {
+      "name": "Ghost Rider",
+      "kind": "film_tv_music",
+      "description": "The Nicolas Cage movie confused with Knight Rider.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghost_Rider_(2007_film)",
+          "label": "Wikipedia: Ghost Rider (2007 film)",
+          "source": "wikipedia",
+          "note": "Superhero film by Mark Steven Johnson"
+        }
+      ]
+    },
+    {
+      "name": "Nicolas Cage",
+      "kind": "person",
+      "description": "Actor the hosts mix up while talking about Knight Rider.",
+      "timestamp": "03:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nicolas_Cage",
+          "label": "Wikipedia: Nicolas Cage",
+          "source": "wikipedia",
+          "note": "American actor (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Run-and-gun NES game the hosts compare Rambo to.",
+      "timestamp": "05:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "The Legend of Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Rambo plays like Zelda II, which was out in Japan but not yet covered on the show.",
+      "timestamp": "06:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://nintendoisgreat.substack.com/p/rambo-and-zelda-ii-are-kissing-cousins",
+          "label": "Rambo and Zelda II are kissing cousins",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Overhead shooter the hosts compare Rambo's setup to.",
+      "timestamp": "07:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Overhead shooter in which you free prisoners, compared to Rambo.",
+      "timestamp": "07:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "Earlier NES action-adventure with an experience system, like Rambo.",
+      "timestamp": "10:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Jaws",
+      "kind": "game",
+      "description": "Earlier NES game with a taste of grinding for experience.",
+      "timestamp": "15:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "081-jaws",
+      "episode_title": "JAWS"
+    },
+    {
+      "name": "BioWare",
+      "kind": "company",
+      "description": "Developer known for dialogue-wheel RPGs, compared to Rambo's two-option choices.",
+      "timestamp": "20:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BioWare",
+          "label": "Wikipedia: BioWare",
+          "source": "wikipedia",
+          "note": "Canadian video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect 3: Citadel",
+      "kind": "game",
+      "description": "Mass Effect 3 DLC with an epilogue-style ending, compared to Rambo's epilogue.",
+      "timestamp": "24:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_3",
+          "label": "Wikipedia: Mass Effect 3",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hayao Miyazaki",
+      "kind": "person",
+      "description": "Anime director the hosts jokingly credit with a frog-transformation animation.",
+      "timestamp": "25:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hayao_Miyazaki",
+          "label": "Wikipedia: Hayao Miyazaki",
+          "source": "wikipedia",
+          "note": "Japanese animator and artist (born 1941)"
+        }
+      ]
+    },
+    {
+      "name": "Rambo (1985 MSX)",
+      "kind": "game",
+      "description": "An isometric MSX game based on First Blood Part II, Pack-In-Video's earlier Rambo.",
+      "timestamp": "27:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(1985_video_game)",
+          "label": "Wikipedia: Rambo (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.timeextension.com/features/flashback-unravelling-the-confusing-history-of-rambo-on-japanese-computers",
+          "label": "Time Extension: the history of Rambo on Japanese computers",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "MSX",
+      "kind": "hardware",
+      "description": "Japanese home computer standard that got the first Rambo game.",
+      "timestamp": "27:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MSX",
+          "label": "Wikipedia: MSX",
+          "source": "wikipedia",
+          "note": "Family of standardized home computer architectures released between 1983 and 1992"
+        }
+      ]
+    },
+    {
+      "name": "Rambo: First Blood Part II (Master System)",
+      "kind": "game",
+      "description": "Overhead shoot-em-up like Commando, based on the same film.",
+      "timestamp": "28:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo%3A_First_Blood_Part_II_(Master_System_video_game)",
+          "label": "Wikipedia: Rambo: First Blood Part II (Master System video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rambo: The Video Game",
+      "kind": "game",
+      "description": "The 2014 on-rails shooter for PS3 and Xbox 360.",
+      "timestamp": "28:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo%3A_The_Video_Game",
+          "label": "Wikipedia: Rambo: The Video Game",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rambo (2008 arcade)",
+      "kind": "game",
+      "description": "Sega's 2008 light gun arcade game based on First Blood Part II and Rambo III.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_(2008_video_game)",
+          "label": "Wikipedia: Rambo (2008 video game)",
+          "source": "wikipedia",
+          "note": "2008 arcade video game"
+        },
+        {
+          "url": "https://segaretro.org/Rambo",
+          "label": "Sega Retro: Rambo (arcade)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rambo III",
+      "kind": "film_tv_music",
+      "description": "The 1988 sequel the NES game may have been meant to hype.",
+      "timestamp": "29:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rambo_III",
+          "label": "Wikipedia: Rambo III",
+          "source": "wikipedia",
+          "note": "1988 film by Peter MacDonald"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's own list of essential NES games, voted on each episode.",
+      "timestamp": "30:20",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Used as an example of a Zelda game that went from best to disparaged.",
+      "timestamp": "34:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Skyward Sword",
+      "kind": "game",
+      "description": "Mentioned as a Zelda game people wanted tutorials removed from.",
+      "timestamp": "34:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Skyward_Sword",
+          "label": "Wikipedia: The Legend of Zelda: Skyward Sword",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Majora's Mask",
+      "kind": "game",
+      "description": "Zelda game people now name as a favorite for being different.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Majora's_Mask",
+          "label": "Wikipedia: The Legend of Zelda: Majora's Mask",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Twin Peaks",
+      "kind": "film_tv_music",
+      "description": "TV show compared to Majora's Mask.",
+      "timestamp": "34:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Twin_Peaks",
+          "label": "Wikipedia: Twin Peaks",
+          "source": "wikipedia",
+          "note": "American drama television series (1990–91, 2017)"
+        }
+      ]
+    },
+    {
+      "name": "Tom Seaver",
+      "kind": "person",
+      "description": "Baseball pitcher nicknamed Tom Terrific.",
+      "timestamp": "35:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Seaver",
+          "label": "Wikipedia: Tom Seaver",
+          "source": "wikipedia",
+          "note": "American baseball player (1944–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Tom Brady",
+      "kind": "person",
+      "description": "Quarterback joked about as copyrighting Tom Terrific.",
+      "timestamp": "35:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Brady",
+          "label": "Wikipedia: Tom Brady",
+          "source": "wikipedia",
+          "note": "American football player and commentator (born 1977)"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "Next week's episode.",
+      "timestamp": "36:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "The episode after Double Dragon.",
+      "timestamp": "36:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "R.B.I. Baseball",
+      "kind": "game",
+      "description": "Upcoming NES baseball episode.",
+      "timestamp": "36:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.B.I._Baseball",
+          "label": "Wikipedia: R.B.I. Baseball",
+          "source": "wikipedia",
+          "note": "Baseball video game series"
+        }
+      ],
+      "episode_key": "105-r-b-i-baseball",
+      "episode_title": "R.B.I BASEBALL"
+    },
+    {
+      "name": "Bases Loaded",
+      "kind": "game",
+      "description": "Upcoming NES baseball episode.",
+      "timestamp": "36:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_(video_game)",
+          "label": "Wikipedia: Bases Loaded (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "106-bases-loaded",
+      "episode_title": "BASES LOADED"
+    },
+    {
+      "name": "Robert De Niro",
+      "kind": "person",
+      "description": "Co-star of the film Mike catered for Stallone's set.",
+      "timestamp": "01:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_De_Niro",
+          "label": "Wikipedia: Robert De Niro",
+          "source": "wikipedia",
+          "note": "American actor (born 1943)"
+        }
+      ]
+    },
+    {
+      "name": "Terminator",
+      "kind": "film_tv_music",
+      "description": "Action movie of the same golden age as Rambo.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Terminator",
+          "label": "Wikipedia: The Terminator",
+          "source": "wikipedia",
+          "note": "1984 film by James Cameron"
+        }
+      ]
+    },
+    {
+      "name": "Die Hard",
+      "kind": "film_tv_music",
+      "description": "Action movie of the golden age.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Die_Hard",
+          "label": "Wikipedia: Die Hard",
+          "source": "wikipedia",
+          "note": "1988 film by John McTiernan"
+        }
+      ]
+    },
+    {
+      "name": "Predator",
+      "kind": "film_tv_music",
+      "description": "Action movie of the golden age.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Predator_(film)",
+          "label": "Wikipedia: Predator (film)",
+          "source": "wikipedia",
+          "note": "1987 film by John McTiernan"
+        }
+      ],
+      "episode_key": "180-predator",
+      "episode_title": "Predator"
+    },
+    {
+      "name": "Neil Armstrong",
+      "kind": "person",
+      "description": "Astronaut in the opening joke about being in the house.",
+      "timestamp": "01:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Neil_Armstrong",
+          "label": "Wikipedia: Neil Armstrong",
+          "source": "wikipedia",
+          "note": "American astronaut and lunar explorer (1930–2012)"
+        }
+      ]
+    }
+  ]
+}

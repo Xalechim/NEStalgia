@@ -1,0 +1,666 @@
+{
+  "episode": 145,
+  "title": "145 - Indiana Jones and the Temple of Doom",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "69ad683c37e3",
+  "items": [
+    {
+      "name": "Indiana Jones and the Temple of Doom",
+      "kind": "game",
+      "description": "The NES game this episode covers, the licensed Mindscape release of the Atari arcade game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Temple_of_Doom_(1988_video_game)",
+          "label": "Wikipedia: Indiana Jones and the Temple of Doom (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Indiana_Jones_and_the_Temple_of_Doom_(NES)",
+          "label": "StrategyWiki: Temple of Doom (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Indiana_Jones_and_the_Temple_of_Doom_(NES)",
+          "label": "The Cutting Room Floor: Temple of Doom (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1838/indiana-jones-and-the-temple-of-doom/releases/",
+          "label": "MobyGames: Temple of Doom",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones and the Temple of Doom (arcade)",
+      "kind": "game",
+      "description": "The 1985 Atari Games arcade original that the NES version was ported from.",
+      "timestamp": "06:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Temple_of_Doom_(1985_video_game)",
+          "label": "Wikipedia: Indiana Jones and the Temple of Doom (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.arcade-history.com/game/1185/",
+          "label": "Arcade History: Temple of Doom",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones and the Temple of Doom (film)",
+      "kind": "film_tv_music",
+      "description": "The 1984 second Indiana Jones film, which the hosts only vaguely remember.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Temple_of_Doom",
+          "label": "Wikipedia: Indiana Jones and the Temple of Doom",
+          "source": "wikipedia",
+          "note": "1984 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Raiders of the Lost Ark",
+      "kind": "film_tv_music",
+      "description": "The first Indiana Jones movie, from 1981, which the hosts agree is the best.",
+      "timestamp": "04:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark",
+          "label": "Wikipedia: Raiders of the Lost Ark",
+          "source": "wikipedia",
+          "note": "1981 adventure film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones and the Last Crusade",
+      "kind": "film_tv_music",
+      "description": "The third Indiana Jones film, with Sean Connery, which one host liked.",
+      "timestamp": "01:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Last_Crusade",
+          "label": "Wikipedia: Indiana Jones and the Last Crusade",
+          "source": "wikipedia",
+          "note": "1989 film by Steven Spielberg"
+        }
+      ],
+      "episode_key": "449-indiana-jones-and-the-last-crusade",
+      "episode_title": "Indiana Jones and the Last Crusade"
+    },
+    {
+      "name": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "kind": "film_tv_music",
+      "description": "The fourth film, remembered as the one where he goes inside a fridge.",
+      "timestamp": "01:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Kingdom_of_the_Crystal_Skull",
+          "label": "Wikipedia: Indiana Jones and the Kingdom of the Crystal Skull",
+          "source": "wikipedia",
+          "note": "2008 film directed by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones",
+      "kind": "other",
+      "description": "The whip-cracking archaeologist hero of the franchise the game is based on.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones",
+          "label": "Wikipedia: Indiana Jones",
+          "source": "wikipedia",
+          "note": "American film franchise"
+        }
+      ]
+    },
+    {
+      "name": "George Lucas",
+      "kind": "person",
+      "description": "Creator of Indiana Jones, brought up when discussing the movie.",
+      "timestamp": "00:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/George_Lucas",
+          "label": "Wikipedia: George Lucas",
+          "source": "wikipedia",
+          "note": "American filmmaker and entrepreneur (born 1944)"
+        }
+      ]
+    },
+    {
+      "name": "Harrison Ford",
+      "kind": "person",
+      "description": "The actor who plays Indiana Jones in the films.",
+      "timestamp": "05:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Harrison_Ford",
+          "label": "Wikipedia: Harrison Ford",
+          "source": "wikipedia",
+          "note": "American actor (born 1942)"
+        }
+      ]
+    },
+    {
+      "name": "Sean Connery",
+      "kind": "person",
+      "description": "Plays Indy's father in The Last Crusade.",
+      "timestamp": "01:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sean_Connery",
+          "label": "Wikipedia: Sean Connery",
+          "source": "wikipedia",
+          "note": "Scottish actor and producer (1930–2020)"
+        }
+      ]
+    },
+    {
+      "name": "Tengen",
+      "kind": "company",
+      "description": "Atari's NES publishing label that released the unlicensed version and was sued by Nintendo.",
+      "timestamp": "06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tengen_(company)",
+          "label": "Wikipedia: Tengen (company)",
+          "source": "wikipedia",
+          "note": "American video game publisher and developer"
+        }
+      ]
+    },
+    {
+      "name": "Atari Games",
+      "kind": "company",
+      "description": "The arcade developer behind Temple of Doom, which worked around Nintendo through Tengen.",
+      "timestamp": "06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Games",
+          "label": "Wikipedia: Atari Games",
+          "source": "wikipedia",
+          "note": "American arcade game developer"
+        }
+      ]
+    },
+    {
+      "name": "Mindscape",
+      "kind": "company",
+      "description": "The publisher of the licensed NES version of Temple of Doom in December 1988.",
+      "timestamp": "07:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mindscape_(company)",
+          "label": "Wikipedia: Mindscape (company)",
+          "source": "wikipedia",
+          "note": "Video game company"
+        }
+      ]
+    },
+    {
+      "name": "Jaws (NES)",
+      "kind": "game",
+      "description": "The NES game based on the original Jaws film, mentioned among odd movie licenses.",
+      "timestamp": "02:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "NES sequel to a movie tie-in; the hosts joke it never came out in North America.",
+      "timestamp": "02:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Blades of Steel",
+      "kind": "game",
+      "description": "Hockey game covered recently, which makes you press A twice to start a match.",
+      "timestamp": "10:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blades_of_Steel",
+          "label": "Wikipedia: Blades of Steel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "144-blades-of-steel",
+      "episode_title": "BLADES OF STEEL"
+    },
+    {
+      "name": "Ultimate Spider-Man",
+      "kind": "game",
+      "description": "PlayStation 2 game where you can play as Venom, years before the Venom movie.",
+      "timestamp": "08:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultimate_Spider-Man_(video_game)",
+          "label": "Wikipedia: Ultimate Spider-Man (video game)",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "Venom (2018 film)",
+      "kind": "film_tv_music",
+      "description": "Tom Hardy movie used as an example of a late game adaptation.",
+      "timestamp": "08:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Venom_(2018_film)",
+          "label": "Wikipedia: Venom (2018 film)",
+          "source": "wikipedia",
+          "note": "American superhero film by Ruben Fleischer"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Trilogy the hosts name alongside Indiana Jones as late-eighties staples.",
+      "timestamp": "04:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "Star Wars",
+      "kind": "film_tv_music",
+      "description": "Film series Indiana Jones fans supposedly missed out on as kids.",
+      "timestamp": "04:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+          "label": "Wikipedia: Star Wars (film)",
+          "source": "wikipedia",
+          "note": "1977 film by George Lucas"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Has levels that loop, compared to the looping mine cart stages.",
+      "timestamp": "24:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Its castle level at the end of 8-4 loops, compared to this game.",
+      "timestamp": "24:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Bionic Commando",
+      "kind": "game",
+      "description": "Recent episode with a grappling arm, compared to Indy's whip.",
+      "timestamp": "29:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bionic_Commando_(1988_video_game)",
+          "label": "Wikipedia: Bionic Commando (1988 video game)",
+          "source": "wikipedia",
+          "note": "Platform game"
+        }
+      ],
+      "episode_key": "141-bionic-commando",
+      "episode_title": "Bionic Commando"
+    },
+    {
+      "name": "Super Pitfall",
+      "kind": "game",
+      "description": "Cave game with bad controls that the game reminded the hosts of.",
+      "timestamp": "26:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Pitfall",
+          "label": "Wikipedia: Super Pitfall",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/super-pitfall/",
+          "label": "Hardcore Gaming 101: Super Pitfall",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "085-super-pitfall",
+      "episode_title": "SUPER PITFALL"
+    },
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "Another NES cave game with bad jumping, also compared to Temple of Doom.",
+      "timestamp": "49:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/spelunker/",
+          "label": "Hardcore Gaming 101: Spelunker",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "066-spelunker",
+      "episode_title": "SPELUNKER"
+    },
+    {
+      "name": "Ice Climber",
+      "kind": "game",
+      "description": "Mentioned as having worse jumping than Spelunker; the hosts joke it is overdue.",
+      "timestamp": "49:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Climber",
+          "label": "Wikipedia: Ice Climber",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "009-ice-climber",
+      "episode_title": "ICE CLIMBER"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Compared for its lava and for burning every bush to find secrets.",
+      "timestamp": "19:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "Its mine cart levels are cited as a better version of the idea.",
+      "timestamp": "45:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot 2: Cortex Strikes Back",
+      "kind": "game",
+      "description": "Its final boss chase reminded a host of the Mola Ram fight.",
+      "timestamp": "45:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_2%3A_Cortex_Strikes_Back",
+          "label": "Wikipedia: Crash Bandicoot 2: Cortex Strikes Back",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kung-Fu Master",
+      "kind": "game",
+      "description": "The ending line 'big man' prompted a joke that Indy is the big man from this game.",
+      "timestamp": "47:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kung-Fu_Master_(video_game)",
+          "label": "Wikipedia: Kung-Fu Master (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Raiders of the Lost Ark (Atari 2600)",
+      "kind": "game",
+      "description": "The first Indiana Jones video game, released on the Atari 2600.",
+      "timestamp": "52:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raiders_of_the_Lost_Ark_(video_game)",
+          "label": "Wikipedia: Raiders of the Lost Ark (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Young Indiana Jones Chronicles (NES)",
+      "kind": "game",
+      "description": "Jaleco's 1992 NES game based on the TV show, which the hosts say they will play.",
+      "timestamp": "52:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Young_Indiana_Jones_Chronicles_(video_game)",
+          "label": "Wikipedia: The Young Indiana Jones Chronicles (video game)",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/nes/young-indiana-jones-chronicles",
+          "label": "MobyGames: Young Indiana Jones Chronicles",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Young Indiana Jones Chronicles (TV series)",
+      "kind": "film_tv_music",
+      "description": "Short-lived TV show about a young Indy that the NES game is based on.",
+      "timestamp": "52:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Young_Indiana_Jones_Chronicles",
+          "label": "Wikipedia: The Young Indiana Jones Chronicles",
+          "source": "wikipedia",
+          "note": "American television series (1992–1996)"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "Developer of the Young Indiana Jones NES game.",
+      "timestamp": "52:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones and His Desktop Adventures",
+      "kind": "game",
+      "description": "A 1996 PC game from LucasArts that the hosts imagine as a desktop-toy.",
+      "timestamp": "53:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_His_Desktop_Adventures",
+          "label": "Wikipedia: Indiana Jones and His Desktop Adventures",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1843/indiana-jones-and-his-desktop-adventures/releases/",
+          "label": "MobyGames: Desktop Adventures",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Indiana Jones and the Staff of Kings",
+      "kind": "game",
+      "description": "A 2009 Wii and PS2 Indy game set in 1939.",
+      "timestamp": "55:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Indiana_Jones_and_the_Staff_of_Kings",
+          "label": "Wikipedia: Indiana Jones and the Staff of Kings",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/41152/indiana-jones-and-the-staff-of-kings",
+          "label": "MobyGames: Staff of Kings",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "James Bond Jr.",
+      "kind": "film_tv_music",
+      "description": "Cartoon one host confused with the Young Indiana Jones show.",
+      "timestamp": "56:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond_Jr.",
+          "label": "Wikipedia: James Bond Jr.",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "M. C. Escher",
+      "kind": "person",
+      "description": "Artist whose impossible perspectives the hosts compare to the game's layout.",
+      "timestamp": "16:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/M._C._Escher",
+          "label": "Wikipedia: M. C. Escher",
+          "source": "wikipedia",
+          "note": "Dutch graphic artist (1898–1972)"
+        }
+      ]
+    },
+    {
+      "name": "Othello (game)",
+      "kind": "game",
+      "description": "Next week's episode, the black and white piece board game.",
+      "timestamp": "1:01:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Reversi",
+          "label": "Wikipedia: Reversi",
+          "source": "wikipedia",
+          "note": "Strategy board game"
+        }
+      ]
+    },
+    {
+      "name": "Othello (play)",
+      "kind": "film_tv_music",
+      "description": "Shakespeare play the hosts joke about adapting into a game.",
+      "timestamp": "1:01:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Othello",
+          "label": "Wikipedia: Othello",
+          "source": "wikipedia",
+          "note": "Play by William Shakespeare written circa 1603"
+        }
+      ]
+    },
+    {
+      "name": "Paperboy",
+      "kind": "game",
+      "description": "The game coming in two weeks.",
+      "timestamp": "1:03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paperboy_(video_game)",
+          "label": "Wikipedia: Paperboy (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "147-paperboy",
+      "episode_title": "Paperboy"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games; this one was voted down.",
+      "timestamp": "57:34",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

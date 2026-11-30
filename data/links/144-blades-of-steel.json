@@ -1,0 +1,702 @@
+{
+  "episode": 144,
+  "title": "144 - Blades Of Steel",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1a09aee2be81",
+  "items": [
+    {
+      "name": "Blades of Steel",
+      "kind": "game",
+      "description": "The episode's game: Konami's 1988 NES hockey game with fights and fictional city teams.",
+      "timestamp": "00:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blades_of_Steel",
+          "label": "Wikipedia: Blades of Steel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/blades-of-steel/techinfo",
+          "label": "Blades of Steel - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Blades_of_Steel_(NES)",
+          "label": "Blades of Steel (NES) - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Blades_of_Steel",
+          "label": "Blades of Steel - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer and publisher of Blades of Steel, Double Dribble and Track and Field.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of NES games every player should try; voted on each episode.",
+      "timestamp": "00:54",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Bionic Commando",
+      "kind": "game",
+      "description": "Last week's game, which made the Essential Games List.",
+      "timestamp": "01:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bionic_Commando_(1987_video_game)",
+          "label": "Wikipedia: Bionic Commando (1987 video game)",
+          "source": "wikipedia",
+          "note": "Platform video game"
+        }
+      ],
+      "episode_key": "141-bionic-commando",
+      "episode_title": "Bionic Commando"
+    },
+    {
+      "name": "Ice Hockey",
+      "kind": "game",
+      "description": "Nintendo's earlier NES hockey game, compared throughout with Blades of Steel.",
+      "timestamp": "02:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_Hockey_(1988_video_game)",
+          "label": "Wikipedia: Ice Hockey (1988 video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "096-ice-hockey",
+      "episode_title": "ICE HOCKEY"
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Hosts cite it as an already-Essential sports game.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Mike Tyson's Punch-Out!!",
+      "kind": "game",
+      "description": "Another Essential game the hosts call a sports game that works.",
+      "timestamp": "02:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ],
+      "episode_key": "076-mike-tysons-punch-out",
+      "episode_title": "MIKE TYSON'S PUNCH-OUT"
+    },
+    {
+      "name": "Tampa Bay Lightning",
+      "kind": "team_or_league",
+      "description": "NHL team that had just won the Stanley Cup.",
+      "timestamp": "02:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tampa_Bay_Lightning",
+          "label": "Wikipedia: Tampa Bay Lightning",
+          "source": "wikipedia",
+          "note": "National Hockey League team in Tampa, Florida"
+        }
+      ]
+    },
+    {
+      "name": "New York Rangers",
+      "kind": "team_or_league",
+      "description": "NHL team the hosts joke about in relation to the Lightning.",
+      "timestamp": "02:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Rangers",
+          "label": "Wikipedia: New York Rangers",
+          "source": "wikipedia",
+          "note": "National Hockey League team in New York City"
+        }
+      ]
+    },
+    {
+      "name": "Stanley Cup",
+      "kind": "event_or_term",
+      "description": "The NHL championship trophy, also the prize in the game's tournament mode.",
+      "timestamp": "02:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stanley_Cup",
+          "label": "Wikipedia: Stanley Cup",
+          "source": "wikipedia",
+          "note": "National Hockey League championship trophy"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "NFL team joked about as future Stanley Cup winners.",
+      "timestamp": "03:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "Josh Allen",
+      "kind": "person",
+      "description": "Bills quarterback mentioned in a joke.",
+      "timestamp": "03:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Josh_Allen",
+          "label": "Wikipedia: Josh Allen",
+          "source": "wikipedia",
+          "note": "American football player (born 1996)"
+        }
+      ]
+    },
+    {
+      "name": "National Hockey League",
+      "kind": "team_or_league",
+      "description": "The game is not NHL or NHLPA licensed.",
+      "timestamp": "04:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Hockey_League",
+          "label": "Wikipedia: National Hockey League",
+          "source": "wikipedia",
+          "note": "North American professional ice hockey league"
+        }
+      ]
+    },
+    {
+      "name": "Urban Champion",
+      "kind": "game",
+      "description": "NES street-fighting game compared with the fighting in Blades of Steel.",
+      "timestamp": "05:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Urban_Champion",
+          "label": "Wikipedia: Urban Champion",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "027-urban-champion",
+      "episode_title": "URBAN CHAMPION"
+    },
+    {
+      "name": "Zamboni",
+      "kind": "other",
+      "description": "Ice resurfacing machine shown driving across the menu screen.",
+      "timestamp": "07:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ice_resurfacer",
+          "label": "Wikipedia: Ice resurfacer",
+          "source": "wikipedia",
+          "note": "Machine used to resurface an ice rink"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Referenced as a typical blue menu screen.",
+      "timestamp": "07:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Tisch School of the Arts",
+      "kind": "other",
+      "description": "NYU school joked about in the college-hockey bit.",
+      "timestamp": "07:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_University_Tisch_School_of_the_Arts",
+          "label": "Wikipedia: New York University Tisch School of the Arts",
+          "source": "wikipedia",
+          "note": "Arts school of New York University"
+        }
+      ]
+    },
+    {
+      "name": "Offside (ice hockey)",
+      "kind": "event_or_term",
+      "description": "Rule the game omits.",
+      "timestamp": "10:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Offside_(ice_hockey)",
+          "label": "Wikipedia: Offside (ice hockey)",
+          "source": "wikipedia",
+          "note": "Ice hockey rule"
+        }
+      ]
+    },
+    {
+      "name": "Icing (ice hockey)",
+      "kind": "event_or_term",
+      "description": "Rule the game does include, surprising the hosts.",
+      "timestamp": "11:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Icing_(ice_hockey)",
+          "label": "Wikipedia: Icing (ice hockey)",
+          "source": "wikipedia",
+          "note": "Ice hockey rule"
+        }
+      ]
+    },
+    {
+      "name": "Ten-Yard Fight",
+      "kind": "game",
+      "description": "Early NES football game, mentioned for poor rules simulation.",
+      "timestamp": "10:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/10-Yard_Fight",
+          "label": "Wikipedia: 10-Yard Fight",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Franchise the game's side-scrolling fights are compared to.",
+      "timestamp": "13:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mario ice is used as a comparison for slippery ice.",
+      "timestamp": "16:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "One of a host's first childhood NES games.",
+      "timestamp": "21:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Soccer",
+      "kind": "game",
+      "description": "NES game with a halftime show and cheerleaders.",
+      "timestamp": "28:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soccer_(1985_video_game)",
+          "label": "Wikipedia: Soccer (1985 video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "012-soccer",
+      "episode_title": "SOCCER"
+    },
+    {
+      "name": "Bases Loaded",
+      "kind": "game",
+      "description": "NES baseball game with TV-style presentation.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_(video_game)",
+          "label": "Wikipedia: Bases Loaded (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "106-bases-loaded",
+      "episode_title": "BASES LOADED"
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Shoot-'em-up playable between periods; already on the Essential Games List.",
+      "timestamp": "28:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Jackal",
+      "kind": "game",
+      "description": "Konami game advertised in the game's intermissions.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackal_(video_game)",
+          "label": "Wikipedia: Jackal (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "116-jackal",
+      "episode_title": "JACKAL"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Konami game advertised in the game's intermissions.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Wii Shop Channel",
+      "kind": "website_or_article",
+      "description": "Nintendo's Wii store, joked about as the place to buy NES games.",
+      "timestamp": "31:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Shop_Channel",
+          "label": "Wikipedia: Wii Shop Channel",
+          "source": "wikipedia",
+          "note": "Online storefront for the Wii video game console (2006–2019)"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami's NES basketball game.",
+      "timestamp": "32:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "Track & Field",
+      "kind": "game",
+      "description": "Konami's NES athletics game.",
+      "timestamp": "32:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Track_%26_Field_(video_game)",
+          "label": "Wikipedia: Track & Field (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "042-track-field",
+      "episode_title": "TRACK & FIELD"
+    },
+    {
+      "name": "Skate or Die!",
+      "kind": "game",
+      "description": "Next Konami-era sports game, next in the sports run.",
+      "timestamp": "35:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Skate_or_Die!",
+          "label": "Wikipedia: Skate or Die!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "151-skate-or-die",
+      "episode_title": "Skate or Die"
+    },
+    {
+      "name": "Tony Hawk's Pro Skater",
+      "kind": "game",
+      "description": "Series that normalized skateboarding as a sport.",
+      "timestamp": "35:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk's_Pro_Skater",
+          "label": "Wikipedia: Tony Hawk's Pro Skater",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "NHL 94",
+      "kind": "game",
+      "description": "Often cited as the best hockey game.",
+      "timestamp": "38:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NHL_'94",
+          "label": "Wikipedia: NHL '94",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Gretzky's 3D Hockey",
+      "kind": "game",
+      "description": "N64 hockey game whose announcer says odd lines.",
+      "timestamp": "38:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Gretzky's_3D_Hockey",
+          "label": "Wikipedia: Wayne Gretzky's 3D Hockey",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/31867/wayne-gretzkys-3d-hockey/specs/",
+          "label": "Wayne Gretzky's 3D Hockey - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NFL 2K5",
+      "kind": "game",
+      "description": "Sports game with a crib mode and the 'groceries' sack call.",
+      "timestamp": "40:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ESPN_NFL_2K5",
+          "label": "Wikipedia: ESPN NFL 2K5",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "MVP Baseball 2005",
+      "kind": "game",
+      "description": "Baseball game where you could schedule bobblehead days.",
+      "timestamp": "41:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MVP_Baseball_2005",
+          "label": "Wikipedia: MVP Baseball 2005",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "MLB The Show",
+      "kind": "game",
+      "description": "Mentioned as a great modern baseball game.",
+      "timestamp": "41:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MLB%3A_The_Show",
+          "label": "Wikipedia: MLB: The Show",
+          "source": "wikipedia",
+          "note": "American baseball video game series"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Sports",
+      "kind": "game",
+      "description": "Kids' sports series that included a hockey game.",
+      "timestamp": "42:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Backyard_Sports",
+          "label": "Wikipedia: Backyard Sports",
+          "source": "wikipedia",
+          "note": "Children's sports video game series and media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Sidney Crosby",
+      "kind": "person",
+      "description": "NHL star joked about as the Backyard Hockey star.",
+      "timestamp": "42:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sidney_Crosby",
+          "label": "Wikipedia: Sidney Crosby",
+          "source": "wikipedia",
+          "note": "Canadian ice hockey player (born 1987)"
+        }
+      ]
+    },
+    {
+      "name": "Bump 'n' Jump",
+      "kind": "game",
+      "description": "Next week's game: an arcade-style car game.",
+      "timestamp": "42:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bump_'n'_Jump",
+          "label": "Wikipedia: Bump 'n' Jump",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/9306/bump-n-jump/releases/",
+          "label": "Bump 'N' Jump - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "142-bump-n-jump",
+      "episode_title": "BUMP 'N' JUMP"
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Game for the episode in two weeks.",
+      "timestamp": "43:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "The first game, which none of the hosts has played.",
+      "timestamp": "43:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Dracula",
+      "kind": "other",
+      "description": "Castlevania's villain, joked about as already dead.",
+      "timestamp": "43:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Count_Dracula",
+          "label": "Wikipedia: Count Dracula",
+          "source": "wikipedia",
+          "note": "Title character of Bram Stoker's Dracula"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Platform where the show takes comments.",
+      "timestamp": "43:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    }
+  ]
+}

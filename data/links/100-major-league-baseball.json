@@ -1,0 +1,771 @@
+{
+  "episode": 100,
+  "title": "100 - Major League Baseball",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "a3c659e02ee4",
+  "items": [
+    {
+      "name": "Major League Baseball (NES)",
+      "kind": "game",
+      "description": "This episode's game, the first officially MLB-licensed NES baseball game, with real teams and stats but no player names.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Baseball_(video_game)",
+          "label": "Wikipedia: Major League Baseball (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/major-league-baseball",
+          "label": "Major League Baseball - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-5992/",
+          "label": "Major League Baseball - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "The run-and-gun game on the Essential Games List.",
+      "timestamp": "03:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Mike Tyson's Punch-Out!!",
+      "kind": "game",
+      "description": "The sports game on the Essential Games List, which the hosts treat as a rhythm game.",
+      "timestamp": "04:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ],
+      "episode_key": "076-mike-tysons-punch-out",
+      "episode_title": "MIKE TYSON'S PUNCH-OUT"
+    },
+    {
+      "name": "Slalom",
+      "kind": "game",
+      "description": "The other sports game rated a play-it by the hosts.",
+      "timestamp": "04:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slalom_(video_game)",
+          "label": "Wikipedia: Slalom (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "039-slalom",
+      "episode_title": "SLALOM"
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "Another sports game the hosts rated a play-it.",
+      "timestamp": "04:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "The essential arcade-style game on the hosts' list.",
+      "timestamp": "05:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Pac-Man Championship Edition DX",
+      "kind": "game",
+      "description": "Arcade game that Mike put in his top five the previous week.",
+      "timestamp": "05:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man_Championship_Edition_DX",
+          "label": "Wikipedia: Pac-Man Championship Edition DX",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Puyo Puyo Tetris",
+      "kind": "game",
+      "description": "Puzzle game Joe is a big fan of, mentioned while discussing arcade-style games.",
+      "timestamp": "05:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Puyo_Puyo_Tetris",
+          "label": "Wikipedia: Puyo Puyo Tetris",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "Nintendo's own R&D teams are compared by how many NES games they made and rated skip-it or essential.",
+      "timestamp": "06:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo R&D1",
+      "kind": "company",
+      "description": "Nintendo's internal team that made 24 NES games so far, 14 rated skip-it.",
+      "timestamp": "05:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Research_%26_Development_1",
+          "label": "Wikipedia: Nintendo Research & Development 1",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo R&D4",
+      "kind": "company",
+      "description": "Team behind both The Legend of Zelda and Super Mario Bros., with two essentials and no skips.",
+      "timestamp": "08:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_Analysis_%26_Development",
+          "label": "Wikipedia: Nintendo Entertainment Analysis & Development",
+          "source": "wikipedia",
+          "note": "Former division of Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer whose NES games the hosts have consistently rated skip-it.",
+      "timestamp": "06:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Tose",
+      "kind": "company",
+      "description": "Developer with more than five NES games, all rated skip-it by the hosts.",
+      "timestamp": "06:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tose",
+          "label": "Wikipedia: Tose",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Atlus",
+      "kind": "company",
+      "description": "Developer with more than five NES games, all rated skip-it by the hosts; it developed this game.",
+      "timestamp": "06:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atlus",
+          "label": "Wikipedia: Atlus",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Publisher with nine games so far: five skips, four essentials, no plays.",
+      "timestamp": "07:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "LJN",
+      "kind": "company",
+      "description": "The publisher of this game, known for licensed games the hosts often criticize.",
+      "timestamp": "50:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LJN",
+          "label": "Wikipedia: LJN",
+          "source": "wikipedia",
+          "note": "American toy and video game publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "Publisher of next week's game, City Connection, active through the PlayStation 2 era.",
+      "timestamp": "52:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Major League Baseball",
+      "kind": "team_or_league",
+      "description": "The league whose license makes this the first officially licensed sports game on the NES.",
+      "timestamp": "02:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Baseball",
+          "label": "Wikipedia: Major League Baseball",
+          "source": "wikipedia",
+          "note": "North American professional baseball league"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "Console that had an MLB-licensed baseball game that reportedly sold over a million copies.",
+      "timestamp": "02:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Mendoza Line",
+      "kind": "event_or_term",
+      "description": "Baseball slang for a very poor batting average, used jokingly about Nintendo's skip-it rate.",
+      "timestamp": "06:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mendoza_Line",
+          "label": "Wikipedia: Mendoza Line",
+          "source": "wikipedia",
+          "note": "Baseball threshold for incompetent hitting"
+        }
+      ]
+    },
+    {
+      "name": "Houston Astros sign-stealing scandal",
+      "kind": "event_or_term",
+      "description": "The recent cheating accusations against the Houston Astros that the hosts bring up.",
+      "timestamp": "10:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Houston_Astros_sign_stealing_scandal",
+          "label": "Wikipedia: Houston Astros sign stealing scandal",
+          "source": "wikipedia",
+          "note": "2010s scandal in Major League Baseball"
+        }
+      ]
+    },
+    {
+      "name": "MLB The Show",
+      "kind": "game",
+      "description": "Modern baseball game series the hosts say keeps interest in baseball games alive.",
+      "timestamp": "11:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MLB%3A_The_Show",
+          "label": "Wikipedia: MLB: The Show",
+          "source": "wikipedia",
+          "note": "American baseball video game series"
+        }
+      ]
+    },
+    {
+      "name": "R.B.I. Baseball",
+      "kind": "game",
+      "description": "NES baseball game coming up nine episodes later; Joe remembers it fondly.",
+      "timestamp": "49:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.B.I._Baseball",
+          "label": "Wikipedia: R.B.I. Baseball",
+          "source": "wikipedia",
+          "note": "Baseball video game series"
+        }
+      ],
+      "episode_key": "105-r-b-i-baseball",
+      "episode_title": "R.B.I BASEBALL"
+    },
+    {
+      "name": "Major League Baseball Players Association",
+      "kind": "company",
+      "description": "The players' union that controls player-name licensing, the likely reason names are missing here.",
+      "timestamp": "13:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Major_League_Baseball_Players_Association",
+          "label": "Wikipedia: Major League Baseball Players Association",
+          "source": "wikipedia",
+          "note": "North American labor union"
+        }
+      ]
+    },
+    {
+      "name": "New York Mets",
+      "kind": "team_or_league",
+      "description": "Joe's favorite team, whose 1986 World Series winners are in the game.",
+      "timestamp": "15:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_York_Mets",
+          "label": "Wikipedia: New York Mets",
+          "source": "wikipedia",
+          "note": "Major League Baseball franchise"
+        }
+      ]
+    },
+    {
+      "name": "Boston Red Sox",
+      "kind": "team_or_league",
+      "description": "Sean's family team, which he mentions as his team.",
+      "timestamp": "15:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boston_Red_Sox",
+          "label": "Wikipedia: Boston Red Sox",
+          "source": "wikipedia",
+          "note": "Major League Baseball franchise"
+        }
+      ]
+    },
+    {
+      "name": "Gary Carter",
+      "kind": "person",
+      "description": "Mets catcher from the 1986 championship team, wanted in the lineup.",
+      "timestamp": "15:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gary_Carter",
+          "label": "Wikipedia: Gary Carter",
+          "source": "wikipedia",
+          "note": "American baseball player, coach, and sportscaster (1954–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Keith Hernandez",
+      "kind": "person",
+      "description": "Mets first baseman from the 1986 team, picked for the lineup.",
+      "timestamp": "15:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Keith_Hernandez",
+          "label": "Wikipedia: Keith Hernandez",
+          "source": "wikipedia",
+          "note": "American baseball player and broadcaster (born 1953)"
+        }
+      ]
+    },
+    {
+      "name": "Darryl Strawberry",
+      "kind": "person",
+      "description": "Mets outfielder from the 1986 team, picked for the lineup.",
+      "timestamp": "15:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Darryl_Strawberry",
+          "label": "Wikipedia: Darryl Strawberry",
+          "source": "wikipedia",
+          "note": "American baseball player (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Baseball (NES)",
+      "kind": "game",
+      "description": "Nintendo's earlier NES baseball game, covered in an earlier episode and compared throughout.",
+      "timestamp": "09:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Double Dribble",
+      "kind": "game",
+      "description": "Konami basketball game used to compare team control versus two random players.",
+      "timestamp": "21:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dribble_(video_game)",
+          "label": "Wikipedia: Double Dribble (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "061-double-dribble",
+      "episode_title": "DOUBLE DRIBBLE"
+    },
+    {
+      "name": "NBA Jam",
+      "kind": "game",
+      "description": "Arcade basketball game Joe loves, which had a license but only two players per team.",
+      "timestamp": "21:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NBA_Jam",
+          "label": "Wikipedia: NBA Jam",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Captain Commando",
+      "kind": "game",
+      "description": "Capcom beat-em-up compared to for a past in-game challenge.",
+      "timestamp": "44:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Commando_(video_game)",
+          "label": "Wikipedia: Captain Commando (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors II: Victory Road",
+      "kind": "game",
+      "description": "Earlier NES game whose select screen UI Sean praised.",
+      "timestamp": "46:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Victory_Road_(video_game)",
+          "label": "Wikipedia: Victory Road (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "099-ikari-warriors-ii-victory-road",
+      "episode_title": "IKARI WARRIORS II: VICTORY ROAD"
+    },
+    {
+      "name": "Pinball (NES)",
+      "kind": "game",
+      "description": "Early NES game with a Mario bonus stage, quizzed in the post show.",
+      "timestamp": "54:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinball_(1984_video_game)",
+          "label": "Wikipedia: Pinball (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "Breakout-style game that shipped with the Vaus paddle controller, post show quiz answer.",
+      "timestamp": "56:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "Vaus controller",
+      "kind": "hardware",
+      "description": "The Arkanoid spinner controller, named after the ship in the game.",
+      "timestamp": "56:07",
+      "links": [
+        {
+          "url": "https://nesdev.org/wiki/Arkanoid_controller",
+          "label": "Arkanoid controller - NESdev Wiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Trojan",
+      "kind": "game",
+      "description": "Capcom beat-em-up the hosts misremember in the post show quiz.",
+      "timestamp": "56:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trojan_(video_game)",
+          "label": "Wikipedia: Trojan (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/trojan/",
+          "label": "Trojan - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "037-trojan",
+      "episode_title": "TROJAN"
+    },
+    {
+      "name": "Russian Attack",
+      "kind": "game",
+      "description": "Side-scrolling shooter mixed up with Trojan in the post show quiz.",
+      "timestamp": "57:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rush'n_Attack",
+          "label": "Wikipedia: Rush'n Attack",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "Jetpack shooter where A and B fire in opposite directions, from the post show quiz.",
+      "timestamp": "58:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Lode Runner",
+      "kind": "game",
+      "description": "Puzzle game about collecting gold, covered twice by the hosts.",
+      "timestamp": "58:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner",
+          "label": "Wikipedia: Lode Runner",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "062-lode-runner",
+      "episode_title": "LODE RUNNER"
+    },
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "Cave-exploration game suggested as a mix-up with Lode Runner.",
+      "timestamp": "59:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "066-spelunker",
+      "episode_title": "SPELUNKER"
+    },
+    {
+      "name": "Tiger-Heli",
+      "kind": "game",
+      "description": "Helicopter shooter from the post show quiz, where you blow up towns.",
+      "timestamp": "1:00:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tiger-Heli",
+          "label": "Wikipedia: Tiger-Heli",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "072-tiger-heli",
+      "episode_title": "TIGER HELI"
+    },
+    {
+      "name": "Raid on Bungeling Bay",
+      "kind": "game",
+      "description": "Helicopter game confused with Tiger-Heli in the quiz.",
+      "timestamp": "1:00:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        }
+      ],
+      "episode_key": "063-raid-on-bungeling-bay",
+      "episode_title": "RAID ON BUNGELING BAY"
+    },
+    {
+      "name": "Operation Wolf",
+      "kind": "game",
+      "description": "The Zapper game, mentioned in the post show quiz.",
+      "timestamp": "1:00:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Operation_Wolf",
+          "label": "Wikipedia: Operation Wolf",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "182-operation-wolf",
+      "episode_title": "Operation Wolf"
+    },
+    {
+      "name": "Alpha Mission",
+      "kind": "game",
+      "description": "Shmup with a cursor-based power-up select, from the post show quiz.",
+      "timestamp": "1:01:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alpha_Mission",
+          "label": "Wikipedia: Alpha Mission",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "074-alpha-mission",
+      "episode_title": "ALPHA MISSION"
+    },
+    {
+      "name": "Kid Niki: Radical Ninja",
+      "kind": "game",
+      "description": "Ninja action game with a thrown-sword mechanic, quizzed in the post show.",
+      "timestamp": "1:01:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Niki%3A_Radical_Ninja",
+          "label": "Wikipedia: Kid Niki: Radical Ninja",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.nintendolife.com/games/nes/city_connection",
+          "label": "City Connection - Nintendo Life",
+          "source": "other"
+        }
+      ],
+      "episode_key": "083-kid-niki-radical-ninja",
+      "episode_title": "KID NIKI: RADICAL NINJA"
+    },
+    {
+      "name": "Karnov",
+      "kind": "game",
+      "description": "Data East game that Mike claims he saw on the subway.",
+      "timestamp": "1:02:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karnov",
+          "label": "Wikipedia: Karnov",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "090-karnov",
+      "episode_title": "KARNOV"
+    },
+    {
+      "name": "Star Force",
+      "kind": "game",
+      "description": "Bare-bones shmup quizzed in the post show, with a listener-debated recommendation.",
+      "timestamp": "1:02:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Force",
+          "label": "Wikipedia: Star Force",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "084-star-force",
+      "episode_title": "STAR FORCE"
+    },
+    {
+      "name": "City Connection",
+      "kind": "game",
+      "description": "Next week's game, a Jaleco arcade port where you paint highway lines in a Honda City.",
+      "timestamp": "52:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/City_Connection",
+          "label": "Wikipedia: City Connection",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "101-city-connection",
+      "episode_title": "CITY CONNECTION"
+    }
+  ]
+}

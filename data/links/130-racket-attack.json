@@ -1,0 +1,558 @@
+{
+  "episode": 130,
+  "title": "130 - Racket Attack",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "23548ef15768",
+  "items": [
+    {
+      "name": "Racket Attack",
+      "kind": "game",
+      "description": "The episode's game: Jaleco's 1988 tournament tennis game with 16 players, six shot types, and passwords.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Racket_Attack",
+          "label": "Wikipedia: Racket Attack",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Racket_Attack",
+          "label": "Racket Attack - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/10306",
+          "label": "Racket Attack - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Racket%20Attack%20%28USA%29_text.pdf",
+          "label": "Racket Attack (USA) manual text",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tennis (NES)",
+      "kind": "game",
+      "description": "Nintendo's earlier NES tennis game, the comparison point for Racket Attack's simulation approach.",
+      "timestamp": "01:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tennis_(1984_video_game)",
+          "label": "Wikipedia: Tennis (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jaleco",
+      "kind": "company",
+      "description": "Racket Attack's publisher, known on the NES for sports games like Bases Loaded.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaleco",
+          "label": "Wikipedia: Jaleco",
+          "source": "wikipedia",
+          "note": "Video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Bases Loaded",
+      "kind": "game",
+      "description": "Jaleco's NES baseball game that shares Racket Attack's 45-degree overhead camera and detailed sprites.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bases_Loaded_(video_game)",
+          "label": "Wikipedia: Bases Loaded (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Bases_Loaded",
+          "label": "Bases Loaded - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "106-bases-loaded",
+      "episode_title": "BASES LOADED"
+    },
+    {
+      "name": "City Connection",
+      "kind": "game",
+      "description": "Jaleco's NES debut, covered earlier on the show.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/City_Connection",
+          "label": "Wikipedia: City Connection",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "101-city-connection",
+      "episode_title": "CITY CONNECTION"
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "The classic early tennis-style arcade game the hosts compare to tennis games.",
+      "timestamp": "01:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "RBI Baseball",
+      "kind": "game",
+      "description": "An NES baseball game contrasted with Nintendo's Baseball and Bases Loaded.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.B.I._Baseball",
+          "label": "Wikipedia: R.B.I. Baseball",
+          "source": "wikipedia",
+          "note": "Baseball video game series"
+        }
+      ],
+      "episode_key": "105-r-b-i-baseball",
+      "episode_title": "R.B.I BASEBALL"
+    },
+    {
+      "name": "Baseball (NES)",
+      "kind": "game",
+      "description": "Nintendo's NES baseball game, compared with other baseball experiences.",
+      "timestamp": "04:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Tennis",
+      "kind": "game",
+      "description": "The Nintendo tennis series the hosts mention, including its recent $60 release.",
+      "timestamp": "01:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Tennis",
+          "label": "Wikipedia: Mario Tennis",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "Arcade game cited as an iteration of Pong's ball-and-paddle idea.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "Breakout",
+      "kind": "game",
+      "description": "Atari's brick-breaking game, another Pong descendant.",
+      "timestamp": "03:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Breakout_(video_game)",
+          "label": "Wikipedia: Breakout (video game)",
+          "source": "wikipedia",
+          "note": "1976 action video game"
+        }
+      ]
+    },
+    {
+      "name": "Eadweard Muybridge",
+      "kind": "person",
+      "description": "Photographer whose motion studies the hosts used as an analogy for filmmakers avoiding Pong comparisons.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eadweard_Muybridge",
+          "label": "Wikipedia: Eadweard Muybridge",
+          "source": "wikipedia",
+          "note": "English photographer (1830–1904)"
+        }
+      ]
+    },
+    {
+      "name": "Fighting Golf",
+      "kind": "game",
+      "description": "The previous sports game reviewed on the show, whose small character roster Joe contrasts with Racket Attack.",
+      "timestamp": "01:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fighting_Golf",
+          "label": "Wikipedia: Fighting Golf",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ]
+    },
+    {
+      "name": "Blitz: The League",
+      "kind": "game",
+      "description": "Football game where you can cheat, used as a joke about a golf equivalent.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blitz%3A_The_League",
+          "label": "Wikipedia: Blitz: The League",
+          "source": "wikipedia",
+          "note": "2005 video game"
+        }
+      ]
+    },
+    {
+      "name": "MLB The Show",
+      "kind": "game",
+      "description": "Baseball series joked about for banging a trash can.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MLB%3A_The_Show",
+          "label": "Wikipedia: MLB: The Show",
+          "source": "wikipedia",
+          "note": "American baseball video game series"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Football series whose PS2-era challenge system the hosts discuss.",
+      "timestamp": "18:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Wilson Sporting Goods",
+      "kind": "company",
+      "description": "Brand whose logo appears as an in-game advertisement in Racket Attack.",
+      "timestamp": "28:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wilson_Sporting_Goods",
+          "label": "Wikipedia: Wilson Sporting Goods",
+          "source": "wikipedia",
+          "note": "American athletic equipment company"
+        }
+      ]
+    },
+    {
+      "name": "Moero!! series",
+      "kind": "event_or_term",
+      "description": "Jaleco's Japanese sports line; Racket Attack was Moero!! Pro Tennis, the second game.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://tcrf.net/Moero!!_Jaleco_Collection",
+          "label": "Moero!! Jaleco Collection - TCRF",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Moero!! Pro Tennis",
+      "kind": "game",
+      "description": "The Japanese Famicom version of Racket Attack, Moero 2.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://strategywiki.org/wiki/Moero!!_Pro_Tennis",
+          "label": "Moero!! Pro Tennis - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Shin Moero!! Pro Yakyuu",
+      "kind": "game",
+      "description": "Moero 6, a Jaleco baseball game never released on the NES in North America.",
+      "timestamp": "38:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shin_Moero!!_Pro_Yaky%C5%AB",
+          "label": "Wikipedia: Shin Moero!! Pro Yakyū",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Shin_Moero_Pro_Yakyuu",
+          "label": "Shin Moero Pro Yakyuu - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Moero!! Juudou Warriors",
+      "kind": "game",
+      "description": "Moero 7, a judo game released only on the Famicom.",
+      "timestamp": "38:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moero!!_J%C5%ABd%C5%8D_Warriors",
+          "label": "Wikipedia: Moero!! Jūdō Warriors",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/54517/moero-judo-warriors",
+          "label": "Moero!! Judo Warriors - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Nintendo's Japanese console, where two Moero games stayed.",
+      "timestamp": "37:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Magnavox Odyssey",
+      "kind": "hardware",
+      "description": "Early home console joked about in reference to the manual's controller diagram.",
+      "timestamp": "32:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+          "label": "Wikipedia: Magnavox Odyssey",
+          "source": "wikipedia",
+          "note": "First commercial home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Mike Tyson's Punch-Out!!",
+      "kind": "game",
+      "description": "NES boxing game on the Essential list that Mike calls a rhythm game.",
+      "timestamp": "42:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+          "label": "Wikipedia: Punch-Out!! (1987 video game)",
+          "source": "wikipedia",
+          "note": "Boxing video game"
+        }
+      ],
+      "episode_key": "076-mike-tysons-punch-out",
+      "episode_title": "MIKE TYSON'S PUNCH-OUT"
+    },
+    {
+      "name": "Final Fantasy VIII",
+      "kind": "game",
+      "description": "Joked about as the first game with long cinematic endings.",
+      "timestamp": "34:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VIII",
+          "label": "Wikipedia: Final Fantasy VIII",
+          "source": "wikipedia",
+          "note": "1999 video game"
+        }
+      ]
+    },
+    {
+      "name": "Virtua Tennis",
+      "kind": "game",
+      "description": "Sega tennis series recommended to Sean, last seen on Dreamcast.",
+      "timestamp": "41:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtua_Tennis",
+          "label": "Wikipedia: Virtua Tennis",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Virtua Tennis 4",
+      "kind": "game",
+      "description": "The series entry Mike says can be bought on Steam.",
+      "timestamp": "41:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtua_Tennis_4",
+          "label": "Wikipedia: Virtua Tennis 4",
+          "source": "wikipedia",
+          "note": "2011 sports video game"
+        },
+        {
+          "url": "https://store.steampowered.com/app/71390",
+          "label": "Virtua Tennis 4 - Steam",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Top Spin",
+      "kind": "game",
+      "description": "Tennis game series called one of the great tennis games.",
+      "timestamp": "41:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Top_Spin_(video_game_series)",
+          "label": "Wikipedia: Top Spin (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "kind": "game",
+      "description": "Joe jokes its Phantom Ganon fight is the best tennis ever.",
+      "timestamp": "43:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Ocarina_of_Time",
+          "label": "Wikipedia: The Legend of Zelda: Ocarina of Time",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        }
+      ]
+    },
+    {
+      "name": "Tennis Elbow Manager 2",
+      "kind": "game",
+      "description": "Early-access Steam game about coaching tennis players.",
+      "timestamp": "43:34",
+      "links": [
+        {
+          "url": "https://store.steampowered.com/app/760630",
+          "label": "Tennis Elbow Manager 2 - Steam",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Out of the Park Baseball",
+      "kind": "game",
+      "description": "Baseball management simulation, an example of sports sim games.",
+      "timestamp": "43:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Out_of_the_Park_Baseball",
+          "label": "Wikipedia: Out of the Park Baseball",
+          "source": "wikipedia",
+          "note": "Sports simulation video game series"
+        }
+      ]
+    },
+    {
+      "name": "Football Manager",
+      "kind": "game",
+      "description": "Football management simulation series mentioned alongside others.",
+      "timestamp": "43:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Football_Manager",
+          "label": "Wikipedia: Football Manager",
+          "source": "wikipedia",
+          "note": "Series of association football management simulation games"
+        }
+      ]
+    },
+    {
+      "name": "F1 Manager",
+      "kind": "game",
+      "description": "Formula 1 management game Joe says is really good.",
+      "timestamp": "43:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/F1_Manager_(video_game_series)",
+          "label": "Wikipedia: F1 Manager (video game series)",
+          "source": "wikipedia",
+          "note": "Video game series by Frontier Developments"
+        }
+      ]
+    },
+    {
+      "name": "Goat Simulator",
+      "kind": "game",
+      "description": "Joked about as not fun, after the sports sims.",
+      "timestamp": "44:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goat_Simulator",
+          "label": "Wikipedia: Goat Simulator",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Seicross",
+      "kind": "game",
+      "description": "Next week's NES game, an arcade motorcycle title.",
+      "timestamp": "45:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Seicross",
+          "label": "Wikipedia: Seicross",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "131-seicross",
+      "episode_title": "Seicross"
+    },
+    {
+      "name": "Yoshi",
+      "kind": "other",
+      "description": "Joke that Yoshi appears on the castle at the end of Racket Attack; Nintendo mascot.",
+      "timestamp": "35:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Yoshi",
+          "label": "Wikipedia: Yoshi",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    }
+  ]
+}

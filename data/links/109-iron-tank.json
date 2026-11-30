@@ -1,0 +1,477 @@
+{
+  "episode": 109,
+  "title": "109 - Iron Tank",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1e06c00495ff",
+  "items": [
+    {
+      "name": "Iron Tank: The Invasion of Normandy",
+      "kind": "game",
+      "description": "This episode's game: a top-down SNK tank shooter set in World War II, with branching paths and combinable power-ups.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Iron_Tank",
+          "label": "Wikipedia: Iron Tank",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/nes/iron-tank-the-invasion-of-normandy",
+          "label": "MobyGames: Iron Tank (NES)",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/iron-tank-the-invasion-of-normandy/3030-3683/",
+          "label": "Giant Bomb: Iron Tank",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Iron_Tank",
+          "label": "The Cutting Room Floor: Iron Tank",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "The developer and publisher of Iron Tank, whose games the hosts will keep covering.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear",
+      "kind": "game",
+      "description": "Joked about because the tank is codenamed Snake and the final boss resembles a Metal Gear.",
+      "timestamp": "02:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_(video_game)",
+          "label": "Wikipedia: Metal Gear (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "104-metal-gear",
+      "episode_title": "METAL GEAR"
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Maker of Metal Gear; the hosts note it has nothing to do with SNK.",
+      "timestamp": "02:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Solid Snake",
+      "kind": "other",
+      "description": "Metal Gear hero, compared with the tank's Snake codename.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solid_Snake",
+          "label": "Wikipedia: Solid Snake",
+          "source": "wikipedia",
+          "note": "Fictional character from the Metal Gear series"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Earlier SNK game with a tank and Colonel Ralf, seen as a precursor to Iron Tank.",
+      "timestamp": "03:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/ikari-warriors/",
+          "label": "Hardcore Gaming 101: Ikari Warriors",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "TNK III",
+      "kind": "game",
+      "description": "The 1985 SNK arcade game that Iron Tank is based on.",
+      "timestamp": "22:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TNK_III",
+          "label": "Wikipedia: TNK III",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/TNK_III",
+          "label": "StrategyWiki: TNK III",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Guerrilla War",
+      "kind": "game",
+      "description": "Another SNK game some say inspired Iron Tank; coming to the NES in 1989.",
+      "timestamp": "23:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guerrilla_War_(video_game)",
+          "label": "Wikipedia: Guerrilla War (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/guerrilla-war/",
+          "label": "Hardcore Gaming 101: Guerrilla War",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "187-guerilla-war",
+      "episode_title": "Guerilla War"
+    },
+    {
+      "name": "Legendary Wings",
+      "kind": "game",
+      "description": "Capcom shooter that is next week's game.",
+      "timestamp": "30:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Legendary_Wings",
+          "label": "Wikipedia: Legendary Wings",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/legendary-wings/",
+          "label": "Hardcore Gaming 101: Legendary Wings",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "110-legendary-wings",
+      "episode_title": "LEGENDARY WINGS"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Developer of Legendary Wings, and the other side of Capcom vs. SNK.",
+      "timestamp": "24:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Capcom vs. SNK",
+      "kind": "game",
+      "description": "Crossover fighting game the hosts mention when discussing SNK's lesser-known characters.",
+      "timestamp": "24:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom_vs._SNK%3A_Millennium_Fight_2000",
+          "label": "Wikipedia: Capcom vs. SNK: Millennium Fight 2000",
+          "source": "wikipedia",
+          "note": "2000 video game"
+        }
+      ]
+    },
+    {
+      "name": "Captain Commando",
+      "kind": "game",
+      "description": "Capcom character who appears in some Capcom fighting games.",
+      "timestamp": "25:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Captain_Commando_(video_game)",
+          "label": "Wikipedia: Captain Commando (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Battlezone",
+      "kind": "game",
+      "description": "Tactical tank game used as a contrast to Iron Tank.",
+      "timestamp": "07:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battlezone_(1980_video_game)",
+          "label": "Wikipedia: Battlezone (1980 video game)",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ]
+    },
+    {
+      "name": "Star Fox",
+      "kind": "game",
+      "description": "Compared for its branching planet route that locks in your path.",
+      "timestamp": "16:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+          "label": "Wikipedia: Star Fox (1993 video game)",
+          "source": "wikipedia",
+          "note": "On-rails shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Mentioned as an NES series that lets you choose your own stage order.",
+      "timestamp": "28:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Halo",
+      "kind": "game",
+      "description": "Mentioned for its tank vehicles.",
+      "timestamp": "07:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo_(franchise)",
+          "label": "Wikipedia: Halo (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Grand Theft Auto",
+      "kind": "game",
+      "description": "Mentioned for its unrealistic tank.",
+      "timestamp": "07:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto",
+          "label": "Wikipedia: Grand Theft Auto",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Normandy landings",
+      "kind": "event_or_term",
+      "description": "The D-Day invasion of June 1944 that frames the game's setting.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Normandy_landings",
+          "label": "Wikipedia: Normandy landings",
+          "source": "wikipedia",
+          "note": "World War II landing operation in Europe"
+        }
+      ]
+    },
+    {
+      "name": "1917",
+      "kind": "film_tv_music",
+      "description": "World War I film joked about as an adaptation of Invasion of Normandy.",
+      "timestamp": "22:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1917_(2019_film)",
+          "label": "Wikipedia: 1917 (2019 film)",
+          "source": "wikipedia",
+          "note": "British war film directed by Sam Mendes"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "SNK's early NES game where the hosts say SNK started.",
+      "timestamp": "29:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Project X Commando",
+      "kind": "game",
+      "description": "Capcom-related fighting game where Captain Commando appears (likely Project X Zone).",
+      "timestamp": "25:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Project_X_Zone",
+          "label": "Wikipedia: Project X Zone",
+          "source": "wikipedia",
+          "note": "2012 video game"
+        }
+      ]
+    },
+    {
+      "name": "GameCube",
+      "kind": "hardware",
+      "description": "Console that Capcom vs. SNK appeared on.",
+      "timestamp": "24:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameCube",
+          "label": "Wikipedia: GameCube",
+          "source": "wikipedia",
+          "note": "Video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Ryu",
+      "kind": "other",
+      "description": "Street Fighter character named in the Capcom roster.",
+      "timestamp": "24:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ryu_(Street_Fighter)",
+          "label": "Wikipedia: Ryu (Street Fighter)",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Simon Belmont",
+      "kind": "other",
+      "description": "Castlevania hero, mentioned as Konami's rather than Capcom's.",
+      "timestamp": "24:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_Belmont",
+          "label": "Wikipedia: Simon Belmont",
+          "source": "wikipedia",
+          "note": "Castlevania series character"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Capcom fighting franchise that SNK-side players might know.",
+      "timestamp": "25:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "History Channel",
+      "kind": "other",
+      "description": "TV network where you could see armored trains.",
+      "timestamp": "18:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/History_Channel",
+          "label": "Wikipedia: History Channel",
+          "source": "wikipedia",
+          "note": "US-based international cable and satellite TV channel"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "Where the podcast is NostalgiaCast and listeners can write in.",
+      "timestamp": "30:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "Myspace",
+      "kind": "website_or_article",
+      "description": "Joke about Tom from MySpace as Mr. Google.",
+      "timestamp": "31:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Myspace",
+          "label": "Wikipedia: Myspace",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "Tom Anderson",
+      "kind": "person",
+      "description": "Myspace co-founder known as Tom from MySpace.",
+      "timestamp": "31:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tom_Anderson",
+          "label": "Wikipedia: Tom Anderson",
+          "source": "wikipedia",
+          "note": "American internet entrepreneur (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Steam",
+      "kind": "website_or_article",
+      "description": "Platform for the 2011 game also called Nostalgia.",
+      "timestamp": "31:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steam_(service)",
+          "label": "Wikipedia: Steam (service)",
+          "source": "wikipedia",
+          "note": "Video game distribution platform"
+        }
+      ]
+    }
+  ]
+}

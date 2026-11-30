@@ -1,0 +1,535 @@
+{
+  "episode": 107,
+  "title": "107 - Defender Ii",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "b68354eef589",
+  "items": [
+    {
+      "name": "Defender II",
+      "kind": "game",
+      "description": "The NES port of the 1981 arcade game Stargate, renamed Defender II, which the hosts play this episode.",
+      "timestamp": "00:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stargate_(1981_video_game)",
+          "label": "Wikipedia: Stargate (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/nes/defender-ii",
+          "label": "Defender II (NES) - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Defender_II_(NES)",
+          "label": "Defender II (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Defender_II",
+          "label": "Defender II - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Defender",
+      "kind": "game",
+      "description": "The 1981 Williams arcade shooter that Defender II closely copies; notoriously difficult.",
+      "timestamp": "01:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Defender_(video_game)",
+          "label": "Wikipedia: Defender (video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Stargate",
+      "kind": "film_tv_music",
+      "description": "The movie and TV series sharing the name, raised as a possible reason for the title change.",
+      "timestamp": "01:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stargate_(film)",
+          "label": "Wikipedia: Stargate (film)",
+          "source": "wikipedia",
+          "note": "1994 film by Roland Emmerich"
+        }
+      ]
+    },
+    {
+      "name": "Star Trek",
+      "kind": "film_tv_music",
+      "description": "Mentioned when guessing which franchise caused trouble over the Stargate name.",
+      "timestamp": "01:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Star_Trek",
+          "label": "Wikipedia: Star Trek",
+          "source": "wikipedia",
+          "note": "American science fiction media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "Cited as an arcade game that was ported to the NES much more successfully.",
+      "timestamp": "02:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Pong",
+      "kind": "game",
+      "description": "Compared to Defender as a simpler arcade game of the era.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pong",
+          "label": "Wikipedia: Pong",
+          "source": "wikipedia",
+          "note": "1972 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Compared to Defender as a simpler arcade game of the era.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Missile Command",
+      "kind": "game",
+      "description": "Another early arcade game contrasted with Defender's many moving parts.",
+      "timestamp": "03:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Missile_Command",
+          "label": "Wikipedia: Missile Command",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "The home console where one host's mom loved playing Defender.",
+      "timestamp": "03:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Williams Electronics",
+      "kind": "company",
+      "description": "The arcade and pinball maker behind Defender, Joust and Robotron.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WMS_Industries",
+          "label": "Wikipedia: WMS Industries",
+          "source": "wikipedia",
+          "note": "American gaming and amusement company"
+        }
+      ]
+    },
+    {
+      "name": "Joust",
+      "kind": "game",
+      "description": "Williams arcade game better remembered than Defender; discussed earlier in relation to Balloon Fight.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joust_(video_game)",
+          "label": "Wikipedia: Joust (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "125-joust",
+      "episode_title": "JOUST"
+    },
+    {
+      "name": "Robotron: 2084",
+      "kind": "game",
+      "description": "Another Williams arcade classic, named as one of the company's few big hits.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robotron%3A_2084",
+          "label": "Wikipedia: Robotron: 2084",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "An earlier NES episode in which Joust came up as an inspiration.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Satoru Iwata",
+      "kind": "person",
+      "description": "Late Nintendo president, said to have been inspired by Joust when working on Balloon Fight.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Satoru_Iwata",
+          "label": "Wikipedia: Satoru Iwata",
+          "source": "wikipedia",
+          "note": "Japanese video game executive (1959–2015)"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre (shmups) the hosts compare Defender to, and debate whether it belongs in.",
+      "timestamp": "05:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Asteroids",
+      "kind": "game",
+      "description": "Vector-graphics arcade game the screenshots reminded one host of, with similar momentum controls.",
+      "timestamp": "11:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Asteroids_(video_game)",
+          "label": "Wikipedia: Asteroids (video game)",
+          "source": "wikipedia",
+          "note": "1979 video game"
+        }
+      ]
+    },
+    {
+      "name": "Atari, Inc.",
+      "kind": "company",
+      "description": "Rival whose name is spelled backwards as the alien race Irata in the manual.",
+      "timestamp": "19:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari%2C_Inc.",
+          "label": "Wikipedia: Atari, Inc.",
+          "source": "wikipedia",
+          "note": "American video game developer (1972–1992)"
+        }
+      ]
+    },
+    {
+      "name": "Game Developer (Gamasutra)",
+      "kind": "website_or_article",
+      "description": "Site whose Eugene Jarvis article the host read about the making of Defender II.",
+      "timestamp": "20:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Developer_(website)",
+          "label": "Wikipedia: Game Developer (website)",
+          "source": "wikipedia",
+          "note": "Video game developer website"
+        },
+        {
+          "url": "https://www.gamedeveloper.com/pc/feature-eugeneology-an-interview-with-eugene-jarvis-",
+          "label": "Eugeneology: An Interview with Eugene Jarvis",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Eugene Jarvis",
+      "kind": "person",
+      "description": "Williams designer of Defender and Stargate, quoted on making a harder game for expert players.",
+      "timestamp": "21:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eugene_Jarvis",
+          "label": "Wikipedia: Eugene Jarvis",
+          "source": "wikipedia",
+          "note": "American video game designer (born 1955)"
+        },
+        {
+          "url": "https://www.gamedeveloper.com/pc/feature-eugeneology-an-interview-with-eugene-jarvis-",
+          "label": "Eugeneology: An Interview with Eugene Jarvis",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Nidhogg",
+      "kind": "game",
+      "description": "Indie fencing game used as an example of a game its fans love.",
+      "timestamp": "23:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nidhogg_(video_game)",
+          "label": "Wikipedia: Nidhogg (video game)",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nidhogg 2",
+      "kind": "game",
+      "description": "Sequel mentioned in a hypothetical about making a game harder for fans.",
+      "timestamp": "23:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nidhogg_2",
+          "label": "Wikipedia: Nidhogg 2",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 2 (Japan)",
+      "kind": "game",
+      "description": "Compared as another sequel made harder for players who mastered the first game, with a poison mushroom.",
+      "timestamp": "24:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.%3A_The_Lost_Levels",
+          "label": "Wikipedia: Super Mario Bros.: The Lost Levels",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The original that the Japanese sequel was designed to challenge expert players on.",
+      "timestamp": "24:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Defender 2000",
+      "kind": "game",
+      "description": "1995 Atari Jaguar 3D-effects version of the original Defender.",
+      "timestamp": "25:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Defender_2000",
+          "label": "Wikipedia: Defender 2000",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/defender-2000/3030-14898/",
+          "label": "Defender 2000 - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Atari Jaguar",
+      "kind": "hardware",
+      "description": "The console Defender 2000 was released on in 1995.",
+      "timestamp": "25:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_Jaguar",
+          "label": "Wikipedia: Atari Jaguar",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Defender (2002 video game)",
+      "kind": "game",
+      "description": "Sixth-generation console Defender with RPG elements and an open world.",
+      "timestamp": "25:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Defender_(2002_video_game)",
+          "label": "Wikipedia: Defender (2002 video game)",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sixth generation of video game consoles",
+      "kind": "event_or_term",
+      "description": "The GameCube, PS2 and Xbox era, when the 2002 Defender came out.",
+      "timestamp": "25:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sixth_generation_of_video_game_consoles",
+          "label": "Wikipedia: Sixth generation of video game consoles",
+          "source": "wikipedia",
+          "note": "Gaming generation from 1998 to 2013"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Used in a joking argument over whether arcade platformers count as shooters.",
+      "timestamp": "27:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Strike Force",
+      "kind": "game",
+      "description": "1991 arcade reimagining of Defender with simultaneous two-player play.",
+      "timestamp": "27:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Strike_Force_(video_game)",
+          "label": "Wikipedia: Strike Force (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/63118/strike-force",
+          "label": "Strike Force - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Pinball",
+      "kind": "event_or_term",
+      "description": "Williams's other big business, known for many pinball machines.",
+      "timestamp": "27:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pinball",
+          "label": "Wikipedia: Pinball",
+          "source": "wikipedia",
+          "note": "Arcade entertainment machine"
+        }
+      ],
+      "episode_key": "011-pinball",
+      "episode_title": "Pinball"
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Arcade rival that, with Atari, outpaced Williams at the time.",
+      "timestamp": "27:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Twitter",
+      "kind": "website_or_article",
+      "description": "The hosts' main way for listeners to reach the show.",
+      "timestamp": "29:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/X_(social_network)",
+          "label": "Wikipedia: X (social network)",
+          "source": "wikipedia",
+          "note": "American social networking service"
+        }
+      ]
+    },
+    {
+      "name": "GitHub",
+      "kind": "website_or_article",
+      "description": "Proposed home for text-file copies of the old website articles.",
+      "timestamp": "29:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GitHub",
+          "label": "Wikipedia: GitHub",
+          "source": "wikipedia",
+          "note": "Software development collaboration platform"
+        }
+      ]
+    },
+    {
+      "name": "Gmail",
+      "kind": "website_or_article",
+      "description": "Free email service the hosts joke about setting up for the show.",
+      "timestamp": "30:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gmail",
+          "label": "Wikipedia: Gmail",
+          "source": "wikipedia",
+          "note": "Email service provided by Google"
+        }
+      ]
+    }
+  ]
+}

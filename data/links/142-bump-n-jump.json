@@ -1,0 +1,459 @@
+{
+  "episode": 142,
+  "title": "142 - Bump 'N' Jump",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "49a374c046b1",
+  "items": [
+    {
+      "name": "Bump 'n' Jump",
+      "kind": "game",
+      "description": "The episode's game: a top-down arcade driving game by Data East where your car jumps and bumps rivals.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bump_'n'_Jump",
+          "label": "Wikipedia: Bump 'n' Jump",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587164-bump-n-jump/data",
+          "label": "Bump 'n' Jump Release Information - GameFAQs",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/9306/bump-n-jump/releases/nes/",
+          "label": "Bump 'N' Jump Releases - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/bump-n-jump/3030-5075/",
+          "label": "Bump 'N' Jump - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "The Japanese developer and publisher behind the original Bump 'n' Jump arcade game.",
+      "timestamp": "01:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Spy Hunter",
+      "kind": "game",
+      "description": "Top-down driving game compared with Bump 'n' Jump, and ranked below it in the Essential Games List chat.",
+      "timestamp": "11:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spy_Hunter",
+          "label": "Wikipedia: Spy Hunter",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/7668/spy-hunter/",
+          "label": "Spy Hunter - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "067-spy-hunter",
+      "episode_title": "Spy Hunter"
+    },
+    {
+      "name": "Mach Rider",
+      "kind": "game",
+      "description": "Nintendo's futuristic motorcycle racer, favored over Bump 'n' Jump in the Essential Games List vote.",
+      "timestamp": "29:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mach_Rider",
+          "label": "Wikipedia: Mach Rider",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587427-mach-rider",
+          "label": "Mach Rider - GameFAQs",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "026-mach-rider",
+      "episode_title": "MACH RIDER"
+    },
+    {
+      "name": "Rad Racer",
+      "kind": "game",
+      "description": "Square's 3D-style racing game, ranked highest of the driving games by one host.",
+      "timestamp": "29:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rad_Racer",
+          "label": "Wikipedia: Rad Racer",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "077-rad-racer",
+      "episode_title": "RAD RACER"
+    },
+    {
+      "name": "City Connection",
+      "kind": "game",
+      "description": "Jaleco driving game with floating roads, mentioned alongside Bump 'n' Jump's strange city design.",
+      "timestamp": "22:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/City_Connection",
+          "label": "Wikipedia: City Connection",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://tcrf.net/City_Connection_(NES)",
+          "label": "City Connection (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "101-city-connection",
+      "episode_title": "CITY CONNECTION"
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Arcade classic also ported to the NES, used as an example of playing less at home.",
+      "timestamp": "03:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Classic arcade game cited as one people fed many quarters into.",
+      "timestamp": "03:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Millipede",
+      "kind": "game",
+      "description": "Atari arcade classic named as a quarter-hungry great.",
+      "timestamp": "03:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Millipede_(video_game)",
+          "label": "Wikipedia: Millipede (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "128-millipede",
+      "episode_title": "MILLIPEDE"
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "An arcade run-and-gun whose NES port was called a weak version, with joystick aiming lost on a D-pad.",
+      "timestamp": "06:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japan's version of the NES, where Bump 'n' Jump arrived years earlier.",
+      "timestamp": "01:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Robert Moses",
+      "kind": "person",
+      "description": "The New York city planner joked about as the designer of the game's broken highways.",
+      "timestamp": "14:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Robert_Moses",
+          "label": "Wikipedia: Robert Moses",
+          "source": "wikipedia",
+          "note": "American urban planner (1888–1981)"
+        }
+      ]
+    },
+    {
+      "name": "M. C. Escher",
+      "kind": "person",
+      "description": "Artist of impossible architecture, compared to the game's bisected roads.",
+      "timestamp": "15:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/M._C._Escher",
+          "label": "Wikipedia: M. C. Escher",
+          "source": "wikipedia",
+          "note": "Dutch graphic artist (1898–1972)"
+        }
+      ]
+    },
+    {
+      "name": "Franz Kafka",
+      "kind": "person",
+      "description": "Author whose nightmarish bureaucratic worlds the hosts compared to the game's society.",
+      "timestamp": "15:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Franz_Kafka",
+          "label": "Wikipedia: Franz Kafka",
+          "source": "wikipedia",
+          "note": "German-language writer from Prague (1883–1924)"
+        }
+      ]
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "Rhythm game compared to Bump 'n' Jump because obstacles appear with little warning.",
+      "timestamp": "16:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+          "label": "Wikipedia: Guitar Hero",
+          "source": "wikipedia",
+          "note": "Series of rhythm video games"
+        }
+      ]
+    },
+    {
+      "name": "F-Zero",
+      "kind": "game",
+      "description": "Futuristic racer whose boost was compared to the jump's power cost.",
+      "timestamp": "20:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/F-Zero_(video_game)",
+          "label": "Wikipedia: F-Zero (video game)",
+          "source": "wikipedia",
+          "note": "1990 racing game"
+        }
+      ]
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "NES game remembered for repeating the same music over and over.",
+      "timestamp": "26:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "Blades of Steel",
+      "kind": "game",
+      "description": "Konami hockey game from last episode, praised for music the hosts forgot to discuss.",
+      "timestamp": "26:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blades_of_Steel",
+          "label": "Wikipedia: Blades of Steel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "144-blades-of-steel",
+      "episode_title": "BLADES OF STEEL"
+    },
+    {
+      "name": "Bionic Commando",
+      "kind": "game",
+      "description": "Capcom game from two episodes back whose music also went undiscussed.",
+      "timestamp": "26:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bionic_Commando_(1988_video_game)",
+          "label": "Wikipedia: Bionic Commando (1988 video game)",
+          "source": "wikipedia",
+          "note": "Platform game"
+        }
+      ],
+      "episode_key": "141-bionic-commando",
+      "episode_title": "Bionic Commando"
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Publisher of Blades of Steel, known for great NES music.",
+      "timestamp": "26:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Publisher of Bionic Commando and Mega Man, whose music styles are similar.",
+      "timestamp": "26:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Capcom series whose music the hosts compared to Bionic Commando's.",
+      "timestamp": "26:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Super Mario Bros.: Mario Syndrome",
+      "kind": "film_tv_music",
+      "description": "Rare 1986 Japanese Mario record from Bonus21, featured in the Super Mario Bros. / Duck Hunt episode.",
+      "timestamp": "27:11",
+      "links": [
+        {
+          "url": "https://www.mariowiki.com/Super_Mario_Bros.:_Mario_Syndrome",
+          "label": "Super Mario Bros.: Mario Syndrome - Super Mario Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong 3",
+      "kind": "game",
+      "description": "Game the hosts joked about as a favorite episode.",
+      "timestamp": "28:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+          "label": "Wikipedia: Donkey Kong 3",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "020-donkey-kong-3",
+      "episode_title": "DONKEY KONG 3"
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Next week's Halloween episode.",
+      "timestamp": "30:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Dracula",
+      "kind": "person",
+      "description": "The vampire the hosts joked about inviting to the Castlevania II episode.",
+      "timestamp": "30:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Count_Dracula",
+          "label": "Wikipedia: Count Dracula",
+          "source": "wikipedia",
+          "note": "Title character of Bram Stoker's Dracula"
+        }
+      ]
+    },
+    {
+      "name": "Halloween",
+      "kind": "event_or_term",
+      "description": "October 31st, when the Castlevania II episode airs; the hosts riff on All Hallows Eve.",
+      "timestamp": "30:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halloween",
+          "label": "Wikipedia: Halloween",
+          "source": "wikipedia",
+          "note": "Annual celebration held on 31 October"
+        }
+      ]
+    },
+    {
+      "name": "Thomas Edison",
+      "kind": "person",
+      "description": "Inventor invoked in a joke about stealing podcast ideas.",
+      "timestamp": "21:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Thomas_Edison",
+          "label": "Wikipedia: Thomas Edison",
+          "source": "wikipedia",
+          "note": "American inventor and businessman (1847–1931)"
+        }
+      ]
+    }
+  ]
+}

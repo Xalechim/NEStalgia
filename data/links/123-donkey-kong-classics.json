@@ -1,0 +1,608 @@
+{
+  "episode": 123,
+  "title": "123 - Donkey Kong Classics",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "98aa4b58f8b8",
+  "items": [
+    {
+      "name": "Donkey Kong Classics",
+      "kind": "game",
+      "description": "The NES double-feature cartridge of Donkey Kong and Donkey Kong Jr. that the hosts are covering.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Games/Donkey_Kong_Classics",
+          "label": "Donkey Kong Classics - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://mariowiki.com/Donkey_Kong_Classics",
+          "label": "Donkey Kong Classics - Super Mario Wiki",
+          "source": "other"
+        },
+        {
+          "url": "https://themushroomkingdom.net/games/dkclassics",
+          "label": "Donkey Kong Classics - The Mushroom Kingdom",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "The 1983 arcade original, and its NES port, which is one half of this cartridge.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+          "label": "Wikipedia: Donkey Kong (1981 video game)",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "The sequel where Donkey Kong is in jail and Mario is the villain; the other half of the cartridge.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "Mentioned to clarify this is not that DKC.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario",
+      "kind": "other",
+      "description": "The character called Jumpman in Donkey Kong and Mario in Donkey Kong Jr.",
+      "timestamp": "00:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console, with its Select button and black-box era games, discussed throughout.",
+      "timestamp": "03:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong 3",
+      "kind": "game",
+      "description": "The third Donkey Kong game, left off the collection and disliked by the hosts.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_3",
+          "label": "Wikipedia: Donkey Kong 3",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "020-donkey-kong-3",
+      "episode_title": "DONKEY KONG 3"
+    },
+    {
+      "name": "Donkey Kong Jr. Math",
+      "kind": "game",
+      "description": "A math game spin-off also missing from the collection.",
+      "timestamp": "10:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr._Math",
+          "label": "Wikipedia: Donkey Kong Jr. Math",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "021-donkey-kong-jr-math",
+      "episode_title": "DONKEY KONG JR. MATH"
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Joe compares the random menu idea to Togepi's Metronome move.",
+      "timestamp": "11:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Joked about as a place the yellow asterisk could appear as a character.",
+      "timestamp": "13:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Joe's joke that the yellow asterisk became the angry sun.",
+      "timestamp": "13:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Don Quixote",
+      "kind": "other",
+      "description": "The literary character some say inspired Donkey Kong, tied to the windmill joke.",
+      "timestamp": "16:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Don_Quixote",
+          "label": "Wikipedia: Don Quixote",
+          "source": "wikipedia",
+          "note": "1605–1615 novel by Miguel de Cervantes"
+        }
+      ]
+    },
+    {
+      "name": "Boundary Break",
+      "kind": "website_or_article",
+      "description": "The YouTube series that explores out-of-bounds areas of games, joked about for the menu asterisk.",
+      "timestamp": "15:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boundary_Break",
+          "label": "Wikipedia: Boundary Break",
+          "source": "wikipedia",
+          "note": "YouTube series"
+        },
+        {
+          "url": "https://shortyawards.com/11th/boundarybreak",
+          "label": "Boundary Break - Shorty Awards",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "other",
+      "description": "The Marvel hero whose red and blue colors the hosts compare to the menu palette.",
+      "timestamp": "16:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man",
+          "label": "Wikipedia: Spider-Man",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Crazy Quilt",
+      "kind": "other",
+      "description": "The DC villain whose colors the hosts say the pinkish red resembles.",
+      "timestamp": "17:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crazy_Quilt",
+          "label": "Wikipedia: Crazy Quilt",
+          "source": "wikipedia",
+          "note": "Comics character"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man (2002 film)",
+      "kind": "film_tv_music",
+      "description": "Sam Raimi's first Spider-Man film, with its pajama-like suit.",
+      "timestamp": "17:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man_(2002_film)",
+          "label": "Wikipedia: Spider-Man (2002 film)",
+          "source": "wikipedia",
+          "note": "2002 film by Sam Raimi"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The 1985 hit that made Mario Nintendo's mascot.",
+      "timestamp": "24:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario World",
+      "kind": "game",
+      "description": "Another Mario hit that overshadowed Donkey Kong.",
+      "timestamp": "24:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_World",
+          "label": "Wikipedia: Super Mario World",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong '94",
+      "kind": "game",
+      "description": "The Game Boy Donkey Kong, the next Donkey Kong game after this release.",
+      "timestamp": "24:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1994_video_game)",
+          "label": "Wikipedia: Donkey Kong (1994 video game)",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Compared as a better bundle idea: the Japanese version versus the American game.",
+      "timestamp": "25:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Super Mario Bros.: The Lost Levels",
+      "kind": "game",
+      "description": "The Japanese Super Mario Bros. 2 that Americans did not get at the time.",
+      "timestamp": "25:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.%3A_The_Lost_Levels",
+          "label": "Wikipedia: Super Mario Bros.: The Lost Levels",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros./Duck Hunt",
+      "kind": "game",
+      "description": "The popular two-in-one cartridge used as an example of bundling.",
+      "timestamp": "23:19",
+      "links": [],
+      "episode_key": "139-super-mario-bros-duck-hunt",
+      "episode_title": "SUPER MARIO BROS / DUCK HUNT"
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "The magazine whose early issue teased the return of Donkey Kong.",
+      "timestamp": "27:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Marks the start of the remake and remaster trend.",
+      "timestamp": "31:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Xbox One",
+      "kind": "hardware",
+      "description": "Paired with PS4 as the generation where remasters boomed.",
+      "timestamp": "31:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_One",
+          "label": "Wikipedia: Xbox One",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Mafia Trilogy",
+      "kind": "game",
+      "description": "The Mafia: Trilogy bundle mixing a re-release, a remaster and a remake.",
+      "timestamp": "31:37",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mafia_(series)",
+          "label": "Wikipedia: Mafia (series)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Syndicate",
+      "kind": "game",
+      "description": "The 90s squad-based shooter remade as an FPS, an unwanted remake.",
+      "timestamp": "32:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Syndicate_(2012_video_game)",
+          "label": "Wikipedia: Syndicate (2012 video game)",
+          "source": "wikipedia",
+          "note": "2012 first-person shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Silent Hill HD Collection",
+      "kind": "game",
+      "description": "The Silent Hill 2 and 3 remaster that the hosts say made the games worse.",
+      "timestamp": "32:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Hill_HD_Collection",
+          "label": "Wikipedia: Silent Hill HD Collection",
+          "source": "wikipedia",
+          "note": "2012 video game compilation"
+        }
+      ]
+    },
+    {
+      "name": "Crash Bandicoot N. Sane Trilogy",
+      "kind": "game",
+      "description": "Example of a remake with better graphics and controls.",
+      "timestamp": "33:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_N._Sane_Trilogy",
+          "label": "Wikipedia: Crash Bandicoot N. Sane Trilogy",
+          "source": "wikipedia",
+          "note": "2017 video game compilation"
+        }
+      ]
+    },
+    {
+      "name": "Ratchet & Clank (2016)",
+      "kind": "game",
+      "description": "The reimagined remake of the original Ratchet & Clank.",
+      "timestamp": "34:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank_(2016_video_game)",
+          "label": "Wikipedia: Ratchet & Clank (2016 video game)",
+          "source": "wikipedia",
+          "note": "Platform video game"
+        }
+      ]
+    },
+    {
+      "name": "Metal Gear Solid: The Twin Snakes",
+      "kind": "game",
+      "description": "Debated as a remake or its own game.",
+      "timestamp": "35:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metal_Gear_Solid%3A_The_Twin_Snakes",
+          "label": "Wikipedia: Metal Gear Solid: The Twin Snakes",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy VII Remake",
+      "kind": "game",
+      "description": "Used to discuss remakes that change genre from turn-based to action.",
+      "timestamp": "35:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Remake",
+          "label": "Wikipedia: Final Fantasy VII Remake",
+          "source": "wikipedia",
+          "note": "2020 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Hypothetical example of a tactics series turned action-adventure.",
+      "timestamp": "36:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Cloud Strife",
+      "kind": "other",
+      "description": "Final Fantasy VII hero, named as part of the series identity.",
+      "timestamp": "37:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cloud_Strife",
+          "label": "Wikipedia: Cloud Strife",
+          "source": "wikipedia",
+          "note": "Protagonist in Final Fantasy VII"
+        }
+      ]
+    },
+    {
+      "name": "Midgar",
+      "kind": "other",
+      "description": "The city in Final Fantasy VII.",
+      "timestamp": "37:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Midgar",
+          "label": "Wikipedia: Midgar",
+          "source": "wikipedia",
+          "note": "Fictional city in Final Fantasy VII"
+        }
+      ]
+    },
+    {
+      "name": "Chrono Trigger",
+      "kind": "game",
+      "description": "Discussed as a game with several remaster and re-release versions, including the DS one.",
+      "timestamp": "39:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chrono_Trigger",
+          "label": "Wikipedia: Chrono Trigger",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Elder Scrolls V: Skyrim",
+      "kind": "game",
+      "description": "Example of a game re-released on every generation.",
+      "timestamp": "39:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Elder_Scrolls_V%3A_Skyrim",
+          "label": "Wikipedia: The Elder Scrolls V: Skyrim",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Shadow of the Colossus",
+      "kind": "game",
+      "description": "Example of a remake that kept the game mostly intact.",
+      "timestamp": "42:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus_(2018_video_game)",
+          "label": "Wikipedia: Shadow of the Colossus (2018 video game)",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "NEStalgia's running list of essential NES games, voted on at the end.",
+      "timestamp": "43:43",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "game",
+      "description": "Next week's NES game, based on the film.",
+      "timestamp": "45:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+          "label": "Wikipedia: Ghostbusters (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Ghostbusters (franchise)",
+      "kind": "film_tv_music",
+      "description": "The film series the hosts say everyone loves.",
+      "timestamp": "46:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters",
+          "label": "Wikipedia: Ghostbusters",
+          "source": "wikipedia",
+          "note": "1984 American film"
+        }
+      ]
+    }
+  ]
+}

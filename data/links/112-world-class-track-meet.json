@@ -1,0 +1,1017 @@
+{
+  "episode": 112,
+  "title": "112 - World Class Track Meet",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "74fa914a26bd",
+  "items": [
+    {
+      "name": "World Class Track Meet",
+      "kind": "game",
+      "description": "The episode's game: the Power Pad track game, a rebrand of Stadium Events, later bundled with Super Mario Bros. and Duck Hunt.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://niwanetwork.org/wiki/World_Class_Track_Meet",
+          "label": "World Class Track Meet (NIWA)",
+          "source": "other"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Super_Mario_Bros_Duck_Hunt_World_Class_Track_Meet/Releases",
+          "label": "Super Mario Bros. / Duck Hunt / World Class Track Meet releases (Giant Bomb)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Stadium Events",
+      "kind": "game",
+      "description": "The original Bandai release of the same game, pulled from shelves and now extremely rare and valuable.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stadium_Events",
+          "label": "Wikipedia: Stadium Events",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/19066",
+          "label": "Stadium Events (MobyGames)",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/stadium-events/3030-7309/",
+          "label": "Stadium Events (Giant Bomb)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "069-stadium-events",
+      "episode_title": "STADIUM EVENTS"
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "The floor mat controller Nintendo bought from Bandai, used by this game.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        },
+        {
+          "url": "https://giantbomb.com/power-pad/3015-2753/",
+          "label": "Power Pad (Giant Bomb)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Family Fun Fitness",
+      "kind": "hardware",
+      "description": "Bandai's original name for the mat that Nintendo rebranded as the Power Pad.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "The company that first released Stadium Events and the Family Fun Fitness pad.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo",
+      "kind": "company",
+      "description": "The company that bought the pad and games from Bandai and rebranded them.",
+      "timestamp": "02:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo",
+          "label": "Wikipedia: Nintendo",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. / Duck Hunt / World Class Track Meet",
+      "kind": "game",
+      "description": "The later three-in-one cartridge that packed this game in with two essential titles.",
+      "timestamp": "00:50",
+      "links": [
+        {
+          "url": "https://giantbomb.com/wiki/Games/Super_Mario_Bros_Duck_Hunt_World_Class_Track_Meet/Releases",
+          "label": "Super Mario Bros. / Duck Hunt / World Class Track Meet (Giant Bomb)",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "416-super-mario-bros-duck-hunt-world-class-track-meet",
+      "episode_title": "Super Mario Bros/Duck Hunt/World Class Track Meet"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The NES pack-in classic; a sealed copy sold for a huge sum to an art collector.",
+      "timestamp": "00:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "The Zapper game packaged on the same cartridge as this game and Super Mario Bros.",
+      "timestamp": "00:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The light gun mentioned as part of the NES bundle and still getting game releases.",
+      "timestamp": "01:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "Nintendo's toy robot accessory, never officially canceled yet with no new games since early on.",
+      "timestamp": "01:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "Gyromite",
+      "kind": "game",
+      "description": "One of the two games for R.O.B., possibly bundled with it.",
+      "timestamp": "19:51",
+      "links": [],
+      "episode_key": "007-gyromite",
+      "episode_title": "GYROMITE"
+    },
+    {
+      "name": "Guitar Hero",
+      "kind": "game",
+      "description": "Mike put stickers on his Guitar Hero guitar and regretted it.",
+      "timestamp": "01:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guitar_Hero",
+          "label": "Wikipedia: Guitar Hero",
+          "source": "wikipedia",
+          "note": "Series of rhythm video games"
+        }
+      ]
+    },
+    {
+      "name": "Power Glove",
+      "kind": "hardware",
+      "description": "Nintendo's later glove controller, suggested as the reason for the Power Pad name.",
+      "timestamp": "02:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Glove",
+          "label": "Wikipedia: Power Glove",
+          "source": "wikipedia",
+          "note": "Controller accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "Humble Bundle",
+      "kind": "company",
+      "description": "Mentioned as how Mike accidentally buys games he already owns.",
+      "timestamp": "04:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Humble_Bundle",
+          "label": "Wikipedia: Humble Bundle",
+          "source": "wikipedia",
+          "note": "Digital storefront company selling video games and e-books"
+        }
+      ]
+    },
+    {
+      "name": "Steam",
+      "kind": "website_or_article",
+      "description": "The PC storefront where Mike rebought a game he already owned.",
+      "timestamp": "04:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steam_(service)",
+          "label": "Wikipedia: Steam (service)",
+          "source": "wikipedia",
+          "note": "Video game distribution platform"
+        }
+      ]
+    },
+    {
+      "name": "Sotheby's",
+      "kind": "company",
+      "description": "The auction house joked about in a conspiracy theory about art and the wealthy.",
+      "timestamp": "06:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sotheby's",
+          "label": "Wikipedia: Sotheby's",
+          "source": "wikipedia",
+          "note": "International auction house"
+        }
+      ]
+    },
+    {
+      "name": "Heritage Auctions",
+      "kind": "company",
+      "description": "The auction house selling the Nintendo PlayStation prototype at the time of recording.",
+      "timestamp": "06:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Heritage_Auctions",
+          "label": "Wikipedia: Heritage Auctions",
+          "source": "wikipedia",
+          "note": "American fine art and collectibles auction house"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo PlayStation",
+      "kind": "hardware",
+      "description": "The cancelled Super Nintendo CD add-on prototype with Sony, found and auctioned for hundreds of thousands of dollars.",
+      "timestamp": "06:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_NES_CD-ROM",
+          "label": "Wikipedia: Super NES CD-ROM",
+          "source": "wikipedia",
+          "note": "Unreleased video game platform"
+        },
+        {
+          "url": "https://kotaku.com/nintendo-play-station-sells-at-auction-for-360-000-1842154345",
+          "label": "Nintendo Play Station sells at auction (Kotaku)",
+          "source": "other"
+        },
+        {
+          "url": "https://www.syfy.com/syfy-wire/rare-nintendo-sony-console-auction",
+          "label": "Nintendo Play Station prototype auction (Syfy Wire)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Sony",
+      "kind": "company",
+      "description": "The partner that left the Nintendo CD project and made its own PlayStation.",
+      "timestamp": "07:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sony",
+          "label": "Wikipedia: Sony",
+          "source": "wikipedia",
+          "note": "Japanese multinational conglomerate"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Sony's console born from the abandoned Nintendo partnership.",
+      "timestamp": "07:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "Nintendo's later console, which used cartridges instead of CDs.",
+      "timestamp": "07:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Action Comics #1",
+      "kind": "other",
+      "description": "The comic with Superman's first appearance, used as an example of a collectible worth millions.",
+      "timestamp": "09:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Action_Comics_1",
+          "label": "Wikipedia: Action Comics 1",
+          "source": "wikipedia",
+          "note": "Comic book"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog 3",
+      "kind": "game",
+      "description": "Cited for its community of prototype collectors who play many early versions.",
+      "timestamp": "12:57",
+      "links": [],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Destiny 2",
+      "kind": "game",
+      "description": "Used as an example of an online game that may be hard to play in 2100.",
+      "timestamp": "13:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Destiny_2",
+          "label": "Wikipedia: Destiny 2",
+          "source": "wikipedia",
+          "note": "2017 video game by Bungie"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy XI",
+      "kind": "game",
+      "description": "A decades-old MMORPG that still gets updates and players.",
+      "timestamp": "13:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_XI",
+          "label": "Wikipedia: Final Fantasy XI",
+          "source": "wikipedia",
+          "note": "2002 video game"
+        }
+      ]
+    },
+    {
+      "name": "Final Fantasy XIV",
+      "kind": "game",
+      "description": "The newer, very popular Final Fantasy MMORPG.",
+      "timestamp": "13:43",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "Essential",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "NES Advantage",
+      "kind": "hardware",
+      "description": "Nintendo's large arcade-style joystick controller for serious players.",
+      "timestamp": "19:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Advantage",
+          "label": "Wikipedia: NES Advantage",
+          "source": "wikipedia",
+          "note": "Accessory for the Nintendo Entertainment System"
+        },
+        {
+          "url": "https://tedium.co/2020/07/28/nes-advantage-history/",
+          "label": "NES Advantage history (Tedium)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Xbox Elite Wireless Controller",
+      "kind": "hardware",
+      "description": "The premium Xbox controller compared with the NES Advantage as a pro-player upgrade.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Xbox_Wireless_Controller",
+          "label": "Wikipedia: Xbox Wireless Controller",
+          "source": "wikipedia",
+          "note": "Primary game controller for the Xbox platform"
+        }
+      ]
+    },
+    {
+      "name": "Fight stick",
+      "kind": "event_or_term",
+      "description": "USB arcade-style joystick controllers, the modern descendant of the NES Advantage.",
+      "timestamp": "20:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arcade_controller",
+          "label": "Wikipedia: Arcade controller",
+          "source": "wikipedia",
+          "note": "Video game input device"
+        }
+      ]
+    },
+    {
+      "name": "DualShock",
+      "kind": "hardware",
+      "description": "The PlayStation controller that shaped how Mike holds a controller.",
+      "timestamp": "21:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DualShock",
+          "label": "Wikipedia: DualShock",
+          "source": "wikipedia",
+          "note": "Line of gamepads developed by Sony"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Accessories/NES_Max",
+          "label": "NES Max (Giant Bomb)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NES Max",
+      "kind": "hardware",
+      "description": "A 1988 Nintendo controller with a sliding disk and turbo buttons that the hosts found odd looking.",
+      "timestamp": "22:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Nintendo_Entertainment_System_accessories",
+          "label": "Wikipedia: List of Nintendo Entertainment System accessories",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Nintendo GameCube",
+      "kind": "hardware",
+      "description": "Its analog stick was compared with the NES Max joystick.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameCube",
+          "label": "Wikipedia: GameCube",
+          "source": "wikipedia",
+          "note": "Video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 3DS",
+      "kind": "hardware",
+      "description": "Its Circle Pad was compared with the NES Max stick.",
+      "timestamp": "23:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+          "label": "Wikipedia: Nintendo 3DS",
+          "source": "wikipedia",
+          "note": "Handheld game console"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "The 1980 arcade hit the hosts wished would come to the NES.",
+      "timestamp": "25:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Its infamous Pac-Man port was cited as a worry for NES versions.",
+      "timestamp": "26:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "The 1987 arcade original, which never got an NES port.",
+      "timestamp": "26:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter 2010: The Final Fight",
+      "kind": "game",
+      "description": "The odd Capcom NES game, due in 1990, that Mike teased to Sean.",
+      "timestamp": "26:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_2010%3A_The_Final_Fight",
+          "label": "Wikipedia: Street Fighter 2010: The Final Fight",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "376-street-fighter-2010-the-final-fight",
+      "episode_title": "Street Fighter 2010: The Final Fight"
+    },
+    {
+      "name": "R-Type",
+      "kind": "game",
+      "description": "Irem's arcade shmup that never officially came to the NES.",
+      "timestamp": "27:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R-Type",
+          "label": "Wikipedia: R-Type",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "The developer of R-Type.",
+      "timestamp": "28:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "Sid Meier's Pirates!",
+      "kind": "game",
+      "description": "A PC game that would reach the NES in 1991.",
+      "timestamp": "29:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sid_Meier's_Pirates!",
+          "label": "Wikipedia: Sid Meier's Pirates!",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sega Master System",
+      "kind": "hardware",
+      "description": "Sega's 8-bit rival console, weak in North America but strong in Europe and Brazil.",
+      "timestamp": "30:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_System",
+          "label": "Wikipedia: Master System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Fantasy Zone",
+      "kind": "game",
+      "description": "One of the Master System's big hitters.",
+      "timestamp": "32:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fantasy_Zone",
+          "label": "Wikipedia: Fantasy Zone",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Alex Kidd in Miracle World",
+      "kind": "game",
+      "description": "A flagship Master System platformer.",
+      "timestamp": "32:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alex_Kidd_in_Miracle_World",
+          "label": "Wikipedia: Alex Kidd in Miracle World",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Space Harrier",
+      "kind": "game",
+      "description": "A Sega arcade shooter ported to the Master System.",
+      "timestamp": "32:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Harrier",
+          "label": "Wikipedia: Space Harrier",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wonder Boy",
+      "kind": "game",
+      "description": "A Master System platformer listed among its best.",
+      "timestamp": "32:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wonder_Boy_(video_game)",
+          "label": "Wikipedia: Wonder Boy (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Out Run",
+      "kind": "game",
+      "description": "Sega's racing classic, also on the Master System.",
+      "timestamp": "32:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Out_Run",
+          "label": "Wikipedia: Out Run",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "After Burner",
+      "kind": "game",
+      "description": "A Sega arcade flight shooter on the Master System.",
+      "timestamp": "32:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/After_Burner",
+          "label": "Wikipedia: After Burner",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "TurboGrafx-16",
+      "kind": "hardware",
+      "description": "The North American name of the PC Engine, which launched in Japan in 1987 and used an 8-bit CPU.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+          "label": "Wikipedia: TurboGrafx-16",
+          "source": "wikipedia",
+          "note": "Fourth-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Already out in Japan and eagerly awaited by American players.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Out in Japan as Dracula II, not yet in North America.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Out in Japan, with no JRPG audience in North America yet.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Dragon Quest",
+      "kind": "game",
+      "description": "Known in North America as Dragon Warrior.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ultima",
+      "kind": "game",
+      "description": "The computer RPG series that defined the genre for Western players.",
+      "timestamp": "35:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ultima_(series)",
+          "label": "Wikipedia: Ultima (series)",
+          "source": "wikipedia",
+          "note": "Role-playing video game series"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 2 (Japan)",
+      "kind": "game",
+      "description": "The Japan-only sequel North America never got as such.",
+      "timestamp": "36:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.%3A_The_Lost_Levels",
+          "label": "Wikipedia: Super Mario Bros.: The Lost Levels",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Rygar",
+      "kind": "game",
+      "description": "The game Sean wants more of, but better.",
+      "timestamp": "38:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rygar",
+          "label": "Wikipedia: Rygar",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "050-rygar",
+      "episode_title": "RYGAR"
+    },
+    {
+      "name": "Raid on Bungeling Bay",
+      "kind": "game",
+      "description": "An experimental early NES game Sean wants more like.",
+      "timestamp": "38:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        }
+      ],
+      "episode_key": "063-raid-on-bungeling-bay",
+      "episode_title": "RAID ON BUNGELING BAY"
+    },
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "A mid-1987 oddity from a small team.",
+      "timestamp": "39:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "066-spelunker",
+      "episode_title": "SPELUNKER"
+    },
+    {
+      "name": "Jaws",
+      "kind": "game",
+      "description": "An NES game the hosts like despite its reputation.",
+      "timestamp": "39:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jaws_(video_game)",
+          "label": "Wikipedia: Jaws (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "081-jaws",
+      "episode_title": "JAWS"
+    },
+    {
+      "name": "Karnov",
+      "kind": "game",
+      "description": "An example of a Mario-inspired NES game.",
+      "timestamp": "40:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karnov",
+          "label": "Wikipedia: Karnov",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "090-karnov",
+      "episode_title": "KARNOV"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "A successful series with Mario-like lineage.",
+      "timestamp": "40:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Color a Dinosaur",
+      "kind": "game",
+      "description": "Upcoming episode about a coloring game that is the hosts' joke low point.",
+      "timestamp": "43:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Color_a_Dinosaur",
+          "label": "Wikipedia: Color a Dinosaur",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Adventure Island",
+      "kind": "game",
+      "description": "Next week's game, made by Hudson Soft.",
+      "timestamp": "44:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventure_Island_(video_game)",
+          "label": "Wikipedia: Adventure Island (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "113-adventure-island",
+      "episode_title": "Adventure Island"
+    },
+    {
+      "name": "Hudson Soft",
+      "kind": "company",
+      "description": "Developer of Adventure Island.",
+      "timestamp": "44:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hudson_Soft",
+          "label": "Wikipedia: Hudson Soft",
+          "source": "wikipedia",
+          "note": "Japanese video game development and publishing company"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "game",
+      "description": "An upcoming NES game episode.",
+      "timestamp": "44:43",
+      "links": [],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Lee Trevino's Fighting Golf",
+      "kind": "game",
+      "description": "An upcoming NES game episode.",
+      "timestamp": "44:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fighting_Golf",
+          "label": "Wikipedia: Fighting Golf",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "118-lee-trevinos-fighting-golf",
+      "episode_title": "LEE TREVINO'S FIGHTING GOLF"
+    },
+    {
+      "name": "Donkey Kong Classics",
+      "kind": "game",
+      "description": "Episode 123 covers it, a compilation of three games already played.",
+      "timestamp": "44:43",
+      "links": [],
+      "episode_key": "123-donkey-kong-classics",
+      "episode_title": "DONKEY KONG CLASSICS"
+    },
+    {
+      "name": "Antiques Roadshow",
+      "kind": "film_tv_music",
+      "description": "A show Mike watches to establish a baseline of what entertains him.",
+      "timestamp": "46:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Antiques_Roadshow_(American_TV_program)",
+          "label": "Wikipedia: Antiques Roadshow (American TV program)",
+          "source": "wikipedia",
+          "note": "American television program"
+        }
+      ]
+    }
+  ]
+}

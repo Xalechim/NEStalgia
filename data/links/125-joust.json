@@ -1,0 +1,440 @@
+{
+  "episode": 125,
+  "title": "125 - Joust",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "6c9dc9dc7b0d",
+  "items": [
+    {
+      "name": "Joust",
+      "kind": "game",
+      "description": "The episode's game: the NES port of Williams' arcade classic, where a knight on a flying ostrich bops vultures.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joust_(video_game)",
+          "label": "Wikipedia: Joust (video game)",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/nes/joust",
+          "label": "Joust (NES) - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://Www.giantbomb.com/joust/3030-11689/releases/",
+          "label": "Joust releases - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.gamesdatabase.org/game/nintendo-nes/joust",
+          "label": "Joust (NES) - Games Database",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Balloon Fight",
+      "kind": "game",
+      "description": "Nintendo's similar flapping-fighter game, covered earlier and compared constantly to Joust.",
+      "timestamp": "02:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Fight",
+          "label": "Wikipedia: Balloon Fight",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "024-balloon-fight",
+      "episode_title": "BALLOON FIGHT"
+    },
+    {
+      "name": "Balloon Kid",
+      "kind": "game",
+      "description": "The Game Boy spin-off of Balloon Fight, mentioned as the franchise's only follow-up.",
+      "timestamp": "04:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Balloon_Kid",
+          "label": "Wikipedia: Balloon Kid",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Satoru Iwata",
+      "kind": "person",
+      "description": "Programmed both the NES Joust and Balloon Fight, but kept Joust faithful to the arcade game.",
+      "timestamp": "12:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Satoru_Iwata",
+          "label": "Wikipedia: Satoru Iwata",
+          "source": "wikipedia",
+          "note": "Japanese video game executive (1959–2015)"
+        }
+      ]
+    },
+    {
+      "name": "John Newcomer",
+      "kind": "person",
+      "description": "Creator of the original Joust arcade game; Joe reads a quote about wanting to break new ground.",
+      "timestamp": "25:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/John_Newcomer",
+          "label": "Wikipedia: John Newcomer",
+          "source": "wikipedia",
+          "note": "American game designer"
+        },
+        {
+          "url": "https://www.pluralsight.com/resources/blog/software-development/interview-legendary-game-designer-john-newcomer",
+          "label": "Interview with game designer John Newcomer",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Joust 2: Survival of the Fittest",
+      "kind": "game",
+      "description": "The 1986 arcade sequel with better graphics, a griffin, and changing stage layouts.",
+      "timestamp": "28:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Joust_2%3A_Survival_of_the_Fittest",
+          "label": "Wikipedia: Joust 2: Survival of the Fittest",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Joust 3D",
+      "kind": "game",
+      "description": "A canceled 3D Joust game, which Joe screen-shared and compared to Panzer Dragoon.",
+      "timestamp": "29:10",
+      "links": [
+        {
+          "url": "https://www.unseen64.net/?p=63390",
+          "label": "Joust X [Nintendo 64 - Cancelled] - Unseen64",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Joust movie",
+      "kind": "film_tv_music",
+      "description": "A film adaptation Midway optioned in 2007, pitched as Gladiator meets Mad Max.",
+      "timestamp": "29:45",
+      "links": [
+        {
+          "url": "https://pro.imdb.com/title/tt1098350",
+          "label": "Joust (in development) - IMDbPro",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Midway Games",
+      "kind": "company",
+      "description": "The arcade company behind Joust, which the hosts note went defunct in 2010.",
+      "timestamp": "29:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Midway_Games",
+          "label": "Wikipedia: Midway Games",
+          "source": "wikipedia",
+          "note": "American video game company"
+        }
+      ]
+    },
+    {
+      "name": "Williams Electronics",
+      "kind": "company",
+      "description": "The Midway-Bally lineage behind the original Joust arcade game, which the hosts try to untangle.",
+      "timestamp": "36:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WMS_Industries",
+          "label": "Wikipedia: WMS Industries",
+          "source": "wikipedia",
+          "note": "American gaming and amusement company"
+        }
+      ]
+    },
+    {
+      "name": "A Knight's Tale",
+      "kind": "film_tv_music",
+      "description": "The Heath Ledger film one host uses as his only reference for medieval jousting.",
+      "timestamp": "01:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Knight's_Tale",
+          "label": "Wikipedia: A Knight's Tale",
+          "source": "wikipedia",
+          "note": "2001 film by Brian Helgeland"
+        }
+      ]
+    },
+    {
+      "name": "Heath Ledger",
+      "kind": "person",
+      "description": "Star of A Knight's Tale, cited as the jousting reference.",
+      "timestamp": "01:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Heath_Ledger",
+          "label": "Wikipedia: Heath Ledger",
+          "source": "wikipedia",
+          "note": "Australian actor (1979–2008)"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Cited as an arcade game where you can't control speed.",
+      "timestamp": "11:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Cited as an arcade game locked to one direction of movement.",
+      "timestamp": "11:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Galaga",
+      "kind": "game",
+      "description": "Another fixed-movement arcade classic compared to Joust.",
+      "timestamp": "11:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Galaxian",
+      "kind": "game",
+      "description": "Galaga's predecessor, mentioned alongside it.",
+      "timestamp": "11:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaxian",
+          "label": "Wikipedia: Galaxian",
+          "source": "wikipedia",
+          "note": "1979 video game"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong",
+      "kind": "game",
+      "description": "Called technically a platformer too, though you can't control speed.",
+      "timestamp": "11:14",
+      "links": [],
+      "episode_key": "018-donkey-kong",
+      "episode_title": "DONKEY KONG"
+    },
+    {
+      "name": "The King of Kong: A Fistful of Quarters",
+      "kind": "film_tv_music",
+      "description": "The arcade high-score documentary, joked about if Pac-Man had gears.",
+      "timestamp": "11:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_King_of_Kong",
+          "label": "Wikipedia: The King of Kong",
+          "source": "wikipedia",
+          "note": "2007 documentary by Seth Gordon"
+        }
+      ]
+    },
+    {
+      "name": "Gladiator",
+      "kind": "film_tv_music",
+      "description": "The Best Picture winner named in the Joust movie pitch.",
+      "timestamp": "29:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
+          "label": "Wikipedia: Gladiator (2000 film)",
+          "source": "wikipedia",
+          "note": "Film by Ridley Scott"
+        }
+      ]
+    },
+    {
+      "name": "Mad Max",
+      "kind": "film_tv_music",
+      "description": "The film franchise in the Joust pitch, and the name Mag Max resembles.",
+      "timestamp": "29:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max",
+          "label": "Wikipedia: Mad Max",
+          "source": "wikipedia",
+          "note": "Australian media franchise"
+        }
+      ],
+      "episode_key": "343-mad-max",
+      "episode_title": "Mad Max"
+    },
+    {
+      "name": "Mad Max Beyond Thunderdome",
+      "kind": "film_tv_music",
+      "description": "Joe says the pitch is basically this film.",
+      "timestamp": "30:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mad_Max_Beyond_Thunderdome",
+          "label": "Wikipedia: Mad Max Beyond Thunderdome",
+          "source": "wikipedia",
+          "note": "1985 Australian post-apocalyptic action film"
+        }
+      ]
+    },
+    {
+      "name": "Dennis Quaid",
+      "kind": "person",
+      "description": "Actor said to be attached to the planned Joust movie.",
+      "timestamp": "30:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dennis_Quaid",
+          "label": "Wikipedia: Dennis Quaid",
+          "source": "wikipedia",
+          "note": "American actor (born 1954)"
+        }
+      ]
+    },
+    {
+      "name": "Panzer Dragoon",
+      "kind": "game",
+      "description": "Compared to the look of the canceled Joust 3D.",
+      "timestamp": "29:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Panzer_Dragoon",
+          "label": "Wikipedia: Panzer Dragoon",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo 64",
+      "kind": "hardware",
+      "description": "The console the canceled Joust 3D was planned for.",
+      "timestamp": "29:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_64",
+          "label": "Wikipedia: Nintendo 64",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Bubsy 3D",
+      "kind": "game",
+      "description": "Joe's low expectation for what Joust 3D would look like.",
+      "timestamp": "29:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bubsy_3D",
+          "label": "Wikipedia: Bubsy 3D",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "game",
+      "description": "An earlier episode about movie tie-in planning, recalled when discussing the Joust movie.",
+      "timestamp": "31:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+          "label": "Wikipedia: Ghostbusters (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Milon's Secret Castle",
+      "kind": "game",
+      "description": "NES game joked about as a future open-world remake.",
+      "timestamp": "37:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Milon's_Secret_Castle",
+          "label": "Wikipedia: Milon's Secret Castle",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "119-milons-secret-castle",
+      "episode_title": "MILON'S SECRET CASTLE"
+    },
+    {
+      "name": "Mag Max",
+      "kind": "game",
+      "description": "Next week's episode game, not to be confused with Mad Max.",
+      "timestamp": "37:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MagMax",
+          "label": "Wikipedia: MagMax",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "126-magmax",
+      "episode_title": "MAGMAX"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "31:52",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}
