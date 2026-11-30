@@ -1,0 +1,408 @@
+{
+  "episode": 288,
+  "title": "288 - Kid Kool",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "ffea6b61e36c",
+  "items": [
+    {
+      "name": "Kid Kool and the Quest for the Seven Wonder Herbs",
+      "kind": "game",
+      "description": "This week's game: a speed-focused NES platformer where a boy races to gather seven herbs to cure the king.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Kool",
+          "label": "Wikipedia: Kid Kool",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/kid-kool/",
+          "label": "Kid Kool - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/23449/kid-kool-and-the-quest-for-the-seven-wonder-herbs/",
+          "label": "Kid Kool and the Quest for the Seven Wonder Herbs - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Kid%20Kool%20and%20the%20Quest%20for%20the%20Seven%20Wonder%20Herbs%20%28USA%29_text.pdf",
+          "label": "Kid Kool manual (Internet Archive)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Vic Tokai",
+      "kind": "company",
+      "description": "The developer and publisher of Kid Kool, which Mike calls a friend of the show.",
+      "timestamp": "01:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tokai_Communications",
+          "label": "Wikipedia: Tokai Communications",
+          "source": "wikipedia",
+          "note": "Japanese telecommunications company"
+        },
+        {
+          "url": "https://www.mobygames.com/company/295/vic-tokai-inc/",
+          "label": "Vic Tokai Inc - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Jack Nicklaus' Greatest 18 Holes of Major Championship Golf",
+      "kind": "game",
+      "description": "An earlier episode's game, also making bold claims on its box; its power meter is compared to Kid Kool's momentum.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jack_Nicklaus'_Greatest_18_Holes_of_Major_Championship_Golf",
+          "label": "Wikipedia: Jack Nicklaus' Greatest 18 Holes of Major Championship Golf",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "287-jack-nicklaus-greatest-18-holes-of-major-championship-golf",
+      "episode_title": "Jack Nicklaus' Greatest 18 Holes of Major Championship Golf"
+    },
+    {
+      "name": "Chubby Cherub",
+      "kind": "game",
+      "description": "An earlier NES game that Kid Kool resembles visually, though it came out four years earlier.",
+      "timestamp": "01:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chubby_Cherub",
+          "label": "Wikipedia: Chubby Cherub",
+          "source": "wikipedia",
+          "note": "1985 video game based on Obake no Q-Tarō"
+        }
+      ],
+      "episode_key": "029-chubby-cherub",
+      "episode_title": "CHUBBY CHERUB"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "The platformer Kid Kool imitates, especially its momentum-based jumping and stomping enemies.",
+      "timestamp": "01:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "The Mario game Kid Kool seems to copy most; it is on the Essential Games List.",
+      "timestamp": "02:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Already released when Kid Kool arrived; it advanced momentum physics with the P-meter and flight.",
+      "timestamp": "10:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Super Mario Bros.: The Lost Levels",
+      "kind": "game",
+      "description": "The Japanese Super Mario Bros. 2, whose poison mushroom was disliked and dropped for years.",
+      "timestamp": "16:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.%3A_The_Lost_Levels",
+          "label": "Wikipedia: Super Mario Bros.: The Lost Levels",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Used as an example of an action platformer in a different realm from Mario.",
+      "timestamp": "11:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Goomba",
+      "kind": "other",
+      "description": "The Mario enemy stomped to defeat; compared to Kid Kool's enemies that need two hits.",
+      "timestamp": "03:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goomba",
+          "label": "Wikipedia: Goomba",
+          "source": "wikipedia",
+          "note": "Super Mario character"
+        }
+      ]
+    },
+    {
+      "name": "Mario Maker",
+      "kind": "game",
+      "description": "Joe mentions invisible knock-back blocks in the Mario Maker style, jokingly said to originate here.",
+      "timestamp": "28:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Maker",
+          "label": "Wikipedia: Super Mario Maker",
+          "source": "wikipedia",
+          "note": "2015 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon Gold and Silver",
+      "kind": "game",
+      "description": "Cited as a game with an in-game clock and day-night cycle, like Kid Kool's one-hour day.",
+      "timestamp": "19:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+          "label": "Wikipedia: Pokémon Gold and Silver",
+          "source": "wikipedia",
+          "note": "1999 video games"
+        }
+      ]
+    },
+    {
+      "name": "Metroid",
+      "kind": "game",
+      "description": "Compared for its fast-completion ending revealing Samus without armor, done without a visible clock.",
+      "timestamp": "19:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+          "label": "Wikipedia: Metroid (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "057-metroid",
+      "episode_title": "METROID"
+    },
+    {
+      "name": "Samus Aran",
+      "kind": "other",
+      "description": "Metroid's heroine, revealed in a bathing suit for beating the game fast.",
+      "timestamp": "19:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Samus_Aran",
+          "label": "Wikipedia: Samus Aran",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Ratchet & Clank",
+      "kind": "game",
+      "description": "Wiki's backpack-riding partnership with Kid Kool is likened to this duo.",
+      "timestamp": "17:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ratchet_%26_Clank",
+          "label": "Wikipedia: Ratchet & Clank",
+          "source": "wikipedia",
+          "note": "Series of platform video games"
+        }
+      ]
+    },
+    {
+      "name": "Banjo-Kazooie",
+      "kind": "game",
+      "description": "A backpack-partner duo joked to come after Kid Kool and Wiki.",
+      "timestamp": "17:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Banjo-Kazooie",
+          "label": "Wikipedia: Banjo-Kazooie",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Creepypasta",
+      "kind": "event_or_term",
+      "description": "Internet horror stories; the voodoo-like doll item feels oddly adjacent to them.",
+      "timestamp": "16:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Creepypasta",
+          "label": "Wikipedia: Creepypasta",
+          "source": "wikipedia",
+          "note": "Horror-related media shared around the Internet"
+        }
+      ]
+    },
+    {
+      "name": "Hostile architecture",
+      "kind": "event_or_term",
+      "description": "Design meant to discourage use; Sean compares the game's obstacles to it.",
+      "timestamp": "25:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hostile_architecture",
+          "label": "Wikipedia: Hostile architecture",
+          "source": "wikipedia",
+          "note": "Civic design intended to exclude certain populations"
+        }
+      ]
+    },
+    {
+      "name": "Psycho Fox",
+      "kind": "game",
+      "description": "A Master System platformer by the same developer with similar mechanics, described as loosely related.",
+      "timestamp": "35:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Psycho_Fox",
+          "label": "Wikipedia: Psycho Fox",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "DecapAttack",
+      "kind": "game",
+      "description": "A Genesis platformer by the same developer with similar mechanics, a loose spiritual successor.",
+      "timestamp": "35:55",
+      "links": [
+        {
+          "url": "https://segaretro.org/Psycho_Fox",
+          "label": "Psycho Fox - Sega Retro",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Sega Master System",
+      "kind": "hardware",
+      "description": "The console Psycho Fox was released on.",
+      "timestamp": "36:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_System",
+          "label": "Wikipedia: Master System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Genesis",
+      "kind": "hardware",
+      "description": "The console Decap Attack was released on.",
+      "timestamp": "36:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Genesis",
+          "label": "Wikipedia: Sega Genesis",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega",
+      "kind": "company",
+      "description": "Publisher of Psycho Fox and Decap Attack.",
+      "timestamp": "35:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega",
+          "label": "Wikipedia: Sega",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "36:56",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Magic Johnson's Fast Break",
+      "kind": "game",
+      "description": "Next week's game.",
+      "timestamp": "40:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson's_Fast_Break",
+          "label": "Wikipedia: Magic Johnson's Fast Break",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "289-magic-johnsons-fast-break",
+      "episode_title": "Magic Johnson's Fast Break"
+    },
+    {
+      "name": "Magic Johnson",
+      "kind": "person",
+      "description": "Basketball star the next game is named after; the hosts joke about how to pronounce his last name.",
+      "timestamp": "40:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson",
+          "label": "Wikipedia: Magic Johnson",
+          "source": "wikipedia",
+          "note": "American basketball player and entrepreneur (born 1959)"
+        }
+      ]
+    }
+  ]
+}

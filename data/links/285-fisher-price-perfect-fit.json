@@ -1,0 +1,443 @@
+{
+  "episode": 285,
+  "title": "285 - Fisher Price Perfect Fit",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "3c1aed85f0f0",
+  "items": [
+    {
+      "name": "Fisher-Price Perfect Fit",
+      "kind": "game",
+      "description": "This episode's game: a shape-matching NES game where toys fall down a chute and must be fitted to silhouettes.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.giantbomb.com/fisher-price-perfect-fit/3030-15177/releases/",
+          "label": "Fisher-Price: Perfect Fit - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/fisher-price-perfect-fit",
+          "label": "Fisher Price Perfect Fit - NES Guide",
+          "source": "reference"
+        },
+        {
+          "url": "https://takeontheneslibrary.com/tag/fit/",
+          "label": "Take on the NES Library: Perfect Fit",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Fisher-Price I Can Remember",
+      "kind": "game",
+      "description": "Last week's Fisher-Price memory-matching game, which the hosts compare this one to.",
+      "timestamp": "00:28",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/29741/fisher-price-i-can-remember/",
+          "label": "Fisher-Price: I Can Remember - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Fisher-Price%20-%20I%20Can%20Remember%20%28USA%29_text.pdf",
+          "label": "I Can Remember manual - Internet Archive",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "284-fisher-price-i-can-remember",
+      "episode_title": "Fisher Price I Can Remember"
+    },
+    {
+      "name": "GameTek",
+      "kind": "company",
+      "description": "Company the hosts think made the Fisher-Price NES games (they say Game Tech).",
+      "timestamp": "00:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameTek",
+          "label": "Wikipedia: GameTek",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        },
+        {
+          "url": "https://handwiki.org/wiki/Company:GameTek",
+          "label": "GameTek - HandWiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Fisher-Price",
+      "kind": "company",
+      "description": "Toy company that licensed its name to these educational NES games.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fisher-Price",
+          "label": "Wikipedia: Fisher-Price",
+          "source": "wikipedia",
+          "note": "American toy company"
+        },
+        {
+          "url": "https://www.mobygames.com/company/9535/fisher-price-learning-software/",
+          "label": "Fisher-Price Learning Software - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Adventures of Lolo",
+      "kind": "game",
+      "description": "Puzzle game where pushing a block wrong can softlock a level, used as a comparison.",
+      "timestamp": "21:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/7504",
+          "label": "Adventures of Lolo - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Heavy Barrel",
+      "kind": "game",
+      "description": "Next week's game, a Data East overhead run-and-gun shooter.",
+      "timestamp": "28:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Heavy_Barrel",
+          "label": "Wikipedia: Heavy Barrel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/heavy-barrel/",
+          "label": "Heavy Barrel - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Heavy%20Barrel%20%28USA%29_text.pdf",
+          "label": "Heavy Barrel manual - Internet Archive",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "286-heavy-barrel",
+      "episode_title": "Heavy Barrel"
+    },
+    {
+      "name": "Clu Clu Land",
+      "kind": "game",
+      "description": "Nintendo game starring a round character who swings around pegs, guessed in the shape game.",
+      "timestamp": "27:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clu_Clu_Land",
+          "label": "Wikipedia: Clu Clu Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/10182/clu-clu-land/releases/",
+          "label": "Clu Clu Land - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "003-clu-clu-land",
+      "episode_title": "CLU CLU LAND"
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer and publisher of next week's game, Heavy Barrel.",
+      "timestamp": "28:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console, whose cartridge connector the hosts joke is a perfect fit.",
+      "timestamp": "17:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Jurassic Park",
+      "kind": "film_tv_music",
+      "description": "Film whose egg-flipping machine scene is compared to the computer opponent's behavior.",
+      "timestamp": "09:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jurassic_Park",
+          "label": "Wikipedia: Jurassic Park",
+          "source": "wikipedia",
+          "note": "1993 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Alan Grant",
+      "kind": "person",
+      "description": "Jurassic Park character who ends up holding the egg in the scene the hosts mention.",
+      "timestamp": "09:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alan_Grant_(Jurassic_Park)",
+          "label": "Wikipedia: Alan Grant (Jurassic Park)",
+          "source": "wikipedia",
+          "note": "Fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Whipping game used in a joke about needing an on-screen whip button.",
+      "timestamp": "22:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Mentioned as the model for a Mario version of a Perfect Fit game.",
+      "timestamp": "15:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Mario",
+      "kind": "game",
+      "description": "Character Joe imagines Nintendo using in a silhouette-matching game.",
+      "timestamp": "15:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario",
+          "label": "Wikipedia: Mario",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Wrong guess in the character-silhouette guessing game.",
+      "timestamp": "24:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog",
+          "label": "Wikipedia: Sonic the Hedgehog",
+          "source": "wikipedia",
+          "note": "Video game and media franchise"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Frogger",
+      "kind": "game",
+      "description": "Wrong guess in the guessing game.",
+      "timestamp": "25:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Frogger",
+          "label": "Wikipedia: Frogger",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Wrong guess in the guessing game.",
+      "timestamp": "25:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Wrong guess in the guessing game.",
+      "timestamp": "25:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Rayman",
+      "kind": "game",
+      "description": "Wrong guess in the guessing game.",
+      "timestamp": "25:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rayman",
+          "label": "Wikipedia: Rayman",
+          "source": "wikipedia",
+          "note": "Platform game series"
+        }
+      ]
+    },
+    {
+      "name": "Kirby",
+      "kind": "other",
+      "description": "Correct answer to Sean's third character guessing round.",
+      "timestamp": "27:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kirby_(character)",
+          "label": "Wikipedia: Kirby (character)",
+          "source": "wikipedia",
+          "note": "Protagonist in the Kirby series"
+        }
+      ]
+    },
+    {
+      "name": "Gandalf",
+      "kind": "person",
+      "description": "Wizard from The Lord of the Rings, a wrong guess for the spherical character.",
+      "timestamp": "27:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gandalf",
+          "label": "Wikipedia: Gandalf",
+          "source": "wikipedia",
+          "note": "Fictional character created by J. R. R. Tolkien"
+        }
+      ]
+    },
+    {
+      "name": "Rubik's Cube",
+      "kind": "other",
+      "description": "Puzzle compared to the computer opponent solving a simple matching task.",
+      "timestamp": "09:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+          "label": "Wikipedia: Rubik's Cube",
+          "source": "wikipedia",
+          "note": "3D combination puzzle"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "game",
+      "description": "Earlier Fisher-Price-era game whose computer opponent just said gibberish instead of wrong answers.",
+      "timestamp": "08:34",
+      "links": [],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Dragon Warrior",
+      "kind": "game",
+      "description": "Game Joe once had to pull out of a tight NES connector with pliers.",
+      "timestamp": "17:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_(video_game)",
+          "label": "Wikipedia: Dragon Quest (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "206-dragon-warrior",
+      "episode_title": "Dragon Warrior"
+    },
+    {
+      "name": "Mickey Mouse",
+      "kind": "other",
+      "description": "Wrong guess in the character guessing game.",
+      "timestamp": "25:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Mouse",
+          "label": "Wikipedia: Mickey Mouse",
+          "source": "wikipedia",
+          "note": "Disney cartoon character and mascot"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's list of essential NES games, where Perfect Fit was voted down.",
+      "timestamp": "20:57",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Hello, World program",
+      "kind": "event_or_term",
+      "description": "Simple beginner programming exercise the hosts compare this game to.",
+      "timestamp": "12:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hello%2C_world",
+          "label": "Wikipedia: Hello, world",
+          "source": "wikipedia",
+          "note": "Traditional first example of a computer programming language"
+        }
+      ]
+    }
+  ]
+}

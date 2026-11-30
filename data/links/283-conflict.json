@@ -1,0 +1,445 @@
+{
+  "episode": 283,
+  "title": "283 - Conflict",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "3558e10afd73",
+  "items": [
+    {
+      "name": "Conflict",
+      "kind": "game",
+      "description": "The NES hex-based war game from Vic Tokai that is this episode's main game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Conflict_(video_game)",
+          "label": "Wikipedia: Conflict (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://giantbomb.com/conflict/3030-4854/",
+          "label": "Conflict - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Conflict%20%28USA%29_text.pdf",
+          "label": "Conflict NES manual (archive.org)",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Conflict",
+      "kind": "game",
+      "description": "The Super Nintendo sequel with over 55 scenarios and still no map editor.",
+      "timestamp": "41:30",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Conflict",
+          "label": "Wikipedia: Super Conflict",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        },
+        {
+          "url": "https://snescentral.com/article.php?id=0667",
+          "label": "Super Conflict - SNES Central",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Vic Tokai",
+      "kind": "company",
+      "description": "The developer and publisher of Conflict and its sequel.",
+      "timestamp": "31:07",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/company/295/vic-tokai-inc/",
+          "label": "Vic Tokai Inc - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Fuzzical Fighter",
+      "kind": "game",
+      "description": "The shmup RPG hybrid coming up as next week's NEStalgia Bites episode.",
+      "timestamp": "50:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fuzzical_Fighter",
+          "label": "Wikipedia: Fuzzical Fighter",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/fuzzical-fighter/",
+          "label": "Fuzzical Fighter - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/54336/fuzzical-fighter/",
+          "label": "Fuzzical Fighter - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Risk",
+      "kind": "game",
+      "description": "Board game cited as a classic turn-based war game.",
+      "timestamp": "01:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Risk_(game)",
+          "label": "Wikipedia: Risk (game)",
+          "source": "wikipedia",
+          "note": "1957 map-based war board game"
+        }
+      ]
+    },
+    {
+      "name": "Real-time strategy",
+      "kind": "event_or_term",
+      "description": "Genre contrasted with turn-based strategy, where everything happens live.",
+      "timestamp": "02:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Real-time_strategy_game",
+          "label": "Wikipedia: Real-time strategy game",
+          "source": "wikipedia",
+          "note": "Strategy video game sub-genre"
+        }
+      ]
+    },
+    {
+      "name": "Sid Meier's Civilization",
+      "kind": "game",
+      "description": "Strategy series compared for its war, cities, and later hexagonal grid.",
+      "timestamp": "05:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Civilization_(video_game)",
+          "label": "Wikipedia: Civilization (video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nobunaga's Ambition",
+      "kind": "game",
+      "description": "Koei strategy game mixing civilization management with war maps.",
+      "timestamp": "06:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nobunaga's_Ambition_(video_game)",
+          "label": "Wikipedia: Nobunaga's Ambition (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "192-nobunagas-ambition",
+      "episode_title": "Nobunaga's Ambition"
+    },
+    {
+      "name": "Koei",
+      "kind": "company",
+      "description": "Publisher of Nobunaga's Ambition and similar strategy games.",
+      "timestamp": "06:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Koei",
+          "label": "Wikipedia: Koei",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Romance of the Three Kingdoms",
+      "kind": "game",
+      "description": "Koei strategy game grouped with Conflict as a war game.",
+      "timestamp": "07:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Romance_of_the_Three_Kingdoms_(video_game)",
+          "label": "Wikipedia: Romance of the Three Kingdoms (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "229-romance-of-the-three-kingdoms",
+      "episode_title": "Romance of the Three Kingdoms"
+    },
+    {
+      "name": "Bokosuka Wars",
+      "kind": "game",
+      "description": "Game once discussed on a NEStalgia Bites episode and judged barely strategy.",
+      "timestamp": "05:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bokosuka_Wars",
+          "label": "Wikipedia: Bokosuka Wars",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pikmin",
+      "kind": "game",
+      "description": "Nintendo series compared to the real-time style of Bokosuka Wars.",
+      "timestamp": "06:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pikmin_(video_game)",
+          "label": "Wikipedia: Pikmin (video game)",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "XCOM",
+      "kind": "game",
+      "description": "Tactical series compared for its Overwatch-style cautious play.",
+      "timestamp": "26:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/XCOM",
+          "label": "Wikipedia: XCOM",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem",
+      "kind": "game",
+      "description": "Tactics series cited for showing damage and hit chances before attacking.",
+      "timestamp": "18:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem",
+          "label": "Wikipedia: Fire Emblem",
+          "source": "wikipedia",
+          "note": "Tactical role-playing video game franchise published by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "Fire Emblem Engage",
+      "kind": "game",
+      "description": "Recent Fire Emblem game one host played, with an auto battle button.",
+      "timestamp": "27:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fire_Emblem_Engage",
+          "label": "Wikipedia: Fire Emblem Engage",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Stellaris",
+      "kind": "game",
+      "description": "Grand strategy game where difficulty is raised by letting the computer cheat.",
+      "timestamp": "30:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stellaris_(video_game)",
+          "label": "Wikipedia: Stellaris (video game)",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Genghis Khan",
+      "kind": "game",
+      "description": "Koei strategy game the hosts think they already played.",
+      "timestamp": "35:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Genghis_Khan_(video_game)",
+          "label": "Wikipedia: Genghis Khan (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Run-and-gun game a kid might expect from Conflict's box art.",
+      "timestamp": "35:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Halo",
+      "kind": "game",
+      "description": "Series whose red versus blue is joked about alongside Conflict's armies.",
+      "timestamp": "31:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Halo_(franchise)",
+          "label": "Wikipedia: Halo (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Myst",
+      "kind": "game",
+      "description": "Pre-rendered game the host returned to a store as a kid.",
+      "timestamp": "36:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Myst",
+          "label": "Wikipedia: Myst",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "Game a kid couldn't play because dad was busy with Conflict.",
+      "timestamp": "34:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Adventures of Lolo",
+      "kind": "game",
+      "description": "Earlier NES game whose whimsical title the hosts contrast with Conflict.",
+      "timestamp": "01:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "StarCraft",
+      "kind": "game",
+      "description": "Strategy game praised for its asymmetric factions: Zerg, Protoss and Terrans.",
+      "timestamp": "49:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/StarCraft_(video_game)",
+          "label": "Wikipedia: StarCraft (video game)",
+          "source": "wikipedia",
+          "note": "1998 real-time strategy game"
+        }
+      ]
+    },
+    {
+      "name": "Toys R Us",
+      "kind": "company",
+      "description": "Toy store whose game demo kiosks showed gameplay videos.",
+      "timestamp": "38:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toys_%22R%22_Us",
+          "label": "Wikipedia: Toys \"R\" Us",
+          "source": "wikipedia",
+          "note": "American toy, clothing, and baby product retailer"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy Color",
+      "kind": "hardware",
+      "description": "Nintendo handheld that the kiosk games were for.",
+      "timestamp": "38:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+          "label": "Wikipedia: Game Boy Color",
+          "source": "wikipedia",
+          "note": "Handheld game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation",
+      "kind": "hardware",
+      "description": "Console where the host bought and returned a game that looked like a shooter.",
+      "timestamp": "36:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Berlin Wall",
+      "kind": "event_or_term",
+      "description": "The wall fell a year before Conflict reached North America.",
+      "timestamp": "32:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Berlin_Wall",
+          "label": "Wikipedia: Berlin Wall",
+          "source": "wikipedia",
+          "note": "Cold War barrier around West Berlin (1961–1989)"
+        }
+      ]
+    },
+    {
+      "name": "Cold War",
+      "kind": "event_or_term",
+      "description": "The Western versus Eastern bloc conflict the game's setting echoes.",
+      "timestamp": "32:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cold_War",
+          "label": "Wikipedia: Cold War",
+          "source": "wikipedia",
+          "note": "1947–1991 geopolitical rivalry between US and USSR"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of essential NES games that the hosts vote on.",
+      "timestamp": "42:55",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

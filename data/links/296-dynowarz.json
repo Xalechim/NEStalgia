@@ -1,0 +1,537 @@
+{
+  "episode": 296,
+  "title": "296 - Dynowarz",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1767f952ee0c",
+  "items": [
+    {
+      "name": "Dynowarz: Destruction of Spondylus",
+      "kind": "game",
+      "description": "This episode's game: a Mega Man-like platformer where you play a professor, then a giant robot dinosaur.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dynowarz%3A_Destruction_of_Spondylus",
+          "label": "Wikipedia: Dynowarz: Destruction of Spondylus",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/18669/dynowarz-destruction-of-spondylus/",
+          "label": "Dynowarz: Destruction of Spondylus - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/dynowarz-destruction-of-spondylus/3030-6244/",
+          "label": "Dynowarz: Destruction of Spondylus - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://flyingomelette.com/reviews/nes/dynowarz.html",
+          "label": "Dynowarz review - Flying Omelette",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Bandai",
+      "kind": "company",
+      "description": "Publisher of the game, now known for Power Rangers toys; the ending screen calls it another great Bandai game.",
+      "timestamp": "25:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bandai",
+          "label": "Wikipedia: Bandai",
+          "source": "wikipedia",
+          "note": "Japanese toy company"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Remembered while discussing Z replacing S in titles, via a Z-heavy extreme ROM hack.",
+      "timestamp": "01:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Jurassic Park",
+      "kind": "film_tv_music",
+      "description": "Debated as the movie that made dinosaurs a pop culture phenomenon.",
+      "timestamp": "01:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jurassic_Park",
+          "label": "Wikipedia: Jurassic Park",
+          "source": "wikipedia",
+          "note": "1993 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Power Rangers",
+      "kind": "film_tv_music",
+      "description": "The game's mecha vibes recalled the show, which was adapted from Japan's Super Sentai.",
+      "timestamp": "02:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Rangers",
+          "label": "Wikipedia: Power Rangers",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Super Sentai",
+      "kind": "film_tv_music",
+      "description": "The Japanese TV franchise that Power Rangers was adapted from.",
+      "timestamp": "02:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Sentai",
+          "label": "Wikipedia: Super Sentai",
+          "source": "wikipedia",
+          "note": "Japanese media franchise"
+        }
+      ]
+    },
+    {
+      "name": "Saving Private Ryan",
+      "kind": "film_tv_music",
+      "description": "Offered as the movie that changed how people saw war, thanks to its D-Day opening.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saving_Private_Ryan",
+          "label": "Wikipedia: Saving Private Ryan",
+          "source": "wikipedia",
+          "note": "1998 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "Dunkirk",
+      "kind": "film_tv_music",
+      "description": "Christopher Nolan's 2017 war film, joked about as when people finally cared about war.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dunkirk_(2017_film)",
+          "label": "Wikipedia: Dunkirk (2017 film)",
+          "source": "wikipedia",
+          "note": "2017 film by Christopher Nolan"
+        }
+      ]
+    },
+    {
+      "name": "Apocalypse Now",
+      "kind": "film_tv_music",
+      "description": "Mentioned as an anti-glorification war film before Saving Private Ryan.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Apocalypse_Now",
+          "label": "Wikipedia: Apocalypse Now",
+          "source": "wikipedia",
+          "note": "1979 film by Francis Ford Coppola"
+        }
+      ]
+    },
+    {
+      "name": "The Thin Red Line",
+      "kind": "film_tv_music",
+      "description": "Mentioned (as Thin Blue Line) among war films that questioned glorifying war.",
+      "timestamp": "03:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Thin_Red_Line_(1998_film)",
+          "label": "Wikipedia: The Thin Red Line (1998 film)",
+          "source": "wikipedia",
+          "note": "War film by Terrence Malick"
+        }
+      ]
+    },
+    {
+      "name": "Christopher Nolan",
+      "kind": "person",
+      "description": "Director of Dunkirk.",
+      "timestamp": "03:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+          "label": "Wikipedia: Christopher Nolan",
+          "source": "wikipedia",
+          "note": "British and American filmmaker (born 1970)"
+        }
+      ]
+    },
+    {
+      "name": "Bridget Jones's Diary",
+      "kind": "film_tv_music",
+      "description": "Joked about as the 90s movie that sparked dinosaur hype.",
+      "timestamp": "03:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bridget_Jones's_Diary",
+          "label": "Wikipedia: Bridget Jones's Diary",
+          "source": "wikipedia",
+          "note": "2001 film by Sharon Maguire"
+        }
+      ]
+    },
+    {
+      "name": "The Land Before Time",
+      "kind": "film_tv_music",
+      "description": "The 1988 animated dinosaur movie suggested as the real start of the dinosaur resurgence.",
+      "timestamp": "04:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Land_Before_Time_(film)",
+          "label": "Wikipedia: The Land Before Time (film)",
+          "source": "wikipedia",
+          "note": "1988 animated adventure film directed by Don Bluth"
+        }
+      ]
+    },
+    {
+      "name": "Land of the Lost",
+      "kind": "film_tv_music",
+      "description": "Offered when trying to recall an older dinosaur film or show.",
+      "timestamp": "04:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Land_of_the_Lost_(1974_TV_series)",
+          "label": "Wikipedia: Land of the Lost (1974 TV series)",
+          "source": "wikipedia",
+          "note": "1974–76 American children's television series"
+        }
+      ]
+    },
+    {
+      "name": "King Kong",
+      "kind": "film_tv_music",
+      "description": "The 1933 original, where Kong fights dinosaurs, was named as dinosaurs' establishing point.",
+      "timestamp": "04:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/King_Kong_(1933_film)",
+          "label": "Wikipedia: King Kong (1933 film)",
+          "source": "wikipedia",
+          "note": "American adventure horror monster film"
+        }
+      ]
+    },
+    {
+      "name": "Starfield",
+      "kind": "game",
+      "description": "One of the Game of the Year contenders two hosts were playing.",
+      "timestamp": "05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Starfield_(video_game)",
+          "label": "Wikipedia: Starfield (video game)",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Baldur's Gate 3",
+      "kind": "game",
+      "description": "The other Game of the Year contender two hosts were playing, called Bouldersgate 3 in the transcript.",
+      "timestamp": "05:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baldur's_Gate_3",
+          "label": "Wikipedia: Baldur's Gate 3",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Kardashev scale",
+      "kind": "event_or_term",
+      "description": "Used to joke that building a solar system makes this civilization far beyond level two.",
+      "timestamp": "07:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kardashev_scale",
+          "label": "Wikipedia: Kardashev scale",
+          "source": "wikipedia",
+          "note": "Measure of a civilization's evolution"
+        }
+      ]
+    },
+    {
+      "name": "Chuck E. Cheese",
+      "kind": "company",
+      "description": "Joked that the Robosaur program is a 30th-century Chuck E. Cheese.",
+      "timestamp": "08:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chuck_E._Cheese",
+          "label": "Wikipedia: Chuck E. Cheese",
+          "source": "wikipedia",
+          "note": "American entertainment restaurant chain"
+        }
+      ]
+    },
+    {
+      "name": "Rick and Morty",
+      "kind": "film_tv_music",
+      "description": "A wooden Jerry episode was compared to civilization starting over with dinosaurs.",
+      "timestamp": "08:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rick_and_Morty",
+          "label": "Wikipedia: Rick and Morty",
+          "source": "wikipedia",
+          "note": "American adult animated science fiction sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "The plot and platforming were compared to the original Mega Man games, with Dr. Wily and Dr. Light.",
+      "timestamp": "10:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Newgrounds",
+      "kind": "website_or_article",
+      "description": "The game felt like an early-2000s Flash game from this site.",
+      "timestamp": "17:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Newgrounds",
+          "label": "Wikipedia: Newgrounds",
+          "source": "wikipedia",
+          "note": "American entertainment website"
+        },
+        {
+          "url": "https://www.newgrounds.com/wiki/about-newgrounds/history",
+          "label": "Newgrounds history",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Adobe Flash",
+      "kind": "event_or_term",
+      "description": "The tool behind the Newgrounds-style games the hosts compared this to.",
+      "timestamp": "17:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adobe_Flash",
+          "label": "Wikipedia: Adobe Flash",
+          "source": "wikipedia",
+          "note": "Discontinued multimedia platform used to add animation and interactivity to websites"
+        }
+      ]
+    },
+    {
+      "name": "Shoot 'em up",
+      "kind": "event_or_term",
+      "description": "The genre whose power-up system and boss cores the game borrows.",
+      "timestamp": "17:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shoot_'em_up",
+          "label": "Wikipedia: Shoot 'em up",
+          "source": "wikipedia",
+          "note": "Subgenre of action game"
+        }
+      ]
+    },
+    {
+      "name": "Kaiju",
+      "kind": "event_or_term",
+      "description": "The giant-monster battle feel the Cybersaurus was expected to deliver.",
+      "timestamp": "20:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kaiju",
+          "label": "Wikipedia: Kaiju",
+          "source": "wikipedia",
+          "note": "Japanese media genre"
+        }
+      ]
+    },
+    {
+      "name": "Mechagodzilla",
+      "kind": "film_tv_music",
+      "description": "The launch fist attack felt like Mechagodzilla's.",
+      "timestamp": "22:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mechagodzilla",
+          "label": "Wikipedia: Mechagodzilla",
+          "source": "wikipedia",
+          "note": "Robot kaiju from Godzilla franchise"
+        }
+      ]
+    },
+    {
+      "name": "Terra Cresta",
+      "kind": "game",
+      "description": "An Essential Games List pick, praised for its satisfying power-up progression to the Phoenix ship.",
+      "timestamp": "25:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Terra_Cresta",
+          "label": "Wikipedia: Terra Cresta",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/terra-cresta/",
+          "label": "Terra Cresta - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/23260/",
+          "label": "Terra Cresta - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "291-terra-cresta",
+      "episode_title": "Terra Cresta"
+    },
+    {
+      "name": "Dig Dug II: Trouble in Paradise",
+      "kind": "game",
+      "description": "Listed as another Bandai-published NES game.",
+      "timestamp": "31:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug_II",
+          "label": "Wikipedia: Dig Dug II",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/8457?s=platform",
+          "label": "Dig Dug II: Trouble in Paradise - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "242-dig-dug-ii-trouble-in-paradise",
+      "episode_title": "Dig Dug II: Trouble in Paradise"
+    },
+    {
+      "name": "Street Cop",
+      "kind": "game",
+      "description": "Listed as another Bandai-published NES game.",
+      "timestamp": "31:54",
+      "links": [],
+      "episode_key": "194-street-cop",
+      "episode_title": "Street Cop"
+    },
+    {
+      "name": "Shooting Range",
+      "kind": "game",
+      "description": "Listed as another Bandai-published NES game.",
+      "timestamp": "31:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shooting_Range_(video_game)",
+          "label": "Wikipedia: Shooting Range (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "193-shooting-range",
+      "episode_title": "Shooting Range"
+    },
+    {
+      "name": "Monster Party",
+      "kind": "game",
+      "description": "The one genuinely great Bandai game the hosts could name.",
+      "timestamp": "31:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monster_Party",
+          "label": "Wikipedia: Monster Party",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/15567",
+          "label": "Monster Party - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Monster_Party",
+          "label": "Monster Party - Giant Bomb",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "191-monster-party",
+      "episode_title": "MONSTER PARTY"
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running list, which this game did not make with three no votes.",
+      "timestamp": "33:10",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Color a Dinosaur",
+      "kind": "game",
+      "description": "Teased as the next dinosaur NES game.",
+      "timestamp": "35:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Color_a_Dinosaur",
+          "label": "Wikipedia: Color a Dinosaur",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Feathered dinosaur",
+      "kind": "event_or_term",
+      "description": "Discussed how modern science now shows dinosaurs with feathers.",
+      "timestamp": "35:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Feathered_dinosaur",
+          "label": "Wikipedia: Feathered dinosaur",
+          "source": "wikipedia",
+          "note": "Dinosaur with feathers"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "episode": 286,
+  "title": "286 - Heavy Barrel",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "96e02fa5a17d",
+  "items": [
+    {
+      "name": "Heavy Barrel",
+      "kind": "game",
+      "description": "This episode's game: a top-down run-and-gun where you collect keys and chests to build a super weapon.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Heavy_Barrel",
+          "label": "Wikipedia: Heavy Barrel",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/heavy-barrel/",
+          "label": "Heavy Barrel - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/16060/heavy-barrel",
+          "label": "Heavy Barrel - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Heavy%20Barrel%20%28USA%29_text.pdf",
+          "label": "Heavy Barrel (USA) manual text - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Data East",
+      "kind": "company",
+      "description": "Developer and publisher of Heavy Barrel, noted for rarely making sequels.",
+      "timestamp": "28:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Data_East",
+          "label": "Wikipedia: Data East",
+          "source": "wikipedia",
+          "note": "Japanese video game and electronics company"
+        },
+        {
+          "url": "https://mobygames.com/company/37",
+          "label": "Data East Corporation - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "other",
+      "description": "The show's running vote on which NES games are essential.",
+      "timestamp": "25:16",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "Series whose Iron Sword is compared as a plot-device weapon.",
+      "timestamp": "02:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wizards_%26_Warriors",
+          "label": "Wikipedia: Wizards & Warriors",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Joked about for its unexplained treasure chests, and as a true essential game.",
+      "timestamp": "07:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Example of a side-scrolling run-and-gun where shooting upward matters.",
+      "timestamp": "19:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "Earlier top-down shooter the hosts found janky because you cannot strafe.",
+      "timestamp": "19:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Burai Fighter",
+      "kind": "game",
+      "description": "Earlier-covered game that solved the move-and-shoot direction problem.",
+      "timestamp": "19:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Burai_Fighter",
+          "label": "Wikipedia: Burai Fighter",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "281-burai-fighter",
+      "episode_title": "Burai Fighter"
+    },
+    {
+      "name": "Smash TV",
+      "kind": "game",
+      "description": "Twin-stick-style shooter that feels satisfying because you can strafe.",
+      "timestamp": "19:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Smash_TV",
+          "label": "Wikipedia: Smash TV",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ikari Warriors",
+      "kind": "game",
+      "description": "Early top-down NES shooter with too many enemies.",
+      "timestamp": "20:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikari_Warriors",
+          "label": "Wikipedia: Ikari Warriors",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "045-ikari-warriors",
+      "episode_title": "IKARI WARRIORS"
+    },
+    {
+      "name": "Big Rigs: Over the Road Racing",
+      "kind": "game",
+      "description": "Infamous broken game, compared to the unlosable final boss.",
+      "timestamp": "32:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Rigs%3A_Over_the_Road_Racing",
+          "label": "Wikipedia: Big Rigs: Over the Road Racing",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Compared to the hero curling into a ball between levels.",
+      "timestamp": "35:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "New Super Mario Bros.",
+      "kind": "game",
+      "description": "Series where co-op players also compete against each other.",
+      "timestamp": "27:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Super_Mario_Bros.",
+          "label": "Wikipedia: New Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the show covers; its D-pad limits movement to four directions.",
+      "timestamp": "33:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer that got a planned Heavy Barrel port by an accounting software company.",
+      "timestamp": "29:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Jack Nicklaus' Greatest 18 Holes of Major Championship Golf",
+      "kind": "game",
+      "description": "Next week's game, joked to have an ultimate club.",
+      "timestamp": "41:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jack_Nicklaus'_Greatest_18_Holes_of_Major_Championship_Golf",
+          "label": "Wikipedia: Jack Nicklaus' Greatest 18 Holes of Major Championship Golf",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "287-jack-nicklaus-greatest-18-holes-of-major-championship-golf",
+      "episode_title": "Jack Nicklaus' Greatest 18 Holes of Major Championship Golf"
+    },
+    {
+      "name": "Jack Nicklaus",
+      "kind": "person",
+      "description": "Golfer whose name is on the next game.",
+      "timestamp": "41:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jack_Nicklaus",
+          "label": "Wikipedia: Jack Nicklaus",
+          "source": "wikipedia",
+          "note": "American professional golfer (born 1940)"
+        }
+      ]
+    },
+    {
+      "name": "Kid Kool",
+      "kind": "game",
+      "description": "Upcoming game mentioned as one of the next to play.",
+      "timestamp": "41:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Kool",
+          "label": "Wikipedia: Kid Kool",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "288-kid-kool",
+      "episode_title": "Kid Kool"
+    },
+    {
+      "name": "Magic Johnson's Fast Break",
+      "kind": "game",
+      "description": "Upcoming basketball game, one of the recent athlete tie-ins.",
+      "timestamp": "41:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson's_Fast_Break",
+          "label": "Wikipedia: Magic Johnson's Fast Break",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "289-magic-johnsons-fast-break",
+      "episode_title": "Magic Johnson's Fast Break"
+    },
+    {
+      "name": "Magic Johnson",
+      "kind": "person",
+      "description": "Basketball star behind an upcoming athlete tie-in game.",
+      "timestamp": "41:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Johnson",
+          "label": "Wikipedia: Magic Johnson",
+          "source": "wikipedia",
+          "note": "American basketball player and entrepreneur (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Al Unser Jr.'s Turbo Racing",
+      "kind": "game",
+      "description": "Recent racing game with an athlete tie-in.",
+      "timestamp": "41:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Unser_Jr.'s_Turbo_Racing",
+          "label": "Wikipedia: Al Unser Jr.'s Turbo Racing",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "278-al-unser-jrs-turbo-racing",
+      "episode_title": "Al Unser Jr's Turbo Racing"
+    },
+    {
+      "name": "Al Unser Jr.",
+      "kind": "person",
+      "description": "Race driver whose name headlined a recent game.",
+      "timestamp": "41:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Al_Unser_Jr.",
+          "label": "Wikipedia: Al Unser Jr.",
+          "source": "wikipedia",
+          "note": "American racing driver (born 1962)"
+        }
+      ]
+    },
+    {
+      "name": "Jordan vs. Bird: One on One",
+      "kind": "game",
+      "description": "Earlier basketball game with two athletes, so no repeat tie-in.",
+      "timestamp": "42:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jordan_vs._Bird%3A_One_on_One",
+          "label": "Wikipedia: Jordan vs. Bird: One on One",
+          "source": "wikipedia",
+          "note": "1988 sports video game"
+        }
+      ],
+      "episode_key": "209-jordan-vs-bird-one-on-one",
+      "episode_title": "Jordan VS Bird: One on One"
+    },
+    {
+      "name": "Larry Bird",
+      "kind": "person",
+      "description": "Basketball star in a recent athlete tie-in game.",
+      "timestamp": "42:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Larry_Bird",
+          "label": "Wikipedia: Larry Bird",
+          "source": "wikipedia",
+          "note": "American basketball player (born 1956)"
+        }
+      ]
+    },
+    {
+      "name": "Michael Jordan",
+      "kind": "person",
+      "description": "Basketball star in a recent athlete tie-in game.",
+      "timestamp": "42:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Jordan",
+          "label": "Wikipedia: Michael Jordan",
+          "source": "wikipedia",
+          "note": "American basketball player and businessman (born 1963)"
+        }
+      ]
+    },
+    {
+      "name": "Madden NFL",
+      "kind": "game",
+      "description": "Football franchise; the hosts expect about 40 entries to come.",
+      "timestamp": "42:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Buffalo Bills",
+      "kind": "team_or_league",
+      "description": "The Bills year: 1990 NFL season and the Madden cover.",
+      "timestamp": "42:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Buffalo_Bills",
+          "label": "Wikipedia: Buffalo Bills",
+          "source": "wikipedia",
+          "note": "NFL team in Orchard Park, New York"
+        }
+      ]
+    },
+    {
+      "name": "Josh Allen",
+      "kind": "person",
+      "description": "Bills quarterback on the cover of a recent Madden, joked about the cover curse.",
+      "timestamp": "42:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Josh_Allen",
+          "label": "Wikipedia: Josh Allen",
+          "source": "wikipedia",
+          "note": "American football player (born 1996)"
+        }
+      ]
+    },
+    {
+      "name": "Madden curse",
+      "kind": "event_or_term",
+      "description": "The belief that something bad happens to the Madden cover athlete.",
+      "timestamp": "42:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Madden_NFL",
+          "label": "Wikipedia: Madden NFL",
+          "source": "wikipedia",
+          "note": "American football video game series"
+        }
+      ]
+    },
+    {
+      "name": "Squidward Tentacles",
+      "kind": "film_tv_music",
+      "description": "SpongeBob character, compared to the NES death animation dance.",
+      "timestamp": "35:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Squidward_Tentacles",
+          "label": "Wikipedia: Squidward Tentacles",
+          "source": "wikipedia",
+          "note": "SpongeBob SquarePants character"
+        }
+      ]
+    },
+    {
+      "name": "Netflix",
+      "kind": "company",
+      "description": "Used in the analogy of forgetting a popcorn movie you then rewatch.",
+      "timestamp": "40:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Netflix",
+          "label": "Wikipedia: Netflix",
+          "source": "wikipedia",
+          "note": "American video streaming service"
+        }
+      ]
+    }
+  ]
+}

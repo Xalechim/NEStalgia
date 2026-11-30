@@ -1,0 +1,618 @@
+{
+  "episode": 297,
+  "title": "297 - Ghostbusters II",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "5cb1ed9cf1aa",
+  "items": [
+    {
+      "name": "Ghostbusters II",
+      "kind": "game",
+      "description": "The NES tie-in game for the 1989 film, made by Activision and the episode's main game.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_II_(NES_video_game)",
+          "label": "Wikipedia: Ghostbusters II (NES video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/481/ghostbusters-ii/",
+          "label": "Ghostbusters II on MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Ghostbusters%20II%20%28USA%29_text.pdf",
+          "label": "Ghostbusters II NES manual (text)",
+          "source": "reference"
+        },
+        {
+          "url": "https://Www.giantbomb.com/ghostbusters-ii/3030-7445/releases/3050-110063/",
+          "label": "Ghostbusters II on Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters II",
+      "kind": "film_tv_music",
+      "description": "The 1989 sequel film that the game adapts, with Vigo, the slime and the Statue of Liberty.",
+      "timestamp": "00:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_II",
+          "label": "Wikipedia: Ghostbusters II",
+          "source": "wikipedia",
+          "note": "1989 film by Ivan Reitman"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters",
+      "kind": "film_tv_music",
+      "description": "The 1984 original film, the hosts' Halloween favorite and the source of the Stay Puft Marshmallow Man.",
+      "timestamp": "00:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters",
+          "label": "Wikipedia: Ghostbusters",
+          "source": "wikipedia",
+          "note": "1984 American film"
+        }
+      ],
+      "episode_key": "124-ghostbusters",
+      "episode_title": "GHOSTBUSTERS"
+    },
+    {
+      "name": "Ghostbusters (NES)",
+      "kind": "game",
+      "description": "The earlier NES Ghostbusters game the hosts played, a franchise-management simulator.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+          "label": "Wikipedia: Ghostbusters (1984 video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Goonies II",
+      "kind": "game",
+      "description": "An example of an NES sequel the hosts played without ever playing the first game.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Goonies_II",
+          "label": "Wikipedia: The Goonies II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "079-the-goonies-ii",
+      "episode_title": "THE GOONIES II"
+    },
+    {
+      "name": "Activision",
+      "kind": "company",
+      "description": "Publisher of both NES Ghostbusters games and the computer version of Ghostbusters II.",
+      "timestamp": "14:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Activision",
+          "label": "Wikipedia: Activision",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        }
+      ]
+    },
+    {
+      "name": "Vigo the Carpathian",
+      "kind": "other",
+      "description": "The film's villain, a sorcerer trapped in a painting who is the game's final target.",
+      "timestamp": "04:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Ghostbusters_characters",
+          "label": "Wikipedia: List of Ghostbusters characters",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Statue of Liberty",
+      "kind": "other",
+      "description": "Landmark the Ghostbusters animate and control in the film and in the game's shoot-'em-up stage.",
+      "timestamp": "05:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+          "label": "Wikipedia: Statue of Liberty",
+          "source": "wikipedia",
+          "note": "Colossal sculpture in New York Harbor"
+        }
+      ]
+    },
+    {
+      "name": "Stay Puft Marshmallow Man",
+      "kind": "other",
+      "description": "The giant marshmallow villain from the first film.",
+      "timestamp": "05:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stay_Puft_Marshmallow_Man",
+          "label": "Wikipedia: Stay Puft Marshmallow Man",
+          "source": "wikipedia",
+          "note": "Fictional character from Ghostbusters"
+        }
+      ]
+    },
+    {
+      "name": "The Simpsons",
+      "kind": "film_tv_music",
+      "description": "Source of a joke about dedicating a song to a giant woman over 50 feet tall.",
+      "timestamp": "06:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Simpsons",
+          "label": "Wikipedia: The Simpsons",
+          "source": "wikipedia",
+          "note": "American animated sitcom"
+        }
+      ]
+    },
+    {
+      "name": "Proton pack",
+      "kind": "other",
+      "description": "The Ghostbusters' ghost-catching weapon, which the NES manual oddly calls a slime blower.",
+      "timestamp": "14:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Proton_pack",
+          "label": "Wikipedia: Proton pack",
+          "source": "wikipedia",
+          "note": "Fictional device from the Ghostbusters franchise"
+        }
+      ]
+    },
+    {
+      "name": "Ecto-1",
+      "kind": "other",
+      "description": "The Ghostbusters' car, driven in the game's ectomobile levels.",
+      "timestamp": "20:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ectomobile",
+          "label": "Wikipedia: Ectomobile",
+          "source": "wikipedia",
+          "note": "Car from the Ghostbusters franchise"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Run-and-gun NES game compared for its aiming controls.",
+      "timestamp": "13:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Luigi's Mansion",
+      "kind": "game",
+      "description": "GameCube ghost-vacuuming game the hosts say the enemies could have resembled.",
+      "timestamp": "18:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Luigi's_Mansion",
+          "label": "Wikipedia: Luigi's Mansion",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "Battletoads",
+      "kind": "game",
+      "description": "NES game famous for its brutal Turbo Tunnel and jet-ski level, compared to the ectomobile stages.",
+      "timestamp": "22:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Battletoads",
+          "label": "Wikipedia: Battletoads",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Brutally hard NES action game cited as too punishing for a movie tie-in.",
+      "timestamp": "25:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Galaga",
+      "kind": "game",
+      "description": "Fixed-shooter arcade game the Statue of Liberty stage resembles.",
+      "timestamp": "25:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaga",
+          "label": "Wikipedia: Galaga",
+          "source": "wikipedia",
+          "note": "1981 video game"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man (2002 video game)",
+      "kind": "game",
+      "description": "The Spider-Man movie tie-in game that came out days before the film.",
+      "timestamp": "29:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man_(2002_video_game)",
+          "label": "Wikipedia: Spider-Man (2002 video game)",
+          "source": "wikipedia",
+          "note": "Action-adventure game"
+        }
+      ]
+    },
+    {
+      "name": "Ghostbusters II (computer game)",
+      "kind": "game",
+      "description": "Activision's 1989 computer version, a very different game that includes the Statue of Liberty section.",
+      "timestamp": "30:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghostbusters_II_(computer_video_game)",
+          "label": "Wikipedia: Ghostbusters II (computer video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://c64-wiki.com/wiki/Ghostbusters_II",
+          "label": "Ghostbusters II (computer version) on C64-Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Amiga",
+      "kind": "hardware",
+      "description": "Computer platform for the 1989 Ghostbusters II version shown in a playthrough.",
+      "timestamp": "31:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Amiga",
+          "label": "Wikipedia: Amiga",
+          "source": "wikipedia",
+          "note": "Family of personal computers sold by Commodore"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "Film the game clock reminded the hosts of.",
+      "timestamp": "36:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "New Ghostbusters II",
+      "kind": "game",
+      "description": "HAL Laboratory's separate Ghostbusters II game for NES, never released in North America.",
+      "timestamp": "36:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Ghostbusters_II",
+          "label": "Wikipedia: New Ghostbusters II",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.engadget.com/2011/10/29/hals-nes-ghostbusters-ii-game-almost-came-to-north-america/",
+          "label": "HAL's NES Ghostbusters II game almost came to North America",
+          "source": "other"
+        },
+        {
+          "url": "https://tcrf.net/New_Ghostbusters_II",
+          "label": "New Ghostbusters II on The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "HAL Laboratory",
+      "kind": "company",
+      "description": "Japanese developer of New Ghostbusters II.",
+      "timestamp": "36:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/HAL_Laboratory",
+          "label": "Wikipedia: HAL Laboratory",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Handheld that got its own version of New Ghostbusters II in North America.",
+      "timestamp": "38:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "New Super Mario Bros.",
+      "kind": "game",
+      "description": "Game used for a joke about the 'New' naming of New Ghostbusters II.",
+      "timestamp": "37:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Super_Mario_Bros.",
+          "label": "Wikipedia: New Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "2006 video game"
+        }
+      ]
+    },
+    {
+      "name": "Fable II",
+      "kind": "game",
+      "description": "Game where you can end the story by shooting the villain from afar.",
+      "timestamp": "34:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fable_II",
+          "label": "Wikipedia: Fable II",
+          "source": "wikipedia",
+          "note": "2008 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ivan \"Ironman\" Stewart's Super Off Road",
+      "kind": "game",
+      "description": "An upcoming episode's game.",
+      "timestamp": "43:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Off_Road",
+          "label": "Wikipedia: Super Off Road",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "298-ivan-ironman-stewarts-super-off-road",
+      "episode_title": "Ivan \"Ironman\" Stewart's Super Off Road"
+    },
+    {
+      "name": "Snake's Revenge",
+      "kind": "game",
+      "description": "Upcoming unofficial Metal Gear sequel for NES.",
+      "timestamp": "43:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snake's_Revenge",
+          "label": "Wikipedia: Snake's Revenge",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "301-snakes-revenge",
+      "episode_title": "Snake's Revenge"
+    },
+    {
+      "name": "Super C",
+      "kind": "game",
+      "description": "Upcoming Contra sequel for NES.",
+      "timestamp": "43:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Contra",
+          "label": "Wikipedia: Super Contra",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "303-super-c",
+      "episode_title": "Super C"
+    },
+    {
+      "name": "Final Fantasy",
+      "kind": "game",
+      "description": "Upcoming NES RPG episode.",
+      "timestamp": "43:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Final_Fantasy_(video_game)",
+          "label": "Wikipedia: Final Fantasy (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "341-final-fantasy",
+      "episode_title": "Final Fantasy"
+    },
+    {
+      "name": "Ninja Gaiden II: The Dark Sword of Chaos",
+      "kind": "game",
+      "description": "Upcoming NES sequel, coming right after Final Fantasy.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_II%3A_The_Dark_Sword_of_Chaos",
+          "label": "Wikipedia: Ninja Gaiden II: The Dark Sword of Chaos",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "308-ninja-gaiden-ii-the-dark-sword-of-chaos",
+      "episode_title": "Ninja Gaiden II: The Dark Sword of Chaos"
+    },
+    {
+      "name": "Castlevania III: Dracula's Curse",
+      "kind": "game",
+      "description": "One of the great games coming up.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_III%3A_Dracula's_Curse",
+          "label": "Wikipedia: Castlevania III: Dracula's Curse",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "357-castlevania-iii-draculas-curse",
+      "episode_title": "Castlevania III: Dracula's Curse"
+    },
+    {
+      "name": "Dragon Warrior II",
+      "kind": "game",
+      "description": "One of the great games coming up.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Quest_II",
+          "label": "Wikipedia: Dragon Quest II",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "360-dragon-warrior-ii",
+      "episode_title": "Dragon Warrior II"
+    },
+    {
+      "name": "Journey to Silius",
+      "kind": "game",
+      "description": "One of the great games coming up.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Journey_to_Silius",
+          "label": "Wikipedia: Journey to Silius",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "362-journey-to-silius",
+      "episode_title": "Journey to Silius"
+    },
+    {
+      "name": "Cabal",
+      "kind": "game",
+      "description": "Upcoming NES game mentioned.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cabal_(video_game)",
+          "label": "Wikipedia: Cabal (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "314-cabal",
+      "episode_title": "Cabal"
+    },
+    {
+      "name": "Boulder Dash",
+      "kind": "game",
+      "description": "Upcoming NES game mentioned.",
+      "timestamp": "43:57",
+      "links": [],
+      "episode_key": "313-boulder-dash",
+      "episode_title": "Boulder Dash"
+    },
+    {
+      "name": "Rocket Ranger",
+      "kind": "game",
+      "description": "Upcoming NES game mentioned.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rocket_Ranger",
+          "label": "Wikipedia: Rocket Ranger",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "329-rocket-ranger",
+      "episode_title": "Rocket Ranger"
+    },
+    {
+      "name": "Silkworm",
+      "kind": "game",
+      "description": "Upcoming NES game mentioned.",
+      "timestamp": "43:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silk_Worm",
+          "label": "Wikipedia: Silk Worm",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "331-silkworm",
+      "episode_title": "Silkworm"
+    },
+    {
+      "name": "Patreon (NEStalgia Bytes)",
+      "kind": "website_or_article",
+      "description": "The hosts' Patreon, home of the monthly Bytes show.",
+      "timestamp": "36:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}

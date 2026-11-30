@@ -1,0 +1,305 @@
+{
+  "episode": 284,
+  "title": "284 - Fisher Price I Can Remember",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "cc4334377d96",
+  "items": [
+    {
+      "name": "Fisher-Price: I Can Remember",
+      "kind": "game",
+      "description": "This week's game, a card-matching game for toddlers that reveals a toy picture.",
+      "timestamp": "00:57",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/29741/fisher-price-i-can-remember/",
+          "label": "Fisher-Price: I Can Remember - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/fisher-price-i-can-remember/3030-4699/",
+          "label": "Fisher-Price I Can Remember - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Fisher-Price%20-%20I%20Can%20Remember%20%28USA%29_text.pdf",
+          "label": "I Can Remember game manual (text) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Fisher-Price",
+      "kind": "company",
+      "description": "The toy company behind the game, based in East Aurora, New York, and now owned by Mattel.",
+      "timestamp": "00:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fisher-Price",
+          "label": "Wikipedia: Fisher-Price",
+          "source": "wikipedia",
+          "note": "American toy company"
+        },
+        {
+          "url": "https://www.encyclopedia.com/social-sciences-and-law/economics-business-and-labor/businesses-and-occupations/fisher-price-inc",
+          "label": "Fisher-Price Inc. - Encyclopedia.com",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Compared to this game; its card-flip mini game is more polished than the whole match game here.",
+      "timestamp": "04:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Chatter Telephone",
+      "kind": "other",
+      "description": "The Fisher-Price phone toy with a face and wheels, which appeared in Toy Story 3.",
+      "timestamp": "05:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chatter_Telephone",
+          "label": "Wikipedia: Chatter Telephone",
+          "source": "wikipedia",
+          "note": "Telephone shaped pull toy for toddlers"
+        },
+        {
+          "url": "https://toytales.ca/chatter-phone-fisher-price-1961/",
+          "label": "Chatter Phone from Fisher-Price (1961)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Toy Story 3",
+      "kind": "film_tv_music",
+      "description": "The 2010 Pixar film where the Fisher-Price phone toy made an appearance.",
+      "timestamp": "05:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Toy_Story_3",
+          "label": "Wikipedia: Toy Story 3",
+          "source": "wikipedia",
+          "note": "2010 film by Lee Unkrich"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Used in a joke about an older brother owning Contra while the younger sibling plays an unplugged controller.",
+      "timestamp": "10:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Electro",
+      "kind": "other",
+      "description": "The computer opponent in the game is named Electro, also a Spider-Man villain.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Electro_(Marvel_Comics)",
+          "label": "Wikipedia: Electro (Marvel Comics)",
+          "source": "wikipedia",
+          "note": "Marvel Comics fictional character"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "film_tv_music",
+      "description": "Electro is a Spider-Man villain, which made the computer's name seem unfriendly.",
+      "timestamp": "14:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spider-Man",
+          "label": "Wikipedia: Spider-Man",
+          "source": "wikipedia",
+          "note": "Marvel Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Mentioned for the idea of Pac-Man-style cutscenes between difficulty levels.",
+      "timestamp": "18:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Simon",
+      "kind": "game",
+      "description": "The color-and-sound memory game offered as a better memory exercise than this game.",
+      "timestamp": "20:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Simon_(game)",
+          "label": "Wikipedia: Simon (game)",
+          "source": "wikipedia",
+          "note": "Electronic game of memory skill"
+        }
+      ]
+    },
+    {
+      "name": "JumpStart 1st Grade",
+      "kind": "game",
+      "description": "An educational PC game a host loved as a kid, named as a great child-teaching game.",
+      "timestamp": "22:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/JumpStart_1st_Grade",
+          "label": "Wikipedia: JumpStart 1st Grade",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/120389/jumpstart-1st-grade/",
+          "label": "JumpStart 1st Grade - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Lil' Howie's Great Math Adventure",
+      "kind": "game",
+      "description": "Another educational PC game, fronted by Howie Mandel, praised alongside JumpStart.",
+      "timestamp": "22:03",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/201548/the-great-math-adventure/",
+          "label": "The Great Math Adventure - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games, voted on each episode.",
+      "timestamp": "24:13",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Quaker Oats Company",
+      "kind": "company",
+      "description": "Owned Fisher-Price at one point, per the host from Buffalo.",
+      "timestamp": "28:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Quaker_Oats_Company",
+          "label": "Wikipedia: Quaker Oats Company",
+          "source": "wikipedia",
+          "note": "American food conglomerate"
+        }
+      ]
+    },
+    {
+      "name": "Little People",
+      "kind": "other",
+      "description": "The wooden-dowel-style Fisher-Price figures, which also got a bowling video game.",
+      "timestamp": "28:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Little_People_(toys)",
+          "label": "Wikipedia: Little People (toys)",
+          "source": "wikipedia",
+          "note": "Toy brand"
+        }
+      ]
+    },
+    {
+      "name": "Mattel",
+      "kind": "company",
+      "description": "The toy company that bought Fisher-Price and is making many toy-based movies.",
+      "timestamp": "29:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mattel",
+          "label": "Wikipedia: Mattel",
+          "source": "wikipedia",
+          "note": "American multinational toy manufacturing and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "Barbie",
+      "kind": "film_tv_music",
+      "description": "The Mattel movie released in 2023, used to joke about a future I Can Remember movie.",
+      "timestamp": "29:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barbie_(film)",
+          "label": "Wikipedia: Barbie (film)",
+          "source": "wikipedia",
+          "note": "2023 film by Greta Gerwig"
+        }
+      ]
+    },
+    {
+      "name": "Fisher-Price: Perfect Fit",
+      "kind": "game",
+      "description": "Next week's game, another Fisher-Price NES title.",
+      "timestamp": "29:52",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/29742/fisher-price-perfect-fit/releases/",
+          "label": "Fisher-Price: Perfect Fit - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "285-fisher-price-perfect-fit",
+      "episode_title": "Fisher Price Perfect Fit"
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can support the show and get episodes on games from other countries.",
+      "timestamp": "30:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}

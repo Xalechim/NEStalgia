@@ -1,0 +1,434 @@
+{
+  "episode": 306,
+  "title": "306 - Wrath of the Black Manta",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "6f51ef355eab",
+  "items": [
+    {
+      "name": "Wrath of the Black Manta",
+      "kind": "game",
+      "description": "The episode's game: a Taito ninja action platformer with an anti-drug storyline.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrath_of_the_Black_Manta",
+          "label": "Wikipedia: Wrath of the Black Manta",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Wrath_of_the_Black_Manta",
+          "label": "Wrath of the Black Manta - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/wrath-of-the-black-manta/3030-563/releases/",
+          "label": "Wrath of the Black Manta - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Wrath%20of%20the%20Black%20Manta%20%28USA%29_text.pdf",
+          "label": "Wrath of the Black Manta (USA) manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Cop Saizou",
+      "kind": "game",
+      "description": "The Japanese Famicom original, with different story, anime-style cutscenes and no drug references.",
+      "timestamp": "39:59",
+      "links": [
+        {
+          "url": "https://legendsoflocalization.com/?p=4413",
+          "label": "Wrath of the Black Manta's Anti-Drug Messages in Japanese",
+          "source": "other"
+        },
+        {
+          "url": "https://tcrf.net/Wrath_of_the_Black_Manta",
+          "label": "Wrath of the Black Manta - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "D.A.R.E.",
+      "kind": "event_or_term",
+      "description": "The anti-drug education program the hosts compare the game's message to.",
+      "timestamp": "00:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Drug_Abuse_Resistance_Education",
+          "label": "Wikipedia: Drug Abuse Resistance Education",
+          "source": "wikipedia",
+          "note": "US anti-drug educational program"
+        }
+      ]
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "The NES ninja classic the hosts measure Black Manta's movement and control against.",
+      "timestamp": "06:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Ryu Hayabusa",
+      "kind": "person",
+      "description": "Ninja Gaiden's hero, used as the benchmark for ninja movement.",
+      "timestamp": "06:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ryu_Hayabusa",
+          "label": "Wikipedia: Ryu Hayabusa",
+          "source": "wikipedia",
+          "note": "Video game character in the Ninja Gaiden and Dead or Alive series"
+        }
+      ]
+    },
+    {
+      "name": "Batman",
+      "kind": "other",
+      "description": "Joked about as a comparison for a hero who needs to be told about a crime.",
+      "timestamp": "02:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Batman",
+          "label": "Wikipedia: Batman",
+          "source": "wikipedia",
+          "note": "DC Comics superhero"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Compared to the hold-button-plus-direction move system for ninja arts.",
+      "timestamp": "08:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Deadpool",
+      "kind": "film_tv_music",
+      "description": "The masked enemies were said to all look like Deadpool.",
+      "timestamp": "13:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deadpool",
+          "label": "Wikipedia: Deadpool",
+          "source": "wikipedia",
+          "note": "Character appearing in Marvel Comics"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Used as an example of enemy variety and simple jump-over patterns.",
+      "timestamp": "14:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "The final stage's pseudo-3D over-the-shoulder section reminded the hosts of its behind-view stages.",
+      "timestamp": "32:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Crash Bandicoot",
+      "kind": "game",
+      "description": "One host's Tiny is the tiger boss from this series, not the Black Manta boss.",
+      "timestamp": "28:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+          "label": "Wikipedia: Crash Bandicoot (video game)",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Cited as a series where refighting old bosses works well.",
+      "timestamp": "35:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Double Dragon",
+      "kind": "game",
+      "description": "Its slow, plodding walking pace was compared to Black Manta's movement.",
+      "timestamp": "09:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_(video_game)",
+          "label": "Wikipedia: Double Dragon (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "103-double-dragon",
+      "episode_title": "DOUBLE DRAGON"
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles",
+      "kind": "film_tv_music",
+      "description": "Some enemies looked like knockoff Turtles, and the franchise's ninja craze came up.",
+      "timestamp": "42:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles",
+          "source": "wikipedia",
+          "note": "American media franchise"
+        }
+      ],
+      "episode_key": "195-teenage-mutant-ninja-turtles",
+      "episode_title": "Teenage Mutant Ninja Turtles"
+    },
+    {
+      "name": "Jurassic Park",
+      "kind": "film_tv_music",
+      "description": "Joked that the Ninja Turtles were the Jurassic Park of ninjas.",
+      "timestamp": "42:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jurassic_Park",
+          "label": "Wikipedia: Jurassic Park",
+          "source": "wikipedia",
+          "note": "1993 film by Steven Spielberg"
+        }
+      ]
+    },
+    {
+      "name": "The Karate Kid",
+      "kind": "film_tv_music",
+      "description": "Brought up as part of the martial arts craze alongside ninjas.",
+      "timestamp": "42:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Karate_Kid",
+          "label": "Wikipedia: The Karate Kid",
+          "source": "wikipedia",
+          "note": "1984 film by John Avildsen"
+        }
+      ],
+      "episode_key": "082-the-karate-kid",
+      "episode_title": "THE KARATE KID"
+    },
+    {
+      "name": "Ralph Macchio",
+      "kind": "person",
+      "description": "Star of The Karate Kid, joked to be the world's most popular ninja.",
+      "timestamp": "42:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ralph_Macchio",
+          "label": "Wikipedia: Ralph Macchio",
+          "source": "wikipedia",
+          "note": "American actor (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "Mr. Miyagi",
+      "kind": "person",
+      "description": "Daniel's sensei in The Karate Kid, compared to the game's sensei.",
+      "timestamp": "43:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mr._Miyagi",
+          "label": "Wikipedia: Mr. Miyagi",
+          "source": "wikipedia",
+          "note": "Fictional character from The Karate Kid franchise"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running list of must-play NES games, which the hosts vote on each episode.",
+      "timestamp": "43:36",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "Horizon Zero Dawn",
+      "kind": "game",
+      "description": "Used as the analogy for a great game overshadowed by its contemporaries.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn",
+          "label": "Wikipedia: Horizon Zero Dawn",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Odyssey",
+      "kind": "game",
+      "description": "One of the 2017 games listed as competition for Horizon Zero Dawn.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+          "label": "Wikipedia: Super Mario Odyssey",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Another 2017 game listed beside Horizon Zero Dawn.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Persona 5",
+      "kind": "game",
+      "description": "Another 2017 game listed beside Horizon Zero Dawn.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Persona_5",
+          "label": "Wikipedia: Persona 5",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mario Kart 8 Deluxe",
+      "kind": "game",
+      "description": "Another 2017 game listed beside Horizon Zero Dawn.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mario_Kart_8",
+          "label": "Wikipedia: Mario Kart 8",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "Hollow Knight",
+      "kind": "game",
+      "description": "Another 2017 game listed beside Horizon Zero Dawn.",
+      "timestamp": "44:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hollow_Knight",
+          "label": "Wikipedia: Hollow Knight",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Tears of the Kingdom",
+      "kind": "game",
+      "description": "Cited as a recent Nintendo year pairing with Super Mario Bros. Wonder.",
+      "timestamp": "48:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom",
+          "label": "Wikipedia: The Legend of Zelda: Tears of the Kingdom",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. Wonder",
+      "kind": "game",
+      "description": "Paired with Tears of the Kingdom as a strong Nintendo year.",
+      "timestamp": "48:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._Wonder",
+          "label": "Wikipedia: Super Mario Bros. Wonder",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Publisher of the North American release.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    }
+  ]
+}

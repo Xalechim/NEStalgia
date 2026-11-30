@@ -1,0 +1,408 @@
+{
+  "episode": 282,
+  "title": "282 - Code Name: Viper",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "0526d2311733",
+  "items": [
+    {
+      "name": "Code Name: Viper",
+      "kind": "game",
+      "description": "The episode's main game, a 1990 Capcom-published side-scrolling action game about rescuing hostages from drug cartel bases.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Code_Name%3A_Viper",
+          "label": "Wikipedia: Code Name: Viper",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/games/3030-12177/",
+          "label": "Code Name: Viper - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Code_Name:_Viper",
+          "label": "Code Name: Viper - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Code%20Name%20-%20Viper%20%28USA%29_text.pdf",
+          "label": "Code Name: Viper (USA) manual",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "Repeatedly compared to Viper as a side-scrolling action game, and already on the essential games list.",
+      "timestamp": "03:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Published Code Name: Viper; also on a roll with NES games and modern hits.",
+      "timestamp": "26:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Arc System Works",
+      "kind": "company",
+      "description": "The actual developer of Code Name: Viper, known for fighting games.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arc_System_Works",
+          "label": "Wikipedia: Arc System Works",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Rolling Thunder",
+      "kind": "game",
+      "description": "Namco's spy action game that people compare to Viper; the NES version was unlicensed, so the show won't cover it.",
+      "timestamp": "37:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rolling_Thunder_(video_game)",
+          "label": "Wikipedia: Rolling Thunder (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/rolling-thunder",
+          "label": "Rolling Thunder - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Rolling_Thunder_(NES)",
+          "label": "Rolling Thunder (NES) - TCRF",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Fuzzical Fighter",
+      "kind": "game",
+      "description": "Next week's Nostalgia Bites Famicom game, which has English on the box and a fan translation.",
+      "timestamp": "40:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fuzzical_Fighter",
+          "label": "Wikipedia: Fuzzical Fighter",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Double Dragon IV",
+      "kind": "game",
+      "description": "Arc System Works' 2017 entry, which scored 49 on Metacritic and 3.5 from IGN.",
+      "timestamp": "35:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dragon_IV",
+          "label": "Wikipedia: Double Dragon IV",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "DuckTales",
+      "kind": "game",
+      "description": "Capcom NES game with small levels but lots of exploration and optional paths, contrasted with Viper.",
+      "timestamp": "26:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DuckTales_(video_game)",
+          "label": "Wikipedia: DuckTales (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "216-ducktales",
+      "episode_title": "DuckTales"
+    },
+    {
+      "name": "McDonald's Treasure Land Adventure",
+      "kind": "game",
+      "description": "Genesis platformer with big stages and optional collectibles, used as a contrast to Viper's one required task.",
+      "timestamp": "27:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/McDonald's_Treasure_Land_Adventure",
+          "label": "Wikipedia: McDonald's Treasure Land Adventure",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        }
+      ]
+    },
+    {
+      "name": "Guilty Gear",
+      "kind": "game",
+      "description": "Arc System Works fighting series Sean has played for about an hour.",
+      "timestamp": "35:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Guilty_Gear",
+          "label": "Wikipedia: Guilty Gear",
+          "source": "wikipedia",
+          "note": "Series of fighting video games"
+        }
+      ]
+    },
+    {
+      "name": "BlazBlue",
+      "kind": "game",
+      "description": "Another Arc System Works fighting series.",
+      "timestamp": "35:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BlazBlue",
+          "label": "Wikipedia: BlazBlue",
+          "source": "wikipedia",
+          "note": "Fighting game series"
+        }
+      ]
+    },
+    {
+      "name": "The King of Fighters",
+      "kind": "game",
+      "description": "Fighting series Sean confused with Arc System Works' games; made by SNK.",
+      "timestamp": "35:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_King_of_Fighters",
+          "label": "Wikipedia: The King of Fighters",
+          "source": "wikipedia",
+          "note": "Fighting video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "SNK",
+      "kind": "company",
+      "description": "Developer of King of Fighters.",
+      "timestamp": "35:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SNK",
+          "label": "Wikipedia: SNK",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Capcom franchise the hosts want to see reinvented.",
+      "timestamp": "33:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man",
+          "label": "Wikipedia: Mega Man",
+          "source": "wikipedia",
+          "note": "Video game franchise"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Konami franchise the hosts say needs a revival.",
+      "timestamp": "33:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania",
+          "label": "Wikipedia: Castlevania",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "Used as an example of a franchise that found new ways to work after the original.",
+      "timestamp": "33:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Sonic Mania",
+      "kind": "game",
+      "description": "A 2017 game praised as bringing new ideas to 2D Sonic.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_Mania",
+          "label": "Wikipedia: Sonic Mania",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Bloodstained: Ritual of the Night",
+      "kind": "game",
+      "description": "Praised as a good Castlevania-style game.",
+      "timestamp": "34:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bloodstained%3A_Ritual_of_the_Night",
+          "label": "Wikipedia: Bloodstained: Ritual of the Night",
+          "source": "wikipedia",
+          "note": "2019 video game"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter 6",
+      "kind": "game",
+      "description": "Recent Capcom hit.",
+      "timestamp": "33:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_6",
+          "label": "Wikipedia: Street Fighter 6",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Resident Evil 4",
+      "kind": "game",
+      "description": "Recent Capcom hit, mentioned as evidence Capcom is on a roll.",
+      "timestamp": "33:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Resident_Evil_4_(2023_video_game)",
+          "label": "Wikipedia: Resident Evil 4 (2023 video game)",
+          "source": "wikipedia",
+          "note": "Video game remake"
+        }
+      ]
+    },
+    {
+      "name": "Monster Hunter",
+      "kind": "game",
+      "description": "Capcom series with a new game in the works.",
+      "timestamp": "33:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monster_Hunter",
+          "label": "Wikipedia: Monster Hunter",
+          "source": "wikipedia",
+          "note": "Video game series and its franchise created by Capcom"
+        }
+      ]
+    },
+    {
+      "name": "Spider-Man",
+      "kind": "game",
+      "description": "PlayStation 4 game whose developers reportedly use forgiving grace-period mechanics.",
+      "timestamp": "16:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_(video_game)",
+          "label": "Wikipedia: Marvel's Spider-Man (video game)",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "God of War",
+      "kind": "game",
+      "description": "PlayStation 4 game cited for built-in forgiveness that makes players feel more skilled.",
+      "timestamp": "16:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)",
+          "label": "Wikipedia: God of War (2018 video game)",
+          "source": "wikipedia",
+          "note": "Action-adventure game"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Sean thinks Mr. Smith might appear in it as a trophy.",
+      "timestamp": "36:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can subscribe to the Nostalgia Bites bonus podcast.",
+      "timestamp": "40:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games, which Viper did not make.",
+      "timestamp": "36:05",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

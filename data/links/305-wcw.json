@@ -1,0 +1,654 @@
+{
+  "episode": 305,
+  "title": "305 - WCW",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "bb3824e3a455",
+  "items": [
+    {
+      "name": "WCW World Championship Wrestling",
+      "kind": "game",
+      "description": "The NES wrestling game this episode covers, a 1990 FCI localization of a Japanese Famicom title.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WCW_Wrestling",
+          "label": "Wikipedia: WCW Wrestling",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/WCW_World_Championship_Wrestling",
+          "label": "WCW: World Championship Wrestling - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/WCW_World_Championship_Wrestling",
+          "label": "WCW World Championship Wrestling - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/WCW_World_Championship_Wrestling",
+          "label": "WCW World Championship Wrestling - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Tecmo World Wrestling",
+      "kind": "game",
+      "description": "The previous week's wrestling game, used as the comparison point for fictional versus real wrestlers.",
+      "timestamp": "14:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tecmo_World_Wrestling",
+          "label": "Wikipedia: Tecmo World Wrestling",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/nes/tecmo-world-wrestling",
+          "label": "Tecmo World Wrestling - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "304-tecmo-world-wrestling",
+      "episode_title": "Tecmo World Wrestling"
+    },
+    {
+      "name": "Super Star Pro Wrestling",
+      "kind": "game",
+      "description": "The 1989 Famicom game this NES release was adapted from, featuring Japanese wrestlers.",
+      "timestamp": "39:32",
+      "links": [
+        {
+          "url": "https://thesmackdownhotel.com/games/superstar-pro-wrestling",
+          "label": "Superstar Pro Wrestling",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "WCW Nitro",
+      "kind": "game",
+      "description": "The PlayStation WCW game one host played as a kid, with an unlockable character.",
+      "timestamp": "02:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WCW_Nitro_(video_game)",
+          "label": "Wikipedia: WCW Nitro (video game)",
+          "source": "wikipedia",
+          "note": "1998 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/1155/wcw-nitro/trivia/",
+          "label": "WCW Nitro - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "WCW vs. nWo: World Tour",
+      "kind": "game",
+      "description": "The Nintendo 64 wrestling game another host remembers as technical but good.",
+      "timestamp": "36:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WCW_vs._nWo%3A_World_Tour",
+          "label": "Wikipedia: WCW vs. nWo: World Tour",
+          "source": "wikipedia",
+          "note": "1997 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/n64/wcw-vs-nwo-world-tour",
+          "label": "WCW vs. NWO: World Tour - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "WWE SmackDown! Shut Your Mouth",
+      "kind": "game",
+      "description": "The PS2 wrestling game with backstage brawling, plus a story about its name at GameStop.",
+      "timestamp": "37:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE_SmackDown!_Shut_Your_Mouth",
+          "label": "Wikipedia: WWE SmackDown! Shut Your Mouth",
+          "source": "wikipedia",
+          "note": "2002 professional wrestling video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/9672/wwe-smackdown-shut-your-mouth/",
+          "label": "WWE SmackDown! Shut Your Mouth - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "WWF Betrayal",
+      "kind": "game",
+      "description": "A Game Boy Color beat-em-up where you play as The Rock to rescue Stephanie McMahon.",
+      "timestamp": "46:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWF_Betrayal",
+          "label": "Wikipedia: WWF Betrayal",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/WWF_Betrayal",
+          "label": "WWF Betrayal - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Wrath of the Black Manta",
+      "kind": "game",
+      "description": "Next week's NES game, which the hosts joke could be another wrestling game.",
+      "timestamp": "45:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrath_of_the_Black_Manta",
+          "label": "Wikipedia: Wrath of the Black Manta",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "306-wrath-of-the-black-manta",
+      "episode_title": "Wrath of the Black Manta"
+    },
+    {
+      "name": "World Championship Wrestling",
+      "kind": "company",
+      "description": "The wrestling promotion the game is named for, which ran from the late 1980s until about 2001.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Championship_Wrestling",
+          "label": "Wikipedia: World Championship Wrestling",
+          "source": "wikipedia",
+          "note": "American professional wrestling company"
+        }
+      ]
+    },
+    {
+      "name": "National Wrestling Alliance",
+      "kind": "company",
+      "description": "The wrestling alliance whose wrestlers actually appear in the game, with WCW then a member.",
+      "timestamp": "11:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/National_Wrestling_Alliance",
+          "label": "Wikipedia: National Wrestling Alliance",
+          "source": "wikipedia",
+          "note": "American professional wrestling promotion and governing body"
+        }
+      ]
+    },
+    {
+      "name": "WWF / WWE",
+      "kind": "company",
+      "description": "The rival wrestling promotion, then called the World Wrestling Federation.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WWE",
+          "label": "Wikipedia: WWE",
+          "source": "wikipedia",
+          "note": "American professional wrestling and entertainment company"
+        }
+      ]
+    },
+    {
+      "name": "ECW",
+      "kind": "company",
+      "description": "Extreme Championship Wrestling, the third big promotion, which had a Dreamcast game.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Extreme_Championship_Wrestling",
+          "label": "Wikipedia: Extreme Championship Wrestling",
+          "source": "wikipedia",
+          "note": "Defunct American professional wrestling company"
+        }
+      ]
+    },
+    {
+      "name": "nWo",
+      "kind": "team_or_league",
+      "description": "The New World Order stable, a late-1990s WCW storyline the game predates.",
+      "timestamp": "04:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_World_Order_(professional_wrestling)",
+          "label": "Wikipedia: New World Order (professional wrestling)",
+          "source": "wikipedia",
+          "note": "Professional wrestling stable"
+        }
+      ]
+    },
+    {
+      "name": "Sting",
+      "kind": "person",
+      "description": "WCW star, discussed in his goth-era look and as the mock-up cover wrestler.",
+      "timestamp": "04:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sting_(wrestler)",
+          "label": "Wikipedia: Sting (wrestler)",
+          "source": "wikipedia",
+          "note": "American retired professional wrestler (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Ric Flair",
+      "kind": "person",
+      "description": "Nature Boy wrestler and a headline NWA and WCW star in the game.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ric_Flair",
+          "label": "Wikipedia: Ric Flair",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1949)"
+        }
+      ]
+    },
+    {
+      "name": "The Road Warriors",
+      "kind": "team_or_league",
+      "description": "The tag team on the NES box art who later left for the WWF.",
+      "timestamp": "08:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Road_Warriors",
+          "label": "Wikipedia: Road Warriors",
+          "source": "wikipedia",
+          "note": "Professional wrestling tag team"
+        }
+      ]
+    },
+    {
+      "name": "Ricky Steamboat",
+      "kind": "person",
+      "description": "The Dragon, who appeared in last week's game and in this one.",
+      "timestamp": "02:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ricky_Steamboat",
+          "label": "Wikipedia: Ricky Steamboat",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1953)"
+        }
+      ]
+    },
+    {
+      "name": "Hulk Hogan",
+      "kind": "person",
+      "description": "Star WCW signed away from the WWF in the mid-1990s.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hulk_Hogan",
+          "label": "Wikipedia: Hulk Hogan",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1953–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Lex Luger",
+      "kind": "person",
+      "description": "Wrestler WCW acquired from the WWF; replaced Antonio Inoki in the localization.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lex_Luger",
+          "label": "Wikipedia: Lex Luger",
+          "source": "wikipedia",
+          "note": "American professional wrestler and football player (born 1958)"
+        }
+      ]
+    },
+    {
+      "name": "Kevin Nash",
+      "kind": "person",
+      "description": "WCW signee who was a different character in the WWF.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kevin_Nash",
+          "label": "Wikipedia: Kevin Nash",
+          "source": "wikipedia",
+          "note": "American professional wrestler (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Scott Hall",
+      "kind": "person",
+      "description": "WCW signee who was a different character in the WWF.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scott_Hall",
+          "label": "Wikipedia: Scott Hall",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1958–2022)"
+        }
+      ]
+    },
+    {
+      "name": "Stone Cold Steve Austin",
+      "kind": "person",
+      "description": "The wrestler who revitalized the WWF, discussed with his nicknames.",
+      "timestamp": "06:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stone_Cold_Steve_Austin",
+          "label": "Wikipedia: Stone Cold Steve Austin",
+          "source": "wikipedia",
+          "note": "American wrestler & actor (born 1964)"
+        }
+      ]
+    },
+    {
+      "name": "WrestleMania 13",
+      "kind": "event_or_term",
+      "description": "The event where Steve Austin and Bret Hart wrestled, helping turn the ratings war.",
+      "timestamp": "06:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/WrestleMania_13",
+          "label": "Wikipedia: WrestleMania 13",
+          "source": "wikipedia",
+          "note": "1997 World Wrestling Federation pay-per-view event"
+        }
+      ]
+    },
+    {
+      "name": "Bret Hart",
+      "kind": "person",
+      "description": "Opponent of Steve Austin in the famous WrestleMania match.",
+      "timestamp": "06:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bret_Hart",
+          "label": "Wikipedia: Bret Hart",
+          "source": "wikipedia",
+          "note": "Canadian professional wrestler (born 1957)"
+        }
+      ]
+    },
+    {
+      "name": "Dusty Rhodes",
+      "kind": "person",
+      "description": "Wrestler who got his start in the NWA.",
+      "timestamp": "12:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dusty_Rhodes",
+          "label": "Wikipedia: Dusty Rhodes",
+          "source": "wikipedia",
+          "note": "American professional wrestler (1945–2015)"
+        }
+      ]
+    },
+    {
+      "name": "The Iron Sheik",
+      "kind": "person",
+      "description": "Wrestler who got his start in the NWA.",
+      "timestamp": "12:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Iron_Sheik",
+          "label": "Wikipedia: The Iron Sheik",
+          "source": "wikipedia",
+          "note": "Iranian-American professional wrestler and actor (1942–2023)"
+        }
+      ]
+    },
+    {
+      "name": "Terry Funk",
+      "kind": "person",
+      "description": "Wrestler (transcribed as Terry Fong) who got his start in the NWA.",
+      "timestamp": "12:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Terry_Funk",
+          "label": "Wikipedia: Terry Funk",
+          "source": "wikipedia",
+          "note": "American wrestler (1944–2023)"
+        }
+      ]
+    },
+    {
+      "name": "Andre the Giant",
+      "kind": "person",
+      "description": "Seven-foot-plus wrestler the secret WCW Master character is said to be based on.",
+      "timestamp": "35:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Andr%C3%A9_the_Giant",
+          "label": "Wikipedia: André the Giant",
+          "source": "wikipedia",
+          "note": "French wrestler and actor (1946–1993)"
+        }
+      ]
+    },
+    {
+      "name": "The Giant / Big Show",
+      "kind": "person",
+      "description": "WCW's Giant, who later became the WWF's Big Show.",
+      "timestamp": "35:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Show",
+          "label": "Wikipedia: Big Show",
+          "source": "wikipedia",
+          "note": "American professional wrestler and actor (born 1972)"
+        }
+      ]
+    },
+    {
+      "name": "Kane",
+      "kind": "person",
+      "description": "Masked WWF wrestler compared to the WCW Master's look.",
+      "timestamp": "36:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kane_(wrestler)",
+          "label": "Wikipedia: Kane (wrestler)",
+          "source": "wikipedia",
+          "note": "American professional wrestler and politician (born 1967)"
+        }
+      ]
+    },
+    {
+      "name": "The Rock",
+      "kind": "person",
+      "description": "The wrestler you play in WWF Betrayal.",
+      "timestamp": "46:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dwayne_Johnson",
+          "label": "Wikipedia: Dwayne Johnson",
+          "source": "wikipedia",
+          "note": "American actor and professional wrestler (born 1972)"
+        }
+      ]
+    },
+    {
+      "name": "Stephanie McMahon",
+      "kind": "person",
+      "description": "Character you rescue in WWF Betrayal.",
+      "timestamp": "46:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stephanie_McMahon",
+          "label": "Wikipedia: Stephanie McMahon",
+          "source": "wikipedia",
+          "note": "American businesswoman and professional wrestler (born 1976)"
+        }
+      ]
+    },
+    {
+      "name": "Ted Turner",
+      "kind": "person",
+      "description": "Media mogul whose bankroll let WCW sign big stars.",
+      "timestamp": "03:53",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ted_Turner",
+          "label": "Wikipedia: Ted Turner",
+          "source": "wikipedia",
+          "note": "American media mogul (1938–2026)"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System Essential Games List",
+      "kind": "website_or_article",
+      "description": "NEStalgia's running list of essential NES games, voted on at the end of each episode.",
+      "timestamp": "41:19",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "FCI",
+      "kind": "company",
+      "description": "Publisher of the NES version, noted alongside the Nintendo Seal of Quality.",
+      "timestamp": "42:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fujisankei_Communications_International",
+          "label": "Wikipedia: Fujisankei Communications International",
+          "source": "wikipedia",
+          "note": "American media company"
+        }
+      ]
+    },
+    {
+      "name": "New Japan Pro-Wrestling",
+      "kind": "company",
+      "description": "Japanese promotion whose wrestlers were in the Famicom original.",
+      "timestamp": "39:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/New_Japan_Pro-Wrestling",
+          "label": "Wikipedia: New Japan Pro-Wrestling",
+          "source": "wikipedia",
+          "note": "Japanese professional wrestling promotion"
+        }
+      ]
+    },
+    {
+      "name": "All Japan Pro Wrestling",
+      "kind": "company",
+      "description": "Japanese promotion whose wrestlers were in the Famicom original.",
+      "timestamp": "39:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/All_Japan_Pro_Wrestling",
+          "label": "Wikipedia: All Japan Pro Wrestling",
+          "source": "wikipedia",
+          "note": "Japanese professional wrestling promotion"
+        }
+      ]
+    },
+    {
+      "name": "Master Hand",
+      "kind": "other",
+      "description": "Super Smash Bros. boss a host joked the secret character might be.",
+      "timestamp": "34:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Master_Hand",
+          "label": "Wikipedia: Master Hand",
+          "source": "wikipedia",
+          "note": "Super Smash Bros. antagonist"
+        }
+      ]
+    },
+    {
+      "name": "Backyard Wrestling",
+      "kind": "game",
+      "description": "Joked-about wrestling game featuring Insane Clown Posse.",
+      "timestamp": "03:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Backyard_Wrestling%3A_Don't_Try_This_at_Home",
+          "label": "Wikipedia: Backyard Wrestling: Don't Try This at Home",
+          "source": "wikipedia",
+          "note": "2003 fighting video game"
+        }
+      ]
+    },
+    {
+      "name": "The Fresh Prince of Bel-Air",
+      "kind": "film_tv_music",
+      "description": "TV show used as an analogy for naming a game after a whole show.",
+      "timestamp": "41:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air",
+          "label": "Wikipedia: The Fresh Prince of Bel-Air",
+          "source": "wikipedia",
+          "note": "American television sitcom (1990–1996)"
+        }
+      ]
+    },
+    {
+      "name": "Figure It Out",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon game show a host compared to the SmackDown naming story.",
+      "timestamp": "39:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Figure_It_Out",
+          "label": "Wikipedia: Figure It Out",
+          "source": "wikipedia",
+          "note": "American children's panel game show"
+        }
+      ]
+    },
+    {
+      "name": "Irish whip",
+      "kind": "event_or_term",
+      "description": "Wrestling move of throwing an opponent into the ropes, a core loop in the game.",
+      "timestamp": "25:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Professional_wrestling_throws",
+          "label": "Wikipedia: Professional wrestling throws",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Boston crab",
+      "kind": "event_or_term",
+      "description": "Submission move that in the game just makes the opponent break out.",
+      "timestamp": "23:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boston_crab",
+          "label": "Wikipedia: Boston crab",
+          "source": "wikipedia",
+          "note": "Professional wrestling hold"
+        }
+      ]
+    }
+  ]
+}

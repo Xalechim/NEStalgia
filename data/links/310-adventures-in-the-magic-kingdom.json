@@ -1,0 +1,585 @@
+{
+  "episode": 310,
+  "title": "310 - Adventures in the Magic Kingdom",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "d5f5277e2bab",
+  "items": [
+    {
+      "name": "Adventures in the Magic Kingdom",
+      "kind": "game",
+      "description": "The episode's game: a Capcom NES title where you collect six keys by playing minigames based on Magic Kingdom rides.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_in_the_Magic_Kingdom",
+          "label": "Wikipedia: Adventures in the Magic Kingdom",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/adventures-in-the-magic-kingdom/",
+          "label": "Adventures in the Magic Kingdom - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/12999",
+          "label": "Disney Adventures in the Magic Kingdom - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://gamefaqs.gamespot.com/nes/587232-disney-adventures-in-the-magic-kingdom",
+          "label": "Disney Adventures in the Magic Kingdom - GameFAQs",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Magic Kingdom",
+      "kind": "other",
+      "description": "The Walt Disney World theme park in Orlando, Florida, that the game is set in.",
+      "timestamp": "01:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Magic_Kingdom",
+          "label": "Wikipedia: Magic Kingdom",
+          "source": "wikipedia",
+          "note": "Theme park at Walt Disney World"
+        }
+      ]
+    },
+    {
+      "name": "Walt Disney World",
+      "kind": "other",
+      "description": "The Florida resort Sean talks about visiting only through a sing-along tape and video games.",
+      "timestamp": "00:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Walt_Disney_World",
+          "label": "Wikipedia: Walt Disney World",
+          "source": "wikipedia",
+          "note": "Entertainment resort in Florida"
+        }
+      ]
+    },
+    {
+      "name": "Disneyland",
+      "kind": "other",
+      "description": "The California Disney park, compared with Disney World when discussing the game's setting.",
+      "timestamp": "01:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Disneyland",
+          "label": "Wikipedia: Disneyland",
+          "source": "wikipedia",
+          "note": "Theme park in Anaheim, California, US"
+        }
+      ]
+    },
+    {
+      "name": "Epcot",
+      "kind": "other",
+      "description": "Another Walt Disney World park, named when placing the game in Orlando.",
+      "timestamp": "03:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Epcot",
+          "label": "Wikipedia: Epcot",
+          "source": "wikipedia",
+          "note": "Theme park at Walt Disney World"
+        }
+      ]
+    },
+    {
+      "name": "Goofy",
+      "kind": "other",
+      "description": "The Disney character who lost the six keys and appears on the name-entry screen.",
+      "timestamp": "04:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Goofy",
+          "label": "Wikipedia: Goofy",
+          "source": "wikipedia",
+          "note": "Disney cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Mickey Mouse",
+      "kind": "other",
+      "description": "Disney's mascot, who gives directions in the game and conducts the band at the ending.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mickey_Mouse",
+          "label": "Wikipedia: Mickey Mouse",
+          "source": "wikipedia",
+          "note": "Disney cartoon character and mascot"
+        }
+      ]
+    },
+    {
+      "name": "DuckTales",
+      "kind": "game",
+      "description": "Capcom's earlier Disney NES game, mentioned as one of the few Disney games on the system.",
+      "timestamp": "03:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DuckTales_(video_game)",
+          "label": "Wikipedia: DuckTales (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "216-ducktales",
+      "episode_title": "DuckTales"
+    },
+    {
+      "name": "Space Mountain",
+      "kind": "other",
+      "description": "The Magic Kingdom roller coaster, turned into a button-prompt minigame with sectors A to F.",
+      "timestamp": "04:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Mountain_(Magic_Kingdom)",
+          "label": "Wikipedia: Space Mountain (Magic Kingdom)",
+          "source": "wikipedia",
+          "note": "Outer space-themed indoor roller coaster"
+        }
+      ]
+    },
+    {
+      "name": "Autopia",
+      "kind": "other",
+      "description": "The Disney driving ride, represented in the game as a course you must survive against Pete.",
+      "timestamp": "17:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Autopia",
+          "label": "Wikipedia: Autopia",
+          "source": "wikipedia",
+          "note": "Attraction at Disney theme parks"
+        }
+      ]
+    },
+    {
+      "name": "Pete",
+      "kind": "other",
+      "description": "The Disney villain, called Panhandle Pete in the game, who is the rival in the Autopia level.",
+      "timestamp": "19:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pete_(Disney)",
+          "label": "Wikipedia: Pete (Disney)",
+          "source": "wikipedia",
+          "note": "Disney cartoon character, antagonist of Mickey Mouse"
+        }
+      ]
+    },
+    {
+      "name": "Pirates of the Caribbean",
+      "kind": "other",
+      "description": "The Disney ride behind the game's dark pirate-town rescue level, and the later film franchise.",
+      "timestamp": "20:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean_(attraction)",
+          "label": "Wikipedia: Pirates of the Caribbean (attraction)",
+          "source": "wikipedia",
+          "note": "Dark ride at Disney theme parks"
+        }
+      ]
+    },
+    {
+      "name": "Pirates of the Caribbean (film series)",
+      "kind": "film_tv_music",
+      "description": "The movie franchise based on the ride, which the hosts note is also well known.",
+      "timestamp": "20:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pirates_of_the_Caribbean_(film_series)",
+          "label": "Wikipedia: Pirates of the Caribbean (film series)",
+          "source": "wikipedia",
+          "note": "Film series"
+        }
+      ]
+    },
+    {
+      "name": "Big Thunder Mountain Railroad",
+      "kind": "other",
+      "description": "The mine-train coaster, turned into a track-choosing minecart minigame.",
+      "timestamp": "26:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Big_Thunder_Mountain_Railroad",
+          "label": "Wikipedia: Big Thunder Mountain Railroad",
+          "source": "wikipedia",
+          "note": "Roller coaster at Disney parks"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Country",
+      "kind": "game",
+      "description": "Compared to the Big Thunder minecart level.",
+      "timestamp": "26:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+          "label": "Wikipedia: Donkey Kong Country",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Steamboat Willie",
+      "kind": "film_tv_music",
+      "description": "One of the trivia answer choices for the first Mickey Mouse cartoon; it is the obvious but wrong answer.",
+      "timestamp": "09:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Steamboat_Willie",
+          "label": "Wikipedia: Steamboat Willie",
+          "source": "wikipedia",
+          "note": "1928 film by Walt Disney and Ub Iwerks"
+        }
+      ]
+    },
+    {
+      "name": "Plane Crazy",
+      "kind": "film_tv_music",
+      "description": "The correct trivia answer for the first Mickey Mouse cartoon ever made.",
+      "timestamp": "09:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Plane_Crazy",
+          "label": "Wikipedia: Plane Crazy",
+          "source": "wikipedia",
+          "note": "1929 film by Walt Disney and Ub Iwerks"
+        }
+      ]
+    },
+    {
+      "name": "The Gallopin' Gaucho",
+      "kind": "film_tv_music",
+      "description": "The third trivia answer choice for the first Mickey Mouse cartoon.",
+      "timestamp": "09:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Gallopin'_Gaucho",
+          "label": "Wikipedia: The Gallopin' Gaucho",
+          "source": "wikipedia",
+          "note": "1928 film by Ub Iwerks"
+        }
+      ]
+    },
+    {
+      "name": "Who Framed Roger Rabbit",
+      "kind": "film_tv_music",
+      "description": "Subject of a trivia question about which non-Disney character was not in the film.",
+      "timestamp": "12:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit",
+          "label": "Wikipedia: Who Framed Roger Rabbit",
+          "source": "wikipedia",
+          "note": "1988 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "224-who-framed-roger-rabbit",
+      "episode_title": "Who Framed Roger Rabbit?"
+    },
+    {
+      "name": "Popeye",
+      "kind": "other",
+      "description": "The answer to the Roger Rabbit trivia question: the character who was not in the film.",
+      "timestamp": "12:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Popeye",
+          "label": "Wikipedia: Popeye",
+          "source": "wikipedia",
+          "note": "Comic and cartoon character"
+        }
+      ],
+      "episode_key": "023-popeye",
+      "episode_title": "POPEYE"
+    },
+    {
+      "name": "The Lion King",
+      "kind": "film_tv_music",
+      "description": "Disney film Mike jokes he has seen, though it had not yet come out in 1990.",
+      "timestamp": "08:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Lion_King",
+          "label": "Wikipedia: The Lion King",
+          "source": "wikipedia",
+          "note": "1994 American animated film"
+        }
+      ]
+    },
+    {
+      "name": "Aladdin",
+      "kind": "film_tv_music",
+      "description": "Disney film Mike jokes he has seen, though it had not yet come out in 1990.",
+      "timestamp": "08:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Aladdin_(1992_Disney_film)",
+          "label": "Wikipedia: Aladdin (1992 Disney film)",
+          "source": "wikipedia",
+          "note": "1992 animated Disney film"
+        }
+      ]
+    },
+    {
+      "name": "Snow White and the Seven Dwarfs",
+      "kind": "film_tv_music",
+      "description": "The Disney film Mike jokes he is a big fan of.",
+      "timestamp": "08:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(film)",
+          "label": "Wikipedia: Snow White and the Seven Dwarfs (film)",
+          "source": "wikipedia",
+          "note": "1937 film by David Hand"
+        }
+      ]
+    },
+    {
+      "name": "The Mickey Mouse Club",
+      "kind": "film_tv_music",
+      "description": "The TV show behind an obscure trivia question about Spin and Marty, which the hosts found ridiculous.",
+      "timestamp": "23:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Mickey_Mouse_Club",
+          "label": "Wikipedia: The Mickey Mouse Club",
+          "source": "wikipedia",
+          "note": "American variety television show"
+        }
+      ]
+    },
+    {
+      "name": "Spin and Marty",
+      "kind": "film_tv_music",
+      "description": "The Mickey Mouse Club serial referenced in a trivia question about a ranch name.",
+      "timestamp": "23:57",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spin_and_Marty",
+          "label": "Wikipedia: Spin and Marty",
+          "source": "wikipedia",
+          "note": "Television series of Disney shorts"
+        }
+      ]
+    },
+    {
+      "name": "The Band Concert",
+      "kind": "film_tv_music",
+      "description": "The 1935 Mickey cartoon whose conductor outfit appears in the game's ending; also Donald Duck's first appearance in color, per the hosts.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Band_Concert",
+          "label": "Wikipedia: The Band Concert",
+          "source": "wikipedia",
+          "note": "1935 film by Wilfred Jackson"
+        },
+        {
+          "url": "https://www.disneyplus.com/en-ca/browse/entity-0bfa0dce-0f2f-4390-8740-914ed0094d4e",
+          "label": "The Band Concert on Disney+",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donald Duck",
+      "kind": "other",
+      "description": "The Disney character whose first appearance the hosts say is in The Band Concert.",
+      "timestamp": "33:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donald_Duck",
+          "label": "Wikipedia: Donald Duck",
+          "source": "wikipedia",
+          "note": "Disney cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Epic Mickey",
+      "kind": "game",
+      "description": "The Disney video game Sean jokes was the one shot at a Mickey Mouse game.",
+      "timestamp": "34:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Epic_Mickey",
+          "label": "Wikipedia: Epic Mickey",
+          "source": "wikipedia",
+          "note": "2010 video game"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "The developer of the game, whose solid gameplay the hosts credit.",
+      "timestamp": "36:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "kind": "game",
+      "description": "Cited as a game that made naming your character clear by showing the kid on screen.",
+      "timestamp": "06:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_(video_game_series)",
+          "label": "Wikipedia: Pokémon (video game series)",
+          "source": "wikipedia",
+          "note": "Japanese video game series"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console, whose 72-pin connector Sean blames for the game crashing on him as a kid.",
+      "timestamp": "02:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "film_tv_music",
+      "description": "The film behind the Universal Studios ride mentioned.",
+      "timestamp": "18:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future",
+          "label": "Wikipedia: Back to the Future",
+          "source": "wikipedia",
+          "note": "1985 film by Robert Zemeckis"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Where Sean found the guide revealing the in-game star menu.",
+      "timestamp": "28:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "IGN",
+      "kind": "website_or_article",
+      "description": "Described the star menu as a secret cheat menu in its cheat section.",
+      "timestamp": "29:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IGN",
+          "label": "Wikipedia: IGN",
+          "source": "wikipedia",
+          "note": "American entertainment website"
+        }
+      ]
+    },
+    {
+      "name": "FastPass",
+      "kind": "other",
+      "description": "Disney's line-skipping system, brought up when discussing the lack of queues in the game.",
+      "timestamp": "28:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtual_queue_systems_at_Disney_Parks",
+          "label": "Wikipedia: Virtual queue systems at Disney Parks",
+          "source": "wikipedia",
+          "note": "Virtual queuing systems used at Disney Parks"
+        }
+      ]
+    },
+    {
+      "name": "Walt Disney",
+      "kind": "person",
+      "description": "Joked about being frozen forever, a popular myth about him.",
+      "timestamp": "38:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Walt_Disney",
+          "label": "Wikipedia: Walt Disney",
+          "source": "wikipedia",
+          "note": "American animator, producer and entrepreneur (1901–1966)"
+        }
+      ]
+    },
+    {
+      "name": "Arkista's Ring",
+      "kind": "game",
+      "description": "Next week's episode game.",
+      "timestamp": "38:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkista's_Ring",
+          "label": "Wikipedia: Arkista's Ring",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ],
+      "episode_key": "311-arkistas-ring",
+      "episode_title": "Arkista's Ring"
+    },
+    {
+      "name": "The Pirate Bay",
+      "kind": "website_or_article",
+      "description": "Joked about as a place for bootleg episodes of the podcast.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Pirate_Bay",
+          "label": "Wikipedia: The Pirate Bay",
+          "source": "wikipedia",
+          "note": "Website providing torrent files and magnet links"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of essential NES games; this game was voted not essential.",
+      "timestamp": "35:26",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

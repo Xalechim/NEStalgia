@@ -1,0 +1,441 @@
+{
+  "episode": 311,
+  "title": "311 - Arkistas Ring",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "f37ca3fdf330",
+  "items": [
+    {
+      "name": "Arkista's Ring",
+      "kind": "game",
+      "description": "The episode's main game: a 1990 top-down NES action game where elf Christine shoots through 125 short stages.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkista's_Ring",
+          "label": "Wikipedia: Arkista's Ring",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/arkistas-ring/",
+          "label": "Arkista's Ring - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Arkista's_Ring",
+          "label": "Arkista's Ring - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Arkistas_Ring",
+          "label": "Arkista's Ring - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "The game Arkista's Ring is constantly compared to as a so-called Zelda clone.",
+      "timestamp": "05:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "Used as an example of a stage-based action game with longer stages and objectives.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Ninja Gaiden",
+      "kind": "game",
+      "description": "Cited alongside Castlevania as a game with long, mission-style stages.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ninja_Gaiden_(NES_video_game)",
+          "label": "Wikipedia: Ninja Gaiden (NES video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "170-ninja-gaiden",
+      "episode_title": "Ninja Gaiden"
+    },
+    {
+      "name": "Bomberman",
+      "kind": "game",
+      "description": "Compared to Arkista's Ring because its stages are short, single-screen levels.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bomberman_(1983_video_game)",
+          "label": "Wikipedia: Bomberman (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "155-bomberman",
+      "episode_title": "BOMBERMAN"
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "The quiz show, joked about when discussing applying to be a contestant.",
+      "timestamp": "13:05",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Ken Jennings",
+      "kind": "person",
+      "description": "Jeopardy! champion, joked about as the standard for beating the NES Jeopardy! game.",
+      "timestamp": "13:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ken_Jennings",
+          "label": "Wikipedia: Ken Jennings",
+          "source": "wikipedia",
+          "note": "American game show host (born 1974)"
+        }
+      ]
+    },
+    {
+      "name": "Bad News Baseball",
+      "kind": "game",
+      "description": "Next week's NES game, confused with Bad News Bears.",
+      "timestamp": "14:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bad_News_Baseball",
+          "label": "Wikipedia: Bad News Baseball",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "312-bad-news-baseball",
+      "episode_title": "Bad News Baseball"
+    },
+    {
+      "name": "The Bad News Bears",
+      "kind": "film_tv_music",
+      "description": "The baseball movie franchise that gets mixed up with Bad News Baseball.",
+      "timestamp": "14:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Bad_News_Bears",
+          "label": "Wikipedia: The Bad News Bears",
+          "source": "wikipedia",
+          "note": "1976 film"
+        }
+      ]
+    },
+    {
+      "name": "Dry Bones",
+      "kind": "other",
+      "description": "Mario skeleton enemy compared to the skeleton enemies in Arkista's Ring.",
+      "timestamp": "18:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Mario_franchise_enemies",
+          "label": "Wikipedia: List of Mario franchise enemies",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Its music box item puts Hammer Bros. to sleep, like the ninja stunner here.",
+      "timestamp": "25:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Hammer Bros.",
+      "kind": "other",
+      "description": "Mario enemies put to sleep by the music box in Super Mario Bros. 3.",
+      "timestamp": "25:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_Mario_franchise_enemies",
+          "label": "Wikipedia: List of Mario franchise enemies",
+          "source": "wikipedia",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "name": "Arkista's Ring manual",
+      "kind": "website_or_article",
+      "description": "The scanned game manual, read for the plot and the Legend of Arkista story.",
+      "timestamp": "30:20",
+      "links": [
+        {
+          "url": "https://gamesdatabase.org/game/nintendo-nes/arkistas-ring",
+          "label": "Arkista's Ring - Games Database (manual)",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "The Game Is a Foot Arcade",
+      "kind": "website_or_article",
+      "description": "Website hosting the manual scan; the name is a Sherlock Holmes quote.",
+      "timestamp": "30:20",
+      "links": [
+        {
+          "url": "https://thegameisafootarcade.com/arcade-games/nintendo-entertainment-system-nes-2/a/arkistas-ring",
+          "label": "Arkista's Ring: 1990 - The Game Is a Foot",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Sherlock Holmes",
+      "kind": "person",
+      "description": "The fictional detective whose quote the site name The Game Is a Foot comes from.",
+      "timestamp": "30:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes",
+          "label": "Wikipedia: Sherlock Holmes",
+          "source": "wikipedia",
+          "note": "Fictional character created by Sir Arthur Conan Doyle"
+        }
+      ]
+    },
+    {
+      "name": "Survivor",
+      "kind": "film_tv_music",
+      "description": "TV show joked about as having featured a season with the same phrase.",
+      "timestamp": "30:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+          "label": "Wikipedia: Survivor (American TV series)",
+          "source": "wikipedia",
+          "note": "American reality television series"
+        }
+      ]
+    },
+    {
+      "name": "Doctor Who",
+      "kind": "film_tv_music",
+      "description": "TV show joked about as another place the phrase might have appeared.",
+      "timestamp": "30:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Doctor_Who",
+          "label": "Wikipedia: Doctor Who",
+          "source": "wikipedia",
+          "note": "British science fiction TV series (1963–2025)"
+        }
+      ]
+    },
+    {
+      "name": "Clu Clu Land",
+      "kind": "game",
+      "description": "NES game whose fish character Bubbles was recalled while discussing elven society.",
+      "timestamp": "32:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Clu_Clu_Land",
+          "label": "Wikipedia: Clu Clu Land",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Vs._Clu_Clu_Land",
+          "label": "Vs. Clu Clu Land - StrategyWiki",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "003-clu-clu-land",
+      "episode_title": "CLU CLU LAND"
+    },
+    {
+      "name": "Solomon's Key",
+      "kind": "game",
+      "description": "Another NES puzzle game with locked doors and keys, brought up while discussing who locks the doors.",
+      "timestamp": "32:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Solomon's_Key",
+          "label": "Wikipedia: Solomon's Key",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "052-solomons-key",
+      "episode_title": "SOLOMON’S KEY"
+    },
+    {
+      "name": "Adventures of Lolo",
+      "kind": "game",
+      "description": "NES puzzle game with castles, mentioned alongside Solomon's Key.",
+      "timestamp": "32:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Lolo",
+          "label": "Wikipedia: Adventures of Lolo",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ]
+    },
+    {
+      "name": "Ganon",
+      "kind": "other",
+      "description": "The Legend of Zelda villain compared to Arkista's Ring's Shogun.",
+      "timestamp": "33:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ganon",
+          "label": "Wikipedia: Ganon",
+          "source": "wikipedia",
+          "note": "Video game character"
+        }
+      ]
+    },
+    {
+      "name": "Far Cry",
+      "kind": "game",
+      "description": "Series mentioned for a joke ending where you can skip the whole game.",
+      "timestamp": "34:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Far_Cry",
+          "label": "Wikipedia: Far Cry",
+          "source": "wikipedia",
+          "note": "First-person shooter video game franchise"
+        }
+      ]
+    },
+    {
+      "name": "Far Cry 4",
+      "kind": "game",
+      "description": "The entry where waiting on the couch an hour reportedly ends the game.",
+      "timestamp": "34:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Far_Cry_4",
+          "label": "Wikipedia: Far Cry 4",
+          "source": "wikipedia",
+          "note": "2014 video game"
+        }
+      ]
+    },
+    {
+      "name": "MobyGames",
+      "kind": "website_or_article",
+      "description": "Video game database where the manual was poorly scanned and the box art missing.",
+      "timestamp": "37:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MobyGames",
+          "label": "Wikipedia: MobyGames",
+          "source": "wikipedia",
+          "note": "Video game database"
+        },
+        {
+          "url": "https://www.mobygames.com/game/14506/",
+          "label": "Arkista's Ring - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "The Binding of Isaac",
+      "kind": "game",
+      "description": "Compared to Arkista's Ring as a much more developed room-by-room shooter.",
+      "timestamp": "40:44",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac_(video_game)",
+          "label": "Wikipedia: The Binding of Isaac (video game)",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        },
+        {
+          "url": "https://www.OCRemix.org/game/3214/arkistas-ring-nes",
+          "label": "Arkista's Ring - OverClocked ReMix",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Hard NES game compared to Arkista's Ring in how kids would play it with unlimited time.",
+      "timestamp": "43:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "PlayStation 5",
+      "kind": "hardware",
+      "description": "Modern console mentioned as competition for limited adult free time.",
+      "timestamp": "43:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+          "label": "Wikipedia: PlayStation 5",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    }
+  ]
+}

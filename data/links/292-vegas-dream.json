@@ -1,0 +1,494 @@
+{
+  "episode": 292,
+  "title": "292 - Vegas Dream",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "1a9087c7b467",
+  "items": [
+    {
+      "name": "Vegas Dream",
+      "kind": "game",
+      "description": "The episode's NES casino game from HAL Laboratory, with blackjack, roulette, slots, Keno and random social encounters.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vegas_Dream",
+          "label": "Wikipedia: Vegas Dream",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/nes/vegas-dream",
+          "label": "Vegas Dream - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/vegas-dream/3030-18035/releases/",
+          "label": "Vegas Dream - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Vegas%20Dream%20%28USA%29_text.pdf",
+          "label": "Vegas Dream (USA) manual - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Casino Kid",
+      "kind": "game",
+      "description": "The earlier NES casino game the hosts compare against, known for its tell system.",
+      "timestamp": "23:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Casino_Kid",
+          "label": "Wikipedia: Casino Kid",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://StrategyWiki.org/wiki/Casino_Kid",
+          "label": "Casino Kid - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/casino-kid",
+          "label": "Casino Kid - MobyGames",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "225-casino-kid",
+      "episode_title": "Casino Kid"
+    },
+    {
+      "name": "Vegas Stakes",
+      "kind": "game",
+      "description": "The SNES sequel to Vegas Dream, where you can walk around the casino and play craps.",
+      "timestamp": "39:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Vegas_Stakes",
+          "label": "Wikipedia: Vegas Stakes",
+          "source": "wikipedia",
+          "note": "1993 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Vegas_Stakes",
+          "label": "Vegas Stakes - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://mobygames.com/game/vegas-stakes",
+          "label": "Vegas Stakes - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "HAL Laboratory",
+      "kind": "company",
+      "description": "The Japanese developer of Vegas Dream and its SNES sequel.",
+      "timestamp": "28:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/HAL_Laboratory",
+          "label": "Wikipedia: HAL Laboratory",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Keno",
+      "kind": "event_or_term",
+      "description": "The lottery-style number game that replaces video poker here, picking up to 15 numbers from 1 to 80.",
+      "timestamp": "06:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Keno",
+          "label": "Wikipedia: Keno",
+          "source": "wikipedia",
+          "note": "Game of chance"
+        }
+      ]
+    },
+    {
+      "name": "Blackjack",
+      "kind": "event_or_term",
+      "description": "One of the casino games in Vegas Dream, criticized for not showing your running total.",
+      "timestamp": "06:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Blackjack",
+          "label": "Wikipedia: Blackjack",
+          "source": "wikipedia",
+          "note": "Gambling card game"
+        }
+      ]
+    },
+    {
+      "name": "Roulette",
+      "kind": "event_or_term",
+      "description": "A casino game in Vegas Dream; the hosts discuss its odds and long wheel animation.",
+      "timestamp": "06:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roulette",
+          "label": "Wikipedia: Roulette",
+          "source": "wikipedia",
+          "note": "Casino game of chance"
+        }
+      ]
+    },
+    {
+      "name": "Slot machine",
+      "kind": "event_or_term",
+      "description": "Two slot machines appear in the game, one with three lines and one with a jackpot bar.",
+      "timestamp": "06:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Slot_machine",
+          "label": "Wikipedia: Slot machine",
+          "source": "wikipedia",
+          "note": "Casino gambling machine"
+        }
+      ]
+    },
+    {
+      "name": "Craps",
+      "kind": "event_or_term",
+      "description": "The dice game that replaced Keno in the SNES sequel Vegas Stakes.",
+      "timestamp": "39:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Craps",
+          "label": "Wikipedia: Craps",
+          "source": "wikipedia",
+          "note": "Dice game"
+        }
+      ]
+    },
+    {
+      "name": "Baccarat",
+      "kind": "event_or_term",
+      "description": "The card game Sean joked would be the James Bond choice instead of video poker.",
+      "timestamp": "06:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baccarat",
+          "label": "Wikipedia: Baccarat",
+          "source": "wikipedia",
+          "note": "Gambling card game"
+        }
+      ]
+    },
+    {
+      "name": "Las Vegas Strip",
+      "kind": "event_or_term",
+      "description": "The famous Nevada casino boulevard Sean describes when talking about visiting Vegas.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Las_Vegas_Strip",
+          "label": "Wikipedia: Las Vegas Strip",
+          "source": "wikipedia",
+          "note": "Stretch of Las Vegas Boulevard with many resorts, shows, and casinos"
+        }
+      ]
+    },
+    {
+      "name": "Falls View Casino Resort",
+      "kind": "other",
+      "description": "The Niagara Falls, Ontario casino Sean visited as a college kid.",
+      "timestamp": "04:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Niagara_Fallsview_Casino_Resort",
+          "label": "Wikipedia: Niagara Fallsview Casino Resort",
+          "source": "wikipedia",
+          "note": "Resort casino in Niagara Falls, Ontario, Canada"
+        }
+      ]
+    },
+    {
+      "name": "Martin Scorsese",
+      "kind": "person",
+      "description": "Director whose film Casino the hosts reference for the stereotypical Vegas experience.",
+      "timestamp": "15:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Martin_Scorsese",
+          "label": "Wikipedia: Martin Scorsese",
+          "source": "wikipedia",
+          "note": "American filmmaker (born 1942)"
+        }
+      ]
+    },
+    {
+      "name": "James Bond",
+      "kind": "film_tv_music",
+      "description": "Fictional spy associated with baccarat, mentioned as a joke.",
+      "timestamp": "06:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/James_Bond",
+          "label": "Wikipedia: James Bond",
+          "source": "wikipedia",
+          "note": "Media franchise about a British spy"
+        }
+      ]
+    },
+    {
+      "name": "The Wolf of Wall Street",
+      "kind": "film_tv_music",
+      "description": "Film the hosts compare the winning ending to, with a rich and rude protagonist.",
+      "timestamp": "37:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Wolf_of_Wall_Street_(2013_film)",
+          "label": "Wikipedia: The Wolf of Wall Street (2013 film)",
+          "source": "wikipedia",
+          "note": "2013 American film by Martin Scorsese"
+        }
+      ]
+    },
+    {
+      "name": "Mass Effect",
+      "kind": "game",
+      "description": "Game series mentioned in joking about role-playing Commander Shepard in the casino.",
+      "timestamp": "35:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mass_Effect_(video_game)",
+          "label": "Wikipedia: Mass Effect (video game)",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Michael Dukakis",
+      "kind": "person",
+      "description": "Politician the hosts joke about as a role-played player name.",
+      "timestamp": "35:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_Dukakis",
+          "label": "Wikipedia: Michael Dukakis",
+          "source": "wikipedia",
+          "note": "American politician and lawyer (born 1933)"
+        }
+      ]
+    },
+    {
+      "name": "A Christmas Carol",
+      "kind": "film_tv_music",
+      "description": "Charles Dickens novella, joked about as if Scrooge had played Vegas Dream.",
+      "timestamp": "38:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/A_Christmas_Carol",
+          "label": "Wikipedia: A Christmas Carol",
+          "source": "wikipedia",
+          "note": "1843 novella by Charles Dickens"
+        }
+      ]
+    },
+    {
+      "name": "Charles Dickens",
+      "kind": "person",
+      "description": "Author of A Christmas Carol, used in a joke about the game's moral ending.",
+      "timestamp": "38:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Charles_Dickens",
+          "label": "Wikipedia: Charles Dickens",
+          "source": "wikipedia",
+          "note": "English writer and journalist (1812–1870)"
+        }
+      ]
+    },
+    {
+      "name": "Stellaris",
+      "kind": "game",
+      "description": "Strategy game Sean says he has spent over $200 on through expansions.",
+      "timestamp": "44:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Stellaris_(video_game)",
+          "label": "Wikipedia: Stellaris (video game)",
+          "source": "wikipedia",
+          "note": "2016 video game"
+        }
+      ]
+    },
+    {
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "kind": "game",
+      "description": "Game whose Master Edition Mike bought for about $150 at the Nintendo NYC launch.",
+      "timestamp": "46:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Breath_of_the_Wild",
+          "label": "Wikipedia: The Legend of Zelda: Breath of the Wild",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Switch",
+      "kind": "hardware",
+      "description": "Console launched with a Nintendo NYC event where Mike bought the Breath of the Wild edition.",
+      "timestamp": "46:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+          "label": "Wikipedia: Nintendo Switch",
+          "source": "wikipedia",
+          "note": "Hybrid video game console"
+        }
+      ]
+    },
+    {
+      "name": "Marvel's Spider-Man",
+      "kind": "game",
+      "description": "PlayStation 4 game Mike bought a console for.",
+      "timestamp": "46:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_(video_game)",
+          "label": "Wikipedia: Marvel's Spider-Man (video game)",
+          "source": "wikipedia",
+          "note": "2018 video game"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 4",
+      "kind": "hardware",
+      "description": "Console Mike bought on a Black Friday deal just to play Spider-Man.",
+      "timestamp": "46:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_4",
+          "label": "Wikipedia: PlayStation 4",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation 5",
+      "kind": "hardware",
+      "description": "Console Mike is waiting to bundle with Spider-Man 2.",
+      "timestamp": "46:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_5",
+          "label": "Wikipedia: PlayStation 5",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Marvel's Spider-Man 2",
+      "kind": "game",
+      "description": "The sequel Mike is waiting for to buy a PlayStation 5.",
+      "timestamp": "46:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Marvel's_Spider-Man_2",
+          "label": "Wikipedia: Marvel's Spider-Man 2",
+          "source": "wikipedia",
+          "note": "2023 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Metroid",
+      "kind": "game",
+      "description": "SNES game Mike found loose for $15 years ago; now far pricier.",
+      "timestamp": "47:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Metroid",
+          "label": "Wikipedia: Super Metroid",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Paper Mario: The Thousand-Year Door",
+      "kind": "game",
+      "description": "GameCube game whose complete-in-box price has doubled since 2020.",
+      "timestamp": "47:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Paper_Mario%3A_The_Thousand-Year_Door",
+          "label": "Wikipedia: Paper Mario: The Thousand-Year Door",
+          "source": "wikipedia",
+          "note": "2004 video game"
+        }
+      ]
+    },
+    {
+      "name": "Silent Hill 2",
+      "kind": "game",
+      "description": "PlayStation 2 game Sean bought around 2021 and whose price has since climbed.",
+      "timestamp": "47:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Silent_Hill_2",
+          "label": "Wikipedia: Silent Hill 2",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        }
+      ]
+    },
+    {
+      "name": "GameCube",
+      "kind": "hardware",
+      "description": "Nintendo console that Paper Mario: The Thousand-Year Door was released on.",
+      "timestamp": "47:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameCube",
+          "label": "Wikipedia: GameCube",
+          "source": "wikipedia",
+          "note": "Video game console by Nintendo"
+        }
+      ]
+    },
+    {
+      "name": "FanDuel",
+      "kind": "company",
+      "description": "Sports betting company parodied in the episode's joke sponsor ad.",
+      "timestamp": "51:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FanDuel",
+          "label": "Wikipedia: FanDuel",
+          "source": "wikipedia",
+          "note": "American bookmaker and daily fantasy sports provider"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running vote on which NES games are essential.",
+      "timestamp": "38:54",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

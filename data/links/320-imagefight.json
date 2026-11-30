@@ -1,0 +1,348 @@
+{
+  "episode": 320,
+  "title": "320 - ImageFight",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "c70e9121f010",
+  "items": [
+    {
+      "name": "Image Fight (NES)",
+      "kind": "game",
+      "description": "This episode's game: Irem's NES port of its vertical shmup, with a long simulation intro and customizable pods.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Image_Fight",
+          "label": "Wikipedia: Image Fight",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/image-fight/",
+          "label": "Image Fight - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.strategywiki.org/wiki/Image_Fight",
+          "label": "Image Fight - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Image_Fight_(NES)",
+          "label": "Image Fight (NES) - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Irem",
+      "kind": "company",
+      "description": "The developer of Image Fight and R-Type.",
+      "timestamp": "05:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Irem",
+          "label": "Wikipedia: Irem",
+          "source": "wikipedia",
+          "note": "Japanese video game and pachinko company"
+        }
+      ]
+    },
+    {
+      "name": "R-Type",
+      "kind": "game",
+      "description": "Irem's flagship shmup, released a year before Image Fight, not yet covered on the NES.",
+      "timestamp": "05:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R-Type",
+          "label": "Wikipedia: R-Type",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Gradius",
+      "kind": "game",
+      "description": "Konami's shmup series, compared for its power-up based speed system.",
+      "timestamp": "05:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gradius",
+          "label": "Wikipedia: Gradius",
+          "source": "wikipedia",
+          "note": "Video game series by Konami"
+        }
+      ],
+      "episode_key": "035-gradius",
+      "episode_title": "GRADIUS"
+    },
+    {
+      "name": "Section Z",
+      "kind": "game",
+      "description": "An earlier NES shmup the hosts confused with R-Type.",
+      "timestamp": "05:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Section_Z",
+          "label": "Wikipedia: Section Z",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "051-section-z",
+      "episode_title": "SECTION Z"
+    },
+    {
+      "name": "Commando",
+      "kind": "game",
+      "description": "An older shooter where you can only fire in the direction you move.",
+      "timestamp": "07:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commando_(video_game)",
+          "label": "Wikipedia: Commando (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "033-commando",
+      "episode_title": "COMMANDO"
+    },
+    {
+      "name": "Dragon Spirit",
+      "kind": "game",
+      "description": "A recently added Essential Games List shmup, used for comparison.",
+      "timestamp": "17:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dragon_Spirit",
+          "label": "Wikipedia: Dragon Spirit",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "other",
+      "description": "The show's running list of must-play NES games, voted on each episode.",
+      "timestamp": "17:41",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    },
+    {
+      "name": "FM Towns",
+      "kind": "hardware",
+      "description": "Japanese computer whose Image Fight version lets the player control the scrolling.",
+      "timestamp": "28:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FM_Towns",
+          "label": "Wikipedia: FM Towns",
+          "source": "wikipedia",
+          "note": "Japanese personal computer"
+        }
+      ]
+    },
+    {
+      "name": "Image Fight (FM Towns version)",
+      "kind": "game",
+      "description": "Port where the ship pushes the screen forward and backward, a janky scroll effect.",
+      "timestamp": "28:20",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/27229/imagefight/",
+          "label": "Image Fight - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "PC Engine",
+      "kind": "hardware",
+      "description": "Console that received a strong port of Image Fight.",
+      "timestamp": "29:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+          "label": "Wikipedia: TurboGrafx-16",
+          "source": "wikipedia",
+          "note": "Fourth-generation home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Sega Saturn",
+      "kind": "hardware",
+      "description": "Console with a near-arcade-perfect Image Fight port, with a stray pixel line.",
+      "timestamp": "29:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_Saturn",
+          "label": "Wikipedia: Sega Saturn",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Compared for its one-pixel line carried over from the other side of the screen.",
+      "timestamp": "29:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Street Fighter",
+      "kind": "game",
+      "description": "Joked to have nearly been called Image Fight too.",
+      "timestamp": "32:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_(video_game)",
+          "label": "Wikipedia: Street Fighter (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ]
+    },
+    {
+      "name": "Image Fight II: Operation Deepstriker",
+      "kind": "game",
+      "description": "The Japan-only PC Engine Super CD-ROM sequel with voiced cutscenes and a new ship.",
+      "timestamp": "32:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Image_Fight_II%3A_Operation_Deepstriker",
+          "label": "Wikipedia: Image Fight II: Operation Deepstriker",
+          "source": "wikipedia",
+          "note": "1992 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/image-fight-ii/",
+          "label": "Image Fight II - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Hiroshi Iuchi",
+      "kind": "person",
+      "description": "Producer of Radiant Silvergun, who cited Image Fight as its main inspiration.",
+      "timestamp": "33:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hiroshi_Iuchi",
+          "label": "Wikipedia: Hiroshi Iuchi",
+          "source": "wikipedia",
+          "note": "Japanese graphic designer (born 1967)"
+        }
+      ]
+    },
+    {
+      "name": "Radiant Silvergun",
+      "kind": "game",
+      "description": "Treasure's acclaimed shmup, available on Steam, inspired by Image Fight.",
+      "timestamp": "33:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Radiant_Silvergun",
+          "label": "Wikipedia: Radiant Silvergun",
+          "source": "wikipedia",
+          "note": "1998 shooter video game"
+        }
+      ]
+    },
+    {
+      "name": "Ikaruga",
+      "kind": "game",
+      "description": "Another top-tier shmup often listed alongside Radiant Silvergun.",
+      "timestamp": "33:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ikaruga",
+          "label": "Wikipedia: Ikaruga",
+          "source": "wikipedia",
+          "note": "2001 video game"
+        },
+        {
+          "url": "https://store.steampowered.com/app/2450820/Radiant_Silvergun/?l=koreana",
+          "label": "Radiant Silvergun - Steam",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "R-Type Final",
+      "kind": "game",
+      "description": "2003 game in which the OF-1 ship from Image Fight appears with pods.",
+      "timestamp": "34:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R-Type_Final",
+          "label": "Wikipedia: R-Type Final",
+          "source": "wikipedia",
+          "note": "2003 PS2 video game"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/R_Type_Final",
+          "label": "R-Type Final - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Super Smash Bros.",
+      "kind": "game",
+      "description": "Series where the moon from Image Fight appears.",
+      "timestamp": "34:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Smash_Bros.",
+          "label": "Wikipedia: Super Smash Bros.",
+          "source": "wikipedia",
+          "note": "Series of crossover fighting games"
+        }
+      ]
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "game",
+      "description": "Next week's episode, the 25th anniversary edition NES game.",
+      "timestamp": "41:17",
+      "links": [],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "NEStalgia Patreon",
+      "kind": "website_or_article",
+      "description": "Where to find the extra NEStalgia Bytes episodes.",
+      "timestamp": "39:56",
+      "links": [
+        {
+          "url": "https://www.patreon.com/nestalgia",
+          "label": "NEStalgia on Patreon",
+          "source": "other"
+        }
+      ]
+    }
+  ]
+}

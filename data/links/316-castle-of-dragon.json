@@ -1,0 +1,337 @@
+{
+  "episode": 316,
+  "title": "316 - Castle of Dragon",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "bfe80c800a01",
+  "items": [
+    {
+      "name": "Castle of Dragon",
+      "kind": "game",
+      "description": "The episode's game: Athena's 1990 side-scrolling action game, known as Dragon Unit in Japan.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castle_of_Dragon",
+          "label": "Wikipedia: Castle of Dragon",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/castle-of-dragon/",
+          "label": "Hardcore Gaming 101: Castle of Dragon",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Castle_of_Dragon",
+          "label": "Giant Bomb: Castle of Dragon",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Athena",
+      "kind": "company",
+      "description": "Japanese developer of Castle of Dragon and Championship Bowling.",
+      "timestamp": "03:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(game_developer)",
+          "label": "Wikipedia: Athena (game developer)",
+          "source": "wikipedia",
+          "note": "Japanese video game developer"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Athena",
+      "kind": "game",
+      "description": "The 1987 NES game Athena, which the hosts note is not the same as the developer.",
+      "timestamp": "03:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Athena_(video_game)",
+          "label": "Wikipedia: Athena (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "054-athena",
+      "episode_title": "ATHENA"
+    },
+    {
+      "name": "Championship Bowling",
+      "kind": "game",
+      "description": "Another NES game from the same team, covered on an earlier episode.",
+      "timestamp": "03:11",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/32165/championship-bowling/",
+          "label": "MobyGames: Championship Bowling",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "240-championship-bowling",
+      "episode_title": "Championship Bowling"
+    },
+    {
+      "name": "Castlevania",
+      "kind": "game",
+      "description": "The NES action-adventure Castle of Dragon looks like it should play like.",
+      "timestamp": "05:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+          "label": "Wikipedia: Castlevania (1986 video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "044-castlevania",
+      "episode_title": "CASTLEVANIA"
+    },
+    {
+      "name": "Mega Man",
+      "kind": "game",
+      "description": "Action platformer series compared for its fluid controls.",
+      "timestamp": "16:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mega_Man_(1987_video_game)",
+          "label": "Wikipedia: Mega Man (1987 video game)",
+          "source": "wikipedia",
+          "note": "NES/Famicom action-platform video game"
+        }
+      ],
+      "episode_key": "088-mega-man",
+      "episode_title": "MEGA MAN"
+    },
+    {
+      "name": "Games Done Quick",
+      "kind": "event_or_term",
+      "description": "The speedrunning marathon where Mike watched a run of Castle of Dragon.",
+      "timestamp": "09:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Games_Done_Quick",
+          "label": "Wikipedia: Games Done Quick",
+          "source": "wikipedia",
+          "note": "Semiannual video game speedrun charity marathon"
+        }
+      ]
+    },
+    {
+      "name": "Speedrun of Castle of Dragon",
+      "kind": "website_or_article",
+      "description": "Mike watched a 10 to 15 minute speedrun of the game to understand it.",
+      "timestamp": "09:55",
+      "links": [
+        {
+          "url": "https://www.speedrun.com/castle_of_dragon",
+          "label": "speedrun.com: Castle of Dragon",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Wizards & Warriors",
+      "kind": "game",
+      "description": "NES game whose overworld map is compared to Castle of Dragon's.",
+      "timestamp": "24:01",
+      "links": [],
+      "episode_key": "089-wizards-warriors",
+      "episode_title": "WIZARDS & WARRIORS"
+    },
+    {
+      "name": "The Legend of Zelda",
+      "kind": "game",
+      "description": "Fairies that restore health in Zelda are compared to the fairies here.",
+      "timestamp": "19:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+          "label": "Wikipedia: The Legend of Zelda (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "058-the-legend-of-zelda",
+      "episode_title": "THE LEGEND OF ZELDA"
+    },
+    {
+      "name": "Super Mario Bros. 3",
+      "kind": "game",
+      "description": "Joked to share the same misaligned checkerboard error and to score 30 out of 30.",
+      "timestamp": "21:26",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+          "label": "Wikipedia: Super Mario Bros. 3",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "275-super-mario-bros-3",
+      "episode_title": "Super Mario Bros. 3"
+    },
+    {
+      "name": "Super Mario 64",
+      "kind": "game",
+      "description": "A frog-in-the-basement joke compares to personalized copies of this game.",
+      "timestamp": "22:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+          "label": "Wikipedia: Super Mario 64",
+          "source": "wikipedia",
+          "note": "1996 video game"
+        }
+      ]
+    },
+    {
+      "name": "Zelda II: The Adventure of Link",
+      "kind": "game",
+      "description": "The mirror-reflection fight is compared to Zelda II's shadow boss.",
+      "timestamp": "28:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Zelda_II%3A_The_Adventure_of_Link",
+          "label": "Wikipedia: Zelda II: The Adventure of Link",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "154-zelda-ii-the-adventure-of-link",
+      "episode_title": "Zelda II: The Adventure of Link"
+    },
+    {
+      "name": "Arkista's Ring",
+      "kind": "game",
+      "description": "Earlier episode with a select-to-pause oddity, and the one episode Sean missed.",
+      "timestamp": "26:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkista's_Ring",
+          "label": "Wikipedia: Arkista's Ring",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/arkistas-ring/",
+          "label": "Hardcore Gaming 101: Arkista's Ring",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "311-arkistas-ring",
+      "episode_title": "Arkista's Ring"
+    },
+    {
+      "name": "Back to the Future",
+      "kind": "game",
+      "description": "The only NES game so far with smooching sounds, from the mom-kissing stage.",
+      "timestamp": "31:25",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Back_to_the_Future_(1989_video_game)",
+          "label": "Wikipedia: Back to the Future (1989 video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        },
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ],
+      "episode_key": "212-back-to-the-future",
+      "episode_title": "Back to the Future"
+    },
+    {
+      "name": "GameFAQs",
+      "kind": "website_or_article",
+      "description": "Its guide for Castle of Dragon does not mention the frog transformation.",
+      "timestamp": "35:48",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/GameFAQs",
+          "label": "Wikipedia: GameFAQs",
+          "source": "wikipedia",
+          "note": "Video game website"
+        }
+      ]
+    },
+    {
+      "name": "Roguelike",
+      "kind": "event_or_term",
+      "description": "Used to describe how experience and weapons carry over after dying.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roguelike",
+          "label": "Wikipedia: Roguelike",
+          "source": "wikipedia",
+          "note": "Subgenre of role-playing video games"
+        }
+      ]
+    },
+    {
+      "name": "Souls-like",
+      "kind": "event_or_term",
+      "description": "Games where progress persists after death, compared to Castle of Dragon.",
+      "timestamp": "39:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Soulslike",
+          "label": "Wikipedia: Soulslike",
+          "source": "wikipedia",
+          "note": "Video game genre"
+        }
+      ]
+    },
+    {
+      "name": "Discord",
+      "kind": "website_or_article",
+      "description": "Chat platform where a listener shared the stat carry-over tip.",
+      "timestamp": "37:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Discord",
+          "label": "Wikipedia: Discord",
+          "source": "wikipedia",
+          "note": "American online communication software"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "company",
+      "description": "Membership platform for the show's Discord and bonus content.",
+      "timestamp": "37:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    },
+    {
+      "name": "Parallax scrolling",
+      "kind": "event_or_term",
+      "description": "Background layering technique that Castle of Dragon's night sky gets wrong.",
+      "timestamp": "06:42",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parallax_scrolling",
+          "label": "Wikipedia: Parallax scrolling",
+          "source": "wikipedia",
+          "note": "Technique in computer graphics"
+        }
+      ]
+    }
+  ]
+}

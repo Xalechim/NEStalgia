@@ -1,0 +1,576 @@
+{
+  "episode": 294,
+  "title": "294 - WinLoseDraw",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "8a16c7e4f5e7",
+  "items": [
+    {
+      "name": "Win, Lose or Draw (NES)",
+      "kind": "game",
+      "description": "This episode's game, a Pictionary-style drawing and guessing game based on the TV show, with computer or human drawers.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://tcrf.net/Win,_Lose_or_Draw_(NES)",
+          "label": "Win, Lose or Draw (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Win%2C%20Lose%20or%20Draw%20%28USA%29_text.pdf",
+          "label": "Win, Lose or Draw (USA) manual",
+          "source": "reference"
+        },
+        {
+          "url": "https://nesguide.com/games/win-lose-or-draw",
+          "label": "Win, Lose or Draw - NES Guide",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Win, Lose or Draw",
+      "kind": "film_tv_music",
+      "description": "The game show the NES game is based on, with celebrity and everyday-contestant teams drawing for guesses.",
+      "timestamp": "00:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Win%2C_Lose_or_Draw",
+          "label": "Wikipedia: Win, Lose or Draw",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary",
+      "kind": "other",
+      "description": "The drawing board game the show resembles; also compared to the NES Pictionary game's drawing controls.",
+      "timestamp": "01:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary",
+          "label": "Wikipedia: Pictionary",
+          "source": "wikipedia",
+          "note": "Word guessing game"
+        }
+      ],
+      "episode_key": "344-pictionary",
+      "episode_title": "Pictionary"
+    },
+    {
+      "name": "Double Dare",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon game show with a physical challenge, which the hosts expected Win, Lose or Draw to resemble; next week's game.",
+      "timestamp": "00:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dare_(franchise)",
+          "label": "Wikipedia: Double Dare (franchise)",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ],
+      "episode_key": "295-double-dare",
+      "episode_title": "Double Dare"
+    },
+    {
+      "name": "Charades",
+      "kind": "event_or_term",
+      "description": "Acting-out guessing game compared to the drawer and guesser roles.",
+      "timestamp": "02:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Charades",
+          "label": "Wikipedia: Charades",
+          "source": "wikipedia",
+          "note": "Word guessing game"
+        }
+      ]
+    },
+    {
+      "name": "Wayne Brady",
+      "kind": "person",
+      "description": "Host of Let's Make a Deal, mentioned while discussing daytime TV game shows.",
+      "timestamp": "04:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wayne_Brady",
+          "label": "Wikipedia: Wayne Brady",
+          "source": "wikipedia",
+          "note": "American TV host and actor (born 1972)"
+        }
+      ]
+    },
+    {
+      "name": "Let's Make a Deal",
+      "kind": "film_tv_music",
+      "description": "Game show Wayne Brady hosts, which Mike would love to see as an NES game.",
+      "timestamp": "04:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Let's_Make_a_Deal",
+          "label": "Wikipedia: Let's Make a Deal",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ]
+    },
+    {
+      "name": "Deal or No Deal",
+      "kind": "film_tv_music",
+      "description": "Game show brought up while trying to place its host.",
+      "timestamp": "04:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deal_or_No_Deal",
+          "label": "Wikipedia: Deal or No Deal",
+          "source": "wikipedia",
+          "note": "International game show franchise"
+        }
+      ]
+    },
+    {
+      "name": "Jerry O'Connell",
+      "kind": "person",
+      "description": "Actor who hosts Pictionary on Fox; played Sid's boyfriend in Scream 2.",
+      "timestamp": "07:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jerry_O'Connell",
+          "label": "Wikipedia: Jerry O'Connell",
+          "source": "wikipedia",
+          "note": "American actor and TV show host (born 1974)"
+        }
+      ]
+    },
+    {
+      "name": "Scream 2",
+      "kind": "film_tv_music",
+      "description": "1997 horror sequel in which Jerry O'Connell played Sid's boyfriend.",
+      "timestamp": "04:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Scream_2",
+          "label": "Wikipedia: Scream 2",
+          "source": "wikipedia",
+          "note": "1997 American slasher film"
+        }
+      ]
+    },
+    {
+      "name": "Kangaroo Jack",
+      "kind": "film_tv_music",
+      "description": "2003 comedy film that people remember Jerry O'Connell for more than the game show.",
+      "timestamp": "07:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kangaroo_Jack",
+          "label": "Wikipedia: Kangaroo Jack",
+          "source": "wikipedia",
+          "note": "2003 film by David McNally"
+        }
+      ]
+    },
+    {
+      "name": "The Berenstain Bears",
+      "kind": "film_tv_music",
+      "description": "Children's book and TV series used for the joke about the Berenstain/Berenstein timeline mix-up.",
+      "timestamp": "08:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Berenstain_Bears",
+          "label": "Wikipedia: Berenstain Bears",
+          "source": "wikipedia",
+          "note": "Children's book series by Stan and Jan Berenstain"
+        }
+      ]
+    },
+    {
+      "name": "1988 Writers Guild of America strike",
+      "kind": "event_or_term",
+      "description": "Actors and writers' strike in 1988 mentioned while discussing the show's celebrity players.",
+      "timestamp": "09:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/1988_Writers_Guild_of_America_strike",
+          "label": "Wikipedia: 1988 Writers Guild of America strike",
+          "source": "wikipedia",
+          "note": "American strike action, March–August 1988"
+        }
+      ]
+    },
+    {
+      "name": "Hangman",
+      "kind": "game",
+      "description": "Letter-blank guessing game that the NES game's letter placeholders resemble.",
+      "timestamp": "13:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hangman_(game)",
+          "label": "Wikipedia: Hangman (game)",
+          "source": "wikipedia",
+          "note": "Word game"
+        }
+      ]
+    },
+    {
+      "name": "Wheel of Fortune (NES)",
+      "kind": "game",
+      "description": "Earlier NES game show adaptation, made by Rare, lacking a puzzle-code feature.",
+      "timestamp": "18:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_video_games",
+          "label": "Wikipedia: Wheel of Fortune video games",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Family Feud",
+      "kind": "film_tv_music",
+      "description": "Game show whose PlayStation game rejected answers missing a plural S.",
+      "timestamp": "16:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Family_Feud",
+          "label": "Wikipedia: Family Feud",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "PlayStation (console)",
+      "kind": "hardware",
+      "description": "Console where a Family Feud game was strict about plural answers.",
+      "timestamp": "16:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+          "label": "Wikipedia: PlayStation (console)",
+          "source": "wikipedia",
+          "note": "Home video game console by Sony"
+        }
+      ]
+    },
+    {
+      "name": "Rare",
+      "kind": "company",
+      "description": "Developer of the NES Wheel of Fortune and Jeopardy games, unlike this one.",
+      "timestamp": "18:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rare_(company)",
+          "label": "Wikipedia: Rare (company)",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Running with Scissors",
+      "kind": "company",
+      "description": "The studio the NES game's developer became in 1996, known for the Postal series.",
+      "timestamp": "20:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Running_with_Scissors_(company)",
+          "label": "Wikipedia: Running with Scissors (company)",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Postal",
+      "kind": "game",
+      "description": "Controversial game series from Running with Scissors.",
+      "timestamp": "20:45",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Postal_(franchise)",
+          "label": "Wikipedia: Postal (franchise)",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Postal 4: No Regerts",
+      "kind": "game",
+      "description": "Postal sequel released in 2022.",
+      "timestamp": "21:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Postal_4%3A_No_Regerts",
+          "label": "Wikipedia: Postal 4: No Regerts",
+          "source": "wikipedia",
+          "note": "2022 video game"
+        }
+      ]
+    },
+    {
+      "name": "Etch A Sketch",
+      "kind": "hardware",
+      "description": "Drawing toy compared to the NES game's pen-style drawing.",
+      "timestamp": "22:36",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Etch_A_Sketch",
+          "label": "Wikipedia: Etch A Sketch",
+          "source": "wikipedia",
+          "note": "Mechanical drawing toy"
+        }
+      ]
+    },
+    {
+      "name": "Pictionary (NES)",
+      "kind": "game",
+      "description": "NES version of Pictionary, whose drawing controls were compared to this game.",
+      "timestamp": "23:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pictionary_(video_game)",
+          "label": "Wikipedia: Pictionary (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    },
+    {
+      "name": "Anticipation",
+      "kind": "game",
+      "description": "Earlier NES board game adaptation with a drawing mode, covered on the show.",
+      "timestamp": "24:19",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Anticipation_(video_game)",
+          "label": "Wikipedia: Anticipation (video game)",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "134-anticipation",
+      "episode_title": "ANTICIPATION"
+    },
+    {
+      "name": "Hi-Tech Expressions",
+      "kind": "company",
+      "description": "Studio that published the DOS versions of Win, Lose or Draw and a junior edition.",
+      "timestamp": "28:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hi_Tech_Expressions",
+          "label": "Wikipedia: Hi Tech Expressions",
+          "source": "wikipedia",
+          "note": "American video game publisher"
+        },
+        {
+          "url": "https://www.mobygames.com/game/dos/win-lose-or-draw",
+          "label": "Win, Lose or Draw (DOS) - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Win, Lose or Draw Junior",
+      "kind": "game",
+      "description": "Kids' edition of the computer game released shortly after the 1988 DOS version.",
+      "timestamp": "28:29",
+      "links": [
+        {
+          "url": "https://archive.org/details/msdos_Win_Lose_or_Draw_Junior_1989",
+          "label": "Win, Lose or Draw Junior (1989) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Donkey Kong Jr.",
+      "kind": "game",
+      "description": "Joked about as the origin of video game Jr. versions.",
+      "timestamp": "28:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donkey_Kong_Jr.",
+          "label": "Wikipedia: Donkey Kong Jr.",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ],
+      "episode_key": "019-donkey-kong-jr",
+      "episode_title": "DONKEY KONG JR."
+    },
+    {
+      "name": "Monopoly Jr.",
+      "kind": "game",
+      "description": "Board game junior edition, cited as a possible source of the junior trend.",
+      "timestamp": "29:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Monopoly_Junior",
+          "label": "Wikipedia: Monopoly Junior",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "Plug and play (TV game)",
+      "kind": "hardware",
+      "description": "Mid-2000s all-in-one TV game consoles like the Win, Lose or Draw tablet version.",
+      "timestamp": "29:41",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Handheld_TV_game",
+          "label": "Wikipedia: Handheld TV game",
+          "source": "wikipedia",
+          "note": "Type of video game console"
+        }
+      ]
+    },
+    {
+      "name": "SpongeBob SquarePants",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon franchise with a plug-and-play game the hosts remember as bad.",
+      "timestamp": "30:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants",
+          "label": "Wikipedia: SpongeBob SquarePants",
+          "source": "wikipedia",
+          "note": "American animated television series"
+        }
+      ]
+    },
+    {
+      "name": "Speak & Spell",
+      "kind": "hardware",
+      "description": "Educational electronic toy Sean confused with plug-and-play.",
+      "timestamp": "30:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Speak_%26_Spell_(toy)",
+          "label": "Wikipedia: Speak & Spell (toy)",
+          "source": "wikipedia",
+          "note": "Electronic toy made by Texas Instruments"
+        }
+      ]
+    },
+    {
+      "name": "Texas hold 'em",
+      "kind": "game",
+      "description": "Poker variant of which Mike owned a plug-and-play version.",
+      "timestamp": "30:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Texas_hold_'em",
+          "label": "Wikipedia: Texas hold 'em",
+          "source": "wikipedia",
+          "note": "Variation of the card game of poker"
+        }
+      ]
+    },
+    {
+      "name": "Atari 2600",
+      "kind": "hardware",
+      "description": "Console whose games were on a Namco plug-and-play joystick Mike owned.",
+      "timestamp": "31:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_2600",
+          "label": "Wikipedia: Atari 2600",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Namco",
+      "kind": "company",
+      "description": "Publisher of the plug-and-play collection Mike remembers.",
+      "timestamp": "31:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Namco",
+          "label": "Wikipedia: Namco",
+          "source": "wikipedia",
+          "note": "Japanese video game developer and publisher"
+        }
+      ]
+    },
+    {
+      "name": "Nickelodeon",
+      "kind": "company",
+      "description": "Network where Mike and Joe work, mentioned for its plug-and-play games and web games.",
+      "timestamp": "31:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nickelodeon",
+          "label": "Wikipedia: Nickelodeon",
+          "source": "wikipedia",
+          "note": "American children's pay television channel"
+        }
+      ]
+    },
+    {
+      "name": "Hey Arnold!",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon cartoon with a web baseball game the hosts remember.",
+      "timestamp": "32:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hey_Arnold!",
+          "label": "Wikipedia: Hey Arnold!",
+          "source": "wikipedia",
+          "note": "American animated television series (1996-2004)"
+        }
+      ]
+    },
+    {
+      "name": "NES Baseball",
+      "kind": "game",
+      "description": "Compared to real baseball for its computer-enforced rules.",
+      "timestamp": "08:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baseball_(1983_video_game)",
+          "label": "Wikipedia: Baseball (1983 video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ]
+    },
+    {
+      "name": "Jackbox Games",
+      "kind": "company",
+      "description": "Party game series that also suffered from repeating questions.",
+      "timestamp": "19:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jackbox_Games",
+          "label": "Wikipedia: Jackbox Games",
+          "source": "wikipedia",
+          "note": "American video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's running ranking of essential NES games, voted on each episode.",
+      "timestamp": "32:40",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "episode": 309,
+  "title": "309 - Remote Control",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "6a859403101c",
+  "items": [
+    {
+      "name": "Remote Control",
+      "kind": "game",
+      "description": "The NES game based on MTV's game show, the episode's main subject.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/nes/remote-control",
+          "label": "Remote Control (NES) - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/remote-control/3030-18024/releases/",
+          "label": "Remote Control - Giant Bomb",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Remote_Control_(NES)",
+          "label": "Remote Control (NES) - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://archive.org/download/NESManuals/Remote%20Control%20%28USA%29_text.pdf",
+          "label": "Remote Control NES manual (text) - Internet Archive",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Remote Control (MTV game show)",
+      "kind": "film_tv_music",
+      "description": "The MTV trivia show in a fake basement that the game is based on.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Remote_Control_(game_show)",
+          "label": "Wikipedia: Remote Control (game show)",
+          "source": "wikipedia",
+          "note": "Television series"
+        },
+        {
+          "url": "https://lostmediawiki.com/Remote_Control_(partially_lost_MTV_game_show;_1987-1990)",
+          "label": "Remote Control (partially lost MTV game show) - Lost Media Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Ken Ober",
+      "kind": "person",
+      "description": "Host of the TV show who wanted to be a game show host.",
+      "timestamp": "03:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ken_Ober",
+          "label": "Wikipedia: Ken Ober",
+          "source": "wikipedia",
+          "note": "American game show host, comedian, and actor (1957–2009)"
+        }
+      ]
+    },
+    {
+      "name": "Colin Quinn",
+      "kind": "person",
+      "description": "Appeared on the show as announcer; Mike remembers him from Comedy Central.",
+      "timestamp": "05:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Colin_Quinn",
+          "label": "Wikipedia: Colin Quinn",
+          "source": "wikipedia",
+          "note": "American comedian and actor (born 1959)"
+        }
+      ]
+    },
+    {
+      "name": "Adam Sandler",
+      "kind": "person",
+      "description": "Appeared on the TV show before joining Saturday Night Live.",
+      "timestamp": "05:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adam_Sandler",
+          "label": "Wikipedia: Adam Sandler",
+          "source": "wikipedia",
+          "note": "American comedian and actor (born 1966)"
+        }
+      ]
+    },
+    {
+      "name": "MTV",
+      "kind": "company",
+      "description": "The network that aired Remote Control and licensed the game.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/MTV",
+          "label": "Wikipedia: MTV",
+          "source": "wikipedia",
+          "note": "American cable television channel"
+        }
+      ]
+    },
+    {
+      "name": "Nintendo Entertainment System",
+      "kind": "hardware",
+      "description": "The console the hosts play, pitched as a family room system.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Family Computer",
+      "kind": "hardware",
+      "description": "The Japanese name of the NES, 'family computer'.",
+      "timestamp": "01:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "NES Zapper",
+      "kind": "hardware",
+      "description": "The light gun, one of the family-friendly NES accessories mentioned.",
+      "timestamp": "01:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/NES_Zapper",
+          "label": "Wikipedia: NES Zapper",
+          "source": "wikipedia",
+          "note": "Video game light gun accessory"
+        }
+      ]
+    },
+    {
+      "name": "Power Pad",
+      "kind": "hardware",
+      "description": "The NES dance pad accessory.",
+      "timestamp": "01:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Pad",
+          "label": "Wikipedia: Power Pad",
+          "source": "wikipedia",
+          "note": "Nintendo Entertainment System accessory"
+        }
+      ]
+    },
+    {
+      "name": "R.O.B.",
+      "kind": "hardware",
+      "description": "The Robotic Operating Buddy, the NES robot accessory.",
+      "timestamp": "01:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.O.B.",
+          "label": "Wikipedia: R.O.B.",
+          "source": "wikipedia",
+          "note": "Video game console peripheral"
+        }
+      ]
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "kind": "game",
+      "description": "The remote control car NES game Mike expected instead.",
+      "timestamp": "02:18",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/R.C._Pro-Am",
+          "label": "Wikipedia: R.C. Pro-Am",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "097-r-c-pro-am",
+      "episode_title": "R.C. PRO-AM"
+    },
+    {
+      "name": "Double Dare",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon game show whose NES version also lacked the wacky stuff.",
+      "timestamp": "10:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Double_Dare_(franchise)",
+          "label": "Wikipedia: Double Dare (franchise)",
+          "source": "wikipedia",
+          "note": "American game show"
+        }
+      ],
+      "episode_key": "295-double-dare",
+      "episode_title": "Double Dare"
+    },
+    {
+      "name": "Wheel of Fortune",
+      "kind": "film_tv_music",
+      "description": "Game show with NES games the hosts say work well as adaptations.",
+      "timestamp": "20:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+          "label": "Wikipedia: Wheel of Fortune (American game show)",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ],
+      "episode_key": "120-wheel-of-fortune",
+      "episode_title": "WHEEL OF FORTUNE"
+    },
+    {
+      "name": "Jeopardy!",
+      "kind": "film_tv_music",
+      "description": "Game show compared to the category-picking format.",
+      "timestamp": "06:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Jeopardy!",
+          "label": "Wikipedia: Jeopardy!",
+          "source": "wikipedia",
+          "note": "American television quiz show"
+        }
+      ],
+      "episode_key": "117-jeopardy",
+      "episode_title": "JEOPARDY"
+    },
+    {
+      "name": "Trivial Pursuit",
+      "kind": "game",
+      "description": "Board game the hosts compare the NES game to.",
+      "timestamp": "22:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Trivial_Pursuit",
+          "label": "Wikipedia: Trivial Pursuit",
+          "source": "wikipedia",
+          "note": "Board game"
+        }
+      ]
+    },
+    {
+      "name": "The Newlywed Game",
+      "kind": "film_tv_music",
+      "description": "Its host appears as a giant Pez dispenser in the show's set.",
+      "timestamp": "07:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Newlywed_Game",
+          "label": "Wikipedia: The Newlywed Game",
+          "source": "wikipedia",
+          "note": "American television game show"
+        }
+      ]
+    },
+    {
+      "name": "General Hospital",
+      "kind": "film_tv_music",
+      "description": "Soap opera the hosts say was surprisingly covered in trivia.",
+      "timestamp": "12:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/General_Hospital",
+          "label": "Wikipedia: General Hospital",
+          "source": "wikipedia",
+          "note": "American television soap opera (since 1963)"
+        }
+      ]
+    },
+    {
+      "name": "All My Children",
+      "kind": "film_tv_music",
+      "description": "Soap opera Gen X supposedly watched instead of the news.",
+      "timestamp": "13:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/All_My_Children",
+          "label": "Wikipedia: All My Children",
+          "source": "wikipedia",
+          "note": "American television soap opera"
+        }
+      ]
+    },
+    {
+      "name": "Saturday Night Live",
+      "kind": "film_tv_music",
+      "description": "Sandler joined it after the show.",
+      "timestamp": "32:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saturday_Night_Live",
+          "label": "Wikipedia: Saturday Night Live",
+          "source": "wikipedia",
+          "note": "American sketch comedy television series"
+        }
+      ]
+    },
+    {
+      "name": "Family Ties",
+      "kind": "film_tv_music",
+      "description": "Sitcom with a complicated board game Mike found at a bar.",
+      "timestamp": "30:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Family_Ties",
+          "label": "Wikipedia: Family Ties",
+          "source": "wikipedia",
+          "note": "American television sitcom (1982–1989)"
+        }
+      ]
+    },
+    {
+      "name": "Michael J. Fox",
+      "kind": "person",
+      "description": "Star of Family Ties.",
+      "timestamp": "30:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Michael_J._Fox",
+          "label": "Wikipedia: Michael J. Fox",
+          "source": "wikipedia",
+          "note": "Canadian-American actor and activist (born 1961)"
+        }
+      ]
+    },
+    {
+      "name": "The Brady Bunch",
+      "kind": "film_tv_music",
+      "description": "Sitcom channel in the game that oddly asks physics questions.",
+      "timestamp": "31:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Brady_Bunch",
+          "label": "Wikipedia: The Brady Bunch",
+          "source": "wikipedia",
+          "note": "American sitcom (1969–1974)"
+        }
+      ]
+    },
+    {
+      "name": "Rugrats",
+      "kind": "film_tv_music",
+      "description": "Nickelodeon show Mike used as a hypothetical video game example.",
+      "timestamp": "20:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rugrats",
+          "label": "Wikipedia: Rugrats",
+          "source": "wikipedia",
+          "note": "American animated television series (1991–2004)"
+        }
+      ]
+    },
+    {
+      "name": "Nickelodeon",
+      "kind": "company",
+      "description": "Network Mike works for, mentioned in an aside.",
+      "timestamp": "20:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nickelodeon",
+          "label": "Wikipedia: Nickelodeon",
+          "source": "wikipedia",
+          "note": "American children's pay television channel"
+        }
+      ]
+    },
+    {
+      "name": "Coors Light",
+      "kind": "other",
+      "description": "Beer commercial seen in the YouTube episode, surprising for MTV.",
+      "timestamp": "26:50",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Coors_Light",
+          "label": "Wikipedia: Coors Light",
+          "source": "wikipedia",
+          "note": "American light beer"
+        }
+      ]
+    },
+    {
+      "name": "Ray-Ban",
+      "kind": "other",
+      "description": "Sunglasses given as a prize on the show.",
+      "timestamp": "27:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ray-Ban",
+          "label": "Wikipedia: Ray-Ban",
+          "source": "wikipedia",
+          "note": "Eyewear company owned by EssilorLuxottica"
+        }
+      ]
+    },
+    {
+      "name": "Comedy Central",
+      "kind": "company",
+      "description": "Network where Colin Quinn hosted Tough Crowd.",
+      "timestamp": "05:08",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Comedy_Central",
+          "label": "Wikipedia: Comedy Central",
+          "source": "wikipedia",
+          "note": "American comedy cable and satellite television channel"
+        }
+      ]
+    },
+    {
+      "name": "Adventures in the Magic Kingdom",
+      "kind": "game",
+      "description": "Next week's NES game.",
+      "timestamp": "33:32",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Adventures_in_the_Magic_Kingdom",
+          "label": "Wikipedia: Adventures in the Magic Kingdom",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    }
+  ]
+}

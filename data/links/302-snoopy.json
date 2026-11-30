@@ -1,0 +1,549 @@
+{
+  "episode": 302,
+  "title": "302 - Snoopy",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "0c22a60ffe3e",
+  "items": [
+    {
+      "name": "Snoopy's Silly Sports Spectacular",
+      "kind": "game",
+      "description": "This episode's game: a Kemco mini-game collection of silly sports set around Italy, starring Snoopy.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Snoopy's_Silly_Sports_Spectacular",
+          "label": "Wikipedia: Snoopy's Silly Sports Spectacular",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/11609",
+          "label": "Snoopy's Silly Sports Spectacular - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Snoopy%27s_Silly_Sports_Spectacular!",
+          "label": "Snoopy's Silly Sports Spectacular - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.tcrf.net/Snoopy%27s_Silly_Sports_Spectacular",
+          "label": "Snoopy's Silly Sports Spectacular - The Cutting Room Floor",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Peanuts",
+      "kind": "film_tv_music",
+      "description": "The Charles Schulz comic strip and franchise that Snoopy, Spike and Woodstock come from.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Peanuts",
+          "label": "Wikipedia: Peanuts",
+          "source": "wikipedia",
+          "note": "Comic strip by Charles M. Schulz"
+        }
+      ]
+    },
+    {
+      "name": "Charles M. Schulz",
+      "kind": "person",
+      "description": "Creator of Peanuts, whom the hosts joke about because of the back-of-box copy.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Charles_M._Schulz",
+          "label": "Wikipedia: Charles M. Schulz",
+          "source": "wikipedia",
+          "note": "American cartoonist (1922–2000)"
+        }
+      ]
+    },
+    {
+      "name": "Woodstock",
+      "kind": "other",
+      "description": "Snoopy's bird friend, who pushes whichever racer is losing in the sack race.",
+      "timestamp": "05:14",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Woodstock_(Peanuts)",
+          "label": "Wikipedia: Woodstock (Peanuts)",
+          "source": "wikipedia",
+          "note": "Peanuts comic strip character"
+        }
+      ]
+    },
+    {
+      "name": "Linus van Pelt",
+      "kind": "other",
+      "description": "The blanket-carrying Peanuts kid Joe suggests putting in the sack race (called Minus in the transcript).",
+      "timestamp": "04:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Linus_Van_Pelt",
+          "label": "Wikipedia: Linus Van Pelt",
+          "source": "wikipedia",
+          "note": "Peanuts comic strip character"
+        }
+      ]
+    },
+    {
+      "name": "Charlie Brown",
+      "kind": "other",
+      "description": "Peanuts lead, who is not even trying to punt a football in a game with Snoopy.",
+      "timestamp": "29:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Charlie_Brown",
+          "label": "Wikipedia: Charlie Brown",
+          "source": "wikipedia",
+          "note": "Peanuts comic strip character"
+        }
+      ]
+    },
+    {
+      "name": "ABC",
+      "kind": "company",
+      "description": "The network where the Peanuts holiday specials air every Halloween, Thanksgiving and Christmas.",
+      "timestamp": "03:59",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/American_Broadcasting_Company",
+          "label": "Wikipedia: American Broadcasting Company",
+          "source": "wikipedia",
+          "note": "American broadcast television network"
+        }
+      ]
+    },
+    {
+      "name": "Colosseum",
+      "kind": "event_or_term",
+      "description": "Rome landmark shown in the game's opening and on the Italy backdrop.",
+      "timestamp": "02:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Colosseum",
+          "label": "Wikipedia: Colosseum",
+          "source": "wikipedia",
+          "note": "Ancient Roman amphitheater in Rome"
+        }
+      ]
+    },
+    {
+      "name": "Leaning Tower of Pisa",
+      "kind": "event_or_term",
+      "description": "The tower behind the pizza balancing event, and the source of its tower-of-pizzas idea.",
+      "timestamp": "03:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+          "label": "Wikipedia: Leaning Tower of Pisa",
+          "source": "wikipedia",
+          "note": "Bell tower in Pisa, Italy"
+        }
+      ]
+    },
+    {
+      "name": "Mount Vesuvius",
+      "kind": "event_or_term",
+      "description": "Volcano near the Italian town where the hosts guess the sack race takes place.",
+      "timestamp": "16:23",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+          "label": "Wikipedia: Mount Vesuvius",
+          "source": "wikipedia",
+          "note": "Active stratovolcano in the Gulf of Naples, Italy"
+        }
+      ]
+    },
+    {
+      "name": "Parthenon",
+      "kind": "event_or_term",
+      "description": "Greek temple the manual claims is the pogo event's setting, though it looks like Roman ruins.",
+      "timestamp": "16:46",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parthenon",
+          "label": "Wikipedia: Parthenon",
+          "source": "wikipedia",
+          "note": "Temple on the Athenian Acropolis, Greece"
+        }
+      ]
+    },
+    {
+      "name": "Roman Forum",
+      "kind": "event_or_term",
+      "description": "The Roman ruins the hosts think the pogo stage actually shows.",
+      "timestamp": "17:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Roman_Forum",
+          "label": "Wikipedia: Roman Forum",
+          "source": "wikipedia",
+          "note": "Ancient Roman centre of Rome, Italy"
+        }
+      ]
+    },
+    {
+      "name": "Pantheon, Rome",
+      "kind": "event_or_term",
+      "description": "Rome temple the hosts ask about, then rule out as the pogo stage.",
+      "timestamp": "17:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pantheon%2C_Rome",
+          "label": "Wikipedia: Pantheon, Rome",
+          "source": "wikipedia",
+          "note": "Roman temple, later church, in Rome"
+        }
+      ]
+    },
+    {
+      "name": "Venice",
+      "kind": "event_or_term",
+      "description": "City of gondolas where the sumo-style overboarding event takes place.",
+      "timestamp": "06:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Venice",
+          "label": "Wikipedia: Venice",
+          "source": "wikipedia",
+          "note": "City in Veneto, Italy"
+        }
+      ]
+    },
+    {
+      "name": "Pogo stick",
+      "kind": "event_or_term",
+      "description": "The toy used in the pogo event; the hosts debate whether it counts as a silly sport.",
+      "timestamp": "07:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pogo_stick",
+          "label": "Wikipedia: Pogo stick",
+          "source": "wikipedia",
+          "note": "Spring-aided device for jumping off the ground in a standing position"
+        }
+      ]
+    },
+    {
+      "name": "Hammer throw",
+      "kind": "event_or_term",
+      "description": "Real Olympic event the boot throwing is compared to.",
+      "timestamp": "08:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hammer_throw",
+          "label": "Wikipedia: Hammer throw",
+          "source": "wikipedia",
+          "note": "Throwing event in track and field competitions"
+        }
+      ]
+    },
+    {
+      "name": "Gondola",
+      "kind": "event_or_term",
+      "description": "Venetian boat that the overboarding event is fought on (Joe nearly said gazebo).",
+      "timestamp": "23:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gondola",
+          "label": "Wikipedia: Gondola",
+          "source": "wikipedia",
+          "note": "Type of boat"
+        }
+      ]
+    },
+    {
+      "name": "Sack race",
+      "kind": "event_or_term",
+      "description": "The hopping race event, tied to Italian flour in the game's pizza continuity.",
+      "timestamp": "14:04",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sack_race",
+          "label": "Wikipedia: Sack race",
+          "source": "wikipedia",
+          "note": "Race in which participants have their legs in a sack"
+        }
+      ]
+    },
+    {
+      "name": "Tony Hawk",
+      "kind": "person",
+      "description": "Skateboarder joked about skating off the Colosseum.",
+      "timestamp": "18:24",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tony_Hawk",
+          "label": "Wikipedia: Tony Hawk",
+          "source": "wikipedia",
+          "note": "American professional skateboarder (born 1968)"
+        }
+      ]
+    },
+    {
+      "name": "Ghosts 'n Goblins",
+      "kind": "game",
+      "description": "Famously hard NES game; the hosts say beating it is easier than the River Jump.",
+      "timestamp": "22:43",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ghosts_'n_Goblins",
+          "label": "Wikipedia: Ghosts 'n Goblins",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ],
+      "episode_key": "034-ghosts-n-goblins",
+      "episode_title": "GHOSTS 'N GOBLINS"
+    },
+    {
+      "name": "Winter Games",
+      "kind": "game",
+      "description": "Earlier multi-event sports game the hosts say this one beats.",
+      "timestamp": "25:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Winter_Games",
+          "label": "Wikipedia: Winter Games",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "073-winter-games",
+      "episode_title": "WINTER GAMES"
+    },
+    {
+      "name": "World Games",
+      "kind": "game",
+      "description": "Epyx multi-event game from earlier in the series, mentioned because of the Alternative World Games title.",
+      "timestamp": "30:38",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/World_Games_(video_game)",
+          "label": "Wikipedia: World Games (video game)",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "171-world-games",
+      "episode_title": "World Games"
+    },
+    {
+      "name": "Donald Duck (Famicom game)",
+      "kind": "game",
+      "description": "The Japanese Famicom version of this game, starring Donald Duck, Daisy and the nephews.",
+      "timestamp": "27:27",
+      "links": [
+        {
+          "url": "https://disney.fandom.com/wiki/Donald_Duck_(Famicom_game)",
+          "label": "Donald Duck (Famicom game) - Disney Wiki",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Donald Duck",
+      "kind": "other",
+      "description": "Disney character who starred in the Japanese version instead of Snoopy.",
+      "timestamp": "27:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Donald_Duck",
+          "label": "Wikipedia: Donald Duck",
+          "source": "wikipedia",
+          "note": "Disney cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Daisy Duck",
+      "kind": "other",
+      "description": "Disney character who replaces Spike in the Japanese version.",
+      "timestamp": "29:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daisy_Duck",
+          "label": "Wikipedia: Daisy Duck",
+          "source": "wikipedia",
+          "note": "Disney cartoon character"
+        }
+      ]
+    },
+    {
+      "name": "Huey, Dewey, and Louie",
+      "kind": "other",
+      "description": "Donald's nephews, one of whom fills Woodstock's role in the Japanese version.",
+      "timestamp": "29:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Huey%2C_Dewey%2C_and_Louie",
+          "label": "Wikipedia: Huey, Dewey, and Louie",
+          "source": "wikipedia",
+          "note": "Disney cartoon characters"
+        }
+      ]
+    },
+    {
+      "name": "Capcom",
+      "kind": "company",
+      "description": "Held the North American Disney license for NES games like DuckTales, which is why Donald was swapped out.",
+      "timestamp": "27:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Capcom",
+          "label": "Wikipedia: Capcom",
+          "source": "wikipedia",
+          "note": "Japanese video game company"
+        }
+      ]
+    },
+    {
+      "name": "DuckTales",
+      "kind": "game",
+      "description": "Capcom's Disney NES game, an example of its Disney license.",
+      "timestamp": "27:49",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DuckTales_(video_game)",
+          "label": "Wikipedia: DuckTales (video game)",
+          "source": "wikipedia",
+          "note": "1989 video game"
+        }
+      ],
+      "episode_key": "216-ducktales",
+      "episode_title": "DuckTales"
+    },
+    {
+      "name": "Kemco",
+      "kind": "company",
+      "description": "Developer and publisher of this game in Japan and North America.",
+      "timestamp": "28:29",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kemco",
+          "label": "Wikipedia: Kemco",
+          "source": "wikipedia",
+          "note": "Japanese video game development studio"
+        }
+      ]
+    },
+    {
+      "name": "Gremlin Interactive",
+      "kind": "company",
+      "description": "British company that made the Commodore 64 game this was largely taken from.",
+      "timestamp": "29:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Gremlin_Interactive",
+          "label": "Wikipedia: Gremlin Interactive",
+          "source": "wikipedia",
+          "note": "British video game developer"
+        }
+      ]
+    },
+    {
+      "name": "Alternative World Games",
+      "kind": "game",
+      "description": "1987 Gremlin computer game that most of this NES game was ported from.",
+      "timestamp": "29:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Alternative_World_Games",
+          "label": "Wikipedia: Alternative World Games",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://c64-wiki.com/wiki/Alternative_World_Games",
+          "label": "Alternative World Games - C64-Wiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.mobygames.com/game/46753",
+          "label": "Alternative World Games - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Commodore 64",
+      "kind": "hardware",
+      "description": "Home computer that Alternative World Games first appeared on.",
+      "timestamp": "29:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Commodore_64",
+          "label": "Wikipedia: Commodore 64",
+          "source": "wikipedia",
+          "note": "8-bit home computer introduced in 1982"
+        }
+      ]
+    },
+    {
+      "name": "Cuphead",
+      "kind": "game",
+      "description": "Hand-animated game joked about when imagining Disney-style animation for the Donald version.",
+      "timestamp": "31:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Cuphead",
+          "label": "Wikipedia: Cuphead",
+          "source": "wikipedia",
+          "note": "2017 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super C",
+      "kind": "game",
+      "description": "Next week's game: the Contra sequel for the NES.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Contra",
+          "label": "Wikipedia: Super Contra",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "303-super-c",
+      "episode_title": "Super C"
+    },
+    {
+      "name": "Contra",
+      "kind": "game",
+      "description": "The original game that Super C follows, joked about as regular C.",
+      "timestamp": "35:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Contra_(video_game)",
+          "label": "Wikipedia: Contra (video game)",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "092-contra",
+      "episode_title": "CONTRA"
+    },
+    {
+      "name": "NEStalgia Essential Games List",
+      "kind": "website_or_article",
+      "description": "The show's recurring vote on which games are essential.",
+      "timestamp": "31:58",
+      "links": [
+        {
+          "url": "{BASE}/essential/",
+          "label": "NEStalgia Essential Games List",
+          "source": "site"
+        }
+      ]
+    }
+  ]
+}

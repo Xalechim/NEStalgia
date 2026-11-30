@@ -1,0 +1,484 @@
+{
+  "episode": 313,
+  "title": "313 - Boulder Dash",
+  "generated": "2026-11-30",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "fae5d7a5fda6",
+  "items": [
+    {
+      "name": "Boulder Dash",
+      "kind": "game",
+      "description": "This episode's game: dig through caves, collect jewels, and use boulder physics to solve puzzles.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boulder_Dash_(video_game)",
+          "label": "Wikipedia: Boulder Dash (video game)",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/4632/",
+          "label": "Boulder Dash - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Boulder_Dash",
+          "label": "Boulder Dash - StrategyWiki",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "JVC Musical Industries",
+      "kind": "company",
+      "description": "The publisher of the NES version, an odd fit for a music company.",
+      "timestamp": "03:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/JVC",
+          "label": "Wikipedia: JVC",
+          "source": "wikipedia",
+          "note": "Japanese electronics brand"
+        }
+      ]
+    },
+    {
+      "name": "Broderbund",
+      "kind": "company",
+      "description": "Computer game publisher whose small-team releases the hosts compared this game's origins to.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Broderbund",
+          "label": "Wikipedia: Broderbund",
+          "source": "wikipedia",
+          "note": "American software company"
+        }
+      ]
+    },
+    {
+      "name": "Lode Runner",
+      "kind": "game",
+      "description": "Another one-or-two-person computer game that came to the NES; also asked whether it counts as an arcade game.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lode_Runner",
+          "label": "Wikipedia: Lode Runner",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "062-lode-runner",
+      "episode_title": "LODE RUNNER"
+    },
+    {
+      "name": "Raid on Bungeling Bay",
+      "kind": "game",
+      "description": "Broderbund-era computer game by a tiny team that reached the NES.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raid_on_Bungeling_Bay",
+          "label": "Wikipedia: Raid on Bungeling Bay",
+          "source": "wikipedia",
+          "note": "1984 video game designed by Will Wright"
+        }
+      ],
+      "episode_key": "063-raid-on-bungeling-bay",
+      "episode_title": "RAID ON BUNGELING BAY"
+    },
+    {
+      "name": "Spelunker",
+      "kind": "game",
+      "description": "Cave-exploring game from the same wave of small-team computer-origin releases.",
+      "timestamp": "02:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spelunker_(video_game)",
+          "label": "Wikipedia: Spelunker (video game)",
+          "source": "wikipedia",
+          "note": "1983 video game"
+        }
+      ],
+      "episode_key": "066-spelunker",
+      "episode_title": "SPELUNKER"
+    },
+    {
+      "name": "Lean Cuisine",
+      "kind": "company",
+      "description": "Frozen-meal brand Sean jokingly named as a surprise publisher of a video game.",
+      "timestamp": "03:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lean_Cuisine",
+          "label": "Wikipedia: Lean Cuisine",
+          "source": "wikipedia",
+          "note": "Brand of frozen entrées"
+        }
+      ]
+    },
+    {
+      "name": "Kid Cuisine",
+      "kind": "company",
+      "description": "Kids' frozen-meal brand with a penguin mascot, which the hosts say once included CD-ROM games.",
+      "timestamp": "04:20",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kid_Cuisine",
+          "label": "Wikipedia: Kid Cuisine",
+          "source": "wikipedia",
+          "note": "Brand of frozen meals"
+        }
+      ]
+    },
+    {
+      "name": "Sega CD",
+      "kind": "hardware",
+      "description": "The platform chosen in the Kid Cuisine mock-up.",
+      "timestamp": "05:07",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sega_CD",
+          "label": "Wikipedia: Sega CD",
+          "source": "wikipedia",
+          "note": "Video game console add-on"
+        }
+      ]
+    },
+    {
+      "name": "Dig Dug",
+      "kind": "game",
+      "description": "Arcade game the hosts compared to Boulder Dash for digging through ground, but with clearer up and down.",
+      "timestamp": "05:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Dig_Dug",
+          "label": "Wikipedia: Dig Dug",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Compared to Boulder Dash's enemies with different behaviors, and to arcade difficulty settings.",
+      "timestamp": "09:22",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Super Mario Bros.",
+      "kind": "game",
+      "description": "Brought up in a joke about how Mario's warp pipes make sense.",
+      "timestamp": "13:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+          "label": "Wikipedia: Super Mario Bros.",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "014-super-mario-bros",
+      "episode_title": "SUPER MARIO BROS."
+    },
+    {
+      "name": "Nintendo Power",
+      "kind": "website_or_article",
+      "description": "Nintendo's magazine, joked about as explaining how warp pipes work.",
+      "timestamp": "13:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Power",
+          "label": "Wikipedia: Nintendo Power",
+          "source": "wikipedia",
+          "note": "American video game magazine and podcast (1988–2012)"
+        }
+      ]
+    },
+    {
+      "name": "Moai",
+      "kind": "event_or_term",
+      "description": "Easter Island stone heads that appear as a boulder stand-in in later worlds, a common NES motif.",
+      "timestamp": "16:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Moai",
+          "label": "Wikipedia: Moai",
+          "source": "wikipedia",
+          "note": "Monolithic statues on Easter Island"
+        }
+      ]
+    },
+    {
+      "name": "Rodent's Revenge",
+      "kind": "game",
+      "description": "Windows puzzle game where a mouse traps cats with blocks, described as a reverse Boulder Dash.",
+      "timestamp": "20:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rodent's_Revenge",
+          "label": "Wikipedia: Rodent's Revenge",
+          "source": "wikipedia",
+          "note": "1991 computer puzzle game"
+        },
+        {
+          "url": "https://classicreload.com/node/2827",
+          "label": "Rodent's Revenge (Windows 3.1) - Classic Reload",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Microsoft Windows",
+      "kind": "other",
+      "description": "The operating system Rodent's Revenge shipped with.",
+      "timestamp": "20:01",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Microsoft_Windows",
+          "label": "Wikipedia: Microsoft Windows",
+          "source": "wikipedia",
+          "note": "Computer operating system"
+        }
+      ]
+    },
+    {
+      "name": "Portal",
+      "kind": "game",
+      "description": "Cited as a gold-standard puzzle game that is hard to replay once solved.",
+      "timestamp": "20:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Portal_(video_game)",
+          "label": "Wikipedia: Portal (video game)",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Portal 2",
+      "kind": "game",
+      "description": "Cited alongside Portal as a modern puzzle benchmark.",
+      "timestamp": "20:58",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Portal_2",
+          "label": "Wikipedia: Portal 2",
+          "source": "wikipedia",
+          "note": "2011 video game"
+        }
+      ]
+    },
+    {
+      "name": "Wrecking Crew",
+      "kind": "game",
+      "description": "NES launch game with a stage editor, noted as rare among puzzle games.",
+      "timestamp": "22:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wrecking_Crew_(video_game)",
+          "label": "Wikipedia: Wrecking Crew (video game)",
+          "source": "wikipedia",
+          "note": "1985 video game"
+        }
+      ],
+      "episode_key": "017-wrecking-crew",
+      "episode_title": "WRECKING CREW"
+    },
+    {
+      "name": "Excitebike",
+      "kind": "game",
+      "description": "NES launch game with a track editor, mentioned as a model for stage-building.",
+      "timestamp": "22:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Excitebike",
+          "label": "Wikipedia: Excitebike",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "005-excitebike",
+      "episode_title": "EXCITEBIKE"
+    },
+    {
+      "name": "Deus Ex",
+      "kind": "game",
+      "description": "Immersive sim contrasted with Boulder Dash's fixed puzzle solutions.",
+      "timestamp": "23:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Deus_Ex",
+          "label": "Wikipedia: Deus Ex",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Exidy",
+      "kind": "company",
+      "description": "Arcade maker that licensed Boulder Dash for its Max-A-Flex cabinet in 1984.",
+      "timestamp": "23:55",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Exidy",
+          "label": "Wikipedia: Exidy",
+          "source": "wikipedia",
+          "note": "Developer and manufacturer of coin-operated amusements"
+        }
+      ]
+    },
+    {
+      "name": "Max-A-Flex",
+      "kind": "hardware",
+      "description": "Exidy's arcade cabinet system, where Boulder Dash was an early game sold by time played.",
+      "timestamp": "23:55",
+      "links": [
+        {
+          "url": "https://www.classicarcademuseum.org/exidy-max-a-flex-system",
+          "label": "Exidy Max-A-Flex System - Classic Arcade Museum",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Space Invaders",
+      "kind": "game",
+      "description": "Classic arcade game cited as quarter-eating but not rushing players for time.",
+      "timestamp": "26:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+          "label": "Wikipedia: Space Invaders",
+          "source": "wikipedia",
+          "note": "1978 video game"
+        }
+      ]
+    },
+    {
+      "name": "Barcade",
+      "kind": "other",
+      "description": "Arcade bar where the hosts played a light-gun game for a couple of dollars.",
+      "timestamp": "26:34",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Barcade",
+          "label": "Wikipedia: Barcade",
+          "source": "wikipedia",
+          "note": "American company"
+        }
+      ]
+    },
+    {
+      "name": "Game Boy",
+      "kind": "hardware",
+      "description": "Nintendo handheld that received its own Boulder Dash port.",
+      "timestamp": "28:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Game_Boy",
+          "label": "Wikipedia: Game Boy",
+          "source": "wikipedia",
+          "note": "Handheld Nintendo game console"
+        }
+      ]
+    },
+    {
+      "name": "Mean Machines",
+      "kind": "website_or_article",
+      "description": "British video game magazine that praised both the Game Boy and NES versions.",
+      "timestamp": "28:12",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mean_Machines",
+          "label": "Wikipedia: Mean Machines",
+          "source": "wikipedia",
+          "note": "UK video game magazine (1990–1992)"
+        }
+      ]
+    },
+    {
+      "name": "Boulder Dash (Intellivision, 2015)",
+      "kind": "game",
+      "description": "A 2015 release of Boulder Dash that runs on Intellivision hardware, complete with a box and controller overlay.",
+      "timestamp": "30:31",
+      "links": [
+        {
+          "url": "https://intellivisionrevolution.com/entries/blog/boulder-dash-coming-to-intellivision",
+          "label": "Boulder Dash coming to Intellivision",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Intellivision",
+      "kind": "hardware",
+      "description": "Console with phone-style keypad controllers that needed overlay cards for each game.",
+      "timestamp": "30:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Intellivision",
+          "label": "Wikipedia: Intellivision",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Atari VCS",
+      "kind": "hardware",
+      "description": "Modern console that also received Boulder Dash Deluxe.",
+      "timestamp": "32:33",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atari_VCS_(2021_console)",
+          "label": "Wikipedia: Atari VCS (2021 console)",
+          "source": "wikipedia",
+          "note": "Video game console developed by Atari"
+        }
+      ]
+    },
+    {
+      "name": "Gem Jam Gold",
+      "kind": "game",
+      "description": "PC Boulder Dash clone whose credits say it is based on Boulder Dash; you play a safari-hat snake or dragon.",
+      "timestamp": "32:33",
+      "links": [
+        {
+          "url": "https://jammaplay.com/en/game/11343-boulder-dash",
+          "label": "Boulder Dash history - JammaPlay",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Patreon",
+      "kind": "website_or_article",
+      "description": "Where listeners can support the show, hear the mailbag, and join the Discord and Nostalgia Bites.",
+      "timestamp": "36:56",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Patreon",
+          "label": "Wikipedia: Patreon",
+          "source": "wikipedia",
+          "note": "American crowdfunding website"
+        }
+      ]
+    }
+  ]
+}
