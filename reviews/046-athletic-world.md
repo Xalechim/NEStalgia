@@ -15,7 +15,7 @@ We bought two Power Pads, one from eBay. Both arrived half broken: some pads reg
 ### Where it falls apart
 
 - **Half-baked ideas.** Jumps are binary, on the ground or about three feet up, with odd arcs, and hurdles felt less responsive than in Track & Field, which we'd just played. Hopping logs means running on different parts of the pad. We said it never quite finishes an idea.
-- **Little to come back to.** The reward for finishing is that certificate, and nobody felt they'd earned it. We said Track & Field has more replay value, with times to chase and a computer to race. We also noted these games can be finished in about 20 minutes.
+- **Little to come back to.** The reward for finishing is that certificate, and Sean, who got one, didn't feel he'd earned it. We said Track & Field has more replay value, with times to chase and a computer to race. We also noted these games can be finished in about 20 minutes.
 - **Peripheral dependence.** The argument that A and B buttons would have felt the same as the pad came with the complaint that the gimmick was forced on you, like R.O.B. We compared it to Wii Fit and Kinect Star Wars: motion control lets a weak game sell. And it is practically obsolete, since working pads are running out.
 
 ### The bottom line

@@ -18,7 +18,7 @@ SNK's Crystalis wakes you from cryogenic sleep in a world wrecked by a 1997 nucl
 
 ### Beyond the game
 
-We spent a while on the 2000 Game Boy Color version, which reorders the last bosses, makes enemies hurt by every element, and turns the tower into a dragon weapon with a prophesied hero. We all mocked the chosen-one change. There is also a hidden debug-style trick: plug in a second controller, press B to pause, or hold A and tap A and B on controller one to warp around the map.
+We spent a while on the 2000 Game Boy Color version, which reorders the last bosses, makes enemies hurt by every element, and turns the tower into a dragon weapon with a prophesied hero. We all mocked the chosen-one change. There is also a hidden debug-style trick: plug in a second controller, press B to pause, or hold A on controller two and press A and B on controller one to warp around the map.
 
 ### The bottom line
 

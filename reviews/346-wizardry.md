@@ -21,4 +21,4 @@ The Digital Eclipse remake from May 2024 keeps the same skeleton and adds the au
 
 ### The bottom line
 
-Skip it. Neither vote on the Essential Games List went to it. We both found the design sound and enjoyed pushing through, but we liked it mostly because it dates from 1981, not because it works as a 1990 NES game. With a version that has the map built in out there, we would not point anyone at this one. If you try it anyway, bring graph paper.
+Play it. Neither vote on the Essential Games List went to it. We both found the design sound and enjoyed pushing through, but we liked it mostly because it dates from 1981, not because it works as a 1990 NES game. With a version that has the map built in out there, we would not call it essential, but it is perfectly playable. If you try it, bring graph paper.

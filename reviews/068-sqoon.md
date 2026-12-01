@@ -23,7 +23,7 @@ Irem made it for Japan in 1986, and it reached North America in 1987 as a side s
 - In the Japanese manual, the general is the United States Pentagon rather than the Earth Defense Army.
 - The title screen shows Miss Neptune naked, which seemed odd given how much Nintendo censored.
 - It is a Broderbund release, part of the September 1987 dump that has now put six games on us.
-- It is pricey. We saw about $60 loose and around $600 complete with the box and manual, driven by rarity rather than anyone wanting to play it. In 1986 dollars, we would pay somewhere between $3 and $10.
+- It is pricey. We saw about $60 loose and around $600 complete with the box and manual, driven by rarity rather than anyone wanting to play it. In 1986 dollars, we would pay somewhere between 50 cents and $10.
 - After level six, the game says the Neptunians are not done for and their reinforcements are on the way.
 
 ### The bottom line

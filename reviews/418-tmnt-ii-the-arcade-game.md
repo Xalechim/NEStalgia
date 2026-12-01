@@ -14,7 +14,7 @@ Konami's NES take on the arcade beat-em-up, released under its Ultra Games label
 - **Two buttons, four near-identical turtles.** You attack and jump. The weapon changes reach and speed: Donnie's staff reaches farthest and swings slowest, and Raph's are shortest and fastest. Otherwise character select barely matters, and the jump kick beats the regular attack, so you end up jump kicking everywhere.
 - **No growth.** No pickups, no new moves, no special attacks like other TMNT games, yet it runs long for a beat-em-up and gets samey. Joe called the missing third attack a big deal.
 - **Hits that don't land.** We sometimes stood next to the little dinosaur things and could not connect.
-- **Missing attitude.** The arcade game shouts cowabunga when you grab a pizza. Here you get a chime. The one nice touch is a turtle winking at the camera if you stand still.
+- **Missing attitude.** The arcade game shouts cowabunga when you grab a pizza. Here you get a chime. The one nice touch is a turtle blinking at the camera if you stand still.
 - **Downgraded visuals.** Flicker and a limit on enemies on screen. Four players would have been a mess, though it is fine for the game to just be a party.
 
 ### Beyond the game

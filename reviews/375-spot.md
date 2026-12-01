@@ -11,7 +11,7 @@ Spot: The Video Game drops 7-Up's red-circle mascot into a board game. Mike, Joe
 
 ### What doesn't
 
-- **Wrong game for a mascot.** We kept asking why Spot isn't doing those tricks in a game we control. Sean's line was that it is mascot no-nos 101.
+- **Wrong game for a mascot.** We kept asking why Spot isn't doing those tricks in a game we control. The verdict line was that it is mascot no-nos 101.
 - **A board game with a skin.** A real board game could do most of this. It would just be tedious with four colors of discs, and that was the only argument we found for a video version.
 - **Plain menus.** The logo has two black dots that look like googly eyes, and no sunglasses.
 - **We called them lazy, then took it back.** The NES version was made in six weeks by the team behind the original, a computer game called Infection from Wise Owl Software, and it had to be redone in assembly. Sean apologized to the developers.

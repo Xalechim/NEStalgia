@@ -1,6 +1,6 @@
 # 417 - Super Spike V'Ball/Nintendo World Cup
 
-Another cartridge episode, and we had already covered both games. Mike, Sean and Joe were here, and we treated it as a product with a SKU: the Sports Set cart that came with four controllers and an adapter. Most of the hour became a question the show has asked since 10-Yard Fight, which is what a sports game would need to be Essential.
+Another cartridge episode, and we had already covered both games. Mike, Sean and Joe were here, and we treated it as a product with a SKU: the Sports Set cart that came with four controllers and an adapter. Most of the episode became a question the show has asked since 10-Yard Fight, which is what a sports game would need to be Essential.
 
 ### The bundle
 

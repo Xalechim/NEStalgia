@@ -25,4 +25,4 @@ The theme song is in there, in a very short rendition. Data East had the NES lic
 
 ### The bottom line
 
-Skip it. Nobody voted it onto the Essential Games List. We called it "perfectly fine," average at best as a side-scroller, and one we'll forget soon, even though we enjoyed the art and the bosses. It's still a fair reminder that a movie game on the NES doesn't have to be bad.
+Skip it. Nobody voted it onto the Essential Games List. We called it "perfectly fine," average at best as a side-scroller, and, for Sean and Joe, one they'll forget soon, even though we enjoyed the art and the bosses. It's still a fair reminder that a movie game on the NES doesn't have to be bad.

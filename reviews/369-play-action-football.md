@@ -1,6 +1,6 @@
 # 369 - NES Play Action Football
 
-A game with NES in the title, made by Nintendo, and the fourth football game we've played after 10-Yard Fight, Tecmo Bowl and the disappointing NFL one. Only Mike and Sean were on this episode. There's no NFL license, only the players' association, so Marino is on the Dolphins and Montana is in the game, with eight big-market teams. Squint hard enough and you get an NFL game. Whether it's a good one is another story.
+A game with NES in the title, made by Nintendo, and the fifth football game we've played after 10-Yard Fight, Tecmo Bowl, John Elway's Quarterback Club and the disappointing NFL one. Only Mike and Sean were on this episode. There's no NFL license, only the players' association, so Marino is on the Dolphins and Montana is in the game, with eight big-market teams. Squint hard enough and you get an NFL game. Whether it's a good one is another story.
 
 ### What it gets right
 

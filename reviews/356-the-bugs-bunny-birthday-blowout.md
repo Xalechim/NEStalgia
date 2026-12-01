@@ -7,7 +7,7 @@ Bugs is turning 50, and the friends who weren't invited to his party have wrecke
 - **It looks good.** The pixel art and color palette were pleasant on the first screen, before anything moved.
 - **The seesaws.** Stand on one end, hammer the other, and Bugs launches into the air. It's the one moment that felt like a cartoon, and the game needed that times 100.
 - **The pause screen.** The word PAUSE does countless backflips, probably the most advanced pause graphic on the console. We joked that all of the Looney Tunes creativity went there.
-- **The bingo slot bonus.** Spin numbers, fill your bingo board, and five in a row earns 15 extra lives, far more than you'd ever use. Nobody lost a life to the platforming anyway.
+- **The bingo slot bonus.** Spin numbers, fill your bingo board, and five in a row earns 15 extra lives, far more than you'd ever use. We barely needed extra lives anyway, since the platforming never cost us any.
 
 ### What doesn't
 

@@ -12,7 +12,7 @@ Raid on Bungeling Bay came out for the Commodore 64 in 1984 and reached the NES 
 
 ### Where it falls apart
 
-- **It explains nothing.** The game drops you in. Joe didn't realize the factories were the goal until he read the manual, and the satellites are easy to misread.
+- **It explains nothing.** The game drops you in. Joe wasn't sure the factories were the goal at first, Sam only worked it out after reading the manual, and the satellites are easy to misread.
 - **The sound.** Sean's biggest complaint: the music is a couple of low notes, and in a fight the effects peak and crunch like the sound chip is overloaded.
 - **Fatalism and memorization.** Eventually the army outgrows you and the last move is crashing into a factory. Each retry came down to going a little faster and remembering where the factories are. We wished the map changed between runs.
 - **It stops short.** Sam felt upgrades or some kind of progression would have made it essential, and we all left wanting a sequel with power-ups.

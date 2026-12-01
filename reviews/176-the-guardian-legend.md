@@ -12,7 +12,7 @@ The title had us guessing sword and sorcery or an RPG. It turned out to be a shm
 
 ### What drags
 
-- **A brutal opening.** The first shmup corridor ends with a boss covered in dozens of opening eyes, the hardest boss we faced. Joe nearly quit before discovering the rest of the game, and we'd have eased players in.
+- **A brutal opening.** The first shmup corridor ends with a boss covered in some seventeen opening eyes, the hardest boss we faced. Joe nearly quit before discovering the rest of the game, and we'd have eased players in.
 - **Samey halls.** Long labyrinths with similar tiles and few landmarks. Without the X/Y coordinates on the map we'd have been lost.
 - **Gray block busywork.** Shooting every block to find a power-up or a hole was the most repetitive part, and the areas only get bigger.
 - **Sheer length.** We didn't finish it, and Joe found out afterward he was only about halfway. Without its password system it would have been dead on arrival.

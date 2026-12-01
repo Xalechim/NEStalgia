@@ -4,10 +4,10 @@ Pipe Dream takes about five seconds to understand, and the box says it takes a l
 
 ### What works
 
-- **Instantly readable.** Slime starts flowing from an entry valve, and you lay pipe ahead of it from a queue of five pieces, with the next one dropping in at the bottom. Joe got the idea in about five seconds.
+- **Instantly readable.** Slime starts flowing from an entry valve, and you lay pipe ahead of it from a queue of five pieces, with new pieces dropping in at the top. Joe got the idea in about five seconds.
 - **No rotating.** Unlike Tetris, a pipe goes in the way it comes. If a piece is useless, you park it somewhere harmless.
 - **Mistakes are fixable, at a price.** You can place a new pipe over an old one, but replaced and unused pieces cost points. When the slime is nearly at the end of your line, mashing pieces down to cycle to the one you need burns a lot of score. We liked that the punishment is there.
-- **Crossovers.** The piece that lets slime pass through a tile twice was the favorite. Pulling off a loop over already-filled tiles is oddly satisfying, though we managed it only once.
+- **Crossovers.** The piece that lets slime pass through a tile twice was the favorite. Pulling off a loop over already-filled tiles is oddly satisfying, though pulling it off took some doing.
 - **A toolbox, not a puzzle.** Reservoirs slow the slime, pumps speed it up, and the screen edges sometimes open so a pipe can wrap around. There is no single solution. We called it an open-world puzzle game about laying pipe, and a freer one than the reset-button puzzlers we've been through.
 - **Late difficulty is fixed pipes.** Permanent pieces eat your free space, and one-way arrows force your direction.
 

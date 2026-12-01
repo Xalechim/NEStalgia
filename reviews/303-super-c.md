@@ -1,6 +1,6 @@
 # 303 - Super C
 
-Super C is Contra with a new letter on the box. The C stands for Contra, and Konami's back of the box line, "shooting first and forget about the questions," is the kind of copy they don't print anymore. In Japan it was Super Contra: The Alien Strikes Back, so we got a shorter title and lost the subtitle. It takes a few minutes to click that you are back in a Contra game, and then it hardly lets go.
+Super C is Contra with a new letter on the box. The C stands for Contra, and Konami's back of the box line, "shooting first and forget about the questions," is the kind of copy they don't print anymore. In Japan it was Super Contra: The Alien Strikes Back, so we got a shorter title and lost the subtitle. It takes a while to click that you are back in a Contra game, and then it hardly lets go.
 
 ### What makes it good
 

@@ -7,7 +7,7 @@ This is the 1990 game based on the TV series (the 1960s original and its late-80
 - **Three agents who differ.** Max is the combat guy with detonator bombs, Grant is the technical one with sleepy gas who opens the coded doors, and Nicholas is the master of disguise whose face-maker makes enemies ignore him. Switching is instant, like tagging in, and losing one doesn't end the run. Grant also walks faster, which matters when you're dodging falling sewage in the first level. We only noticed after being hit repeatedly.
 - **Fair about its rewards.** You can get past a locked gate without Grant, but only by climbing up and finding a hole. Keeping him alive helps, and the game never turns a lost agent into a dead end.
 - **A first stage that sells the idea.** You're on the streets among civilians who dress like the enemies. Shoot one and a helicopter arrests that agent. A bartender hands you information, which had us wondering if this was an immersive sim. Loiter long enough and a car launches you across the screen.
-- **Variety.** Giant magnets that bend your bullets, suits of armor, riot shield guys, bosses who take a hostage or crumble the floor, a boat section and a ski chase. It's video game land, and we were glad it didn't take itself too seriously. Item locations and door codes change between playthroughs, which beats the memorize-the-order approach of Dick Tracy.
+- **Variety.** Giant magnets that bend your bullets, suits of armor, riot shield guys, bosses who take a hostage or crumble the floor, a boat section and a ski chase. It's video game land, and we were glad it didn't take itself too seriously. Some item locations change between playthroughs, which beats the memorize-the-order approach of Dick Tracy.
 
 ### Where it loses us
 

@@ -1,6 +1,6 @@
 # 021 - Donkey Kong Jr. Math
 
-Donkey Kong Jr. Math wraps up our Donkey Kong month, and it is the one we had the least patience for. Donkey Kong holds up a target number, and Junior climbs vines to pick digits and an operation to hit it. Mike and Sean recorded the main show, and Joe, who had a very different opinion, added his vote in a separate session.
+Donkey Kong Jr. Math wraps up our Donkey Kong series, and it is the one we had the least patience for. Donkey Kong holds up a target number, and Junior climbs vines to pick digits and an operation to hit it. Mike and Sean recorded the main show, and Joe, who had a very different opinion, added his vote in a separate session.
 
 ### What it gets right
 

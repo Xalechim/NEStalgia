@@ -7,7 +7,7 @@ Déjà Vu puts you in a bathroom stall in 1941 Chicago as private investigator A
 - **A city to goof around in.** Shadowgate locked you to one puzzle per room. Here you chase leads between addresses by cab, and every place is a little fun house. We each reached the secret casino by a different route: the elevator from the dead man's room, the sewer, or the loose book on the bookcase. That we all found a different way in was the part we loved most.
 - **Acting like a jackass is rewarded.** Shoot yourself and it says you went out with a bang. Speak to a toilet and it tells you that you're talking to a toilet. Start a car with the wrong key and it blows up, because the woman told you she rigged it. We compared the sandbox feel to Grand Theft Auto, at a much smaller scale.
 - **The slot machine.** It pays out far too often, which is how we ended up with 30 coins early.
-- **A story with an ending.** You were framed by the mafia, and the doctor who injected you with amnesia drugs is no doctor. Winning means proving your innocence at the police station, which also means dumping the incriminating evidence in the sewer first. We put it in the upper echelon of NES stories. The music cue when you recognize yourself in a photo is corny but works.
+- **A story with an ending.** You were framed by the mafia, and the doctor who injected you with amnesia drugs is not a good doctor at all. Winning means proving your innocence at the police station, which also means dumping the incriminating evidence in the sewer first. We put it in the upper echelon of NES stories. The music cue when you recognize yourself in a photo is corny but works.
 
 ### Where it bites
 

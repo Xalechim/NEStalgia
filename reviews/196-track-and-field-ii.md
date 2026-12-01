@@ -25,6 +25,6 @@ Konami made this sequel to Track and Field, with 16 events plus a few exhibition
 
 ### The bottom line
 
-Skip it. Nobody voted it onto the Essential Games List. Joe called it probably his favorite of the multi-sport games, but a jack of most trades, master of none, and the pile of control schemes and imperfect events kept it off the list.
+Not essential. Nobody voted it onto the Essential Games List. Joe called it probably his favorite of the multi-sport games, but a jack of most trades, master of none, and the pile of control schemes and imperfect events kept it off the list.
 
 It is an improvement in every way over the original, and we called it middling. You may play it, with our blessing.

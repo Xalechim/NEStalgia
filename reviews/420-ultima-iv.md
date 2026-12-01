@@ -22,4 +22,4 @@ The NES port dropped the typed dialogue (the PC version reads only the first fou
 
 ### The bottom line
 
-Skip it. Neither Mike nor Sean voted it onto the Essential Games List. Mike still told listeners they owe it a look if the idea intrigues them, from a historical standpoint, and Sean called it cool and deeper than anything else on the system, apart from combat, but with too much foundational friction for him. In 1990 we suspect only 30-year-olds were playing this, not 12-year-olds.
+Skip it. Nobody voted it onto the Essential Games List. Mike still told listeners they owe it a look if the idea intrigues them, from a historical standpoint, and Sean called it cool and deeper than anything else on the system, apart from combat, but with too much foundational friction for him. In 1990 we suspect only 30-year-olds were playing this, not 12-year-olds.

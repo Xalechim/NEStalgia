@@ -8,7 +8,7 @@ Sean was out, so this was Mike and Joe. The full title is Fox's Peter Pan and th
 - **A pause that doesn't pause.** No pause sound, and the music keeps going.
 - **Flight.** You press jump and up together, there is no real diagonal, and landing takes a while. We kept flying by accident while jumping.
 - **Repeats.** You can't leave a stage until every pirate is dead, which keeps you from flying over everything. When we first noticed a stage repeating we assumed the enemies had moved. They hadn't: same layouts, same placements, new palette. Maybe three or four stages are original.
-- **The interface.** Joe and his friend Mark called the health icons telephones, and they turned out to be treasure chests. The brown-haired head that looks like Peter is the pirates remaining. The manual says the flight bags are food. The music is one thin beep going up and down.
+- **The interface.** Mike and his friend Mark called the health icons telephones, and they turned out to be treasure chests. The brown-haired head that looks like Peter is the pirates remaining. The manual says the flight bags are food. The music is one thin beep going up and down.
 
 ### What works, a little
 
@@ -22,4 +22,4 @@ Equilibrium, an American studio with nothing else to its name, developed it, and
 
 ### The bottom line
 
-Skip it. Joe was plain: it kept him curious, it was more fun with a friend to laugh at it with, and he never wants to play it again, so not even Play it. Mike thought it feels like something that could run on an Atari 2600 with stick figures. It did not go on the Essential Games List. If anything gets a reissue, we'd pick the show.
+Skip it. Mike was plain: it kept him curious, it was more fun with a friend to laugh at it with, and he never wants to play it again, so not even Play it. He also thought it feels like something that could run on an Atari 2600 with stick figures. It did not go on the Essential Games List. If anything gets a reissue, we'd pick the show.

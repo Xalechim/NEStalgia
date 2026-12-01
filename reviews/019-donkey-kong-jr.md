@@ -13,7 +13,7 @@ Donkey Kong Jr. is the second stop in our month of Donkey Kong, and only Mike an
 
 - **The keys barely register.** In the early stages the key sits where the level would end anyway, so you never think of it as a key hunt.
 - **Uneven stages.** The first is a gentle intro and the second is a big jump, with yellow sponge-like platforms that drop you a little, which we called not great design. The third, the electric bars we kept calling Tron land, is simple and feels out of place, as if Mario took Junior to the jungle and yelled "come back, I've got this cool place."
-- **Dumb deaths.** Sean kept fixating on the fast blue enemy and getting hit by the one above. It is short and not hard, and we were glad of NES continues instead of quarters.
+- **Dumb deaths.** One of the dumbest ways to die is fixating on the fast blue enemy and getting hit by the one above. It is short and not hard, and we were glad of NES continues instead of quarters.
 - **A flat payoff.** Freeing Donkey Kong did not feel like finally getting the girl, and nobody can say why Mario is the villain.
 
 ### Beyond the game

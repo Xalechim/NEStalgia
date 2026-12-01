@@ -1,6 +1,6 @@
 # 168 - Kung-Fu Heroes
 
-Culture Brain made and published this in 1989. It started as an arcade game called Chinese Hero, and the closest we got to a genre was an arcade brawler "devolved several steps." Sam joined Mike, Sean and Joe. We found it simple and janky, and nobody voted it onto the Essential Games List.
+Culture Brain made this, and it came out in 1989. It started as an arcade game called Chinese Hero, and the closest we got to a genre was an arcade brawler "devolved several steps." Sam joined Mike, Sean and Joe. We found it simple and janky, and nobody voted it onto the Essential Games List.
 
 ### How a level plays
 

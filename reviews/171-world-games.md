@@ -1,6 +1,6 @@
 # 171 - World Games
 
-Rare made this for Milton Bradley in 1989: a pile of mini games where each sport comes from a different country, from weightlifting in Russia to sumo wrestling in Japan. Sam joined Mike, Sean and Joe for this one. We hated Winter Games, and this was a step up, but only to okay.
+Epix made this and Rare published it: a pile of mini games where each sport comes from a different country, from weightlifting in Russia to sumo wrestling in Japan. Sam joined Mike, Sean and Joe for this one. We hated Winter Games, and this was a step up, but only to okay.
 
 ### What works
 

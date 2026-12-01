@@ -15,7 +15,7 @@ Arkista's Ring promises 125 stages of mystery. Mike and Joe recorded this one wi
 - **Not a Zelda clone.** It looks the part, but there's no exploration, one staircase per room, and the "puzzles" are a wall of doors with one right one, or a tree that looks different. Joe thought half as many rooms with twice the design would have been better.
 - **Armor that is just hearts.** The HUD shows a helmet, cape, gauntlet, shield and armor, but each is only another hit point. A character screen appears if you press Select between stages, and it does nothing useful.
 - **Pause quirk.** Start pauses, but only B unpauses.
-- **Repetition.** The stages loop fairly early, and Mike called copying and pasting the game to claim 125 stages unacceptable. With no save, five hearts and limited continues, the length catches up with you.
+- **Repetition.** The stages loop fairly early, and Joe called copying and pasting the game to claim 125 stages unacceptable. With no save, five hearts and limited continues, the length catches up with you.
 - **A tease.** One early stage has blocks colored like houses you can't enter. One line of text from a villager would have given us all the story we needed.
 
 ### The bottom line

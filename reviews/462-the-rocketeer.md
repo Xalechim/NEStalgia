@@ -1,6 +1,6 @@
 # 462 - The Rocketeer
 
-Realtime Associates and Ironwind Software built it, and Bandai published it in 1991, the same year as the Disney movie. Sean watched the film to prepare. The pitch is a side scrolling run and gun platformer with a jet pack, but not all the time, and that "not all the time" is the whole problem.
+Realtime Associates built it, and Bandai published it in 1991, the same year as the Disney movie. Sean watched the film to prepare. The pitch is a side scrolling run and gun platformer with a jet pack, but not all the time, and that "not all the time" is the whole problem.
 
 ### The jet pack problem
 

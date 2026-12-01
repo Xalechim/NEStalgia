@@ -14,7 +14,7 @@ Punch-Out!! is the game everyone knows from clips, Smash Bros. and a movie cameo
 ### Where it bites
 
 - **The last three.** Mr. Sandman, Super Macho Man and Mr. Dream are a wall for non-experts. A loss sends you back to the start of the circuit, and the world circuit has six fighters. We wanted a gentler ramp, or a save point before Soda Popinski.
-- **Mr. Dream.** We got no further than Sandman, and watching experts doesn't make him easier. The ending newspaper is dated April 1st, so no 17-year-old kid really beat him.
+- **Mr. Dream.** Mr. Sandman was as far as most of the table got, and the one try at Dream, reached by password, lasted three attempts. Watching experts doesn't make him look any easier to beat. The ending newspaper is dated April 1st, so no 17-year-old kid really beat him.
 
 ### Beyond the game
 

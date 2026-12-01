@@ -1,6 +1,6 @@
 # 345 - Snake Rattle 'n' Roll
 
-Rare's isometric snake platformer snuck up on us. Mike, Sean and Joe expected a title that "just doesn't really stand out" on a list, and found a polished, charming game with an awkward camera. We also spent the opening minutes debating whether Rattle and Roll have last names, which tells you how much lore the manual provides.
+Rare's isometric snake platformer snuck up on us. Sean expected a title that "just doesn't really stand out" on a list, and found a polished, charming game with an awkward camera. We also spent the opening minutes debating whether Rattle and Roll have last names, which tells you how much lore the manual provides.
 
 ### Why it won us over
 

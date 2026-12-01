@@ -1,6 +1,6 @@
 # 300 - Pin*Bot
 
-Rare's conversion of the Pin*Bot machine landed on episode 300, and it is the best NES pinball game we have played so far. We came in knowing little about the real table, mostly having played pinball through Pinball Arcade on the PS3. The game won us over anyway with things the earlier pinball cartridges lacked.
+Rare's conversion of the Pin*Bot machine landed on episode 300, and it is a great NES pinball game, and Joe's favorite we have played so far. We came in knowing little about the real table, mostly having played pinball through Pinball Arcade on the PS3. The game won us over anyway with things the earlier pinball cartridges lacked.
 
 ### What it gets right
 

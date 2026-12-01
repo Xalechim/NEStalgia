@@ -10,7 +10,7 @@ SNK's arcade sequel reached the NES courtesy of Micronics, the same studio behin
 
 ### Where it falls apart
 
-- **The controls.** We compared them to a fever dream, where you want to flip a light switch and can't. Your character turns in a slow semicircle instead of pivoting, and holding fire to strafe created the opposite problem: now it is hard to turn, and things come at you from the sides. Between us we died about six times in a minute, and the first game felt fine by comparison. It is more of a trudge and gun than a run and gun.
+- **The controls.** We compared them to a fever dream, where you want to flip a light switch and can't. Your character turns in a slow semicircle instead of pivoting, and holding fire to strafe created the opposite problem: now it is hard to turn, and things come at you from the sides. We died quickly, about six times in a minute by one count, and the first game felt fine by comparison. It is more of a trudge and gun than a run and gun.
 - **The arcade joystick problem.** The arcade game used an eight-way rotary stick. Squeezing that onto a four-way D-pad makes diagonal shooting a mess, and even the handful of enemies on screen are too many to handle at the speed you turn.
 - **Hitboxes we could not read.** The boomerang seemed to clear a third of the screen without visibly touching anything, and enemies just evaporated next to it. We were never sure what was killing what.
 - **Unclear visuals.** The enemies are large green bugs, a cactus-looking thing, and splotches of color, and it was hard to tell where one ended and the next began. The environments are gray, then white, then a purple lake, and none of them are as immersive as the first game's.

@@ -1,6 +1,6 @@
 # 185 - California Games
 
-Rare made this for Milton Bradley, a collection of sports minigames themed around California. Mike and Sean played without Joe. We liked a couple of events, got frustrated by the rest, and called it not essential.
+Epyx made this, a collection of sports minigames themed around California. Mike and Sean played without Joe. We liked a couple of events, got frustrated by the rest, and called it not essential.
 
 ### What works
 

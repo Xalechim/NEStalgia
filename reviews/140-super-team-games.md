@@ -1,6 +1,6 @@
 # 140 - Super Team Games
 
-Human Entertainment made this for Nintendo in 1988, a Power Pad game set at a camp where every event comes down to running in place. It looks good, but we found it too repetitive.
+Bandai made this in 1988, a Power Pad game set at a camp where every event comes down to running in place. It looks good, but we found it too repetitive.
 
 ### What works
 

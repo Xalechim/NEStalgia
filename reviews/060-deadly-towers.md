@@ -19,7 +19,7 @@ Deadly Towers looked like a treat on paper: a post-Zelda action RPG about a youn
 
 ### Beyond the game
 
-Broderbund's Alan Weiss said they didn't find it that difficult in testing and wanted something more challenging for the portfolio. We didn't believe him. Players tend to rank this near the bottom of NES lists, though we didn't all agree it's the worst. It also launched a fun running bit: Sean's September 1987 crossover pick for the Winter Games episode was Deadly Towers with Double Dribble.
+Broderbund's Alan Weiss said they didn't find it that difficult in testing and wanted something more challenging for the portfolio. We didn't believe him. Players tend to rank this near the bottom of NES lists, though we didn't all agree it's the worst.
 
 ### The bottom line
 

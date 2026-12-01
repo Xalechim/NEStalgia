@@ -4,7 +4,7 @@ This was a two-host episode, just Mike and Sean for the first time since the Don
 
 ### What it gets right
 
-- **Jumping and speed.** This is a shooter that borrows from racing. You need to build up speed to clear a jump, and the jumps feel great when they land. The first big pile of rocks, which stumped us at the start, works as a tutorial.
+- **Jumping and speed.** This is a shooter that borrows from racing. You need to build up speed to clear a jump, and the jumps feel great when they land. The first big pile of rocks, which stumped Sean at the start, works as a tutorial.
 - **Controlling the scroll, a little.** You can't stop the screen, but you can speed up and slow down and change your position, which changes how fast it scrolls and how fast the enemies arrive. The bridge level, where you decide which side to jump to, was the favorite.
 - **Checkpoints.** There are about three per level, usually a few seconds before a big hazard, so you can brute-force your way through. The runs are quick: the world record we watched was 6 minutes 47 seconds, against a normal time of about 12.
 - **A flow state.** One run had Mike dodging every projectile, making every jump and picking up the spread shot, and it felt great.

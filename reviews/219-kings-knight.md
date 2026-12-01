@@ -1,6 +1,6 @@
 # 219 - King's Knight
 
-Square and Works made this for Square in 1989. It looks like a top-down RPG or a Zelda-style adventure, with leveling, a dragon and a princess to rescue. It is a shmup, and we felt tricked.
+Square made this in 1989. It looks like a top-down RPG or a Zelda-style adventure, with leveling, a dragon and a princess to rescue. It is a shmup, and we felt tricked.
 
 ### The four-character idea
 

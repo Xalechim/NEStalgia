@@ -1,6 +1,6 @@
 # 326 - Pinball Quest
 
-Mike, Sean and Joe covered this one. Pinball Quest is a pinball game with an RPG mode attached: you steer the ball through a six-level castle to rescue Princess Bali from Beelzebub, the Dark Lord of the Machine. Around that sit three plain tables, Circus, Viva Golf and Pop Pop. It is odder and more inventive than any pinball game we had played so far.
+Mike, Sean and Joe covered this one. Pinball Quest is a pinball game with an RPG mode attached: you steer the ball through a six-level castle to rescue Princess Bali from Beelzebub, the Dark Lord of the Machine. Around that sit three plain tables, Circus, Viva Golf and Pop Pop. It is odder and more inventive than some of the other NES pinball games we had played.
 
 ### Why we liked it
 

@@ -1,6 +1,6 @@
 # 460 - Flight of the Intruder
 
-Imagineering developed it, Mindscape and Activision published it, and it landed in 1991 as our special Christmas episode, which led to a lot of Santa Claus jokes. It is a trimmed port of a PC flight sim, with a 32-page NES manual standing in for the 192-page computer one. It is not based on the movie. It borrows the name of the 1986 novel and the Vietnam setting, and none of the plot or characters.
+Imagineering brought it to the NES, and it landed in 1991 as our special Christmas episode, which led to a lot of Santa Claus jokes. It is a trimmed port of a PC flight sim, with a 32-page NES manual standing in for the 192-page computer one. It is not based on the movie. It borrows the name of the 1986 novel and the Vietnam setting, and none of the plot or characters.
 
 ### The three-part mission
 

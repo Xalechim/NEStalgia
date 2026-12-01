@@ -1,6 +1,6 @@
 # 242 - Dig Dug II: Trouble in Paradise
 
-Namco made this for Bandai in 1989. Instead of digging mazes, you jackhammer fault lines to drop tiny islands, and the same enemies living on them, into the ocean. Mike and Sean played without Joe. We liked the twist, but the game never makes you use it.
+Namco made this in 1989. Instead of digging mazes, you jackhammer fault lines to drop tiny islands, and the same enemies living on them, into the ocean. Mike and Sean played without Joe. We liked the twist, but the game never makes you use it.
 
 ### What works
 

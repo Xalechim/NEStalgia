@@ -14,7 +14,7 @@ Mike, Sean and Joe played this one. Kickle Cubicle is a top-down puzzle game in 
 ### What doesn't
 
 - **A slow first world.** It is about a quarter of the game and teaches only blocks, with no springs, hammers or bombs. Joe worried it was a puzzle game for babies before worlds two and three delivered something new each level.
-- **Sameness.** Mike wondered whether a faster tour of the mechanics would help, since the answer can feel familiar. The others felt the enemy interactions keep it varied.
+- **Sameness.** We wondered whether a faster tour of the mechanics would help, since the answer can feel familiar, but the enemy interactions keep it varied.
 
 ### Beyond the game
 

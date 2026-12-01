@@ -1,6 +1,6 @@
 # 260 - Kings of the Beach
 
-Konami made this for Ultra Games in 1990: two-on-two beach volleyball with real pro players and a tournament that ends in Australia, though the screen is not upside down there. We never know what we're getting from an NES sports game, and this one surprised us. It is simple, and it works.
+EA made this in 1990: two-on-two beach volleyball with real pro players and a tournament that ends in Australia, though the screen is not upside down there. We never know what we're getting from an NES sports game, and this one surprised us. It is simple, and it works.
 
 ### What works
 

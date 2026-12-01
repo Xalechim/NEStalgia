@@ -4,7 +4,7 @@ Winter Games closes out September 1987 for us, which is why we started the episo
 
 ### Where it goes wrong
 
-- **Too many inputs.** Figure skating needs you to press A, hold a direction, release, press A again to land, and keep skating forward or you fall. One run of four tries gave zeros across the board before the manual helped, and the best result was a 0.7. A camel spin into a sit spin is worth 1.2 points and demands a ridiculous chain of presses.
+- **Too many inputs.** Figure skating needs you to press A, hold a direction, release, press A again to land, and keep skating forward or you fall. Four tries at it gave zeros across the board three times, and only after reading the manual did we get a 0.7. A camel spin into a sit spin is worth 1.2 points and demands a ridiculous chain of presses.
 - **Speed skating.** Both thumbs on left and right, to a rhythm no one cracked. We couldn't tell if switching buttons was meant to follow the skater's legs, and nobody caught the computer opponent.
 - **Bobsled.** The screen shows a course map, a 3D view from behind the sled, and a speed meter, and none of it helped much. The red gates on the map do nothing. This was the event we gave the most credit, since the developers put the effort there, and Joe finished a course in about 40 seconds. Capsizing was constant until we realized you lean into the curves.
 - **Hot dog aerials.** Easiest event, and also the dullest. There are six tricks, two per jump, and you are off the hill in a second. A flip followed by a back flip scores a 10.
@@ -13,7 +13,7 @@ Winter Games closes out September 1987 for us, which is why we started the episo
 
 ### What works
 
-- **Opening ceremony charm.** The same four doves, a torch, and a stage for Soviet Russia, since the anthem plays when you pick a team and again if you win. We joked that people bought it for the anthem.
+- **Opening ceremony charm.** The same four doves, a torch, and Soviet Russia as a team to pick, since the anthem plays when you pick a team and again if you win. We joked that people bought it for the anthem.
 - **Edit mode.** You can change the cliff size or add a hole to figure skating. Picking a country also matters: world records are saved with your name and country.
 
 ### Beyond the game

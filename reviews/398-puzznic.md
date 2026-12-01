@@ -17,7 +17,7 @@ Puzznik is a match puzzle that is not Tetris, Dr. Mario or Palamedes. You slide 
 
 ### Beyond the game
 
-The manual's story says you have shot your last terrorist and beaten every game you own,. The arcade original came out a year earlier, and versions followed all the way to the PlayStation, nearly unchanged. The FM Towns version kept the adult content. The NES box art looks like a 1960s jazz album cover. Our theory is that Nick is like beatnik, a picnic for your brain.
+The manual's story says you have shot your last terrorist and beaten every game you own. The arcade original came out a year earlier, and versions followed all the way to the PlayStation, nearly unchanged. The FM Towns version kept the adult content. The NES box art looks like a 1960s jazz album cover. Our theory is that Nick is like beatnik, a picnic for your brain.
 
 ### The bottom line
 

@@ -1,6 +1,6 @@
 # 465 - Castelian
 
-Bits Studios made the NES version, which was published by Triffix, Hiro and Storm Sales Curve in 1991. It is a rework of a 1987 home computer game called Nebulous, and you play Julius, a little Anurian hybrid who climbs cylindrical towers and then bombs them. We did not expect a spinning tower to feel so unremarkable, but we had just seen one in Battletoads.
+The NES version came out in 1991 and is a rework of a 1987 home computer game called Nebulous, and you play Julius, a little Anurian hybrid who climbs cylindrical towers and then bombs them. We did not expect a spinning tower to feel so unremarkable, but we had just seen one in Battletoads.
 
 ### Julius and his towers
 

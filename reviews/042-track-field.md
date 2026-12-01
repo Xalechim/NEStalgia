@@ -23,4 +23,4 @@ The Famicom version was called Hyper Olympic and had far fewer events. We also c
 
 ### The bottom line
 
-Skip it. With only two voters, we agreed both would need to say Essential, and neither did. Mike said it has a fun presentation but never gets more complex than the 100 meter dash. Sean said it is a play it for NES enthusiasts, not essential, since Konami keeps improving the idea and it is just seven quick minigames. It was influential, and worth playing with the historical context in mind, but if you aren't deep into the NES, skip it.
+Not essential, but a play it. With only two voters, we agreed both would need to say Essential, and neither did. Mike said it has a fun presentation but never gets more complex than the 100 meter dash. Sean said it is a play it for NES enthusiasts, not essential, since Konami keeps improving the idea and it is just seven quick minigames. It was influential, and worth playing with the historical context in mind, but if you aren't deep into the NES, skip it.

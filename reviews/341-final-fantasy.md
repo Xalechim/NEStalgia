@@ -1,6 +1,6 @@
 # 341 - Final Fantasy
 
-This is the only time Final Fantasy gets a regular NEStalgia episode, since Final Fantasy 2 and 3 never came out here. It's a rough, buggy, grindy game with real ambition behind it, and all four of us were glad it exists.
+This is the only time Final Fantasy gets a regular NEStalgia episode, since Final Fantasy 2 and 3 never came out here. It's a rough, buggy, grindy game with real ambition behind it, and all three of us were glad it exists.
 
 ### What makes it essential
 
@@ -24,4 +24,4 @@ The "Peninsula of Power" is a map glitch that doubles as the best grinding spot,
 
 ### The bottom line
 
-Essential. All four of us voted it onto the Essential Games List. Mike called it a classic that anyone exploring the era should play, and Joe said nobody who gets past the quality-of-life problems walks away disappointed. Sean voted yes too, with a caveat: don't play the NES version. The remasters fix the bugs.
+Essential. We all voted it onto the Essential Games List. Mike called it a classic that anyone exploring the era should play, and Joe said nobody who gets past the quality-of-life problems walks away disappointed. Sean voted yes too, with a caveat: don't play the NES version. The remasters fix the bugs.

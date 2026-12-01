@@ -6,7 +6,7 @@ Bad News Baseball is from Tecmo, based on Japan's Nippon Professional Baseball (
 
 - **Infield fielding.** Mike read the GameFAQs rules for who you control: the pitcher by default, the catcher on a foul, the first baseman on the right field line, with the second baseman covering the bag. Once you know the logic you stop making mistakes a real player wouldn't. Joe never read them and found it just as intuitive.
 - **Close plays.** Tight calls cut to a slide and the umpire's ruling, and the cut-away comes before the result is clear. We weren't sure it wasn't a dice roll, which kept it tense. They happen often enough to feel special.
-- **Easy to pick up.** Outside all-star mode it's about as accessible as any baseball game we've had in a long time.
+- **Easy to pick up.** Outside all-star mode it's one of the easier baseball games we've had in a long time.
 - **Girls mode.** Hold down and left on controller one and up on controller two, then hit reset, and you get 12 new teams with their own rosters and stats. The manual covers it, with an apology that the zoom-up display shows only boy players.
 
 ### What doesn't

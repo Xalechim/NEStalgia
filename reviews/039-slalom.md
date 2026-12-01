@@ -5,7 +5,7 @@ Slalom is the first NES game from Rare, and the first Western-made game on the s
 ### What makes it good
 
 - **Polish from the first screen.** Choosing a mountain, with a different jingle for each, was something we hadn't seen yet. Sam called the whole thing polished and charming, and it's a layout that racing games kept using for a long time.
-- **The feel of the run.** The fake 3D turns are convincing, and Joe thought it feels as good as Mach Rider without feeling like a bike, with a slight ice slipperiness as you push off to the side.
+- **The feel of the run.** The fake 3D turns are convincing, and Joe thought it feels as good as Mach Rider without feeling like a bike. Sam liked the slight ice slipperiness as you push off to the side.
 - **Fair obstacles.** Snowmen, trees and other skiers can all be cleared if you jump at the top of the arc, and most of our early crashes came from jumping too late.
 - **Real slalom.** You have to go between the flags, and missing them sends you back to first gear. The gates can be a mountain apart or a skier's width apart, and we liked having to run it the right way.
 - **Rewards for playing well.** Trick points plus time left earn solo bonus seconds with the other skiers removed, and the game lets you glide to the finish when you run out of time just short.

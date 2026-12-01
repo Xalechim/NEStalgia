@@ -1,6 +1,6 @@
 # 044 - Castlevania
 
-Castlevania was the first game in this run that made us feel like we were on a real adventure since Super Mario Bros. We went in expecting a stiff early attempt that people only remember fondly, and we came out calling it a complete game that feels good to play today. We also called it the version of Ghosts 'n Goblins we'd been waiting for: just as hard, but with a health bar and none of the frustrating parts. All four of us voted it onto the Essential Games List.
+Castlevania was the first game in this run that made us feel like we were on a real adventure since Super Mario Bros. We went in expecting a stiff early attempt that people only remember fondly, and we came out calling it a complete game that feels good to play today. We also called it the version of Ghosts 'n Goblins we'd been waiting for: still hard, but with a health bar and none of the incredibly frustrating parts. All four of us voted it onto the Essential Games List.
 
 ### What makes it essential
 

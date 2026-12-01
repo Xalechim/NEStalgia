@@ -14,11 +14,11 @@ Baseball was one of the NES launch games, and our verdict came out the way the r
 - **It tells you almost nothing.** The pitcher shakes his head and lingers for several seconds before every pitch, and nobody could tell whether that was a hint or just animation. The ball passes right through the batter, so there are no hit-by-pitches, and we never saw anyone walk.
 - **A tie is the end.** If you finish nine innings level there are no extra innings. The game just stops.
 - **It's silent.** No music, thin sound effects and no organ between innings. There is no atmosphere at all. We called it minimalist baseball.
-- **It's exhausting.** Nobody enjoyed a full nine innings. Sean quit in a rage down 15 to 0 in the fourth inning, and nobody else ever got past five innings of a game.
+- **It's exhausting.** A full nine innings is a slog. Sean quit in a rage down 15 to 0 in the fourth inning, and the one game that went the distance ended in a tie.
 
 ### Two players?
 
-We never tried it, but we wondered whether sharing the odd controls and frustrations would make a head-to-head game better or much worse. A Twitch duel was promised.
+We never tried it, but we wondered whether sharing the odd controls and frustrations would make a head-to-head game better or much worse. A Twitch duel was floated.
 
 ### The bottom line
 

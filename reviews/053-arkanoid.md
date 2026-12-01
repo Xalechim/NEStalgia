@@ -27,4 +27,4 @@ It was ported to just about every console. There is a site called Let's Build Ar
 
 ### The bottom line
 
-Skip it. Nobody voted it onto the Essential Games List. It is the solitaire of the NES: a decent time waster with a good machine gun, but there are a hundred clones on the App Store, and none of them are much worse. It was a quick conversion from the arcade, and we have spent half an hour on a game we could play in our heads.
+Skip it. Nobody voted it onto the Essential Games List. It is the solitaire of the NES: a decent time waster with a good machine gun, but there are a hundred clones on the App Store, and none of them are much better. It was a quick conversion from the arcade, and we have spent half an hour on a game we could play in our heads.

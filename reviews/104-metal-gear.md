@@ -16,7 +16,7 @@ Metal Gear is one of the first stealth games ever made, and on the NES it is a p
 - **Respawns on a menu press.** Open the menu or transceiver and every guard in the room is back. The same trick refills ammo and rations, so the ammo scarcity we liked at first disappears.
 - **Card key busywork.** You pick the right one out of eight in the inventory, again and again, even while a gas-filled room drains your health.
 - **The agents.** They sit behind doors you would open anyway, so rescuing them feels like a penalty for skipping a room, though the rank boost is a real reward.
-- **Glitches.** Pressing right at the final room's door warps you to the last fight, and parking Big Boss in a corner makes him a target. Speedrunners use both.
+- **Glitches.** Pressing right at the final room's door warps you to the last fight, and parking Big Boss in a corner makes him a target. Speedrunners use the corner trick.
 
 ### Beyond the game
 

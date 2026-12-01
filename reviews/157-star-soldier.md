@@ -10,7 +10,7 @@ Hudson Soft made this for Taxan in 1989. It is only loosely based on Star Force,
 
 ### What doesn't
 
-- **Power-ups with no choices.** A floating S bar just moves you up to more guns and a bit more speed. Lifeforce had the laser beam and the wave beam. Nothing is left to decide, and a turbo button makes the whole game trivial. It beats Star Force, but we called it two steps backwards from the NES shmups since.
+- **Power-ups with no choices.** A floating S bar just moves you up to more guns and a bit more speed. Lifeforce had the laser beam and the wave beam. Nothing is left to decide, and a turbo button makes the whole game trivial. It beats Star Force, but we called it two steps backwards from the NES shmups we've played.
 - **Going under the terrain.** Slip beneath parts of the terrain and your ship is hidden: you can't shoot or be hit. We never pinned down the trigger. Mike felt it was forced and wished it were mapped to a button like B, since coming back up surrounded makes you likelier to die.
 - **Star Brain.** It is a shoot-the-middle fight with two attacks, and Super Star Brain looks like a graphics card. There is a time limit you are never shown: miss it and you are slowly warped back to the start of the level. Otherwise, the boss is the breather.
 

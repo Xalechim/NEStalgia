@@ -11,7 +11,7 @@ Data East made and published this helicopter game, set in Indonesia and Thailand
 ### What doesn't
 
 - **Spawns and pacing.** It can feel like a new helicopter every quarter second of scroll. Play fast and dodging is hard, yet many enemies just fly past.
-- **The fortresses.** You have to shoot one piece, sometimes a star and sometimes a small outline, to collapse the building. The game doesn't label which piece clearly. Sean got stuck on one in the first level, 45 minutes to an hour in, and could not tell if it was a bug or his own fault. Mike's advice was to call the Nintendo Power hotline.
+- **The fortresses.** You have to shoot one piece, sometimes a star and sometimes a small outline, to collapse the building. The game doesn't label which piece clearly. Sean got stuck on one in the first level, spent 45 minutes to an hour on it, and could not tell if it was a bug or his own fault. Mike's advice was to call the Nintendo Power hotline.
 - **Hostages.** You dangle a rope and they climb it, which was not satisfying. It is just a pickup, with no risk or reward.
 - **The ending.** The final boss is stationary, and the tanks and helicopters give way to heads sticking out of fortresses and shooting beams. We joked that underground Thailand might have bears that shoot fireballs.
 

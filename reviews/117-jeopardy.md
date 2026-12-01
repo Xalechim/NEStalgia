@@ -1,6 +1,6 @@
 # 117 - Jeopardy!
 
-Rare made this for GameTek in 1988, and it is the first Jeopardy! video game. It does what the show does and we found little to fault, but it is still just Jeopardy!. For the episode we played a real game: Mike hosted, Sean and Joe were the contestants, and Joe won. There was no prize.
+Rare made this in 1988, and it is the first Jeopardy! video game. It does what the show does and we found little to fault, but it is still just Jeopardy!. For the episode we played a real game: Mike hosted, Sean and Joe were the contestants, and Joe won. There was no prize.
 
 ### What works
 

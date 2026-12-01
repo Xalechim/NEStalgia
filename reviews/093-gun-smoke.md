@@ -24,4 +24,4 @@ The manual is thorough, with wanted-poster art and names for every boss and stag
 
 ### The bottom line
 
-Essential. The episode vote was split: Sean and Joe loved it but called it Play it (Joe's "golden play it"), Sam's mailed-in vote was also Play it, and Mike voted it Essential after it dethroned Stinger as his top-ranked NES game. Under the majority rule it missed the list that day, but it was added later in the Best of 1989. Mike's case: a hidden gem, essential on the NES even if other shmups beat it today.
+Essential. The episode vote was split: Sean and Joe loved it but called it Play it (Joe's "golden play it"), Sam's mailed-in vote was also Play it, and Mike voted it Essential after it dethroned Stinger on his ranking. Under the majority rule it missed the list that day. Mike's case: a hidden gem with cult status, and one of the most fun games he's played on the NES.

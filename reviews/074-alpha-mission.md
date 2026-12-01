@@ -1,6 +1,6 @@
 # 074 - Alpha Mission
 
-SNK's second NES game after Athena and Ikari Warriors, known in Japan as ASO, the Armored Scrum Object. You pilot a ship called SYD (or SID) against the Seven Stars Alliance, who have wrecked their own planets and now want Earth. It is a vertical shmup, and we came in with shmup fatigue that the game did nothing to cure.
+SNK's third NES game after Athena and Ikari Warriors, known in Japan as ASO, the Armored Scrum Object. You pilot a ship called SYD (or SID) against the Seven Stars Alliance, who have wrecked their own planets and now want Earth. It is a vertical shmup, and we came in with shmup fatigue that the game did nothing to cure.
 
 ### What it gets right
 

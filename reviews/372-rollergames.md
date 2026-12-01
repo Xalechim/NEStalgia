@@ -21,4 +21,4 @@ There is an arcade game that is much closer to the sport, in an effect-heavy fou
 
 ### The bottom line
 
-Skip it. Both of us voted it off the Essential Games List. The game is a baseline functional video game that gives skates and almost nothing else, and the sport is barely there. We joked that even Double Dragon with Billy and Jimmy on skates would be better, since the real problem is that they added skates, did little with them, and didn't make a good beat-em-up. Our score: 416 out of 1,000, in the form of a match in which the show beats the game 38 to 13.
+Skip it. We both voted it off the Essential Games List. The game is a baseline functional video game that gives skates and almost nothing else, and the sport is barely there. We joked that even Double Dragon with Billy and Jimmy on skates would be better, since the real problem is that they added skates, did little with them, and didn't make a good beat-em-up. Mike's score: 416 out of 1,000, in the form of a match in which the show beats the game 38 to 13.

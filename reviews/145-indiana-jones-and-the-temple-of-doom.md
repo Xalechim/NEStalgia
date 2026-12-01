@@ -1,6 +1,6 @@
 # 145 - Indiana Jones and the Temple of Doom
 
-Tengen made this for Mindscape in December 1988, a port of the 1985 arcade game. Sam joined Mike, Sean and Joe, and we are not very big Indiana Jones fans. We agreed it sounds good on paper and plays badly.
+Mindscape released the licensed version in December 1988, after Tengen's unlicensed one, a port of the 1985 arcade game. Sam joined Mike, Sean and Joe, and we are not very big Indiana Jones fans. We agreed it sounds good on paper and plays badly.
 
 ### What works
 

@@ -1,6 +1,6 @@
 # 134 - Anticipation
 
-Rare made this and Nintendo released it in 1988. The box calls it Nintendo's first video board game. It is really Pictionary with the computer doing the drawing and a thin board game on top. We were expecting Monopoly and got a mini game with a board attached.
+Rare made this and Mattel released it in 1988. The box calls it Nintendo's first video board game. It is really Pictionary with the computer doing the drawing and a thin board game on top. We were expecting Monopoly and got a mini game with a board attached.
 
 ### The picture game
 

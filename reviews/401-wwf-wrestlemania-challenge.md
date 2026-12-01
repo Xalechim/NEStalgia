@@ -1,6 +1,6 @@
 # 401 - WWF WrestleMania Challenge
 
-Only Mike and Sean were on this episode, though Mike had played exhibition and tag matches earlier with Joe. The game follows the first WWF WrestleMania with an isometric view and eight superstars, and it adds the first "yourself," a wrestler you name who is supposed to be you. We liked seeing guys we grew up watching. We never felt like we were pulling off their moves.
+Only Mike and Sean were on this episode, though Mike had played exhibition matches and one tag match earlier with Joe. The game follows the first WWF WrestleMania with an isometric view and eight superstars, and it adds the first "yourself," a wrestler you name who is supposed to be you. We liked seeing guys we grew up watching. We never felt like we were pulling off their moves.
 
 ### What works
 

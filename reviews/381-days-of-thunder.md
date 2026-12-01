@@ -1,6 +1,6 @@
 # 381 - Days of Thunder
 
-Days of Thunder is the NASCAR game from the Tom Cruise movie, with Cruise on the box and nowhere in the game. You start with a qualifying lap at Daytona Beach and work through races toward the Daytona 500. Mike, Sean and Joe were on this one. We were curious, we spent a lot of time on the movie, and nobody had much fun.
+Days of Thunder is the NASCAR game from the Tom Cruise movie, with Cruise on the box and nowhere in the game. You start with a qualifying lap at Daytona Beach and work through races toward the Daytona 500. Mike, Sean and Joe were on this one. We were curious, we spent a lot of time on the movie, and only Sean came away charmed.
 
 ### What we liked
 

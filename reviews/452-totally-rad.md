@@ -4,7 +4,7 @@ Aicom built it, Jaleco published it, and Jaleco also rewrote the script into ska
 
 ### The power-up pile
 
-- **Twelve powers, all at once.** Heals, stop time, invincibility, fire, water, wind, earth, tiger, bird, fish, and one that turns you back into Jake. Several do real jobs: the bird flies, the fish swims, the water spell handles crowds.
+- **Twelve powers, all at once.** Heals, stop time, invincibility, fire, water, wind, earth, tiger, bird, fish, and one that turns you back into Jake. Several do real jobs: the bird flies, the fish swims, one attack handles crowds.
 - **Everything arrives on day one.** Mega Man makes you earn each weapon from a boss. Here the bird lets you float over most of a stage, so the best power makes the rest redundant.
 - **The magic meter is stingy.** Enemies drop nothing to refill it. Only a mid-boss or end boss does, so waste magic early and you reach the fight empty-handed.
 - **Menu confusion.** You pick an icon, hear a ping, and nothing happens. You have to press up and B together, the same trick as the Castlevania sub weapon.

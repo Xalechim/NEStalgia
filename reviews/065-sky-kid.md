@@ -11,7 +11,7 @@ Namco made it and Sunset published it on the NES in 1987, two years after the ar
 ### Where it falls apart
 
 - **The takeoff.** A short cutscene starts, then you are in control with about two seconds to hold up on the D-pad. Miss it and the plane crashes into the grass. It is like Mario auto-walking off a cliff instead of into the warp pipe.
-- **Short range and canned moves.** The gun reaches only a few feet, so you have to get close, which puts you in danger. Your only way out is a canned air roll that drops you in odd spots, and loops can run you straight into an object.
+- **Short range and canned moves.** The gun reaches only about 13 feet, so you have to get close, which puts you in danger. Your only way out is a canned air roll that drops you in odd spots, and loops can run you straight into an object.
 - **The bomb takes your loop.** The loop button becomes the drop button once you are carrying it, so it is easy to dump the bomb on empty grass.
 - **Nothing is at stake.** Miss the target and you do not get a game over, you just get no points. If you do not care about points, it is a boring game.
 - **It looks like MS Paint.** It is a horizontal shooter in the Gradius mold, but without the options, and it scrolls to the left for no reason we could explain. Not a compliment.

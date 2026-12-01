@@ -12,7 +12,7 @@ Adventures in the Magic Kingdom sends a kid in a cowboy hat around Disney World 
 
 - **The park is empty.** Shops show icons that look buyable and do nothing. One or two kids wander by and vanish. For a place where every square inch is planned, it looks bare.
 - **The trivia.** You can't finish without it, and the questions are brutal. What was the first Mickey Mouse cartoon (Plane Crazy, not Steamboat Willie)? How many Mickey cartoons exist? Goofy's original name (Dippy Dog)? Which of these wasn't in Who Framed Roger Rabbit? This is 1990, with no internet, and a seven-year-old has no shot. The questions rotate, so you end up guessing your way through.
-- **Space Mountain** is button prompts in the dark that speed up until you get about a second per input. Mike found it easier once he ignored the screen and watched only the buttons.
+- **Space Mountain** is button prompts in the dark that speed up until you get about a second per input. Sean found it easier once he ignored the screen and watched only the buttons.
 - **Autopia** looks like a race against Panhandle Pete, but you only have to survive.
 - **Pirates of the Caribbean** was a shock: burning houses, captive girls to rescue, and a candle to light. It's far more explicit than the rest of the park.
 - **Big Thunder Mountain** is a minecart maze where you memorize the right station. It seems built to stretch five short levels.

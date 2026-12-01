@@ -14,7 +14,7 @@ Captain Skyhawk is a Rare game published by Milton Bradley, and it is not a shmu
 - **The view is too narrow for the scroll speed.** You see maybe two enemies and one corridor. Altitude barely matters either: we hit ground and air targets from high up, even bases that should have demanded flying low.
 - **The bases repeat.** The four bases are much the same level with different colors, and the side objectives read as a way to hide that.
 - **The neutron cannon never pays off.** The manual builds up the scientists and the secret weapon, but in the game it is a status update, and the final shots look like your normal ones. Terra Cresta turning you into a phoenix did this better.
-- **Thin on story.** The aliens use 1980s tech, the Sphinx shoots fireballs, and there is no banter. We wanted some Metal Gear-style cutscenes.
+- **Thin on story.** The aliens use 1980s tech, the pyramids shoot fireballs, and there is no banter. We wanted some Metal Gear-style cutscenes.
 
 ### Beyond the game
 

@@ -16,7 +16,7 @@ Stinger is Konami's second shmup on the NES after Gradius, and the only game in 
 
 - **A strange difficulty curve.** With a full set of power-ups the bosses fall quickly, but losing them in the middle of the game is a brutal drop. Joe found it unbalanced enough that he lost interest around level five.
 - **Less polish than Gradius.** Joe's first impression was that the art looks like a kids' game, and it feels sketched more than finished. The horizontal stages felt like an afterthought, with the bell mechanic loosely applied and the color changes seeming random.
-- **An easy start.** Stage one is so relaxed that we played a long time without understanding the bells. Sean reached the fifth level before learning what they did.
+- **An easy start.** Stage one is so relaxed that we played a long time without understanding the bells. Joe reached the fifth level before learning what they did.
 - **No difficulty select.** You begin on normal, and hard mode only unlocks after you beat the game.
 - **Slowdown and flashing.** When the slowdown kicks in, the flicker was bad enough that Sean turned away from the screen.
 

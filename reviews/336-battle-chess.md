@@ -13,7 +13,7 @@ The back of the box says "It took 2000 years for someone to make chess better," 
 - **Nothing here is fun more than once.** The first Pawn takes Rook is a treat. After that you want to play chess, and the game makes you wait. A bishop can take around 45 seconds to trudge across the board while other pieces shuffle aside for him, which killed any immersion. A knight should be leaping over people, and nobody should politely step out of its way.
 - **No features.** Earlier chess games had puzzles, training and tutorials. This one has none.
 - **Menu-less start.** After the copyright screen you are simply in a game, with no title screen and no mode select. We wondered if it was finished, and you have to menu through the first game it sets up for you to change anything.
-- **The name.** We expected Archon, where captures turn into little fights with their own stats. Joe called "Illustrated Chess" a fairer title. We argued whether a pawn with a real chance against a queen would be a better game or one we'd hate, and never settled it.
+- **The name.** We expected Archon, where captures turn into little fights with their own stats. We called "Illustrated Chess" a fairer title. We argued whether a pawn with a real chance against a queen would be a better game or one we'd hate, and never settled it.
 
 ### Beyond the game
 

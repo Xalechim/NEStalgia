@@ -23,7 +23,7 @@ We spent a good part of the episode redesigning it. One idea was co-op, with one
 
 ### Odds and ends
 
-- We do not hold LJN's reputation against it. The game was not the disaster the company's name suggests, and we would give them a chance, as we did Bandai.
+- We do not hold LJN's reputation against it. We would give them a chance, as we did Bandai.
 - We guessed "the sport" in the title is there to tell you it is just a game and nobody is really being shot.
 
 ### The bottom line

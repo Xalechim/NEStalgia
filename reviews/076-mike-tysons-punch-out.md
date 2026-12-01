@@ -26,4 +26,4 @@ The arcade original came first: Punch-Out in 1984, then Super Punch-Out in 1985,
 
 ### The bottom line
 
-Essential. This is the kind of game that makes a stretch of bad ones worth it: simple to learn, deep to master, and rewarding when you finally figure a fighter out. We'll keep coming back to try to beat Tyson. All four of us voted it onto the Essential Games List.
+Essential. This is the kind of game that makes a stretch of bad ones worth it: simple to learn, deep to master, and rewarding when you finally figure a fighter out. We'll keep coming back to try to beat Tyson.

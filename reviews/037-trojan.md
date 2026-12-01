@@ -12,7 +12,7 @@ Trojan is our first game of 1987, and despite the name it has nothing to do with
 ### Where it falls short
 
 - **Too many buttons, and jump lives on up.** You can crouch, shield high or diagonally, and swing, and Sam found it overwhelming and stayed that way. Jump is on the D-pad's up direction, which kept messing people up, though the arcade version never had a jump button either. Sam also noted that you can often just walk up to a guy and hit him, which made the extra moves feel optional.
-- **The bosses are the low point.** Armadillon rolls into a ball and hits you twice on the way past, and Goblin throws ninja stars, easier by comparison. Trojan himself blocks everything, and the only fix is to crouch behind the shield, let him jump, then hit him twice as he lands. We did not enjoy it.
+- **The bosses are the low point.** Armadillon rolls into a ball and hits you twice on the way past, and Goblin throws ninja stars, easier by comparison. Trojan himself blocks everything, and the only fix is to crouch behind the shield, let him jump, then stand and hit him twice while he is in the air. We did not enjoy it.
 - **Two-player is an afterthought.** A versus mode puts two Trojans against each other on the game's backdrops. It was Capcom's first fighting game, and not competent enough to earn bonus points.
 
 ### Beyond the game

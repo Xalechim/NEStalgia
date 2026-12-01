@@ -16,7 +16,7 @@ Donkey Kong 3 closes the trilogy, and it is not a platformer. You are Stanley, a
 
 ### Beyond the game
 
-We watched a clip of Donkey Kong 3: The Great Counter Attack, a Japan-only arcade follow-up that Nintendo licensed out. It goes all in on the shooter idea, with Galaga-style formations, a wasteland and Donkey Kong holding balloons. Sean said it felt more complete, and like watching a franchise lose its way in fast forward. We also talked about how Donkey Kong would be remembered like Pac-Man if the 1994 Game Boy game never happened, and noted Stanley appears in a Saturday Supercade cartoon, "Greenhouse Gorilla."
+We watched a clip of Donkey Kong 3: The Great Counter Attack, a Japan-only arcade follow-up that Nintendo licensed out. It goes all in on the shooter idea, with Galaga-style formations, a wasteland and Donkey Kong holding balloons. It felt more complete than the original, though Sean said watching it was like seeing a franchise lose its way in fast forward. We also talked about how Donkey Kong would be remembered like Pac-Man if the 1994 Game Boy game never happened, and noted Stanley appears in a Saturday Supercade cartoon, "Greenhouse Gorilla."
 
 ### The bottom line
 

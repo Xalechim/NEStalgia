@@ -1,6 +1,6 @@
 # 163 - Q*bert
 
-Konami made this for Ultra Games in 1989, the NES version of the arcade game where you hop around a pyramid of cubes. Mike and Sean played it without Joe. The idea is better than the game, and the enemies are a big reason.
+Ultra Games made this, the NES version of the arcade game where you hop around a pyramid of cubes. Mike and Sean played it without Joe. The idea is better than the game, and the enemies are a big reason.
 
 ### What works
 

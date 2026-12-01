@@ -6,7 +6,7 @@ Mike and Sean played this one, and it is the first game from Sean's birth month:
 
 - **Big ideas from the West.** Rad Gravity and his computer buddy Kakos hop planets from a hub ship, reactivating the galaxy's "compu minds," which are living beings merged with robots. The designer is the same one behind Wasteland, which explains why it ignores NES norms: sub-objectives, pop-up text boxes, story moments mid-play.
 - **Planets that change the game.** A jungle, an underground maze, a cloud city, a trash planet. One planet is drawn upside down, and one stretch is open space where you push yourself along by firing your weapon the other way. We liked the space one more than flipping the whole screen.
-- **Friendly fire.** Enemies shoot each other. Duck as a projectile comes at you and it hits the robot behind you, and the giant five-hit robots can die this way. It was the most welcome surprise in a glitchy game.
+- **Friendly fire.** Enemies shoot each other. Duck as a projectile comes at you and it hits the robot behind you, and the giant robots that take five or six hits can die this way. It was the most welcome surprise in a glitchy game.
 - **Set pieces.** A big green blob that turns out to be a stomping dinosaur is the kind of idea that shows up from nowhere.
 
 ### What doesn't

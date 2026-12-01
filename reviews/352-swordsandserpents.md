@@ -26,4 +26,4 @@ Swords and Serpents is Interplay's first-person dungeon crawler, built for the N
 
 ### The bottom line
 
-Skip it. Nobody voted it onto the Essential Games List. Mike said the map was a neat trick in 1990 but doesn't stand out in 2024. Joe called it a golden Play it, best in small sessions with friends, and Sean called it the friendliest NES entry to the genre we've seen.
+Not essential. Nobody voted it onto the Essential Games List. Mike said the map was a neat trick in 1990 but doesn't stand out in 2024. Joe called it a golden Play it, best in small sessions with friends, and Sean called it the friendliest NES entry to the genre we've seen.

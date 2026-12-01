@@ -4,7 +4,7 @@ Ultimate Basketball is about as close as we have come to a box back that is just
 
 ### What works
 
-- **Shooting.** Press the button once to jump and again to release, and the closer you are to the top of the jump, the better the shot. It feels more modern than the other basketball games we have played, and it was the one part of the game we had no notes on.
+- **Shooting.** Press the button once to jump and again to release, and the closer you are to the top of the jump, the better the shot. It feels more modern than most of the basketball games we have played, and it was the one part of the game we had no notes on.
 - **The dunk cutscenes.** They are smoother than the slideshow dunk in Double Dribble, and you can take part in a dunk or a block by hitting a small glowing section of a meter. The manual's pitch for the three-pointer and free throw cutscenes is to sit back and enjoy the show.
 - **The team names.** The Detroit Unions have two fists on their logo and were the team we played as. The Houston Comets at least make sense, and the New York Powers sent us on an inflatable-rat tangent.
 - **A bright game.** It is colorful, and the cutscenes break up the monotony.

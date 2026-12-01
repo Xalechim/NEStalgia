@@ -17,7 +17,7 @@ Rally Bike is a top-down motorcycle racer, and Mike, Sean and Joe ran out of thi
 
 ### Beyond the game
 
-The manual is five pages of real content, one of them a picture. The back of the box calls the rider "exactly 27" and ends with a line telling you not to drink and drive. One course goes from a New York avenue to a parking lot with racers still going through it, which we decided was dreamlike. We did not agree on what makes a good racer, but we all like Mock Rider, and we noted that arcade racers don't really take off until the 64-bit era.
+The manual is five pages of real content, one of them a picture. The back of the box calls the rider "exactly 27" and ends with a line telling you not to drink and drive. One course goes from a New York avenue to a parking lot with racers still going through it, which we decided was dreamlike. We all like Mock Rider, and we noted that arcade racers don't really take off until the 64-bit era.
 
 ### The bottom line
 

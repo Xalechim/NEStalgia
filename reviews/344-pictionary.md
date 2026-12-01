@@ -10,7 +10,7 @@ Pictionary arrived on the NES in 1990, early to the party-game craze, and the qu
 
 ### What doesn't
 
-- **Mode one isn't Pictionary.** Nobody draws. You play mini games on a timer, such as Paint Invaders, box delivery, space mission and fire rescue, and each one reveals squares of a computer-drawn picture. The boxes and the fire rescue are stuck with the same three-platform simplicity, and Paint Invaders is Space Invaders with the aliens coming upward. In fire rescue, people jump from two sides of the screen at once and you can't save them all, and not saving them costs you time. Half the picture can be uncovered and still look like nothing.
+- **Mode one isn't Pictionary.** Nobody draws. You play mini games on a timer, such as Paint Invaders, box delivery, space mission and fire rescue, and each one reveals squares of a computer-drawn picture. Box delivery has no jump, and the platforming one is the same basic three-platform room every time, and Paint Invaders is Space Invaders with the aliens coming upward. In fire rescue, people jump from two sides of the screen at once and you can't save them all, and not saving them costs you time. Even 80% of the picture can be uncovered and still look like nothing.
 - **The answer stays hidden.** When you miss, the game doesn't tell you what it was.
 - **Prompts are murky.** Joe remembers getting prompts in the two-player mode, including "density" and "sweat box." We checked a video and couldn't find where the game gives them out, so we aren't sure of that.
 - **The board does nothing.** Landing on a space only gives you the next mini game. Dice and addition would do the same job.

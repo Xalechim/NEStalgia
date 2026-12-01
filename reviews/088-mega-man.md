@@ -1,6 +1,6 @@
 # 088 - Mega Man
 
-Mega Man is the first game in this run that felt like it came out of nowhere with a formula already figured out. You pick your own level, steal your enemies' weapons, and use them against the next boss, and none of the games before it had anything like that. It's frustrating in places, and it made all four of us question our skills, but all four of us voted it onto the Essential Games List.
+Mega Man is the first game in this run that felt like it came out of nowhere with a formula already figured out. You pick your own level, steal your enemies' weapons, and use them against the next boss, and none of the games before it had anything like that. It's frustrating in places, and it made Mike question his video game skills, but all four of us voted it onto the Essential Games List.
 
 ### What makes it essential
 

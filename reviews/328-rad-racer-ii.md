@@ -13,7 +13,7 @@ Mike, Sean and Joe drove this one. Rad Racer II is the sequel to Square's pseudo
 ### What doesn't
 
 - **Subtraction.** The first game offered a Ferrari and an F1 car. This one gives you only the Ferrari, and the 3D glasses are gone.
-- **One mode.** No two-player, no computer rivals, no missions, just the courses against the clock. Joe calls it a polished mini game and Sean a cool tech demo.
+- **One mode.** No two-player, no computer rivals, no missions, just the courses against the clock. Sean calls it a cool tech demo and a polished mini game.
 - **Other cars aren't racers.** They are obstacles that vanish once you pass them. By the third or fourth course the traffic is solved, and only the windier turns, up to the American Alps, keep things interesting. The sharp turns also look like ordinary turns that fling you sideways faster.
 
 ### The bottom line

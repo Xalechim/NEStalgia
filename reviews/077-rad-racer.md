@@ -4,7 +4,7 @@ Square's second pseudo-3D game arrived only a month after 3D Battles of World Ru
 
 ### What it gets right
 
-- **It feels fast.** The trees and signs rush past, four dotted lane lines stay on screen wherever you are, and the handling lets your traction give way instead of letting you snap from one side to the other. It was the best sense of speed we had on the NES so far.
+- **It feels fast.** The trees and signs rush past, four dotted lane lines stay on screen wherever you are, and the handling lets your traction give way instead of letting you snap from one side to the other. It gave us a good sense of speed.
 - **The driving is good.** Use the apex turning the manual describes and it feels like a more arcadey Gran Turismo. We also learned that you are not meant to blast to each checkpoint with 20 seconds spare; slowing down and using the whole timer works better.
 - **The backgrounds and color.** The San Francisco skyline in stage two, and a dawn stage where the sky shifts through a gradient as the sun comes up. If you crest a hill you can see the ocean, then dip back down and it is grass again. It looks like a real destination and not a cartoon.
 - **Real cars.** Corvettes on the Los Angeles night stage, a Lotus on one track, Lamborghinis later, and European cars in Greece.

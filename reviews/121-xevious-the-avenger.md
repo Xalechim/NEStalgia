@@ -1,6 +1,6 @@
 # 121 - Xevious
 
-Namco made this for Bandai in 1988. It is an early arcade shmup with no real updates for the NES beyond a new subtitle, "The Avenger," and we spent the first few minutes failing to work out who the Avenger is. We found it primitive, and only pleasing if you are playing for nostalgia.
+Namco made this, and we got it on the NES in 1988. It is an early arcade shmup with no real updates for the NES beyond a new subtitle, "The Avenger," and we spent the first few minutes failing to work out who the Avenger is. We found it primitive, and only pleasing if you are playing for nostalgia.
 
 ### What works
 

@@ -25,4 +25,4 @@ Miyamoto's team first prototyped a co-op Mario and Luigi game about lifting and 
 
 ### The bottom line
 
-Essential. We voted under the majority rule, where three votes are needed, and it got all four. Sam went first and said it plays perfectly even if it is not what you expect. Joe had dismissed it as a kid because he wanted Super Mario Bros. 3, and now put it in the S tier. Sean teased us with last week's Spy vs. Spy, then voted yes. Mike prefers it to Super Mario Bros. 1. Nintendo R&D4 now has three games, and all three are essential.
+Essential. We voted under the majority rule, where three votes are needed, and it got all four. Sam went first and said it fits the list just fine, with a puzzle side the first game lacks. Joe had dismissed it as a kid because he wanted Super Mario Bros. 3, and now said it plays perfectly even if it is not what you expect. Sean teased us with last week's Spy vs. Spy, then voted yes and put it in the S tier. Mike prefers it to Super Mario Bros. 1. Nintendo R&D4 now has three games, and all three are essential.

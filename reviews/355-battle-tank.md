@@ -5,7 +5,7 @@ Battle Tank is a first-person tank simulator, as much as 8-bit hardware allows, 
 ### What works
 
 - **It feels like a tank.** The weight, the treads moving, the view from the cockpit. It sells the idea better than we expected for 1990, and you can pick it up without a day with the manual, unlike the mech game we tried at the Long Island Retro Gaming Expo.
-- **A smart answer to two buttons.** Hold A and press up to push the throttle forward, A and down to ease off, and the tank holds that speed when you let go. That frees the D-pad for aiming the gun. Joe started the game unable to move and had to open the manual. A and B together stops the tank, an odd place to hide pause.
+- **A smart answer to two buttons.** Hold A and press up to push the throttle forward, A and down to ease off, and the tank holds that speed when you let go. That frees the D-pad for aiming the gun. Joe worked out the controls without opening the manual, while another host started the game unable to move and had to look up how. A and B together stops the tank, an odd place to hide pause.
 - **A live map.** It looks like a planning screen, but you keep moving while you look at it, and time runs faster there. You cross long distances on the map and drop back to first person to fight, much like the map travel in the recent Muppets movie.
 - **Things to watch.** Fuel, ammo, smoke screens and lock-on shots are limited, and the machine gun overheats. We refuelled constantly, and helicopters did most of our dying.
 

@@ -23,4 +23,4 @@ Rare made this for GameTek in 1989. It is the Jeopardy! we already played, with 
 
 ### The bottom line
 
-Skip it. Nobody voted it onto the Essential Games List, and Sean said the next two Jeopardy games stand no chance either. Mike's reason: it imitates something you can do for free. People shout answers at the TV all over America, and that is more fun than playing this game.
+Skip it. Nobody voted it onto the Essential Games List, and Mike said the next two Jeopardy games stand no chance either. His reason: it imitates something you can do for free. People shout answers at the TV all over America, and that is more fun than playing this game.

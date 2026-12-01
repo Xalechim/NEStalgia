@@ -11,8 +11,8 @@ Mario Bros. is the 1983 arcade game most people know only as the mini game in Su
 
 ### Where it falls apart
 
-- **Same board every time.** Only the look changes. Mike found that comforting, but Joe said even later phases never change the gameplay much.
-- **Single player is just okay.** Mike said he wouldn't have cared for it in 1986 without a sibling to play with.
+- **Same board every time.** Only the look changes. It was comforting to get good at one part, but Joe said even later phases never change the gameplay much.
+- **Single player is just okay.** We wouldn't have cared for it in 1986 without a sibling to play with.
 - **Quirks and a mean Game B.** You sometimes clip through a platform into an enemy, and fighter flies can hop over you. Game B was a nightmare, and fireballs killed Mike, who likes to camp, more than any enemy. Joe wondered why it is Game A and B instead of easy and hard.
 
 ### Beyond the game

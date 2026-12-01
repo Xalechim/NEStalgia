@@ -17,7 +17,7 @@ A Zapper game in 1990, years after Duck Hunt and Hogan's Alley, made by Nintendo
 
 ### Beyond the game
 
-Joe revisited To the Earth right after this one and regrets not voting it essential, and plans to argue for it in the year-end Best of. It showed him how fast, hard and well designed a Zapper game could be, which made Barker Bill feel like it was phoning it in. We also agreed the Zapper probably did all it could.
+Joe revisited To the Earth right after this one and regrets not voting it essential, and plans to argue for it in the year-end Best of. It showed him how fast, hard and well designed a Zapper game could be, which made Barker Bill feel like it was phoning it in. We split on whether the Zapper had more to give, though Joe thinks it can still evolve in ways that aren't gimmicky.
 
 ### The bottom line
 

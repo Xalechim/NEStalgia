@@ -5,7 +5,7 @@ Marionette made this for FCI in 1988. You play Michael, who walks into a house t
 ### What works
 
 - **The title screen.** Blood drips, Dr. Chaos is written in blood, and a skull pops up through the O. It is very metal, though it doesn't seem tied to the game.
-- **Open doors.** In the first-person rooms, leave a door, window, closet or drawer open, go to another screen and come back, and there is a random chance a giant Frankenstein or mummy type has appeared. Castlevania isn't scary next to that. Mike's first playthrough lasted 50 seconds before a goofball came out of a door and bashed his head in.
+- **Open doors.** In the first-person rooms, leave a door, window, closet or drawer open, go to another screen and come back, and there is a random chance a giant Frankenstein or mummy type has appeared. Castlevania isn't scary next to that. Sean's first playthrough lasted 50 seconds before a goofball came out of a door and bashed his head in.
 
 ### What doesn't
 

@@ -21,4 +21,4 @@ The ingots look to us like the rupees in The Legend of Zelda, though we can't sa
 
 ### The bottom line
 
-Skip it. In our Essential Games List vote, all four of us called it a fun, solid game that is not essential, and nobody put it on the list. It's the most playable of the first three games we've covered, and it might make a decent phone game, but we didn't love it, and it wears out fast.
+Skip it. In our Essential Games List vote, all four of us said it is not essential, and nobody put it on the list. It's the most playable of the first three games we've covered, and it might make a decent phone game, but we didn't love it, and it wears out fast.

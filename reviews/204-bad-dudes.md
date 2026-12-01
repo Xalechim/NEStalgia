@@ -4,7 +4,7 @@ Data East made and published this in 1989. Blade and Striker rescue the kidnappe
 
 ### What works
 
-- **It keeps moving.** Unlike most beat-em-ups, the screen doesn't stop until you clear it. You can walk forward the whole time, almost like a platformer, and two train stages auto-scroll.
+- **It keeps moving.** Unlike most beat-em-ups, the screen doesn't stop for you to clear it. You can walk forward the whole time, almost like a platformer, and two train stages auto-scroll.
 - **The controls.** Blade's heavy, macho walk feels intentional, and the jump kicks are satisfying.
 - **The look.** Good sprites and backgrounds, but New York and the highway come early, and near the end it is a sewer, a cave and a generic military complex.
 

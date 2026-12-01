@@ -4,7 +4,7 @@ Rygar is a Tecmo game that looks like a plain side-scroller until you leave the 
 
 ### What makes it good
 
-- **A real sense of place.** Each spot on the overworld is its own side-scrolling stage with its own enemies and boss, and a few switch to a top-down, Zelda-like view. By the end we remembered where things were without the manual's map. It also arrives before both Zelda and Metroid.
+- **A real sense of place.** Each spot on the overworld is its own side-scrolling stage with its own enemies and boss, and a few switch to a top-down, Zelda-like view. By the end Joe remembered where things were without the manual's map, though Sean found the hub too samey to learn. It also arrives before both Zelda and Metroid.
 - **Items that open up the map.** The grappling hook, the crossbow that makes a zip line and the rest work as keys, and going back to a stage with a new tool is satisfying. They trigger contextually with up or down plus attack, with no menu.
 - **Character progression.** Enemies drop Tone (strength) and Last (health), and you spend mind points on spells. Power-up lengthens your weapon, Attack and Assail zaps everything on screen for your first ten swings, and Recover refills your health. It was the first grinding game we'd played on the NES, and Joe found killing a pile of enemies satisfying.
 - **Good game feel.** The attack is tight and punchy, with a little stun and knockback on enemies. The manual is worth reading too: its enemies are "animalized men wriggling eerily."

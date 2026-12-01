@@ -9,7 +9,7 @@ Athena made this for Romstar in 1989, and it is ten-frame bowling and nothing el
 
 ### What doesn't
 
-- **Control is a mystery.** You stand where you want, hit a power meter, then pick spin on a ball that moves across a semicircle. The icon looks like a ball in a baby carriage, or a guy with a jump rope. The best spin is the far left or right extreme, and nothing tells you that. We wanted to aim, and you can't. The ball always goes straight down.
+- **Control is a mystery.** You stand where you want, pick spin on a ball that moves across a semicircle, then hit a power meter. The icon looks like a ball in a baby carriage, or a guy with a jump rope. The best spin is the far left or right extreme, and nothing tells you that. We wanted to aim, and you can't. The ball always goes straight down.
 - **The meters are fast.** It is the fastest power bar we think we have seen. Under about three-fourths full is a wasted shot, and a second off can mean no power at all.
 - **It is solved.** Once you find the strike zone, there is no randomness, and it strikes every time. A computer could play it. That makes it a reflex test, like a carnival game, and it doesn't feel like bowling.
 - **Thin content.** The high score table is three entries of 200, which most people never bowl. The YouTube long play is five minutes and 59 seconds, and the content is worth about six.
