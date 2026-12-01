@@ -20,7 +20,7 @@ Bugs is turning 50, and the friends who weren't invited to his party have wrecke
 
 ### Worth knowing
 
-The carrot boxes only become platforms after you pass through them once. The Japanese title is Happy Birthday Bugs, and in Europe it was just The Bugs Bunny Blowout. We thought neither was better. Chip 'n Dale Rescue Rangers does the same job and still feels competent today.
+The carrot boxes only become platforms after you pass through them once. The Japanese title is Happy Birthday Bugs, and in Europe it was just The Bugs Bunny Blowout. We did not think the Japanese title was better, and we thought the European one was worse. Chip 'n Dale Rescue Rangers does the same job and still feels competent today.
 
 ### The bottom line
 

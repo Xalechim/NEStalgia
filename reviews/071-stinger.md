@@ -5,7 +5,7 @@ Stinger is Konami's second shmup on the NES after Gradius, and the only game in 
 ### What makes it good
 
 - **Juggling the bells.** Power-ups come from shooting bells out of clouds and keeping them bouncing until they change color. On the vertical stages the color changes every five hits. Hit it once too often and it reverts to a bell worth only 500 points. We kept losing track of the bell and getting hit, and that risk and reward is the heart of the game. A heart shot that only helps with the bells makes multitasking easier.
-- **Horizontal and vertical stages.** Switching between them, sometimes two horizontal stages in a row, keeps it from going stale. The vertical stages have the ground targets and the lock-on bomb, and we agreed they felt better balanced than the horizontal ones.
+- **Horizontal and vertical stages.** Switching between them, sometimes two horizontal stages in a row, keeps it from going stale. The vertical stages have the ground targets and the lock-on bomb, and while we split on which style we preferred, the case was made that they felt better balanced than the horizontal ones.
 - **A ghost you can recover.** When you die, you can fly back and grab your ghost ship to get your power-ups back, which Gradius never offered. It works once per ghost, so it can't be abused, and we called it Dark Souls before Dark Souls.
 - **Bosses that behave differently.** Willie the Watermelon Head, Sigmund Squidmund, Fang the faucet (or saxophone, we argued about it) and the rest each make you play differently. They're easy once you have the laser and the ghost ships, but we liked them all.
 - **Continues and a rest before each boss.** Continues made the difficulty easier to swallow, and the breather before each boss gave us a chance to loosen up.

@@ -5,14 +5,14 @@ Bill Elliott's NASCAR Challenge is the first game to carry the NASCAR license, w
 ### What's impressive
 
 - **It feels authentic.** You tune your own car, and the manual gives a tip from Bill for each setting: spoiler, gearbox ratio, tire stagger. Pick manual and drive it as a manual. It feels better than most racers we have played, with a cockpit view, a rear-view mirror, and temperature and fuel gauges that all work.
-- **The pit stop.** The low-fuel alarm startled us, and after a lap of looking for something odd by the road we found the pit entrance. Then the view switches to top-down, Spy Hunter style, and you have to park in your own stall. Blow past it and you lose places.
+- **The pit stop.** The low-fuel alarm startled us, and after a lap of looking for something odd by the road we found the pit entrance. Then the view switches to top-down, Spy Hunter style, and you have to park in your own stall. Blow past your crew and you have to try again, and a sloppy stop costs you places.
 - **Real detail around it.** The credits list Bill Elliott under design and programming. Konami ran a sweepstakes where you mailed in a photo of your championship season score, and the winner got a trip to the 1992 Daytona 500, a meeting with Bill and, supposedly, a Ford Thunderbird. We doubted the car.
 
 ### What gets in the way
 
 - **A cold start.** Our first turns were tailspins. It took six or seven races to get a feel for shifting and braking, and Watkins Glen is a bad place to begin. The manual is paragraphs with no diagrams, though a practice mode covers a few skills.
 - **A thin career.** Novice means you cannot crash, and Pro means rivals drive faster, not smarter. Beyond tuning there is little to unlock, nothing like Supercars' upgrade loop, so it plays like a game made to feed that sweepstakes.
-- **Bill always wins.** In every race we were in, he won handily.
+- **Bill always wins.** In every race Mike was in, he won handily, and Sean never placed better than ninth.
 
 ### Beyond the game
 

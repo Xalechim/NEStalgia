@@ -20,4 +20,4 @@ Arkista's Ring promises 125 stages of mystery. Mike and Joe recorded this one wi
 
 ### The bottom line
 
-Skip it. It didn't make the Essential Games List. Mike called it an early, stripped-down Binding of Isaac, missing what makes that game great and what made the first Zelda great, a one-off minigame today. Joe was friendlier: fun, relaxing and easy, a B-plus for 1990, but nothing to rave about and not essential.
+Worth a play, but it didn't make the Essential Games List. Mike called it an early, stripped-down Binding of Isaac, missing what makes that game great and what made the first Zelda great, a one-off minigame today. Joe was friendlier: fun, relaxing and easy, a B-plus for 1990, but nothing to rave about and not essential.

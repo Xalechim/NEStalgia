@@ -7,7 +7,7 @@ A game with NES in the title, made by Nintendo, and the fifth football game we'v
 - **It has everything.** Screen passes, injuries, substitutions, fumbles, interceptions, a ref who calls first downs, and players who say hut until the ball is snapped (it auto-snaps after eight). We doubt Tecmo Bowl even has a screen pass.
 - **Four-player play.** You can run two-on-two, with one player as quarterback and the other as running back, then switching to the receiver the pass goes to. Each play is a direction plus a button, and in multiplayer the game doesn't flash the play name. Playbook cutouts let teammates point at a card instead of saying it out loud.
 - **A tidy playbook.** Every screen shows one pass and one run.
-- **Touchdown animations.** A run, a catch and a dive over the goal line each get their own replay. Taking a knee for a touchback by accident made us laugh.
+- **Touchdown animations.** A run, a catch and a dive over the goal line each get their own replay. Taking a knee for a touchback by accident was the one standout moment.
 
 ### What gets in the way
 

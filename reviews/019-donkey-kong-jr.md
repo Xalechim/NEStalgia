@@ -12,7 +12,7 @@ Donkey Kong Jr. is the second stop in our month of Donkey Kong, and only Mike an
 ### Where it falls apart
 
 - **The keys barely register.** In the early stages the key sits where the level would end anyway, so you never think of it as a key hunt.
-- **Uneven stages.** The first is a gentle intro and the second is a big jump, with yellow sponge-like platforms that drop you a little, which we called not great design. The third, the electric bars we kept calling Tron land, is simple and feels out of place, as if Mario took Junior to the jungle and yelled "come back, I've got this cool place."
+- **Uneven stages.** The first is a gentle intro and the second is a big jump, with yellow sponge-like platforms that drop you a little, which we called not great design. The third, the electric bars we called Tron land, is simple and feels out of place, as if Mario took Junior to the jungle and yelled "come back, I've got this cool place."
 - **Dumb deaths.** One of the dumbest ways to die is fixating on the fast blue enemy and getting hit by the one above. It is short and not hard, and we were glad of NES continues instead of quarters.
 - **A flat payoff.** Freeing Donkey Kong did not feel like finally getting the girl, and nobody can say why Mario is the villain.
 
@@ -22,4 +22,4 @@ A Miyamoto interview in a UK Nintendo magazine explains the setup. The team had 
 
 ### The bottom line
 
-Play it. Joe, who weighed in by text, said the mechanics are improved and there is more variety, but it is a decent distraction rather than an essential experience. We both disagreed that it is an improvement, and nobody put it on the Essential Games List. It is the B game: worth a few minutes if you like Donkey Kong, but the mechanics that made the first one fun were swapped out for something different, not better.
+If you like Donkey Kong, you might as well try it. Joe, who weighed in by text, said the mechanics are improved and there is more variety, but it is a decent distraction rather than an essential experience. We both disagreed that it is an improvement, and nobody put it on the Essential Games List. It is the B game: worth a few minutes if you like Donkey Kong, but the mechanics that made the first one fun were swapped out for something different, not better.

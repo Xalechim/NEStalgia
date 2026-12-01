@@ -5,7 +5,7 @@ Mike, Sean and Joe covered this one. Rocket Ranger comes from Cinemaware, the te
 ### How it plays
 
 - **Two games in one.** In the war room you place agents, gather recon, pick destinations and juggle Lunarium, the fuel for your rocket pack. Between decisions you drop into short action stages.
-- **Easier to grasp than it looks,** though the manual doesn't help as much as you'd hope, and fuel confused us most. The setup is randomized, so there is no FAQ answer to follow.
+- **Easier to grasp than it looks,** though the manual doesn't help as much as you'd hope, and one host never worked out how to get fuel. The setup is randomized, so there is no FAQ answer to follow.
 - **Quiet dangers.** Agents on high risk gather information faster and can get caught, and then the enemy leader taunts you. Stay in one place too long and you are arrested for cowardice, which ends the game with a text box.
 
 ### What didn't work

@@ -7,7 +7,7 @@ Mega Man 2 is the rare sequel that keeps the formula and fixes what hurt. Sales 
 - **It learned from the first game.** The soft-lock problem is gone: no more missing an item you needed and restarting. We also died less to knockback tangled up with platforming, and the game flows instead of stopping to make you think on every screen.
 - **Easy mode.** The English release adds a second difficulty, labeled Normal, with the original labeled Difficult. You get more health and do more damage, which let us learn the levels and then step up. Some enemies even change by mode: the stack of cans just blows up on Normal and throws pieces at you on Difficult.
 - **Stages that fit their bosses.** Bubble Man opens on a waterfall and then you swim. Quick Man's lasers are the best match of theme and design, and also took six or seven tries.
-- **Weapons with a second job.** The leaf shield wraps around you, then flies off in a direction you choose, and it was a favorite. Flash Man freezes time. The three platforming items (a hovering platform, a jet, a wall-crawler) mean power-ups are not only guns, though we barely touched the third.
+- **Weapons with a second job.** The leaf shield wraps around you, then flies off in a direction you choose, and it was a favorite. Flash Man freezes time. The three platforming items (a hovering platform, a jet, a wall-crawler) mean power-ups are not only guns, though Joe never used the third.
 - **Structure.** Eight Robot Masters, then a long run of Wily stages that feels like cashing in everything you built. The Mecha Dragon and the Bulldozer guy look good enough to pass for Super Nintendo sprites.
 
 ### What doesn't

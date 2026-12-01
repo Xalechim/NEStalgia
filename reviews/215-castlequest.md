@@ -11,7 +11,7 @@ ASCII made this for Nexoft in 1989: a puzzle platformer set inside one castle of
 
 - **Soft locks.** The restart-room button is on the other controller, and two soft locks before reading the manual soured a first playthrough. Run out of keys and you are stuck for real. We read the useless doors and lock-outs as a lack of developer care.
 - **The jump.** It hangs you in the air for what felt like three seconds, a Princess Peach float. That is readable for puzzles but bad for dodging enemies in narrow gaps.
-- **No sense of progress.** No progress bar, story beats or boss. The map is the only measure, and it feels like Raphael found blank paper and a pen.
+- **No sense of progress.** No progress bar or story beats, and we said it needed some "I've made it" moment, not boss fights. The map is the only measure, and it feels like Raphael found blank paper and a pen.
 - **No save.** You get 50 lives, where versions that can save give three, so shutting off the NES means re-solving everything. It is like a 2000 piece puzzle that Amazon takes back at the end of the day.
 
 ### Worth knowing

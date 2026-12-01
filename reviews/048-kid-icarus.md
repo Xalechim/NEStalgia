@@ -25,4 +25,4 @@ The development story is a mess. Toru Osawa worked on it nearly alone at first, 
 
 ### The bottom line
 
-Play it. It is a lively, ambitious game that is easy to respect and hard to love all the way through. Sean voted no, as it did not give him much fun to play. Mike and Joe voted Essential, mostly for the adventure feel, the movement and the sense of surprise. It got onto the Essential Games List that night, but it was removed in the Best of 1989 recap, so it is a recommended pick rather than an Essential one.
+Play it. It is a lively, ambitious game that is easy to respect and hard to love all the way through. Sean voted no, as it did not give him much fun to play. Mike and Joe voted Essential, mostly for the adventure feel, the movement and the sense of surprise. It went onto the Essential Games List that night.

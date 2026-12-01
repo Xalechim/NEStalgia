@@ -1,6 +1,6 @@
 # 096 - Ice Hockey
 
-Nintendo's own hockey game, from the same pile of sports games as baseball, tennis and soccer. There is almost nothing on how it was made, but we did learn that its designer, Hideki Kono, later directed Super Mario Kart, Yoshi's Island and the Luigi's Mansion series. It reads like Nintendo checking off the fourth major North American sport, and it is a better game than the baseball we started with, though not by as much as we hoped.
+Nintendo's own hockey game, from the same pile of sports games as baseball, tennis and soccer. There is almost nothing on how it was made, but we did learn that its designer, Hideki Kono, later directed Super Mario Kart, Yoshi's Island and the Luigi's Mansion series. It reads like Nintendo checking off the fourth major North American sport, and it is a better game than the baseball we started with, though still a disappointing one.
 
 ### What it gets right
 
@@ -31,4 +31,4 @@ Nintendo's own hockey game, from the same pile of sports games as baseball, tenn
 
 ### The bottom line
 
-Not essential. Nobody voted it onto the Essential Games List. It was better than we expected from a Nintendo sports game this early, and the customizable roster was a nice step, but sports games already struggle to stand out and this one did nothing special to earn a spot. It was frustrating to play, we kept wanting to stop, and a full three-period game never really connected. It is too sloppy a version of the sport to call essential.
+Not essential. Nobody voted it onto the Essential Games List. It was better than we expected from a Nintendo sports game this early, and the customizable roster was a nice step, but sports games already struggle to stand out and this one did nothing special to earn a spot. It was frustrating to play, Mike kept wanting to stop, and a full three-period game never really connected. It is too sloppy a version of the sport to call essential.

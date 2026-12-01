@@ -17,4 +17,4 @@ Pictionary arrived on the NES in 1990, early to the party-game craze, and the qu
 
 ### The bottom line
 
-Skip it. Joe voted it onto the Essential Games List, with the music and the laughs as his case, and Mike and Sean voted no, so it didn't make it. Compare it with Monopoly on PlayStation 5, where the computer handles the money, the banker and the pace and makes the game better. Here it only gives you a worse Pictionary, and we would pick pen and paper every time.
+Skip it. Joe voted it onto the Essential Games List, and Mike and Sean voted no, so it didn't make it. Compare it with Monopoly on PlayStation 5, where the computer handles the money, the banker and the pace and makes the game better. Here it only gives you a worse Pictionary, and we would pick pen and paper every time.
