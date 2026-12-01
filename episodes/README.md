@@ -472,6 +472,18 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 464 | Battletoads *(unreleased)* | [notes](464-battletoads.md), [transcript](../transcripts/464-battletoads.md) |
 | 465 | Castelian *(unreleased)* | [notes](465-castelian.md), [transcript](../transcripts/465-castelian.md) |
 | 466 | Cyber Stadium Series: Base Wars *(unreleased)* | [notes](466-cyber-stadium-series-base-wars.md) |
+| 467 | Faria: A World of Mystery and Danger! *(unreleased)* | [notes](467-faria-a-world-of-mystery-and-danger.md) |
+| 468 | Laser Invasion *(unreleased)* | [notes](468-laser-invasion.md) |
+| 469 | Rainbow Islands *(unreleased)* | [notes](469-rainbow-islands.md) |
+| 470 | S.C.A.T.: Special Cybernetic Attack Team *(unreleased)* | [notes](470-scat-special-cybernetic-attack-team.md) |
+| 471 | Tombs & Treasure *(unreleased)* | [notes](471-tombs-and-treasure.md) |
+| 472 | Uninvited *(unreleased)* | [notes](472-uninvited.md) |
+| 473 | Videomation *(unreleased)* | [notes](473-videomation.md) |
+| 474 | Frankenstein: The Monster Returns *(unreleased)* | [notes](474-frankenstein-the-monster-returns.md) |
+| 475 | High Speed *(unreleased)* | [notes](475-high-speed.md) |
+| 476 | KlashBall *(unreleased)* | [notes](476-klashball.md) |
+| 477 | The Little Mermaid *(unreleased)* | [notes](477-the-little-mermaid.md) |
+| 478 | Where's Waldo? *(unreleased)* | [notes](478-wheres-waldo.md) |
 
 ## Specials
 
