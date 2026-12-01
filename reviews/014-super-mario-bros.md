@@ -1,6 +1,6 @@
 # 014 - Super Mario Bros.
 
-After thirteen episodes of arcade ports, sports sims and a robot, this is the one that sounds like a console game. Joe recorded his half first, Sean and Sam joined Mike for the second, and by the end we had gushed about it for the better part of two hours. Joe worried at first that nostalgia would not survive a replay, and it did. Next to the launch games before it, this one made us regret some of the nice things we had said.
+After thirteen episodes of arcade ports, sports sims and a robot, this is the one that sounds like a console game. Joe recorded his half first, Sean and Sam joined Mike for the second, and by the end we had gushed about it for well over an hour and a half. Joe worried at first that nostalgia would not survive a replay, and it did. Next to the launch games before it, this one made us regret some of the nice things we had said.
 
 ### What makes it essential
 

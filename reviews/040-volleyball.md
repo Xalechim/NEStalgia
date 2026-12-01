@@ -14,7 +14,7 @@ Volleyball, from Nintendo and Pax Softnica, is another sports game that feels li
 - **You steer only part of your team.** You control rows, sometimes quarters, and nothing marks which players are yours while the others wander around. We suggested tying them all together like 10-Yard Fight, or just auto-locking onto the ball.
 - **Ball contact is a coin flip.** Standing right under the ball and pressing the button sometimes does nothing, and then the ref's "train whistle" goes off. We figured we returned about half the balls. Spiking worked maybe half a dozen times, and only two of those scored.
 - **Too many moves, too few buttons.** B sets, but B plus left or right spikes, and the overlap sent us jumping and missing the set. We compared it to Mario Tennis Aces, which offers a casual mode, and said this needed a simple one.
-- **No way in.** Baseball, tennis and golf work right off the bat. This one does not. Nobody won a single game, even as Tunisia, and the country only changes your pants color, because you always play as the United States.
+- **No way in.** Baseball, tennis and golf work right off the bat. This one does not. One host never won a single game, even as Tunisia, and the country only changes your pants color, because you always play as the United States.
 
 ### Beyond the game
 

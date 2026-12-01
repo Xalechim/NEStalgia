@@ -12,7 +12,7 @@ Thunderbirds is a shoot-em-up based on a 1960s British puppet show. We didn't kn
 
 - **The lava level.** It's red enemies and red bullets on red lava, and one of the least legible moments we have had on the show. We wondered if we were getting older.
 - **Blocks that look like scenery.** In the underground mission, medium brown rock you can destroy looks like the dark brown rock you can't touch. You blow up and don't know why.
-- **Five vehicles that feel like one.** The jeep, the sub, the drill and the plane have different projectiles, but it's all the same auto-scrolling shooter. It seems like Gradius's power-ups were scattered across vehicles.
+- **Many vehicles that feel like one.** The jeep, the sub, the drill and the plane have different projectiles, but it's all the same auto-scrolling shooter. It seems like Gradius's power-ups were scattered across vehicles.
 - **The clock never tells you anything.** We wanted to know when we had passed the point of no return, or roughly how many days remained. Our idea was real days, or a Pokemon Gold and Silver day-night cycle.
 - **Mission select that isn't.** You pick the level, but the vehicle is already chosen for it. Mike argued it makes sense, since we play as the sons and Jeff Tracy gives the assignments.
 

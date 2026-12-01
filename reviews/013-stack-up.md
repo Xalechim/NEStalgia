@@ -5,7 +5,7 @@ Stack-Up is the second R.O.B. game after Gyromite, and it is barely a video game
 ### What the game actually is
 
 - **Direct mode.** The screen gives you a target arrangement for the discs, and you hop a little character around an on-screen controller to enter the moves. Rob is supposed to carry them out, with the game calling "down, down, down" in a sampled voice that impressed us. He can't report back, so you press Start on the honor system when you've won. Any kid could just press Start. A score you can't prove to anyone, short of a VHS tape, means nothing.
-- **Memory mode.** The best of the three. You program a whole sequence, set a speed and let it run, a bit like Simon crossed with a CNC machine from engineering class. It does make you look many steps ahead, and it works on graph paper, which we tried. That also raises the question of why you need Rob or the game.
+- **Memory mode.** Somewhat better than direct mode. You program a whole sequence, set a speed and let it run, a bit like Simon crossed with a CNC machine from engineering class. It does make you look many steps ahead, and it works on graph paper, which we tried. That also raises the question of why you need Rob or the game.
 - **Bingo mode.** Not bingo. It is direct mode again, but moving Rob down one spot takes a full row of five inputs, while enemies hop around cancelling the buttons you press. It is the closest thing to a video game, since the screen at least pushes back. Two players share one Rob and fight over which way he goes, which sounded endless.
 
 ### Where it falls apart

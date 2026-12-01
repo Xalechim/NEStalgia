@@ -1,6 +1,6 @@
 # 147 - Paperboy
 
-Tengen made this for Mindscape in 1988, an NES version of the arcade game where you bike down a street, throw papers at houses and dodge everything in your way. The world is ridiculous, and we liked it more than the controls.
+Eastridge Technology made this for Mindscape in 1988, an NES version of the arcade game where you bike down a street, throw papers at houses and dodge everything in your way. The world is ridiculous, and we liked it more than the controls.
 
 ### What works
 

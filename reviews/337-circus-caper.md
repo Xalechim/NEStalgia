@@ -6,7 +6,7 @@ You play Tim, a kid whose sister is taken at the circus by Mr. Magic, and everyt
 
 - **The mini games.** They break up a nonstop barrage of enemies, nothing is locked behind them, and we were glad of the absurdity: a car chase around miles of track, shooting things out of the sky, and a jump over flames where you control a person and a bear. Pressing on after you figure out you can move is fun, and the bear gets its own sprite for catching fire. The tiger boss is a snack-grabbing contest where you hit A for the meat and avoid the bone, and it was the one boss that wasn't a button-spam.
 - **A few creative touches.** The first boss is a living bag of tricks, and the manual names every enemy like a police report (Captain Joe, Julius, Leonard the monkey).
-- **The speed run.** Stack a block, hop over the curtain and you skip to each boss. The long play is around 30 minutes and the speed run is seven. We read it as a warp zone, so it didn't bother us much.
+- **The speed run.** Stack a block, hop over the curtain and you skip to each boss. The long play is at least 30 minutes and the speed run is seven. We read it as a warp zone, so it didn't bother us much.
 
 ### What doesn't
 

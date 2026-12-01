@@ -26,4 +26,4 @@ The Famicom Disk System version came out first in 1986, with a save function. Th
 
 ### The bottom line
 
-Essential. It's hard but rarely cheap, it rewards you for exploring, it sounds amazing, and it holds up well enough that Mike kept picking it over a brand new RPG while preparing for the episode. All four of us voted it onto the Essential Games List.
+Essential. It's hard but rarely cheap, it rewards you for exploring, it sounds amazing, and it holds up well enough that Mike kept picking it over a brand new RPG while preparing for the episode.

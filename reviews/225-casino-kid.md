@@ -21,4 +21,4 @@ SOFEL made and published this in 1989. A kid beats one player at a time at poker
 
 ### The bottom line
 
-Play it. Nobody voted it onto the Essential Games List. Sean called it video poker with some talking heads, though he would like to try the Famicom version. Joe called it not essential but really cool.
+Nobody voted it onto the Essential Games List. Sean called it video poker with some talking heads, though he would like to try the Famicom version. Joe called it not essential but really cool, and worth checking out.

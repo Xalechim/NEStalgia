@@ -22,4 +22,4 @@ Nassau's press rule sounded scribbled in at the last minute, until we learned it
 
 ### The bottom line
 
-Skip it. It did not go onto the Essential Games List. It adds a lot to NES Golf, with 36 holes, two modes and a practice mode, but Joe said his pet peeves and his memory of enjoying NES Golf more kept him from making it essential. The NES Golf manual listed each club's max-power distance and this one doesn't, and "it's still a golf game."
+Not essential. It did not go onto the Essential Games List. It adds a lot to NES Golf, with 36 holes, two modes and a practice mode, but Joe said his pet peeves and his memory of enjoying NES Golf more kept him from making it essential. The NES Golf manual listed each club's max-power distance and this one doesn't, and "it's still a golf game."

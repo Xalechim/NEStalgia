@@ -1,6 +1,6 @@
 # 047 - BreakThru
 
-This was a two-host episode, just Mike and Sean for the first time since the Donkey Kong days. BreakThru is a Data East side-scroller where you drive a car across a war-torn country to get back a stolen PK-430 secret fighter plane. The box art makes your vehicle look like an armored tank-car hybrid; to us it was closer to a giant Hot Wheels car, and the whole premise (one guy, one car, an entire army, and a country whose bridges are already broken) gave us a good half hour of questions about army-wide field days.
+This was a two-host episode, just Mike and Sean for the first time since the Donkey Kong days. BreakThru is a Data East side-scroller where you drive a car across a war-torn country to get back a stolen PK-430 secret fighter plane. The box art makes your vehicle look like an armored tank-car hybrid; to us it was closer to a giant Hot Wheels car, and the whole premise (one guy, one car, an entire army, and a country whose bridges are already broken) gave us plenty of questions about army-wide field days.
 
 ### What it gets right
 
@@ -19,4 +19,4 @@ This was a two-host episode, just Mike and Sean for the first time since the Don
 
 ### The bottom line
 
-Skip it. With two voters, both had to say yes, and both said no. Sean called Data East lovable losers on their first side-scrolling shooter: lots of mechanics, not enough personality, too much frustration. Mike had more fun than expected and liked the twist, but said a game feeling good in a hot moment does not make it a good game, and that it is short and unpolished. We still liked a listener write-in that gave it a solid seven for fun and quick, with his first landslide jump as a favorite memory.
+Skip it. With two voters, both had to say yes, and both said no. Sean called Data East lovable losers on their first side-scrolling shooter: lots of mechanics, not enough personality, too much frustration. Mike had more fun than expected and liked the twist, but said a game feeling good in a hot moment does not make it a good game, and that it is short and unpolished. We also read a listener write-in that gave it a solid seven for fun and quick, with his first landslide jump as a favorite memory.

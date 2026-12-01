@@ -1,6 +1,6 @@
 # 352 - Swords and Serpents
 
-Swords and Serpents is Interplay's first-person dungeon crawler, built for the NES instead of ported. Mike, Sean and Joe found it the first of these we could actually follow, though the title promises more serpents than we met.
+Swords and Serpents is Interplay's first-person dungeon crawler, built for the NES instead of ported. It is the most streamlined of these we've played, though the title promises more serpents than we met.
 
 ### What it fixes
 
@@ -26,4 +26,4 @@ Swords and Serpents is Interplay's first-person dungeon crawler, built for the N
 
 ### The bottom line
 
-Not essential. Nobody voted it onto the Essential Games List. Mike said the map was a neat trick in 1990 but doesn't stand out in 2024. Joe called it a golden Play it, best in small sessions with friends, and Sean called it the friendliest NES entry to the genre we've seen.
+Not essential. Nobody voted it onto the Essential Games List. Mike said the map was a neat trick in 1990 but doesn't stand out in 2024. Joe called it a golden Play it, best in small sessions with friends, Sean said it suits anyone who found the genre opaque and wants more forgiveness, and Mike called it the accessible entry point for an NES dungeon crawler.

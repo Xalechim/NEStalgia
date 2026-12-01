@@ -1,6 +1,6 @@
 # 263 - Rescue: The Embassy Mission
 
-Kemco made this for Kemco-Seika in 1990. Terrorists have overrun an embassy in Paris, and a team of six has to set up snipers, rappel in and free the hostages. Mike compared it to Rainbow Six. Sean called it a funhouse game: mini games masquerading as a tactics game. We had fun for the short time it lasts, and agreed it is not essential.
+Kemco-Seika published this in 1990. Terrorists have overrun an embassy in Paris, and a team of six has to set up snipers, rappel in and free the hostages. Mike compared it to Rainbow Six. Sean called it a funhouse game: mini games masquerading as a tactics game. We had fun for the short time it lasts, and agreed it is not essential.
 
 ### The three parts
 

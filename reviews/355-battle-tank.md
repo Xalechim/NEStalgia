@@ -7,13 +7,13 @@ Battle Tank is a first-person tank simulator, as much as 8-bit hardware allows, 
 - **It feels like a tank.** The weight, the treads moving, the view from the cockpit. It sells the idea better than we expected for 1990, and you can pick it up without a day with the manual, unlike the mech game we tried at the Long Island Retro Gaming Expo.
 - **A smart answer to two buttons.** Hold A and press up to push the throttle forward, A and down to ease off, and the tank holds that speed when you let go. That frees the D-pad for aiming the gun. Joe worked out the controls without opening the manual, while another host started the game unable to move and had to look up how. A and B together stops the tank, an odd place to hide pause.
 - **A live map.** It looks like a planning screen, but you keep moving while you look at it, and time runs faster there. You cross long distances on the map and drop back to first person to fight, much like the map travel in the recent Muppets movie.
-- **Things to watch.** Fuel, ammo, smoke screens and lock-on shots are limited, and the machine gun overheats. We refuelled constantly, and helicopters did most of our dying.
+- **Things to watch.** Fuel, ammo, smoke screens and lock-on shots are limited, and the machine gun overheats. Fuel was a recurring chore, and helicopters were the main thing that blew one host up.
 
 ### What doesn't
 
 - **Nothing to decide.** Enemies run figure eights around you, never use a mountain to flank you, and sit still on the map until you arrive. Once the cockpit stops being new, you are chasing down one enemy at a time.
 - **A big empty map.** Tanks, power plants, transformers and mountains in a barren wasteland, with nothing to see on the way. If you can fast travel across it, why make it that large?
-- **No danger.** After about six missions, we never felt close to dying.
+- **No danger.** One host played about six missions and never felt in danger, and another agreed.
 - **Gadgets without a job.** The uplink and download data on the map seem to do nothing, and smoke screens have little purpose when leaving a fight earns you nothing.
 
 ### Beyond the game

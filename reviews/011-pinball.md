@@ -12,7 +12,7 @@ Pinball is a Nintendo-made table with Satoru Iwata's programming under it, and i
 ### Where it falls apart
 
 - **Rewards that go nowhere.** Hit all the side numbers and an exit appears on a timer, but it only sends you back to the launch. When Pauline falls, she just reappears at the top.
-- **It gets easier the longer you last.** With the center guard in, we all felt we couldn't lose if we tried.
+- **It gets easier the longer you last.** With the center guard in, we felt we couldn't lose if we tried.
 - **Just one table.** Joe wanted another cabinet or round after the first and found it quick to get used to. Compared with a real machine like Black Hole or Theatre of Magic, it has no unified theme.
 
 ### Beyond the game

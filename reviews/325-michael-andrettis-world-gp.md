@@ -4,7 +4,7 @@ Mike, Sean and Joe played this one, and we never qualified for a race. Michael A
 
 ### What works
 
-- **It feels like a sim.** There are four cars (one automatic, which didn't seem very useful), and you shift by hand and manage your tires. We hadn't seen that on the NES. Nobody could say exactly what they did in a sharp corner, but we got a feel for it, which says the design is sound.
+- **It feels like a sim.** There are four cars (one automatic, which didn't seem very useful), and you shift by hand and manage your tires. We hadn't seen that on the NES. We got a feel for it without being able to say exactly what we did in a sharp corner, which says the design is sound.
 - **Feedback without rumble.** A course map shows what is coming, and the drifting sound warns you to correct before you spin. Practice mode gives tips for each track.
 - **A real campaign.** Points go to the top four finishers (five for first, three for second, one for fourth), and you must be champion of a level to advance. A password system saves your place. Next to most games we play, it feels like a whole game.
 - **Small kindnesses.** In qualifying you can press Select the moment you've posted a good enough lap. Other cars act like ghosts, and nothing in a race can force you out.

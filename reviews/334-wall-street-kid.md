@@ -11,7 +11,7 @@ Wall Street Kid opens with your uncle's lawyer, Larry, telling you your uncle ha
 ### What's missing
 
 - **There isn't much to do.** You buy stock and sell stock. Prices don't move during the day, so you fill time with a hike, a picnic, shopping or a carnival date with Priscilla, the prima donna. Those are just menu choices with no minigame, and they connect to nothing about your trades.
-- **The newspaper does the thinking.** It tells you which kind of stock is on the rise, so we all landed on the same strategy: pile everything into the cheap hot one, then switch. For real inside information you can pay $500 and talk to Connie.
+- **The newspaper does the thinking.** It tells you which kind of stock is on the rise, so the winning strategy is to pile everything into the cheap hot one, then switch. For real inside information you can pay $500 and talk to Connie.
 - **You can see all of it in under 20 minutes.** Where the game starts is where it stays. We wanted new desk items, more people to meet, prices that moved while you were out so a date might cost you a portfolio.
 - **A calculator with pictures.** It looks like time-management stress, but there's plenty of time. The ending is a final loan to pay off, nothing like an Animal Crossing world left to enjoy.
 

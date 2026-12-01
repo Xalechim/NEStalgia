@@ -20,7 +20,7 @@ Arch Rivals is Midway's two-on-two arcade basketball game, out in arcades in 198
 
 ### Beyond the game
 
-The sneaker billboards are British Knights, a Brooklyn brand that signed hip-hop endorsers, including Cool Moe Dee and MC Hammer. Tyrone later turned up in the Power Team cartoon segments of Video Power, next to Bigfoot the monster truck. This was only Midway's second basketball game, after 1974's TV Basketball.
+The sneaker product placement is British Knights, a Brooklyn brand that signed hip-hop endorsers, including Cool Moe Dee and MC Hammer. Tyrone later turned up in the Power Team cartoon segments of Video Power, next to Bigfoot the monster truck. This was only Midway's second basketball game, after 1974's TV Basketball.
 
 ### The bottom line
 

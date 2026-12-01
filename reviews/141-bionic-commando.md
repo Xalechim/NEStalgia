@@ -21,4 +21,4 @@ The Game Boy version in 1992 moves the story into the far future to explain the 
 
 ### The bottom line
 
-Play it. All four of us voted it onto the Essential Games List, and Mike, Sam and Sean in favor settled it by majority before Joe spoke. Joe voted yes too, just barely, calling it his hardest decision on the list and saying he may vote it off later. With the list at 16 or 17 games, we plan to take a look at it in our Best of 88 episode. The claw is flawed, but we haven't had another experience like it, and fans of NES-style difficulty will enjoy the challenge.
+Play it. All four of us voted it onto the Essential Games List, and the first three yes votes settled it by majority before Joe spoke. Joe voted yes too, just barely, calling it his hardest decision on the list and saying he may vote it off later. With the list at 16 or 17 games, we plan to take a look at it in our Best of 88 episode. The claw is flawed, but we haven't had another experience like it, and fans of NES-style difficulty will enjoy the challenge.

@@ -25,4 +25,4 @@ Stadium Events is the Family Fun Fitness game that Nintendo later put out under 
 
 ### The bottom line
 
-Not essential. Joe voted it in with a straight face, on the grounds that it complies with FCC regulations and has a 90-day limited warranty, which is pro-consumer. Nobody took that as a real case, and by the end we agreed it is not on the list. Its value is as a collector's item and a story: fifteen minutes of YouTube, not a game worth playing. We also doubt that any Power Pad game can be essential.
+Not essential. Joe voted it in on the grounds that it complies with FCC regulations and has a 90-day limited warranty, which is pro-consumer. Nobody took that as a real case, and by the end we agreed it is not on the list. Its value is as a collector's item and a story: fifteen minutes of YouTube, not a game worth playing. We also doubt that any Power Pad game can be essential.

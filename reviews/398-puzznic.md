@@ -1,12 +1,12 @@
 # 398 - Puzznic
 
-Puzznik is a match puzzle that is not Tetris, Dr. Mario or Palamedes. You slide blocks around so identical ones touch and vanish, and you have to clear every block on the screen. Leave one stranded and you start over. The arcade original revealed naked women as you progressed; the NES version clears all of that out and lets the puzzle stand on its own. We liked it more than we expected.
+Puzznik is a match puzzle that is not Tetris, Dr. Mario or Palamedes. You slide blocks around so identical ones touch and vanish, and you have to clear every block on the screen. Leave one stranded and you start over. The arcade original revealed naked women as you progressed; the NES version clears all of that out and lets the puzzle stand on its own. We liked it.
 
 ### What works
 
 - **One big puzzle per stage.** There are 16 stages of 10 puzzles each, 160 in all. You can't just match what is in front of you, because two of three identical blocks leaves one behind. Elevators, fixed blocks and narrow shafts make it an order-of-operations puzzle, and a bad first move can soft lock you.
 - **Forgiving retries.** Run out of retries and you only lose your score, then pick up where you were.
-- **Gravnik, the second mode.** One D-pad press shifts every piece at once, with gray blockers that move with them. Sean and Joe both preferred it. It made us think of 2048 and the ice-path puzzles in Pokemon Gold and Silver. There is a move limit and no timer, which is Joe's favorite part, and we were amazed that some stumpers take only two moves. It is more intuitive, though we couldn't plan two shifts ahead.
+- **Gravnik, the second mode.** One D-pad press shifts every piece at once, with gray blockers that move with them. Sean preferred it. It made us think of 2048 and the ice-path puzzles in Pokemon Gold and Silver. There is a move limit and no timer, which is Joe's favorite part, and we were amazed that some stumpers take only two moves. It is more intuitive, though we couldn't plan two shifts ahead.
 - **Uneven difficulty.** A hard puzzle is sometimes followed by a gift, so going on instinct works more often than you would think.
 
 ### What doesn't

@@ -13,7 +13,7 @@ Rare made this for Ultra Games in 1989, an NES version of Sid Meier's 1985 subma
 ### What doesn't
 
 - **The cursor.** There is no NES mouse, and cycling everything through the D-pad would have been worse. The complaint was strongest on the hub screen, where you move your captain around to pick where to go. Joe's example: turn down time dilation after touching the rudder, and by the time the cursor gets there, 40 minutes may have gone by in game.
-- **Screens that read like homework.** The damage report lists broken systems as bare words, and the instruments and gauges screen stressed us out. GameFAQs told us not to worry about it.
+- **Screens that read like homework.** The damage report lists broken systems as bare words, and the instruments and gauges screen stressed us out. GameFAQs says not to worry about it.
 
 ### Worth knowing
 

@@ -1,6 +1,6 @@
 # 107 - Defender II
 
-Vid Kidz made this for HAL America in 1988. It is the NES version of the 1981 Williams arcade game Stargate, renamed Defender II, and we called it Defender 1 with two new power-ups. You fly a small ship over a scrolling mountain range that wraps around and try to stop aliens from abducting the humans below.
+HAL Laboratory ported this for HAL America in 1988. It is the NES version of the 1981 Williams arcade game Stargate, made by Vid Kidz, renamed Defender II, and we called it Defender 1 with two new power-ups. You fly a small ship over a scrolling mountain range that wraps around and try to stop aliens from abducting the humans below.
 
 ### What works
 

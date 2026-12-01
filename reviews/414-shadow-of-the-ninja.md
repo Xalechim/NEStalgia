@@ -24,4 +24,4 @@ A Game Boy version was reworked into Ninja Gaiden Shadow, which keeps the hangin
 
 ### The bottom line
 
-Play it. It was the most fun we have had with a ninja game on the show, but no vote put it on the Essential Games List. Mike called it a recommend and still said no, with genre fatigue after Little Ninja Brothers, Ninja Crusaders and now this. Sean said not essential for now. Joe said it is solid and worth playing but he would not feel right voting Essential. We will see where it lands in the best of 1990 episode.
+Play it. Sean had more fun with it than any other ninja game we have covered, but no vote put it on the Essential Games List. Mike called it a recommend and still said no, with genre fatigue after Little Ninja Brothers, Ninja Crusaders and now this. Sean said not essential for now. Joe said it is solid and worth playing but he would not feel right voting Essential. We will see where it lands in the best of 1990 episode.

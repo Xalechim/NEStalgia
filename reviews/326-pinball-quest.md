@@ -22,4 +22,4 @@ We mentioned Living Ball on the Amiga, with its 99-level table, and Yoku's Islan
 
 ### The bottom line
 
-Play it. All three of us voted no on the Essential Games List, though with long cases. Mike liked the idea but found the game unbalanced. Joe said it sold him on pinball, which is not his thing, and came close but not close enough. Sean thought the developers meant the RPG mode to be the star and wanted a lost sequel. We would all take a bigger follow-up with more levels.
+Play it. All three of us voted no on the Essential Games List, though with long cases. Mike liked the idea but found the game unbalanced. Joe said it sold him on pinball, which is not his thing, and came close but not close enough. Sean thought the developers meant the RPG mode to be the star and wanted a lost sequel. Joe wanted more levels and a sequel, and Mike wanted a few more unique screens.

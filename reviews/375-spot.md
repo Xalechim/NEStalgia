@@ -5,7 +5,7 @@ Spot: The Video Game drops 7-Up's red-circle mascot into a board game. Mike, Joe
 ### What works
 
 - **The rules have a twist.** It is Othello-style capture on a 7x7 board that you can carve into any shape, for two to four players. You can step one square and clone your piece, like a cell dividing, or jump two squares and leave a hole behind. Jumping into the enemy to grab a bunch of pieces also leaves a gap for them to take a whole three-by-three block of yours.
-- **Spot's moves.** Any piece you move turns into Spot, who loiters, breakdances, cartwheels, does an Egypt walk left and right, and moonwalks down and left. Each direction and each jump has its own animation. We agreed it is the best thing in the game.
+- **Spot's moves.** Any piece you move turns into Spot, who loiters, breakdances, cartwheels, does an Egypt walk left and right, and moonwalks down and left. Each direction and each jump has its own animation. We praised the animation, and it is the hook of the game: Spot can do anything.
 - **The computers play to win.** They are vicious, and protecting your interior pieces turns out to be real strategy. Pipe Dream got the "five seconds to learn" comparison.
 - **Odd presentation.** The setup screen shows an NES inside a TV, and you can change the channel to a two-Spot band or swap the cartridge. At the end the view pulls back to a stadium doing the wave, where everyone in the crowd is a Spot.
 

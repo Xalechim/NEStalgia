@@ -7,7 +7,7 @@ Time Lord has the best title of any game we have played in a while. It could hav
 - **The opening trick.** You start in the Milton Bradley Time Travel Research Center, facing right as in any side-scroller, but everything is behind you, so you have to go left. We decided this is either clever or an accident, and gave it the credit.
 - **Four odd eras.** You are sent to 1250s England, the 1860s Wild West, the 1650 Caribbean and 1943 France, then up to the Drakon King. There are dragons, pirates and Keebler-sized elves, and the time-specific weapons (swords, grenades) are fun.
 - **The hit box is on your side.** Your swings take out enemies near you, and enemies often walk straight past you. It makes you feel powerful, though a stream of coyote-like things means you will still get hit.
-- **It can be played.** A timed game isn't a disqualifier for us, and the levels are playable.
+- **It can be played.** A timed game isn't a disqualifier for every host, and the levels are playable.
 
 ### What doesn't
 

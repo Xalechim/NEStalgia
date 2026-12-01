@@ -1,6 +1,6 @@
 # 366 - M.U.L.E.
 
-M.U.L.E. (multiple use labor elements) is a resource-management game that started on computers and was one of the first five games from a brand-new Electronic Arts. Mike and Joe played alone against the computer, and we both kept saying it wants three other people and a table. We expected boredom and came out enjoying it, which made the verdict harder than usual.
+M.U.L.E. (multiple use labor elements) is a resource-management game that started on computers and was one of the first five games from a brand-new Electronic Arts. Mike and Joe played against the computer, and we both kept saying it wants three other people and a table. We expected boredom and came out enjoying it, which made the verdict harder than usual.
 
 ### What we liked
 

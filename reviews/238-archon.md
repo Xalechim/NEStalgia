@@ -4,7 +4,7 @@ Archon looks like chess and isn't. It is a 9x9 board with 18 pieces a side, ligh
 
 ### What makes it essential
 
-- **Strategy and action feeding each other.** Every piece has its own health, shot speed and reload time, so the question is "can this unicorn beat that sorceress right now." A weak piece can still win if the player is good enough. We each pulled off a pawn-beats-big-piece upset once or twice, and it felt great.
+- **Strategy and action feeding each other.** Every piece has its own health, shot speed and reload time, so the question is "can this unicorn beat that sorceress right now." A weak piece can still win if the player is good enough. We pulled off a pawn-beats-big-piece upset once or twice, and it felt great.
 - **The board breathes.** Squares cycle light to dark like a day-night loop, favoring whichever side matches. The five power point squares run through that cycle, so a square you grabbed early can turn into a trap. You win by holding all five, wiping out the other side, or imprisoning the last piece.
 - **Spells with a catch.** The wizard and sorceress can heal, revive, swap any two pieces, or shift time, which reverses the color order. Each works once per game, so burning revive early costs you. The exchange spell gave us our most planned-out turns.
 - **Movement that isn't chess.** Pieces get a number of spaces and may walk, fly or teleport, which made it feel closer to a tactics game.

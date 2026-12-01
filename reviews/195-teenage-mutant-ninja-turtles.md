@@ -23,4 +23,4 @@ Shredder is a letdown: a one-on-one fight against a lot of health, and then that
 
 ### The bottom line
 
-Skip it. Nobody voted it onto the Essential Games List. Joe called it playable, not atrocious and not as bad as its reputation, but not that good either. We agreed the fundamentals just are not there, and the final word was that if the Turtles moved like Mega Man, it could have been an amazing game. Joe allowed that a Turtles fan who likes retro games could give it a try.
+Not essential. Nobody voted it onto the Essential Games List. Joe called it playable, not atrocious and not as bad as its reputation, but not that good either. We agreed the fundamentals just are not there, and the final word was that if the Turtles moved like Mega Man, it could have been an amazing game. Joe allowed that a Turtles fan who likes retro games could give it a try.

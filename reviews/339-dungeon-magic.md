@@ -4,7 +4,7 @@ Taito's Dungeon Magic promises a real-time, first-person RPG on the NES, and the
 
 ### What impresses
 
-- **The ambition.** Where earlier games drop into first person only inside a dungeon, this does it for the whole world. A fast pitch sounds like Elder Scrolls Arena on an 8-bit console, and we admired that it even runs.
+- **The ambition.** Where earlier games drop into first person only inside a dungeon, this does it for the whole world. The pitch of a computer Dungeon Master still sounds like Baldur's Gate 3, and playing it felt like Elder Scrolls Arena on an 8-bit console. We admired that it even runs.
 - **The HUD.** The view window sits top center, with hit points on the left, enemy health on the right, and your portrait, a quick inventory and a menu for everything below. It is all on one screen, so you never navigate away from what you're doing. The little window has more color and texture than the wireframe hallways of Golgo 13 or The Goonies II.
 - **Magic with ideas.** There are five schools, fire, air, water, earth and fairy, with three runes each that combine into 243 spells. Fairy magic looked like the leftover element, yet its map and enemy-data spells are the ones strategy guides recommend. Leveling up means cashing in experience with a wise man of your school, which at least feels earned.
 

@@ -17,7 +17,7 @@ Rare made this for Nintendo in 1989. It is a cannon-equipped speedboat game, and
 
 ### Worth knowing
 
-The speedometer at the bottom looks so much like a compass that we took it for one.
+The speedometer at the bottom looks so much like a compass that one host took it for one.
 
 Diddy Kong Racing is the through line we saw, not a sequel: boss fights, boat levels, and protecting and capturing eggs, much like saving the children. There were no sequels, but Cobra Triangle is in the Rare Replay collection.
 

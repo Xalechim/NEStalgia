@@ -21,4 +21,4 @@ A full run by someone who knows the game takes only 23 minutes, and they lean on
 
 ### The bottom line
 
-Skip it. Sean went first, as he will for 1991, and said no: not Essential, with no feedback and no flavor. Joe called it a skip it and theorized the developer, US Gold, made a game to hate the player. We agreed too, since it weakened our view of D&D video games, so nobody voted it onto the list. It did not stop us being curious about Dragon Strike.
+Skip it. Sean went first, as he will for 1991, and said no: not Essential, with no feedback and no flavor. Joe called it a skip it and theorized the developer, US Gold, made a game to hate the player. We agreed too, since it weakened our view of D&D video games, so it stays off the list. It did not stop us being curious about Dragon Strike.

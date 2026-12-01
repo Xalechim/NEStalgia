@@ -12,7 +12,7 @@ A meteorite lands in the Nevada desert, turns out to be an alien called Darkseed
 ### What drags it down
 
 - **Hard to read.** Your shots, the enemies and the burning buildings are all the same orange and red, and everything keeps animating. It looks metal, but it is hard to play.
-- **Straightforward underneath.** The setting is odd but the game is not. We kept coming back to Katamari Damacy, where the play is as strange as the look. This is a shmup with new set dressing, and not an especially competent one.
+- **Straightforward underneath.** The setting is odd but the game is not. Katamari Damacy came up as the contrast, where the play is as strange as the look. This is a shmup with new set dressing, and not an especially competent one.
 - **A stage-select quirk.** Pick any of the four stages and the rest play in order, looping back, and the manual implies you must beat all four before Darkseed appears.
 
 ### Worth knowing
@@ -21,4 +21,4 @@ The developer, Kaze, was formed a month before the Japanese release, led by a fo
 
 ### The bottom line
 
-Skip it. Joe said not essential first: not a shmup fan, too chaotic and messy, and without the floating head and the lore it would blend into the background. The next voice agreed it was the right call and said no as well, and nobody argued for it. It is unforgettable and still not good enough for the list.
+Skip it. Joe said not essential first: not a shmup fan, too chaotic and messy, and without the floating head and the lore it would blend into the background. The next voice agreed it was the right call and said no as well. It is unforgettable and still not good enough for the list.

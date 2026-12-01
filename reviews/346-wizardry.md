@@ -1,6 +1,6 @@
 # 346 - Wizardry: Proving Grounds of the Mad Overlord
 
-Only Mike and Sean this time, which is a problem for a game that wants a party of six. Wizardry began on the Apple II in 1981 with wireframe 3D dungeons and monsters you could actually see, and the NES port is nearly that same game, now with music and colored walls. It was a pioneer in 1981. In 1990 it feels like a museum piece.
+Only Mike and Sean this time, which is a problem for a game that wants a party of six or seven. Wizardry began on the Apple II in 1981 with wireframe 3D dungeons and monsters you could actually see, and the NES port is nearly that same game, now with music and colored walls. It was a pioneer in 1981. In 1990 it feels like a museum piece.
 
 ### What works
 
@@ -21,4 +21,4 @@ The Digital Eclipse remake from May 2024 keeps the same skeleton and adds the au
 
 ### The bottom line
 
-Play it. Neither vote on the Essential Games List went to it. We both found the design sound and enjoyed pushing through, but we liked it mostly because it dates from 1981, not because it works as a 1990 NES game. With a version that has the map built in out there, we would not call it essential, but it is perfectly playable. If you try it, bring graph paper.
+Play it. Neither vote on the Essential Games List went to it. We both found the design sound and enjoyed pushing through, but Mike said it impressed him mostly because it dates from 1981, not because it works as a 1990 NES game. With a version that has the map built in out there, we would not call it essential, but it is perfectly playable. If you try it, bring graph paper.

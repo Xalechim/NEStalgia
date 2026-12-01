@@ -18,7 +18,7 @@ Double Dragon II opens by shooting Marion dead on the street, told in a slidesho
 
 ### Beyond the game
 
-The NES game isn't the arcade game: different levels, no two-enemy cap, and a villain named Willie with a gun. It also drops the brother twist from the first NES game, which we agreed was the right call. The PC Engine version has animated, voiced cutscenes with moving mouths.
+The NES game isn't the arcade game: different levels, no two-enemy cap, and a villain named Willie with a gun. It also drops the brother twist from the first NES game, which was called a little upsetting, though the first NES game gets written off as a side story and one host prefers it that way. The PC Engine version has animated, voiced cutscenes with moving mouths.
 
 ### The bottom line
 

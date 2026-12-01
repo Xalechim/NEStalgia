@@ -19,4 +19,4 @@ We came into Ninja Kid braced for another Bandai and Tose letdown after Tag Team
 
 ### The bottom line
 
-Skip it. Nobody called it Essential. Sean's argument was the plainest: if Super Mario Bros. is on the list and this is a lesser version, you play Mario instead. Two of the votes leaned toward Play it for now, as a unique try that beats Kung Fu, with the thought that it may slide to Skip it once we have played a couple hundred more games. Worth a look as a window into the year after Mario, and not much more.
+Skip it. Nobody called it Essential. Sean's argument was the plainest: if Super Mario Bros. is on the list and this is a lesser version, you play Mario instead. The lean toward Play it for now came as a unique try that beats Kung Fu, with the thought that it may slide to Skip it once we have played a couple hundred more games. Worth a look as a window into the year after Mario, and not much more.

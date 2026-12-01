@@ -1,6 +1,6 @@
 # 051 - Section Z
 
-Capcom's fifth NES game in our run is a side-scrolling shooter in which you play an astronaut in a jet pack, infiltrating a space station that turns out to be a secret base of the alien Balangul Empire. Takashi Nishiyama, the Trojan designer who went on to Street Fighter and then Fatal Fury at SNK, is back on it. It has the best control idea of any shooter we have played so far, and it is stretched far past what its ideas can carry.
+Capcom's fifth NES game in our run is a side-scrolling shooter in which you play an astronaut in a jet pack, infiltrating a space station that turns out to be a secret base of the alien Balangul Empire. Takashi Nishiyama, the Trojan designer who went on to Street Fighter and then Fatal Fury at SNK, is back on it. It has a really cool control idea, and it is stretched far past what its ideas can carry.
 
 ### What it gets right
 

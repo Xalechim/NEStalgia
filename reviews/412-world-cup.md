@@ -1,6 +1,6 @@
 # 412 - Nintendo World Cup
 
-The real 1990 World Cup averaged 2.2 goals a game and was famously defensive. Nintendo World Cup is five-on-five soccer with no fouls, no offsides and players who get knocked out and lie on the field. It is a Kunio-kun game from Technos Japan, the people behind the dodgeball game and River City Ransom, with the Famicom's high school story stripped out and 13 national teams swapped in. Sam and Joe were out, so this was just Mike and Sean.
+The real 1990 World Cup averaged 2.2 goals a game and was famously defensive. Nintendo World Cup is five-on-five soccer with no fouls, no offsides and players who get knocked out and lie on the field. It is a Kunio-kun game from Technos Japan, the people behind the dodgeball game and River City Ransom, with the Famicom's high school story stripped out and 13 national teams swapped in. This episode was just Mike and Sean.
 
 ### The fun parts
 

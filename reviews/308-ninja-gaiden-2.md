@@ -20,4 +20,4 @@ Ninja Gaiden II arrived just a year and two months after the first game, so for 
 
 ### The bottom line
 
-Essential. In this episode it stayed off the list: Joe voted yes, Mike and Sean voted no, and Sean cast the deciding vote after saying his main feeling while playing was frustration. Mike scored it an 8 against the original's 9. It was added later in Best of 1990. The Super Nintendo trilogy remake supposedly has worse controls.
+Essential. In this episode it stayed off the list: Joe voted yes, Mike and Sean voted no, and Sean cast the deciding vote after saying his main feeling while playing was frustration. Mike scored it an 8 against the original's 9. Mike floated revisiting it in the Best of 1990 episode if Joe wants to. The Super Nintendo trilogy remake supposedly has worse controls.

@@ -5,7 +5,7 @@ We assumed we would be hunting a cryptid and got the monster truck instead. Bigf
 ### What works
 
 - **Two modes feeding each other.** Top-down races earn the cash that helps in the side-scrolling events. It's an interesting structure, even if the execution isn't there.
-- **Side view feels more like a truck.** Bigger sprite, bounce and spring in the suspension. We liked it more than the overhead races, though not by much.
+- **Side view feels more like a truck.** Bigger sprite, bounce and spring in the suspension. The closer view makes that vertical bounciness easier to pull off than in the overhead races.
 - **The license.** Bigfoot is a real truck, started in 1975, and a game with his name on it put him in the same pantheon as Godzilla for kids at the time.
 
 ### What doesn't

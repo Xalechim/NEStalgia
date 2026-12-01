@@ -32,4 +32,4 @@ The manual describes secret characters that need two matching numbers in your sc
 
 ### The bottom line
 
-Not essential. Joe voted it onto the Essential Games List, because it is polished, accurate, and a game you can sit down and try to beat. The rest of us said no: it is a very good Zapper game, the best we have played by some opinions, but we do not think a Zapper game can be essential, and the genre had run its course. If you are a Zapper fan, it is a must-have.
+Not essential. Joe wanted to vote it onto the Essential Games List, because it is polished, accurate, and a game you can sit down and try to beat, and he expected to be the only one. The rest of us said no: it is a very good Zapper game, the best we have played by some opinions, but we do not think a Zapper game can be essential, and the genre had run its course. If you are a Zapper fan, it is a must-have.

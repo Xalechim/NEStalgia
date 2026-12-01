@@ -4,7 +4,7 @@ Bandai published it, Human Entertainment developed it, and nobody at the table c
 
 ### What works
 
-- **The banter.** Skipper and Gilligan chat as you play, a bit like the talking in A Boy and His Blob. Lines come out at random, so Gilligan will remark on the lovely scenery while the Skipper is flat on his back after a snake bite. It's accidentally funny, and it also warns you when time is low or you've wandered off without him.
+- **The banter.** Skipper and Gilligan chat as you play, a bit like the talking in A Boy and His Blob. Lines come out at random, so Gilligan will remark on the lovely scenery while the Skipper is flat on his back after getting knocked over by an enemy. It's accidentally funny, and it also warns you when time is low or you've wandered off without him.
 - **It feels like the show.** Compared to the Three Stooges game and its trivia and minigames, this is closer to playing through real episodes.
 - **The final boss.** It is an anatomically correct skeleton that attacks with a femur, in the same island screen as every other stage. We admired the commitment while wondering whether the headhunters should have gotten that fight.
 

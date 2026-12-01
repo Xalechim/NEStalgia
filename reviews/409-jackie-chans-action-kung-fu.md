@@ -1,6 +1,6 @@
 # 409 - Jackie Chan's Action Kung Fu
 
-Jackie Chan's Action Kung Fu is a 1990 side-scrolling action platformer in which a chibi Jackie rescues a sister he does not have (he has two half-siblings, neither named Josephine) from a wizard. Sam was out, so this was Mike, Sean and Joe. After a long run of games we had little good to say about, it was a pleasant shock.
+Jackie Chan's Action Kung Fu is a 1990 side-scrolling action platformer in which a chibi Jackie rescues a sister he does not have (he has two half-siblings, neither named Josephine) from a wizard. This episode was Mike, Sean and Joe. After a long run of games we had little good to say about, it was a pleasant shock.
 
 ### What makes it work
 

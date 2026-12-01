@@ -7,7 +7,7 @@ Dusty Diamond's All-Star Softball is a baseball game in a schoolyard costume. Mi
 - **The draft.** You choose from 60 players by looking at their faces, and the screen plays like picking sides in gym class. We built teams of freaks: sunglasses, vampires, purple skin, odd couples. The manual has stats for every player, and we mostly ignored them.
 - **Parks with their own rules.** Some have fences, some have a pool or a lake, and one lets a ball roll past the run line without a fence in sight, which makes inside-the-park home runs easier. Some players can climb a fence or swim after a ball. The first time one floated in mid-air we thought it was a bug. Others only fly at night, and some hit harder after dark.
 - **Low stress.** Striking out as a ragtag team of kids stings less than striking out as the Mets. It plays the way every NES baseball game plays, so we could pick it up with no manual.
-- **Five-round elimination.** You work through prebuilt teams toward the Amazons, who are undefeated according to the manual and, in our experience, never make a mistake. We liked a bite-sized run more than a 162-game season, and we have never finished one in any baseball game.
+- **Five-round elimination.** You work through prebuilt teams toward the Amazons, who are undefeated according to the manual and, in our experience, never make a mistake. We liked a bite-sized run more than a 162-game season, and a host admitted never finishing one in any baseball game.
 - **The little touches.** Players swing mops and caveman clubs, and getting hit by a pitch has a silly animation. The manual gives every character a bio, so Sid Savage can be your clutch guy.
 
 ### What doesn't

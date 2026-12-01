@@ -8,7 +8,7 @@ Punch-Out!! is the game everyone knows from clips, Smash Bros. and a movie cameo
 - **Tells.** Every fighter telegraphs his punch and you have to get in rhythm with him. We compared it to a shmup where every ship announces its attack, to Monster Hunter, and to the Colossi in Shadow of the Colossus. It's the closest thing to a boss rush the NES had given us.
 - **Less is more.** You can't walk around. You dodge, duck and throw jabs, body blows, hooks and an uppercut. After the clunky Ring King, the limits are why it works.
 - **One stamina system, many jobs.** Hearts drain when you miss, get hit or get blocked, and at zero you turn pink and can only dodge. It stops spamming and creates rallies. Between rounds, Little Mac's swollen eye tells you how you're doing.
-- **Personality.** Don Flamenco taunts you with a rose. King Hippo only takes damage when his mouth opens, and he stumped us for ages. Great Tiger starts teleporting in round two. Glass Joe is the unspoken tutorial, easy enough to teach every mechanic.
+- **Personality.** Don Flamenco taunts you with a rose. King Hippo only takes damage when his mouth opens, and he took some time to figure out. Great Tiger starts teleporting in round two. Glass Joe is the unspoken tutorial, easy enough to teach every mechanic.
 - **Hidden details.** Piston Honda's knockout cue is a pink audience member who ducks, and it went unnoticed for around twenty years. The cutscene music is "Look Sharp, Be Sharp," also heard in Raging Bull.
 
 ### Where it bites
@@ -22,4 +22,4 @@ Miyamoto designed the characters of the arcade original, and Koji Kondo's music 
 
 ### The bottom line
 
-In the episode, Sam called it essential right away, Joe came around once he thought about learning each boss, and Sean said it belongs because what we wanted were features, not fixes. We had it set at 50%, so it was in once two votes landed, and the three of us who voted were unanimous. We said we want to revisit that rule.
+In the episode, Sam called it essential right away, Joe called it one of the best games we've played because of how you learn each boss, and Sean said it belongs because what we wanted were features, not fixes. We had it set at 50%, so it was in once two votes landed, and the three of us who voted were unanimous. We said we want to revisit that rule.

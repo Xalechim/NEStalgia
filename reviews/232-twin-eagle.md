@@ -1,6 +1,6 @@
 # 232 - Twin Eagle
 
-SETA made this for Romstar in 1989, a vertical helicopter shmup about avenging Joe's brother. Mike and Sean played it without Joe, who was grieving, no doubt. It is slow, readable and forgiving, and we debated the plot a lot. We had a good time and still called it forgettable.
+Visco made this NES port of SETA's arcade game for Romstar in 1989, a vertical helicopter shmup about avenging Joe's brother. Mike and Sean played it without Joe, who was grieving, no doubt. It is slow, readable and forgiving, and we debated the plot a lot. We had a good time and still called it forgettable.
 
 ### What works
 

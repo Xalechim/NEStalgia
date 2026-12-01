@@ -1,6 +1,6 @@
 # 332 - Solstice: The Quest for the Staff of Demnos
 
-Solstice is an isometric puzzle-platformer about a wizard, Shadax, hunting six pieces of a staff through a 250-room castle. Mike, Sean and Joe were on this one. It sits at number 33 on MobyGames' NES list, and we came away thinking that is fair: a little cold, but clever, and we split on it.
+Solstice is an isometric puzzle-platformer about a wizard, Shadax, hunting six pieces of a staff through a 250-room castle. Mike, Sean and Joe were on this one. It sits at number 33 on MobyGames' NES list, and we came away thinking it is clever, though Mike found it dry, and we split on it.
 
 ### What works
 

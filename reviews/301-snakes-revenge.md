@@ -12,7 +12,7 @@ Snake's Revenge is a Metal Gear sequel with no Metal Gear on the box, and Kojima
 ### What doesn't
 
 - **Key cards.** There are eight, each opens only its own doors, and nothing labels which door wants which. We compared it to trying every key on a ring. A color code would have fixed it. A new card also has to be selected by hand, and that cost us about an hour.
-- **Enemies that ignore your work.** Leave a room by a different door and the guards designed to miss you spot you at once. We argued over whether clearing a building should be permanent, but we agreed the stealth and the punishment never find a balance.
+- **Enemies that ignore your work.** Leave a room by a different door and the guards designed to miss you spot you at once. We argued over whether clearing a building should be permanent, and one host wanted more harmony between the stealth and the punishment.
 - **The first boss.** Five soldiers in a flying V converge on you, and getting past them took exploits. One trick from a guide worked about one try in four, and we argued at length over whether it is a puzzle or just unfair.
 - **A bad start.** There are two doors at the front of the base, and the scene you need only triggers if you enter lower, behind a bush. We wandered around there for a long time.
 - **Menu overload.** Weapons and the truth gas live in a menu, so we barely used them. The truth gas mostly gave us lore, though interrogating guards raises your rank, which raises health and ammo.

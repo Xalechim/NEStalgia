@@ -1,6 +1,6 @@
 # 445 - Super Cars
 
-Super Cars is the first top-down racer on the NES, and a competent one with a good idea inside a repetitive shell. Mike and Sean carry this episode. Joe recorded it too, but his file was lost, so the episode was edited to stand without him. The game started on the Atari ST and Amiga, and the NES version is published by Electrobrain.
+Super Cars is the first top-down racer we have covered on the show, and a competent one with a good idea inside a repetitive shell. Mike and Sean carry this episode. Joe recorded it too, but his file was lost, so the episode was edited to stand without him. The game started on the Atari ST and Amiga, and the NES version is published by Electrobrain.
 
 ### What works
 
@@ -12,7 +12,7 @@ Super Cars is the first top-down racer on the NES, and a competent one with a go
 
 - **No sense of speed.** The camera stays locked on your car, so everything glides along at the same pace. It is worst when you are alone, far ahead or far behind, with nothing to chase. A camera leading in your direction would have helped.
 - **A new car is just a new color.** The fastest car in the game is the first car, painted white. The dealer also won't sell you anything worse than what you own.
-- **Missiles out of nowhere.** Front and rear missiles, one use each, in a game of manicured foliage and patio furniture. Only you can fire them, and nobody else attacks you. Steering rivals into oil puddles works better.
+- **Missiles out of nowhere.** Front and rear missiles, one use each, in a game of manicured foliage and patio furniture. Only you can fire them, and nobody else attacks you. Steering rivals into oil puddles is another way past them.
 - **Tracks blur together.** You get five laps to learn courses that differ mostly in where the right angles fall.
 - **Misleading numbers.** We first read the car stats as prices and mileage, and thought we could afford everything.
 

@@ -19,7 +19,7 @@ Joe was billed as our resident Dick Tracy expert, and his research turned out to
 
 ### Beyond the game
 
-The first case starts over a fake $20 bill, about $381 today. The first thing you see is Tracy at a desk, even though the movie's running point is that he never takes a desk job. A Game Boy version simplifies things, and the same year's Sega Genesis version lets you shoot into the background and has enemies who reload. We agreed we would want a Genesis the next day.
+The first case starts over a fake $20 bill, about $381 today. The first thing you see is Tracy at a desk, even though the movie's running point is that he never takes a desk job. A Game Boy version simplifies things, and the same year's Sega Genesis version lets you shoot into the background and has enemies who reload. Seeing it at a friend's house after playing the NES version, the argument went, would make you want a Genesis the next day.
 
 ### The bottom line
 

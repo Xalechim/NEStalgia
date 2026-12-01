@@ -29,4 +29,4 @@ ASC2 Entertainment made it, Acclaim published it, and it landed in North America
 
 ### The bottom line
 
-Not essential. Nobody voted it onto the Essential Games List. Sean, Joe and Sam called it a play it, for the curiosity: it is an eight-bit space simulator, and we admired the attempt. But it is not fun, only interesting and sometimes satisfying, and it is too clunky to be addictive. Mike was the harshest, finding little to like beyond a few seconds of combat, and said that with so many better space games to choose from he would not recommend it. If you are curious, turn off the lights and watch a playthrough.
+Not essential. Nobody voted it onto the Essential Games List. Sean and Sam called it a play it and Joe leaned that way, for the curiosity: it is an eight-bit space simulator, and we admired the attempt. But it is not fun, only interesting and sometimes satisfying, and it is too clunky to be addictive. Mike was the harshest, finding little to like beyond a few seconds of combat, and said that with so many better space games to choose from he would not recommend it. If you are curious, turn off the lights and watch a playthrough.

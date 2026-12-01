@@ -9,7 +9,7 @@ Rare's isometric snake platformer snuck up on us. Sean expected a title that "ju
 - **The shadow.** A crisp circle under you eases the height problem every isometric game has. It never saved a first jump, but it taught us what we could land on afterward.
 - **The attitude.** Toilet seats (we first took them for clams), stomping feet, bodybuilders, and a shark whose music ramps up the second you hit water. Mike had a Banjo-Kazooie flashback.
 - **Two players.** Joe played co-op and loved it: you combine your weight on the scale, and you shout at your partner to go eat more before you can climb.
-- **Controls that click.** Pressing down sends you down and to the right, which takes a while to rewire. We all ended up tilting the controller. After that it felt smooth, close to Marble Madness, and ahead of its time.
+- **Controls that click.** Pressing down sends you down and to the right, which takes a while to rewire. Tilting the controller to match the screen helped. After that it felt smooth, close to Marble Madness, and ahead of its time.
 
 ### What gets in the way
 

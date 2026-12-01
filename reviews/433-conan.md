@@ -21,4 +21,4 @@ One critic called it the worst NES title, another called it platforming at its w
 
 ### The bottom line
 
-Skip it. Joe said certainly not essential, since it feels bad to move and fight, and Sean said it may be one of the worst games he has played. All of us said no, so it earned no votes at all. We put it next to Advanced Dungeons and Dragons for the bottom of the system, and told Conan fans to read the manual and nothing else.
+Skip it. We called it certainly not essential, since it feels bad to move and fight, and one of the worst games on the system. The vote was unanimous, so it earned no votes at all. We put it next to Advanced Dungeons and Dragons for the bottom of the system, and told Conan fans to read the manual and nothing else.

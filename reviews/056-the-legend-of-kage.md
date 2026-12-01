@@ -5,7 +5,7 @@ Taito developed this one themselves, with no Micronics helping, and it was an ar
 ### What it gets right
 
 - **The first level looks great.** The forest with the storm and the lightning has the best trees we had seen on the NES so far. Everything after it is pretty basic.
-- **The movement is good.** You run smoothly, and the jump is the best part of the game. You rocket up two and a half screens over a tree, and you can grab it and climb. It feels like slow-motion moon gravity, which suits the dream we keep insisting this is.
+- **The movement is good.** You run smoothly, and the jump is a standout and really fun. You rocket up two and a half screens over a tree, and you can grab it and climb. It feels like slow-motion moon gravity, which suits the dream we keep insisting this is.
 - **Different goals per stage.** Like Ninja Kid, the levels ask different things of you. One has a kill counter, one is a climb to the top with a big blinking arrow, and a later one makes you kill a butterfly before any enemy can be hurt.
 - **Power-ups with a payoff.** The crystal balls turn you green, which works like a mushroom and gives you a hit of protection, then orange with a bigger shuriken. Another orb gives an extra life. The scroll makes Kage meditate while lightning drops every nearby enemy dead, which is eerie and good for points.
 - **The artwork around it.** The Japanese art is very cinematic, and some of it looks like movie posters.
@@ -31,4 +31,4 @@ We spent a while on why Taito keeps landing flat when Capcom and Konami do not. 
 
 ### The bottom line
 
-Skip it. All voted no, so it stays off the Essential Games List. It is not janky, and we did not all enjoy it equally, but it is forgettable. Asked whether we would rather play it or Ninja Kid, we split, and Ninja Kid won more than it lost. If you have never played it by now, this will not be the moment you find a new favorite.
+Skip it. All voted no, so it stays off the Essential Games List. It is not janky, and we did not all enjoy it equally, but it is forgettable. Asked whether we would rather play it or Ninja Kid, the answers leaned Ninja Kid, with Joe calling it a toss-up and Sean picking Ninja Kid outright. If you have never played it by now, this will not be the moment you find a new favorite.

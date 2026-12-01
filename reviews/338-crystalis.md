@@ -11,7 +11,7 @@ SNK's Crystalis wakes you from cryogenic sleep in a world wrecked by a 1997 nucl
 
 ### Where it falters
 
-- **Grinding.** Enemies take no damage at all if you're underleveled, and some areas just refuse you. A training-house fight early on left us convinced we'd lose three times before it let us win.
+- **Grinding.** Enemies take no damage at all if you're underleveled, and some areas just refuse you. A training-house fight early on kept beating us until we leveled up, and the rumor is you can't win the first three tries.
 - **Swapping swords** means menus on a console with too few buttons. Different enemies in one spot are immune to different elements, so you stop and cycle.
 - **Accidental charges.** Hold the button a hair too long and you spend MP on a third charge you didn't want.
 - **The caves.** They look the same apart from color, they wind in right angles, and the answer to a bad one seems to be a longer one. The statue you need is a square you simply stumble onto.

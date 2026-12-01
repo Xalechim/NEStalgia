@@ -14,7 +14,7 @@ NARC might be the weirdest edutainment entry yet, and we said that with a straig
 - **The shooting feels great, for a while.** Hold the button for the machine gun, tap for a rocket. The music is driving action stuff, though the sound effects clash with it.
 - **One button, two jobs.** A tap jumps and a press crouches, and a jump that turns into a crouch hurts. We would have put the rocket on A and B together.
 - **Everything arrives at the start.** You have the best weapon in level one, so nothing builds. A riot shield or shotguns would have given the run shape.
-- **A straight line.** It scrolls like a beat-em-up, with a little depth to walk around enemies. Bullets are slow enough to watch coming, and the Narc Mobile driving bits are the weakest part.
+- **A straight line.** It scrolls like a beat-em-up, with a little depth to walk around enemies. Bullets are slow enough to watch coming, and the Narc Mobile driving bits kind of suck.
 - **Short.** The long play runs just over 19 minutes, which we called an awesomely red flag.
 
 ### Beyond the game

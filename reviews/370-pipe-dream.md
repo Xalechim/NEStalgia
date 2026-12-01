@@ -1,6 +1,6 @@
 # 370 - Pipe Dream
 
-Pipe Dream takes about five seconds to understand, and the box says it takes a lifetime to get good at. Mike, Sean and Joe were on this one, and we came to it from different places: Sean from childhood Windows computers (where it was Pipe Mania), the rest of us through Bioshock's hacking minigame.
+Pipe Dream takes about five seconds to understand, and the box says it takes a lifetime to get good at. Mike, Sean and Joe were on this one, and we came to it from different places: Sean from childhood Windows computers (where it was Pipe Mania), Mike through Bioshock's hacking minigame.
 
 ### What works
 

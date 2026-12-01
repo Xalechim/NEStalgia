@@ -15,7 +15,7 @@ Mega Man 3 is Capcom's third NES entry in as many years, with eight new Robot Ma
 - **Doc Robot padding.** Eight bosses in remixed versions of stages you already beat, some with near-identical layouts. We'd rather have had four new stages.
 - **Break Man.** The whistle is great, but the fight is slide under him and shoot, and it returns unchanged.
 - **Ammo lost on death.** Spent weapon energy stays spent, which we didn't like. Passwords also stop saving once you reach the Wily stretch.
-- **Bees and the Yellow Devil.** The bee drop can't be dodged, so we took the hit. Mike's run ended at the Yellow Devil, where hitboxes seemed bigger than the sprite and a turn-around input could get eaten.
+- **Bees and the Yellow Devil.** The bee drop can't be dodged, so we took the hit. Sean's run ended at the Yellow Devil, where hitboxes seemed bigger than the sprite and a turn-around input could get eaten.
 
 ### Beyond the game
 

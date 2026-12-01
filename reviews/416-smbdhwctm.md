@@ -4,8 +4,8 @@ This is a cartridge episode, our third trip through Super Mario Bros. Mike, Sean
 
 ### The cartridge
 
-- **Mario and Duck Hunt, we already have an opinion on.** We opened by asking if anyone wanted to controversially pull Super Mario Bros. off the Essential Games List, and nobody did. Duck Hunt is still the NES game we boot up most in real life, because it is so easy to fire up on a CRT.
-- **Track Meet is the weak link.** We never liked it or its clones, and we barely remembered it. It is also the third time we have discussed it, since it began as Stadium Events, which now sells for around $25,000 complete in box before it was pulled and renamed.
+- **Mario and Duck Hunt, we already have an opinion on.** We opened by asking if anyone wanted to controversially pull Super Mario Bros. off the Essential Games List, and nobody did. Duck Hunt is still the NES game one host plays most in real life, because it is so easy to fire up on a CRT.
+- **Track Meet is the weak link.** One host never liked it or its clones, and we barely remembered it. It is also the third time we have discussed it, since it began as Stadium Events, which now sells for around $25,000 complete in box before it was pulled and renamed.
 - **The bundle is the point.** This was the pack-in for the Power Set: NES, two controllers, a Zapper and a Power Pad, retailing at $179, about $455 in 2026. Our guess is Nintendo had Power Pads to clear out. The earlier Action Set had no Power Pad.
 
 ### How the bundles compare

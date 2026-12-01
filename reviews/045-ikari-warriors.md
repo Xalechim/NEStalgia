@@ -5,7 +5,7 @@ Ikari Warriors is our first SNK game on the NES, though SNK didn't handle the po
 ### What it gets right
 
 - **Vehicles and set pieces.** Tanks and a helicopter show up along the way, and you can walk through water. A river with a bridge gives you a real choice: cross in the tank, or climb out and wade as a soldier. Hidden mines were something Commando never had.
-- **Two players at once.** Both of you share the screen, which beats Commando's take-turns approach, and lives aren't shared, so a weak partner doesn't drag you down. Running someone over in the tank got a cheer. Playing it together was clearly the better way to take on an army.
+- **Two players at once.** Both of you share the screen, which beats Commando's take-turns approach, and lives aren't shared, so a weak partner doesn't drag you down. Running someone over in the tank was a nice touch. Playing it together was clearly the better way to take on an army.
 - **The tank is the fun part.** You can stop, aim, and move again to control which way you shoot. We kept saying a tank-only game would have been better.
 - **Scale.** There are only two areas, but each is about as long as a full Super Mario Bros. run, going from jungle and swamp to a cramped base. We admired the idea of crossing one huge level, even though nobody got far.
 - **An intro cut scene,** which the NES hasn't given us much of.

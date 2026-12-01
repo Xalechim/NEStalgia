@@ -18,7 +18,7 @@ We expected a game set inside a carnival fun house. Fun House is actually a Fox 
 
 ### Beyond the game
 
-The manual opens with "You're trapped in the Fun House," warns you to avoid exposure to water, and tells you to switch the console off before inserting the cartridge. We also all admitted we had never done that, which turned into a shared moment of dread. Real Time Associates is the most corporate-sounding developer name we could think of, and the show was only about two months from cancellation. We wondered if it began as a game looking for a license.
+The manual opens with "You're trapped in the Fun House," warns you to avoid exposure to water, and tells you to switch the console off before inserting the cartridge. Two hosts admitted they had never done that, which turned into a shared moment of dread. Real Time Associates is the most corporate-sounding developer name we could think of, and the show was only about two months from cancellation. We wondered if it began as a game looking for a license.
 
 ### The bottom line
 

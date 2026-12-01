@@ -22,4 +22,4 @@ There were no sequels, which surprised us because the game is solid. The generic
 
 ### The bottom line
 
-Skip it. Nobody voted it onto the Essential Games List. We were both impressed by the presentation, and Sean even debated an Essential vote, which rarely crosses his mind anymore. But the game is short and its high points, like finally downing a rival jet, happen about three times. Sean landed on Play it, and said a Captain Skyhawk 2 might be essential. NES fans should check it out, but it is not enough to recommend to a general audience.
+Play it, but it is not essential. Nobody voted it onto the Essential Games List. We were both impressed by the presentation, and Sean even debated an Essential vote, which rarely crosses his mind anymore. But the game is short and its high points, like finally downing a rival jet, happen about three times. Sean landed on Play it, and said a Captain Skyhawk 2 might be essential. NES fans should check it out, but it is not enough to recommend to a general audience.

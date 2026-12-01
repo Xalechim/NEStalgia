@@ -14,7 +14,7 @@ Popeye is our first licensed game, and it is a Miyamoto itch finally scratched. 
 - **It is a collect-a-thon with no adventure.** Hearts, then music notes, then the letters of HELP that build a ladder you never actually need to climb. Once you have them all, you win. We mostly ignored the extras and just collected our way through the first three stages.
 - **Little explanation.** We had to piece together what the shrub was and why a ladder kept growing.
 - **Not much danger.** The timer after the collectibles hit the water is so generous that we hung around the bottom of the screen anyway.
-- **The Sea Hag.** Loop back to the first stage and she shows up dropping skulls that fall to your platform. Add bottles and an unpredictable Bluto and the difficulty jumps out of nowhere, nothing like the gradual ramp in the Donkey Kong ports. We didn't get far past the fourth round.
+- **The Sea Hag.** Loop back to the first stage and she shows up dropping skulls that fall to your platform. Add bottles and an unpredictable Bluto and the difficulty jumps out of nowhere, nothing like the gradual ramp in the Donkey Kong ports. We stalled somewhere between the fourth and seventh rounds.
 - **Popeye doesn't feel like Popeye.** He should be punching constantly and powered by spinach. Here the spinach is an afterthought. We also felt the game looks old-fashioned even for the NES.
 
 ### Beyond the game

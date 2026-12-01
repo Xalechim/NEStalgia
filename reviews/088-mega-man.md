@@ -14,11 +14,11 @@ Mega Man is the first game in this run that felt like it came out of nowhere wit
 
 ### Where it's rough
 
-- **The Magnet Beam.** You can only get it by going back to Elec Man's stage after beating Guts Man, and the game never tells you. It's in the manual, on page one, under the "helpful game playing hints". We all missed it on our own, and once we found it, it turned out to be so strong it can skip half the game.
+- **The Magnet Beam.** You can only get it by going back to Elec Man's stage after beating Guts Man, and the game never tells you. It's in the manual, on page one, under the "helpful game playing hints". We all missed it on our own, and once we found it, it turned out to be so strong it can skip platforms and falling sections.
 - **Ladders and cheap spots.** Getting hit on a ladder drops you back down, and the enemies on the sides keep coming. Disappearing-platform sections punish you for a single frame. Enemies respawn the moment you scroll slightly off screen, which undercuts the whole idea of careful placement.
 - **Pause and weapon switching.** Swapping weapons goes through the Start menu, which stops the action and discourages you from using more than a couple. We also hoarded weapons for bosses, which is the wrong instinct.
 - **A cheat anyone can find.** Hit Select to pause on the frame a hit lands and you can tap it to register extra hits, so a boss can fall in a single blow. Once you know, it's hard to stop.
-- **The Wily Fortress.** It's four hard stages in a row with no way back to level select, and the game has a few too many repeat bosses. Cut Man and Elec Man show up again in plain square rooms, with a trap door and no ceremony. The Yellow Devil takes about seven dodges of a dozen pieces, and you restart the whole level after you lose.
+- **The Wily Fortress.** It's four hard stages in a row, and the game has a few too many repeat bosses. Cut Man and Elec Man show up again in plain square rooms, with a trap door and no ceremony. The Yellow Devil takes about seven dodges of a dozen pieces, and you restart the whole level after you lose.
 - **Weapon balance.** We rarely used Bomb Man's or Guts Man's weapons, and the bomb is only good against big enemies.
 
 ### Beyond the game

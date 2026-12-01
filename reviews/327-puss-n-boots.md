@@ -14,7 +14,7 @@ Mike, Sean and Joe played this one. Pero is the Puss in Boots of Toei's Japanese
 - **Almost no resistance.** Hits don't push you back, enemies walk their own routes, and Pero shrugs off damage until the bar empties. The boots you collect play no part in the story.
 - **Very short.** Seven stages, each about the length of a Super Mario Bros. level, and you can finish in under 30 minutes. It felt like someone's first game.
 - **Open doors you can't enter.** Some doors work and some don't, and they look the same.
-- **The final boss.** Everything is easy until several figures arrive at once, one touch drains your whole health bar, and you have to take out the one on the left before you can hit the others. Videos we found showed the same fight. Then the Statue of Liberty's crown does something to a celebrating Pero that we won't describe.
+- **The final boss.** Everything is easy until several figures arrive at once, one touch drains your whole health bar, and you have to take out the one on the left before you can hit the others. Videos we found were mixed: one showed the bosses coming one at a time, another showed the same fight we got. Then the Statue of Liberty's crown does something to a celebrating Pero that we won't describe.
 
 ### Where it might fit
 

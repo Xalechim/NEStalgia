@@ -12,7 +12,7 @@ Déjà Vu puts you in a bathroom stall in 1941 Chicago as private investigator A
 ### Where it bites
 
 - **Soft locks.** The cab only takes quarters. You start with seven and a $20 bill nobody will break, so Sean got stranded in a neighborhood with no way to get more, having never saved. He called that a cardinal adventure game sin, and Shadowgate didn't commit it.
-- **Guess and check.** Dying if you enter a certain room before taking the right medicine, or having to know which items to dump in the sewer, felt unfair. The desk with no visible drawers, and the wine bottle you must hit instead of take, sent us to a guide.
+- **Guess and check.** Dying if you enter a certain room before taking the right medicine, or having to know which items to dump in the sewer, felt unfair. The desk with no visible drawers sent Mike and Joe to a guide, and the wine bottle you must hit instead of take made Sean give up on that route.
 - **Small annoyances.** The move screen's blue squares are confusing, the game scolds you for walking into a closed door, and buying bullets means a separate take for each one. We wanted a "please" verb, since "take" sounds like stealing.
 
 ### The bottom line

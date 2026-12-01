@@ -11,7 +11,7 @@ Konami made this sequel to Track and Field, with 16 events plus a few exhibition
 
 ### What doesn't
 
-- **The button mashing.** The power meter never got close to full except in hammer throw. Freestyle swimming was brutal: beating the opponent twice was still slower than the qualifying time.
+- **The button mashing.** The power meter almost never filled, with hammer throw one of the few events where it got close. Freestyle swimming was brutal: beating the opponent twice was still slower than the qualifying time.
 - **Taekwondo is jank.** Hit the straight middle kick over and over and you win, and the knockdowns come with almost no feedback.
 - **High dive.** It looks like you are spasming and belly flopping, and it is hard to tell what earns points.
 - **Sixteen control schemes.** You keep checking the manual, and the game won't let you pause to do it between events.

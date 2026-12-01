@@ -12,7 +12,7 @@ Conquest of the Crystal Palace is a side-scrolling action platformer from Quest,
 
 ### What doesn't
 
-- **Zap.** You summon him from the item screen and recall him by cycling the menu again. Mike found him useful; Sean mostly saw a dog running into traffic, with no boss health meter and little hit feedback to tell.
+- **Zap.** You summon him from the attack screen and recall him by cycling the menu again. Mike found him useful; Sean mostly saw a dog running into traffic, with no boss health meter and little hit feedback to tell.
 - **The first boss.** A ground enemy powers a lightning bird that dive-bombs with no rhythm, so you need a pixel-perfect jump four or five times. It took far longer than the level before it.
 - **The spider boss.** Spiders pop out from anywhere with no warning. We called it the worst boss in the game.
 - **Falling lava and water.** Half the final level is waiting for lava to stop falling. That's patience, not challenge.

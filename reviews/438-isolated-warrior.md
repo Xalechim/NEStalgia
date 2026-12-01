@@ -12,7 +12,8 @@ A title like Isolated Warrior sounded to us like a pandemic diary, and we prefer
 ### Why it plays rougher than it looks
 
 - **You can't turn.** Max always faces forward but still walks, with diagonal sprites to match. Joe could not shake the feeling that he should be able to turn toward enemies at his side.
-- **Hit detection and a cramped screen.** Some enemies only get hit while you're airborne, and bosses move between ground and air. There is almost no time when the whole screen is yours, and an invisible wall can drop you into a pit mid-jump.- **Pitfalls and speed.** Platforming over pits against a slow scroll feels bad, and the speed ramps up on the hovercraft, the motorcycle and the collection bonus stages, leaving you jumping pits that are off screen.
+- **Hit detection and a cramped screen.** Some enemies only get hit while you're airborne, and bosses move between ground and air. There is almost no time when the whole screen is yours, and an invisible wall can drop you into a pit mid-jump.
+- **Pitfalls and speed.** Platforming over pits against a slow scroll feels bad, and the speed ramps up on the hovercraft, the motorcycle and the collection bonus stages, leaving you jumping pits that are off screen.
 - **Plain power-ups.** A laser and a spread, leveled by W and L pickups. We thought it a spectacle first and game design second.
 - **Odd details.** Max shouts "intermission" between levels, the final boss looks like a Gundam villain of the week, and the game ends by revealing it was a book.
 

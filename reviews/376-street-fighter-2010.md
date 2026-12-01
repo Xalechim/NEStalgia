@@ -1,6 +1,6 @@
 # 376 - Street Fighter 2010: The Final Fight
 
-Street Fighter 2010 is only the second Street Fighter game, and it is not a fighting game. It is a sci-fi action platformer where Ken has become a scientist, his partner Troy has been murdered, and a substance called cyboplasm has been stolen. Mike, Sean and Joe were on this one. We had all heard it was bad, and we came away pleasantly surprised.
+Street Fighter 2010 is only the second Street Fighter game, and it is not a fighting game. It is a sci-fi action platformer where Ken has become a scientist, his partner Troy has been murdered, and a substance called cyboplasm has been stolen. Mike, Sean and Joe were on this one. Mike had heard it was bad, and we all came away pleasantly surprised.
 
 ### What works
 
@@ -14,7 +14,7 @@ Street Fighter 2010 is only the second Street Fighter game, and it is not a figh
 - **You start with your hands tied.** Ken has little range, his shots die early, and there is no practice mode to learn his moves before you are in a fight. The targets hit hard.
 - **The auto-scrollers.** The first one wants you hugging the right wall when the screen starts, and if you aren't you get crushed. A few moments are only beatable if you already know what is coming.
 - **Two timers.** The portal has a timer and the level has its own, and we lost runs to a clock we didn't know was there. We never figured out what a timer adds.
-- **Sand.** The sand planet's boss is three of them, plus a snake-shark that jumps out of the ground, on floor that never stays level. We stalled there.
+- **Sand.** The sand planet's boss is three copies of the first boss, plus a snake-shark that jumps out of the ground, on floor that never stays level. We stalled there.
 
 ### Worth knowing
 

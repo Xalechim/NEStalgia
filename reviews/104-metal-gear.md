@@ -20,7 +20,7 @@ Metal Gear is one of the first stealth games ever made, and on the NES it is a p
 
 ### Beyond the game
 
-Kojima disowned this port. It was built by another Konami division from the MSX2 code in about three months, and the staff were told to make it as different as possible. There is no Metal Gear in it at all. We all want to play the MSX version. The NES game sold over a million copies, which brought us Snake's Revenge.
+Kojima disowned this port. It was built by another Konami division from the MSX2 code in about three months, and the staff were told to make it as different as possible. There is no Metal Gear in it at all. The MSX version fixes most of what we complained about, and it is the one we would point people to. The NES game sold over a million copies, which brought us Snake's Revenge.
 
 ### The bottom line
 

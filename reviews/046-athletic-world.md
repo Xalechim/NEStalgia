@@ -4,7 +4,7 @@ Athletic World is a problem for a show like ours, because the game is really the
 
 ### The honest part
 
-We bought two Power Pads, one from eBay. Both arrived half broken: some pads registered inputs and some didn't, even after trying an emulator, which made the games impossible. Joe ended up watching videos, and Sean played with keyboard keys, which he described as being a puppet master with his fingers. So this review comes with an asterisk, and we put one on our votes too. We also put out a call for anyone with a working Power Pad, and promised not to steal it.
+We bought two Power Pads, at least one from eBay. Both arrived half broken: some pads registered inputs and some didn't, even after trying an emulator, which made the games impossible. Joe ended up watching videos, and Sean played with keyboard keys, which he described as being a puppet master with his fingers. So this review comes with an asterisk, and we put one on our votes too. We also put out a call for anyone with a working Power Pad, and promised not to steal it.
 
 ### What it gets right
 
