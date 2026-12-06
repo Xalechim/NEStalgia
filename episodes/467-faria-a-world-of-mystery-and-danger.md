@@ -1,6 +1,6 @@
 # 467 - Faria: A World of Mystery and Danger!
 
-- "The king's daughter has been kidnapped, the kingdom is cursed, and the only hero who can save it just woke up at the inn with no sword."
+- Slash your way through a relentless onslaught of bloodthirsty monsters!
 
 &nbsp;
 
