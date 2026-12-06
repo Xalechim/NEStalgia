@@ -26,20 +26,19 @@
 
 ## II. What Makes It Stand Out
 
-- Random encounters that turn into action fights
+- Random encounters that turn into action fights (Just like Little Ninja Brothers)
   - You walk the overworld like a Dragon Quest game. When an enemy shows up, the screen cuts to a small battlefield and you dodge and swing in real time. Wikipedia says dungeons use the same window you navigate in, and the overworld sends you to a separate battle screen. (HG101, Wikipedia)
   - You attack with a sword or with projectile weapons, including bombs and a bow and arrows. They all work about the same. (HG101, Wikipedia)
 - A female hero the American release tried to hide
   - The Japanese box shows a chibi-style female warrior in what HG101 calls an armored aerobics outfit. Nexoft removed every mention of the character's gender from the American manual and put a helmeted knight on the box instead.
   - The player sprite gives nothing away, and HG101 says it looks like Adol from Ys. The first clue is when the king says he would have offered the princess's hand, but cannot, because the hero is a woman.
-  - HG101 links to a podcast by the writer, MisanthroPlay, which goes deeper into the game's gender themes.
 - Invisible monsters
   - Invisible enemies show up early, throw projectiles and cause touch damage, and you cannot see them until you get a special pair of glasses around the halfway point.
   - The first time it happens, you may think the only option is to run, and running has a penalty.
 - Running away costs you
   - You can always escape a fight, but each escape randomly takes away some gold, experience, items or even equipment. One reviewer lost a piece of chainmail that way. (HG101, HonestGamers)
 - Caves that need a flashlight
-  - Caves use the overworld engine, but they are pitch black. You need a flashlight and a battery, and the light covers only a tiny area. If the battery dies or you lose the flashlight, you need a Flash Ball to get out, or you may have no option but to die. (HG101)
+  - Caves look like the overworld, but they are pitch black. You need a flashlight and a battery, and the light covers only a tiny area. If the battery dies or you lose the flashlight, you need a Flash Ball to get out, or you may have no option but to die. (HG101)
 - Hidden walls
   - Some dead ends hide a passage behind a wall that looks the same as every other wall. You find it by striking every wall in every dead-end room. (HG101)
 - A very odd sense of humor
@@ -70,7 +69,7 @@
 - The tedious parts and the unfair parts
   - HG101 says it is tedious at the best of times and downright unfair at others, and that the false walls only drag out a game already at a snail's pace. The writer says you would be better off looking up an FAQ.
 - The twist that changes the hero
-  - The hero is a woman for most of the game, and in the ending turns out to be a prince. That is a big swing for a late-80s action RPG, though the story is otherwise minimal, with no real characters to speak of. (Wikipedia, HG101)
+  - You fought the wizard before, but he is a gender changing wizard and he made you a woman.
 - A game with no explanation
   - A new game opens with an old man talking about a prophecy, a flash of lightning and a storm. Then months pass and you wake up in an inn. Who is she? What is she doing there? HG101's answer is "who knows."
 
@@ -107,27 +106,6 @@
 ## VIII. Sequels, Spinoffs and Comparison Games
 
 - There was no sequel and no spinoff. The game appears only on the NES and the Famicom, with no ports or remakes.
-- Modern comparison games
-  - Undertale (Toby Fox, September 15, 2015, Windows and macOS)
-    - A role-playing game where random encounters drop you onto a small battle screen and you dodge attacks in real time.
-    - What it shares: the encounter-then-dodge structure, and a sense of humor that is deliberately odd.
-    - How they differ: Undertale lets you spare enemies and builds its whole story around that, while Faria asks you to hack through them.
-    - A moment to point at: any early encounter, where the screen changes and you have to dodge, to compare to the caterpillar princess.
-  - Moonlighter (Digital Sun, May 29, 2018, Windows and consoles)
-    - An action RPG where you explore dungeons for loot and then run a shop.
-    - What it shares: a loop of money, shops and dungeon trips, with real-time fighting.
-    - How they differ: Moonlighter makes the shop the second half of the game, and Faria uses it just to buy a sword.
-    - A moment to point at: the dungeon run where you decide whether to leave with what you have, which echoes Faria's escape penalty.
-  - Hyper Light Drifter (Heart Machine, March 31, 2016, Windows and consoles)
-    - A top-down action game with sword combat in a wordless world.
-    - What it shares: real-time swordplay and almost no explanation of who you are or why you are there.
-    - How they differ: Hyper Light Drifter is tight and polished, and Faria is slow and punishing.
-    - A moment to point at: the opening of each game, a character dropped in with no context.
-  - Ys VIII: Lacrimosa of Dana (Nihon Falcom, 2016, PlayStation Vita and PlayStation 4)
-    - HG101 says Faria's player sprite resembles Adol from the Ys series, so this is a natural comparison.
-    - What it shares: an action RPG from the same era of Japanese games, with a silent adventurer who walks into a fight.
-    - How they differ: Ys has gotten faster and more polished with every game, and Faria never got a follow-up.
-    - A moment to point at: any early fight in the Ys game, compared with the invisible monsters in Faria.
 
 ## IX. Essential Games List
 
