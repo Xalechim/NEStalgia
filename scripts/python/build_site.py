@@ -1404,7 +1404,7 @@ def main():
 {up_next_html()}
 <h2>Search the show</h2>
 <div id="search"></div>
-<script>window.addEventListener("DOMContentLoaded",function(){{new PagefindUI({{element:"#search",showImages:false,showSubResults:false,resetStyles:false}});}});</script>
+<script>window.addEventListener("DOMContentLoaded",function(){{new PagefindUI({{element:"#search",processTerm:function(t){{t=t.replace(/"/g,"").trim();return t?'"'+t+'"':t;}},showImages:false,showSubResults:false,resetStyles:false}});}});</script>
 <h2>Latest episodes</h2><div class="grid">{latest}</div>
 <p style="margin-top:20px"><a class="btn" href="{BASE}/episodes/">Browse all episodes</a>
 <a class="btn alt" href="{BASE}/years/">NES games by year</a>
@@ -1414,7 +1414,7 @@ def main():
 
     # Search page
     body = f"""<h1>Search</h1><p class="lede">Search every episode's description, show notes and transcript.</p><div id="search"></div>
-<script>window.addEventListener("DOMContentLoaded",function(){{new PagefindUI({{element:"#search",showImages:false,resetStyles:false}});}});</script>"""
+<script>window.addEventListener("DOMContentLoaded",function(){{new PagefindUI({{element:"#search",processTerm:function(t){{t=t.replace(/"/g,"").trim();return t?'"'+t+'"':t;}},showImages:false,resetStyles:false}});}});</script>"""
     write("search/index.html", page("Search · NEStalgia", body, "/search/", search=True, current="search"))
 
     # About
