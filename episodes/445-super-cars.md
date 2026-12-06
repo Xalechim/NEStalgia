@@ -45,6 +45,3 @@
 - Super Cars II followed in 1991, but only on Amiga, Atari ST, and PC, no NES release
 - A Super Cars III eventually appeared on PC alone in 1996, well outside the NES's lifespan
 - So the North American NES release was a dead end for the series Nobody who played this cartridge ever got an NES follow-up, sequel or otherwise
-
-## VII. Essential Games List Vote
-

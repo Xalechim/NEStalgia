@@ -78,9 +78,3 @@
   - Data East built an arcade RoboCop 2 in 1991, a belt-scrolling brawler with separate buttons for shooting left and right. HG101 calls it fun but shallow, and The One called it an uninspired follow-up. It charted as the 24th most successful table cabinet in Japan in April 1991.
 - Comparison games
   - RoboCop (NES): the direct predecessor, worth playing back to back just to hear how different the two design philosophies are. Batman (NES, Sunsoft): the counterexample, a licensed 1989 movie tie-in that is genuinely excellent. Darkman or Dick Tracy (NES): Ocean-adjacent licensed titles from the same window that show the house style.
-
-## VIII. Essential Games List Vote
-
-- Case against Essential
-  - The central mechanic hides its own win condition from you, and no amount of RoboCop affection survives failing a level for a reason the game never showed you.
-  - Supporting points: The arrest mechanic fights the shooting mechanic on purpose and neither one wins. Contemporary reviewers flagged the controls in 1991, so this is not hindsight. If you want a good RoboCop 2, the Spectrum and Amiga versions are the ones that won awards, and neither is on this console.

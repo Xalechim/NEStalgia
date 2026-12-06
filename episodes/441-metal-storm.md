@@ -54,12 +54,3 @@
 
 - No true sequel, but there is a "director's cut" There was never a Metal Storm 2. The closest thing is the Japanese Famicom version, Jūryoku Sōkō Metal Storm, or "Gravity Armor Metal Storm," which arrived more than a year after the US release. (Wikipedia / The Cutting Room Floor) It is the more complete build: a full intro cinematic, extra dialogue, the correct white mech, a tweaked gravity-flip input, and an even nastier stage 6 with electric barriers on the ceiling and floor. The 2019 reissue is a translation of this version. (Hardcore Gaming 101 / Wikipedia)
 - Japan added the "Gravity Armor" subtitle because an executive felt the plain name "Metal Storm" did not convey what the game actually was, according to pixel artist Kiyoshi Utata. (The Cutting Room Floor)
-
-## VII. Essential Games List Vote
-
-- Case for Essential
-  - It is one of the most technically jaw-dropping games on the NES, with depth effects the hardware was never built to do.
-  - The gravity flip is a genuinely original idea, and unlike its peers the whole game commits to it, with level and boss design to match.
-  - It is tough but fair.
-- Case against Essential
-  - One-hit deaths and the shield-wipes-your-weapon rule can feel harsh.

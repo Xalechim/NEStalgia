@@ -101,8 +101,3 @@
 - The rights went on a long journey anyway
   - Sculptured Software went to Acclaim, and the game's ownership eventually landed with Throwback Entertainment and then Piko Interactive.
   - It resurfaced in 2023 on the Evercade in Piko Interactive Collection 3 and on the Atari Gamestation Pro.
-
-## IX. Essential Games List Vote
-
-- Enormous maps, a single hidden key per level, respawning enemies, no score, one boss in six levels. There is very little to do and a lot of ground to cover doing it.
-  - Supporting: if the point is to understand the man-and-machine idea, Blaster Master is right there and it is one of the best games on the system.
