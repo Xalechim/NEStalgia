@@ -28,9 +28,20 @@
 - Ten islands, four rounds each
   - Each island has its own theme, and every island has four rounds. A map screen shows the islands before each one. Later islands are harder, with much faster enemies. (Wikipedia)
 - Power-ups
-  - They make you faster, make your rainbows faster, and increase how many rainbows you can make at once. (Wikipedia)
+  - They make you faster, make your rainbows faster, and increase how many rainbows you can make at once. [(Wikipedia)](https://gamefaqs.gamespot.com/nes/587160-rainbow-islands/faqs/61873)
 - Diamonds and secret rooms
-  - Collect seven small diamonds of different colors on an island, then finish the round and you earn a big diamond. Small diamonds come from enemies killed by a rainbow dropped from above, or from special items. Collect them in the right order and you unlock a secret room at the end of the island with a permanent power-up. (Wikipedia)
+  - Collect seven small diamonds of different colors on an island, then finish the round and you earn a big diamond. Small diamonds come from enemies killed by a rainbow dropped from above, or from special items. Collect them in the right order (Red, Orange, Yellow, Green, Blue, Indigo, Violet) and you unlock a secret room at the end of the island with a permanent power-up. (you can do this without fighting the boss, or fight the boss to gain extra points before entering the room)
+  - Item                 Effect
+----                 ------
+Big Shoe             Permanent fast movement
+Big Red Potion       Permanent double rainbows
+Big Yellow Potion    Permanent fast rainbows
+Big Wing Book        Permanent flying
+Big Gold Door        Warp to last island instantly
+Big Peacock Feather  Permanent Protection Fairy
+Big Gold Coin        Transform hidden items to Money Bags
+Big Green Bubble     Shoot rainbows moving sideways
+Big Diamond          Useful for end of game; get after beating Island boss if you have all 7 Diamonds (not necessarily in order)
   - The scoring has secrets that allow much higher scores.
 - A new island for the NES
   - The Japanese and North American NES versions replace Magical Island with a new island based on KiKi KaiKai, a different Taito arcade game. (Wikipedia)
