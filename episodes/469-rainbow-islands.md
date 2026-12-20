@@ -1,6 +1,6 @@
 # 469 - Rainbow Islands
 
-- "Bub and Bob are back, and this time they've traded bubbles for rainbows."
+- Hours of Island Hopping Fun
 
 &nbsp;
 
