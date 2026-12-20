@@ -1,6 +1,6 @@
 # 473 - Videomation
 
-- "Hook up your VCR and make your own cartoons on your NES."
+- Everyone is an artist
 
 &nbsp;
 

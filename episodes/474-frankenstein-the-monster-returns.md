@@ -1,6 +1,6 @@
 # 474 - Frankenstein: The Monster Returns
 
-- "Lightning has struck the grave. The Monster is loose, he's kidnapped the village elder's daughter, and he's brought an army."
+- And just as fiendish life had once been given to the dead, it would be given again.
 
 &nbsp;
 

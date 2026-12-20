@@ -1,6 +1,6 @@
 # 475 - High Speed
 
-- "A red Lamborghini, a police chase, and a pinball table that scrolls like a getaway car."
+- The worlds most popular pinball game comes home
 
 &nbsp;
 

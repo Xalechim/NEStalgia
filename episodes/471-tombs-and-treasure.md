@@ -1,6 +1,6 @@
 # 471 - Tombs & Treasure
 
-- "Professor Imes went looking for the Sun Key in the ruins of Chichen Itza, and now he's missing. You're next."
+- will the tombs of Chichen Itza claim you among the dead?
 
 &nbsp;
 

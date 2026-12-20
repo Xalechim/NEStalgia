@@ -1,6 +1,6 @@
 # 472 - Uninvited
 
-- "You woke up in a wrecked car. Your sibling is gone. The only light for miles is in the window of that mansion."
+- Welcome to our humble abode
 
 &nbsp;
 

@@ -1,6 +1,6 @@
 # 470 - S.C.A.T.: Special Cybernetic Attack Team
 
-- "The year is 2029. Aliens have taken New York City, and the President has called in Arnold and Sigourney."
+- Its the year 2029 and humanity faces certain extinction
 
 &nbsp;
 
