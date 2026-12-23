@@ -471,10 +471,10 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 463 | Times of Lore *(unreleased)* | [notes](463-times-of-lore.md), [transcript](../transcripts/463-times-of-lore.md) |
 | 464 | Battletoads *(unreleased)* | [notes](464-battletoads.md), [transcript](../transcripts/464-battletoads.md) |
 | 465 | Castelian *(unreleased)* | [notes](465-castelian.md), [transcript](../transcripts/465-castelian.md) |
-| 466 | Cyber Stadium Series: Base Wars *(unreleased)* | [notes](466-cyber-stadium-series-base-wars.md) |
-| 467 | Faria: A World of Mystery and Danger! *(unreleased)* | [notes](467-faria-a-world-of-mystery-and-danger.md) |
-| 468 | Laser Invasion *(unreleased)* | [notes](468-laser-invasion.md) |
-| 469 | Rainbow Islands *(unreleased)* | [notes](469-rainbow-islands.md) |
+| 466 | Cyber Stadium Series: Base Wars *(unreleased)* | [notes](466-cyber-stadium-series-base-wars.md), [transcript](../transcripts/466-cyber-stadium-series-base-wars.md) |
+| 467 | Faria: A World of Mystery and Danger! *(unreleased)* | [notes](467-faria-a-world-of-mystery-and-danger.md), [transcript](../transcripts/467-faria-a-world-of-mystery-and-danger.md) |
+| 468 | Laser Invasion *(unreleased)* | [notes](468-laser-invasion.md), [transcript](../transcripts/468-laser-invasion.md) |
+| 469 | Rainbow Islands *(unreleased)* | [notes](469-rainbow-islands.md), [transcript](../transcripts/469-rainbow-islands.md) |
 | 470 | S.C.A.T.: Special Cybernetic Attack Team *(unreleased)* | [notes](470-scat-special-cybernetic-attack-team.md) |
 | 471 | Tombs & Treasure *(unreleased)* | [notes](471-tombs-and-treasure.md) |
 | 472 | Uninvited *(unreleased)* | [notes](472-uninvited.md) |
