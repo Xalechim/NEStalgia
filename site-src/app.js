@@ -30,6 +30,16 @@
     ["dev", "pub"].forEach(function (k) { (c.dataset[k] || "").split("|").forEach(function (n) { if (n) names[k].add(n); }); });
   });
 
+  // which cards' titles match what is typed; worked out once per change, since the counts below ask about every card many times
+  var titles = cards.map(function (c) { return c.dataset.title; }), titleHits = new Set(), titleTerm = null;
+  function titleOk(c, term) {
+    if (term !== titleTerm) {
+      titleTerm = term;
+      titleHits = new Set(TitleMatch.find(term, titles).map(function (i) { return cards[i]; }));
+    }
+    return titleHits.has(c);
+  }
+
   function has(c, key, term) { return (" " + (c.dataset[key] || "") + " ").indexOf(" " + term + " ") !== -1; }
 
   function fieldValues() {  // the filters as typed/picked right now: { genre: "rpg", year: "", ... }
@@ -42,7 +52,7 @@
   function matches(c, term, verdicts, vals) {
     vals = vals || fieldValues();
     if (type !== "all" && c.dataset.type !== type) return false;
-    if (term && c.dataset.title.indexOf(term) === -1 && c.dataset.num !== term) return false;
+    if (term && !titleOk(c, term) && c.dataset.num !== term) return false;
     if (verdicts.length && verdicts.indexOf(c.dataset.verdict) === -1) return false;
     for (var i = 0; i < fields.length; i++) {
       var key = fields[i].dataset.f, val = vals[key];

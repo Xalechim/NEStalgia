@@ -132,9 +132,24 @@ footer.site a { color: #ff8a80; }
 html:root { --pagefind-ui-primary: #d62d20; --pagefind-ui-text: var(--ink); --pagefind-ui-background: var(--paper); --pagefind-ui-border: var(--line); --pagefind-ui-border-width: 3px; --pagefind-ui-border-radius: 0px; --pagefind-ui-font: inherit; }
 .pagefind-ui__search-input { color: var(--ink); }
 
+.title-hits { margin-top: 18px; border: 3px solid var(--line); background: var(--card); box-shadow: 4px 4px 0 var(--shadow); }
+.title-hits .th-h { margin: 0; background: var(--dark); color: #fff; font: 700 12px var(--mono); text-transform: uppercase; letter-spacing: .12em; padding: 5px 14px; }
+.title-hits a { display: block; padding: 10px 14px; font-weight: 700; color: var(--ink); text-decoration: none; }
+.title-hits a + a { border-top: 2px solid var(--line); }
+.title-hits a:hover { background: var(--paper); text-decoration: underline; }
+.title-hits .n { font-family: var(--mono); color: var(--gray); margin-right: 10px; }
+
 @media (max-width: 760px) {
   .ep { grid-template-columns: 1fr; }
   .ep .art { max-width: 340px; }
+}
+/* Phones: a smaller cover, and the player straight after the title and date, so Play is on the first screen */
+@media (max-width: 560px) {
+  .ep { gap: 18px; }
+  .ep .art { max-width: 200px; }
+  .ep > [data-pagefind-body] { display: flex; flex-direction: column; }
+  .ep > [data-pagefind-body] > * { order: 1; min-width: 0; }
+  .ep > [data-pagefind-body] > h1, .ep > [data-pagefind-body] > .meta, .ep > [data-pagefind-body] > audio { order: 0; }
 }
 
 [hidden] { display: none !important; }
@@ -223,8 +238,9 @@ header.site .menu a { display: block; margin: 0; padding: 9px 18px; }
 header.site .menu a:hover { background: rgba(255,255,255,.08); }
 @media (max-width: 420px) {
   header.site .bar { padding: 8px 14px; }
-  header.site nav a, .morebtn { font-size: 12.5px; }
+  header.site nav a, .morebtn { font-size: 12.5px; letter-spacing: 0; }
   header.site nav { gap: 4px 12px; }
+  header.site nav .links { gap: 4px 12px; }
 }
 
 /* Episode tabs */
@@ -405,6 +421,12 @@ i.e { background: #f2c230; } i.p { background: #2a6fdb; } i.s { background: #6f6
 #theme:hover { border-color: #ff8a80; color: #ff8a80; }
 #theme::before { content: "\263E  Dark"; }
 :root[data-theme="dark"] #theme::before { content: "\2600  Light"; }
+@media (max-width: 480px) {  /* just the symbol, to leave room for Episodes and Search */
+  header.site .bar { gap: 10px; }
+  header.site .brand img { height: 36px; padding: 2px 5px; }
+  #theme::before { content: "\263E"; }
+  :root[data-theme="dark"] #theme::before { content: "\2600"; }
+}
 
 /* Accessibility: a clear keyboard focus ring, reduced motion, text for screen readers only, outlines on the light-yellow chart parts */
 :focus-visible { outline: 3px solid #f2c230; outline-offset: 2px; }
