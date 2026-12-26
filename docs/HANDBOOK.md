@@ -66,6 +66,7 @@ Notes:
 - If two pushes land close together, the older deploy shows as **cancelled**. That's expected: the newer run covers both.
 - To refresh right now (a verdict you just changed in the sheet, say), open the Actions tab and run **Update site**. Leave "Also wait for a new episode" off.
 - Every Update site run lists where each recent and upcoming episode stands (its job summary), the same table as `pipeline_status.py --board`. If an Update site run fails, GitHub emails you, as it did for the Oct 25 and 26 failures.
+- If an episode was committed but its deploy failed (GitHub Pages timed out on Nov 6, a bad links file broke the build on Nov 30), the next Update site run notices that the live website is missing the newest episode and deploys again. The Friday clock checks the live website too.
 - The only GitHub secret is the Discord webhook. The Anthropic key used for the Links tab is local only (`~/.config/nestalgia/anthropic_key`) and is never in the repo. GoatCounter's site code and the contact form's FormSubmit alias are public by design.
 
 ## When a new episode comes out

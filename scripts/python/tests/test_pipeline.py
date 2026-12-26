@@ -45,6 +45,13 @@ def main():
         assert "| 455 | not yet | - | - | - | waiting for the transcript |" in board
         # a review or links file for an episode that is not out never makes it "published"
         assert 453 not in P.published_numbers()
+        # the live website is behind only when it was read and lacks the newest published episode
+        real, asked = P.live_check, []
+        for code, behind in ((0, False), (1, True), (2, False)):
+            P.live_check = lambda n: asked.append(n) or code
+            assert P.site_behind() is behind, code
+        P.live_check = real
+        assert set(asked) == {452}, asked
 
     # offsets from fingerprints: tries are counted and capped, a changed shift is flagged for the Mac
     try:

@@ -6,6 +6,7 @@
   python3 scripts/python/pipeline_status.py --prep-queue       episodes with a transcript that still need a review and/or links, in the order to do them
   python3 scripts/python/pipeline_status.py --publish-check    is the newest episode in the feed on the website's data?  (prints ON_SITE / PENDING / WAITING)
   python3 scripts/python/pipeline_status.py --live-check N     is episode N on the live website?  (exit code 0 yes, 1 no)
+  python3 scripts/python/pipeline_status.py --site-behind      is the newest published episode missing from the live website?  (exit code 0 yes, 1 no or can't tell)
   python3 scripts/python/pipeline_status.py --missing-links    episode numbers with a transcript but no Links tab
   python3 scripts/python/pipeline_status.py --links-ranges     the same, as ranges like 2-56, 94-167
   python3 scripts/python/pipeline_status.py --missing-offsets  episode numbers with a transcript but no measured audio shift
@@ -198,15 +199,24 @@ def publish_check():
 
 
 def live_check(n):
+    """Is episode n on the live website? 0 yes, 1 no, 2 the website couldn't be read."""
+    import time
     import urllib.request
-    try:
-        html_ = urllib.request.urlopen(urllib.request.Request(f"{SITE}/episodes/", headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache"}), timeout=60).read().decode("utf-8", "replace")
+    try:  # the address changes every time, so a copy cached before the last deploy is never used
+        html_ = urllib.request.urlopen(urllib.request.Request(f"{SITE}/episodes/?check={int(time.time())}", headers={"User-Agent": "Mozilla/5.0", "Cache-Control": "no-cache"}), timeout=60).read().decode("utf-8", "replace")
     except Exception as e:
         print(f"couldn't load the website: {e}")
         return 2
     found = bool(re.search(rf"/episodes/{n:03d}-", html_))
     print(f"episode {n} is {'on' if found else 'NOT on'} the live website")
     return 0 if found else 1
+
+
+def site_behind():
+    """True only if the live website was read and the newest episode in the data isn't on it: the episode was committed, but the
+    deploy after it failed. (If the website can't be read, don't guess.)"""
+    pub = published_numbers()
+    return bool(pub) and live_check(max(pub)) == 1
 
 
 def main(argv):
@@ -219,6 +229,8 @@ def main(argv):
         return publish_check()
     elif "--live-check" in argv:
         return live_check(int(argv[argv.index("--live-check") + 1]))
+    elif "--site-behind" in argv:
+        return 0 if site_behind() else 1
     elif "--missing-links" in argv:
         print(" ".join(map(str, missing_links())))
     elif "--links-ranges" in argv:
