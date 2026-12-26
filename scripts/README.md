@@ -65,7 +65,8 @@ getting KHInsider music and Audition project folders (`python/make_project_folde
   except recent untranscribed episodes. `--dry-run`, `--no-publish`, `--episodes N`, `--redo`, `--links`, `--use-hosted-audio`,
   `--install-schedule` (a launchd agent, opt-in). Logs to `~/Library/Logs/nestalgia-new-episodes.log`. The Friday GitHub workflow
   (`update-site.yml`) publishes new episodes on its own; the two don't conflict (generated files from this script win a rebase).
-- Tests: `python3 scripts/python/tests/test_new_episodes.py`, `python3 scripts/python/tests/test_paragraphs.py`, `python3 scripts/python/tests/test_make_links.py`.
+- Tests: each `scripts/python/tests/test_*.py` runs by itself, for example `python3 scripts/python/tests/test_new_episodes.py`. GitHub runs all of them
+  (`tests.yml`) when the scripts or workflows change.
 
 ## Auto-update from the feed
 
@@ -102,7 +103,7 @@ pushes a change in `kick/` when the update isn't running, which also starts this
 `/make-links N` (`.claude/commands/make-links.md`) is the no-API-key route: Claude Code does steps 1-2 by hand, writes a proposals file (with `searched_urls`),
 and `--check-proposals` / `--from-proposals` run the same verification. Run `python3 scripts/python/tests/test_make_links.py` for the offline tests (fake client, no key needed). Key: `~/.config/nestalgia/anthropic_key`
 or `ANTHROPIC_API_KEY`. `--dry-run` shows the size of a request without spending anything; `--from-proposals FILE` verifies links from a
-file (used for the episode 446 sample). Untested against the live API as of this commit: there was no key on the dev machine.
+file (used for the episode 446 sample). The API route has not been used for real yet: every links file so far was made by Claude Code.
 
 ## History: why there are no speaker labels
 

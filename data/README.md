@@ -1,6 +1,6 @@
 # Episode data
 
-One record for every item in the podcast feed (459 as of the last build), newest first.
+One record for every item in the podcast feed, newest first.
 
 - `episodes.json`: full records
 - `episodes.csv`: the same data for spreadsheets (the `notes` column joins several files with `;`)
