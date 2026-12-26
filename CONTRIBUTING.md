@@ -30,7 +30,7 @@ Pull requests are welcome for small fixes: typos, transcript wording, links and 
 | `reviews/` | The written Review shown on episode pages | Yes |
 | `articles/` | The website's articles, one plain-text file each | Yes |
 | `data/` | The episode list, verdicts and other generated data | No, it's refreshed automatically |
-| `site-src/` | The website's pages, styles, scripts and articles | Yes, with care |
+| `site-src/` | The website's pages, styles and scripts, and article settings and pictures | Yes, with care |
 | `scripts/` | The tools that build and update the site | Yes, with care |
 | `assets/` | Episode art and branding | Yes |
 
