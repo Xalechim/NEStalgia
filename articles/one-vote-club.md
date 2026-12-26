@@ -35,7 +35,7 @@ Sean said it was like putting together a full orchestra, with the open world and
 ::: rank 3 | Top Gun
 **The one vote: Sean.** He found it tense and exciting, and nothing else we'd played on the system was like it. He also knew he was going to lose: "I'm definitely in the minority here."
 
-Everybody else liked it too. Mike agreed it was one of the best games on the console up to that point. The trouble is that there's really one mission and you do it four times, and Sam said it was "just one element off from being essential." It's been a running joke since then. When Sam was the only vote for Amagon 87 episodes later, somebody said "free Top Gun."
+Everybody else liked it too. Mike agreed it was one of the best games on the console up to that point. The trouble is that there's really one mission and you do it four times, and Sam said it was "just one element off from being essential." When Sam was the only vote for Amagon 87 episodes later, somebody said "free Top Gun."
 :::
 
 ::: rank 4 | Freedom Force
