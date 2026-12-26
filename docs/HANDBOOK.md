@@ -18,18 +18,19 @@ How the repo and the website fit together, and what to do when something happens
  Google Sheet ─┤                                      GitHub Pages
  Wikipedia ────┼─►  data/*.json  ─┐                   nestalgiacast.com
  box art ──────┘                  ├─►  build_site.py ─►  site/  ─►  deploy
- episodes/  transcripts/  reviews/ ┤
- site-src/ (pages, articles, CSS, JS) ┘
+ episodes/  transcripts/ ─────────┤
+ reviews/  articles/ ─────────────┤
+ site-src/ (pages, CSS, JS) ──────┘
 ```
 
 - **Sources of truth.** The podcast feed (episodes, dates, audio links, cover art) and the show's Google Sheet (verdicts, genres, developers, years, the "Up next" box, Bytes rows) live outside the repo. Everything in `data/` is generated from them. Don't edit `data/game-info.json` by hand, because the next refresh overwrites it. Fix it in the sheet.
 - **Content we write.** `episodes/` (show notes), `transcripts/`, `reviews/`, `articles/` and `site-src/` are edited by hand.
 - **The build.** `scripts/python/build_site.py` turns all of it into the static site in `site/` (not stored in git), and Pagefind builds the search index.
-- **Deploy.** GitHub Actions builds and publishes on every push to `main`.
+- **Deploy.** GitHub Actions builds and publishes on every push to `main` (except one that only changes `kick/`, which starts the update instead).
 
 ## How a new episode reaches the site
 
-New episodes go live on Friday mornings, at some point between about 2am and 6:30am Eastern (the last eight were 1:55, 2:22, 3:00, 3:11, 3:23, 3:25, 3:54 and 6:26). Nobody has to be awake: the website is updated by itself within a few minutes of the episode appearing in the podcast feed. The one thing it needs from you is the **transcript**, made any time beforehand.
+New episodes go live on Friday mornings, at some point between about 2am and 6:30am Eastern (the eight from November 6 to December 25, 2026 were all between 3:06 and 3:41, but earlier ones ranged from 1:55 to 6:26). Nobody has to be awake: the website is updated by itself within a few minutes of the episode appearing in the podcast feed. The one thing it needs from you is the **transcript**, made any time beforehand.
 
 ```
  you (Mac)              Claude (cloud routine)           GitHub (Update site)                   the website
@@ -43,7 +44,7 @@ New episodes go live on Friday mornings, at some point between about 2am and 6:3
                                                           announces it on Discord
 ```
 
-- **Transcript and fingerprint (you).** `scripts/Transcribe Episode.command` (or Update Everything) makes the transcript from the final mix in iCloud `Mixes`, and also saves a small fingerprint of the mix (`data/mix-fingerprints/NNN.json`). Push it; the command offers to. A transcript for an episode that isn't out yet is fine: the site ignores everything about an episode until it is in the feed (a review, links, transcript and fingerprint sit in the repo, unseen). Update Everything also copies the upcoming episodes' covers out of iCloud into `data/up-next-art/` so the Up next box has your art.
+- **Transcript and fingerprint (you).** `scripts/Transcribe Episode.command` makes the transcript from the final mix in iCloud `Mixes` (Update Everything only does this for episodes already in the feed), and also saves a small fingerprint of the mix (`data/mix-fingerprints/NNN.json`). Push it; the command offers to. A transcript for an episode that isn't out yet is fine: the site ignores everything about an episode until it is in the feed (a review, links, transcript and fingerprint sit in the repo, unseen). Update Everything also copies the upcoming episodes' covers out of iCloud into `data/up-next-art/` so the Up next box has your art.
 - **Review and links (Claude).** The "NEStalgia review and links" routine looks for episodes that have a transcript but no review or links, whether or not they are out yet, writes them and pushes. Run `python3 scripts/python/pipeline_status.py --board` to see where every upcoming episode stands.
 - **Publishing (GitHub, automatic).** The new episode joins the Episodes list, the Up next box moves on to the following episode in the spreadsheet, the click-to-play timing is measured from the fingerprint, the site is rebuilt, and the episode is announced on Discord.
 
@@ -54,18 +55,19 @@ If a transcript is late, the episode still goes live on time, just without its T
 | What | Where | When | What it does |
 | --- | --- | --- | --- |
 | **Update site** (`update-site.yml`) | GitHub | Every 4 hours; on Fridays before 9am Eastern it is started many times (see below) so that one run becomes the watcher; any push that changes `kick/`; or on demand | Reads the feed and the spreadsheet, fetches cover art and Wikipedia intros, measures click-to-play timing for a new episode, moves the Up next box on, commits what changed and calls the deploy. **On a Friday morning it first does that once, then checks the feed every minute or two and does it again the moment a new numbered episode shows up** (`watch_feed.py`). |
-| **Deploy website** (`deploy-site.yml`) | GitHub | Every push to `main`, or called by Update site | Builds the site and search index, publishes to GitHub Pages, then runs the announcement |
+| **Deploy website** (`deploy-site.yml`) | GitHub | Every push to `main` (except `kick/` alone), or called by Update site | Builds the site and search index, publishes to GitHub Pages, then runs the announcement |
 | **Announce new episode** (`announce-episode.yml`) | GitHub | Last step of every deploy | Posts any new episode to Discord, once. Needs the repository secret `DISCORD_WEBHOOK_URL`, and does nothing without it |
+| **Tests** (`tests.yml`) | GitHub | Every push to `main` that changes `scripts/` or a workflow, and every pull request | Runs the offline tests in `scripts/python/tests/` and checks the workflow files are valid, so a broken script is caught before Friday |
 | **NEStalgia Friday clock** | Claude cloud routine (`scripts/python/clock.py`) | Every hour from 05:10 to 10:10 UTC on Fridays (1:10 to 6:10am Eastern in summer, 12:10 to 5:10am in winter) | A second, independent clock. Checks whether the newest episode in the feed is on the site, and whether an Update site run is going or waiting for it. If the episode is out but not on the site, or it is Friday morning and nothing is waiting for the episode, it pushes a one-line change in `kick/`, which starts Update site. Takes about 10 seconds and does nothing when all is well. |
 | **NEStalgia review and links** | Claude cloud routine | Twice a day (03:00 and 15:00 UTC) | Writes the review and the Links tab for up to two episodes that have a transcript and are missing them (published ones first, then upcoming ones in release order), and pushes. Never touches show notes, transcripts or other data. A batch of transcripts therefore gets its reviews over a few days. |
 
-Why so many clocks, and why the feed is read through odd-looking addresses: GitHub's scheduler is best effort and drops or delays runs. On the last two Fridays every Friday-morning run before 6am Eastern was skipped, so the site sat unchanged until a person pressed the button. The Update site workflow therefore has a long list of early-morning start times (UTC, and the watcher works out Eastern time itself, so daylight saving needs no changes), the Claude clock starts it a different way (a push, which GitHub does not drop), and once any one of them starts a watcher, the exact start time stops mattering. The podcast host's feed is also cached for up to a week at every address except the plain one, which it clears when an episode is published; so the watcher reads the feed through addresses that differ only in letter case (`/s/5808Ab8/pODCasT/rSs`), which no cache has ever seen, instead of the trailing-slash trick that stopped working once our own updates had cached it (`build_episode_data.fresh_feed_address`).
+Why so many clocks, and why the feed is read through odd-looking addresses: GitHub's scheduler is best effort and drops or delays runs. On two Fridays in a row in October 2026 every run before 6am Eastern was skipped, so the site sat unchanged until a person pressed the button. The Update site workflow therefore has a long list of early-morning start times (UTC, and the watcher works out Eastern time itself, so daylight saving needs no changes), the Claude clock starts it a different way (a push, which GitHub does not drop), and once any one of them starts a watcher, the exact start time stops mattering. The podcast host's feed is also cached for up to a week at every address except the plain one, which it clears when an episode is published; so the watcher reads the feed through addresses that differ only in letter case (`/s/5808Ab8/pODCasT/rSs`), which no cache has ever seen, instead of the trailing-slash trick that stopped working once our own updates had cached it (`build_episode_data.fresh_feed_address`).
 
 Notes:
 
 - If two pushes land close together, the older deploy shows as **cancelled**. That's expected: the newer run covers both.
 - To refresh right now (a verdict you just changed in the sheet, say), open the Actions tab and run **Update site**. Leave "Also wait for a new episode" off.
-- Every Update site run lists where each recent and upcoming episode stands (its job summary), the same table as `pipeline_status.py --board`. If an Update site run fails, GitHub emails you, as it did for the Oct 25 and 26 failures.
+- Every Update site run lists where each recent and upcoming episode stands (its job summary), the same table as `pipeline_status.py --board`. If an Update site run fails, GitHub emails you.
 - If an episode was committed but its deploy failed (GitHub Pages timed out on Nov 6, a bad links file broke the build on Nov 30), the next Update site run notices that the live website is missing the newest episode and deploys again. The Friday clock checks the live website too.
 - The only GitHub secret is the Discord webhook. The Anthropic key used for the Links tab is local only (`~/.config/nestalgia/anthropic_key`) and is never in the repo. GoatCounter's site code and the contact form's FormSubmit alias are public by design.
 
@@ -118,10 +120,13 @@ python3 -m http.server 8000 --directory site      # then open http://localhost:8
 - **GitHub's scheduler can't be trusted with a deadline.** Never rely on a `schedule:` run for something that must happen at a certain time. Anything time-critical needs a trigger that doesn't depend on it (a push, a watcher that is already running).
 - **Don't hand-edit `kick/last-kick.txt` in a commit with other work.** Any change under `kick/` starts the update workflow, which is harmless but wasteful.
 
-## Loose ends (as of October 2026)
+## Loose ends (as of December 2026)
 
 Worth checking before you rely on them:
 
 - The old Bytes show notes are still in the git history. Removing them means rewriting history, so it needs a decision first.
-- Episode 1 (10-Yard Fight) has no transcript, so it has no review yet.
-- Written reviews cover episodes 2 to 50 and 240 to the latest, plus a handful in between. About 150 episodes from 51 to 239 don't have one yet.
+- 49 published episodes have no show notes file: most of 2 to 50, plus 117, 134, 233, 284, 285, 317, 351, 358, 379 and 417. Every published episode does have a transcript, a review and links.
+- About 170 of the Links tabs have only Wikipedia links and links to our own episodes, many because web search had run out when they were made. Running `/make-links` on one again can add reference sites.
+- Show notes for 467 to 478 still have an Essential Games List section, which comes out when each one is published (see [`SHOW-NOTES-STYLE.md`](SHOW-NOTES-STYLE.md)).
+
+For what upcoming episodes still need, run `python3 scripts/python/pipeline_status.py --board` rather than keeping a list here.

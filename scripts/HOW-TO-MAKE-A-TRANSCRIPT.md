@@ -10,11 +10,16 @@ Make sure the finished episode MP3 is in your iCloud NEStalgia folder, in `Mixes
 
 (That's how you already name them.)
 
-## The easy way: do everything for a new episode in one go
+## Before an episode comes out (the usual way)
 
-When a new episode comes out, **double-click `Update Everything.command`** (in the `scripts` folder). It refreshes your feed and spreadsheet,
-runs the steps below for any new episode, measures any missing audio shifts, tells you which episodes still need a Links tab, and then asks
-once before publishing everything. (It runs `sub-commands/Check for New Episodes.command` for the episode work, which you can also double-click
+Use **Transcribe Episode.command** as soon as the mix is finished: see "Making a transcript for one specific episode" below. GitHub puts the
+episode itself on the website on Friday, and the transcript appears with it.
+
+## Catching up on episodes that are already out
+
+If an episode came out without its transcript, **double-click `Update Everything.command`** (in the `scripts` folder). It refreshes your feed
+and spreadsheet, runs the steps below for any new episode in the feed, measures any missing audio shifts, tells you which episodes still need a
+Links tab, makes any missing Patreon transcripts, and then asks once before publishing everything. (It runs `sub-commands/Check for New Episodes.command` for the episode work, which you can also double-click
 by itself.) For the episode itself, that step:
 
 1. checks your podcast feed for new episodes,
@@ -72,7 +77,8 @@ Your transcript is saved in the `transcripts` folder as a normal text file you c
 
 - It doesn't work for episodes whose MP3 isn't on your Mac yet.
 - It doesn't edit the transcript. If a name or word is wrong, open the `.md` file in `transcripts` and fix it by hand, then publish again.
-- Bytes episodes (`NB …`) and SNEStalgia aren't supported yet. Ask Claude to add them.
+- It doesn't make Bytes (`NB …`) or SNEStalgia transcripts. Those have their own command, `sub-commands/Transcribe Patreon Episodes.command`
+  (also part of Update Everything), which saves them to iCloud `Patreon Transcripts` and never to GitHub, because they are for Patreon members.
 
 ## Clickable timestamps on the website
 
@@ -87,10 +93,10 @@ remembered in your browser for that episode.
 
 ## Removing the speaker names from older transcripts (one time)
 
-Transcripts made before this change still show `**Mike** [00:22]:` speaker lines. To convert all of them at once:
+This has been done: no transcript in the repo has speaker names any more. If an old one with `**Mike** [00:22]:` lines ever turns up:
 
-1. In Finder, open the `scripts` folder (Shift + Command + G, paste `~/Developer/nestalgia/scripts`).
-2. Double-click **Strip Speakers.command** (in `scripts/sub-commands`). It first shows a preview and changes nothing.
+1. In Finder, open the `sub-commands` folder (Shift + Command + G, paste `~/Developer/nestalgia/scripts/sub-commands`).
+2. Double-click **Strip Speakers.command**. It first shows a preview and changes nothing.
 3. Type `y` to convert. It keeps every word and every timestamp, regroups the text into paragraphs, and skips any transcript that is
    already done, so it is safe to run again. It works offline.
 4. Type `y` to publish when it asks (that step needs internet). The website updates in a few minutes.
