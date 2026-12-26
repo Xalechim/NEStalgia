@@ -184,10 +184,19 @@ def render_review(path, number):
 
 
 def render_links(number):
+    """The Links tab, or "" when there is none. A links file that can't be read costs that episode its Links tab, never the whole
+    build: files made ahead of time are first read when their episode comes out, so a bad one would otherwise block it on a Friday."""
     hits = sorted((REPO / "data/links").glob(f"{number:03d}-*.json"))
     if not hits:
         return ""
-    f = hits[0]
+    try:
+        return links_html_from(hits[0])
+    except Exception as e:
+        print(f"::warning::left out the Links tab of episode {number}: can't read {hits[0].name} ({type(e).__name__}: {e})")
+        return ""
+
+
+def links_html_from(f):
     d = json.loads(f.read_text())
     by_kind = {}
     for it in d["items"]:

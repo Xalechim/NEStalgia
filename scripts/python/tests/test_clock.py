@@ -27,6 +27,12 @@ def main():
     assert C.decide("ON_SITE", 451, 7 * 24 * 60 + 60, None, fri_3am)[0] is True    # GitHub couldn't be asked: start one to be safe? (None counts as not running)
     # today's episode is out and on the site: done
     assert C.decide("ON_SITE", 452, 130, False, fri_7am)[0] is False
+    # committed, but the deploy failed so the live website doesn't show it: kick, unless a run is going or it only just came out
+    assert C.decide("ON_SITE", 452, 130, False, fri_7am, live=False)[0] is True
+    assert C.decide("ON_SITE", 452, 130, True, fri_7am, live=False)[0] is False
+    assert C.decide("ON_SITE", 452, 5, False, fri_3am, live=False)[0] is False
+    assert C.decide("ON_SITE", 452, 130, False, fri_7am, live=True)[0] is False
+    assert C.decide("ON_SITE", 452, 130, False, fri_7am, live=None)[0] is False    # the website couldn't be read: don't guess
     # outside the window: nothing to do
     assert C.decide("ON_SITE", 451, 7 * 24 * 60 + 60, False, fri_10am)[0] is False
     assert C.decide("ON_SITE", 451, 7 * 24 * 60 + 60, False, thu)[0] is False

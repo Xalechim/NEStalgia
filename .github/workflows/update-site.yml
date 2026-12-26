@@ -77,6 +77,12 @@ jobs:
         id: commit
         run: |
           if [ -z "$(git status --porcelain)" ]; then
+            # an episode that was committed but never deployed (the build or GitHub Pages failed) would otherwise wait for the next change
+            if python scripts/python/pipeline_status.py --site-behind; then
+              echo "Nothing changed, but the live website is missing the newest episode. Deploying again."
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
             echo "Nothing changed."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
@@ -92,12 +98,17 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "Auto-update (${WHAT# })"
-          for try in 1 2 3; do
-            git pull --rebase -X theirs origin main && git push && break
+          for try in 1 2 3 4 5; do
+            if git pull --rebase -X theirs origin main && git push; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
             echo "push didn't go through (try $try); pulling again"
-            sleep 5
+            git rebase --abort 2>/dev/null || true  # a half-done rebase would make every later try fail too
+            sleep $((try * 5))
           done
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "::error::Couldn't push the update to main, so nothing was deployed. The next run starts over."
+          exit 1
 
       - name: Show where every recent and upcoming episode stands
         if: always()
@@ -108,7 +119,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Start another watcher if the time limit ran out before 9am Eastern
-        if: steps.run.outputs.result == 'continue'
+        if: ${{ !cancelled() && steps.run.outputs.result == 'continue' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run update-site.yml --ref main -f watch=true
