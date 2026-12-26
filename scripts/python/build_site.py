@@ -732,7 +732,8 @@ def filter_panel(data):
 </div>
 <datalist id="dev-list">{"".join(f'<option value="{E(d)}">' for d in sorted(devs, key=str.lower))}</datalist>
 <datalist id="pub-list">{"".join(f'<option value="{E(p)}">' for p in sorted(pubs, key=str.lower))}</datalist>
-<button type="button" id="clear-filters" class="btn alt" hidden>Clear filters</button></details>"""
+<button type="button" id="clear-filters" class="btn alt" hidden>Clear filters</button></details>
+<script>if(matchMedia("(max-width: 640px)").matches&&!/[?&](verdict|genre|year|month|season|has|dev|pub)=/.test(location.search))document.querySelector(".filters").open=false</script>"""
 
 
 def load_wiki_intros():
@@ -756,7 +757,7 @@ def last_modified():
     return mod
 
 
-ASSET_FILES = ("style.css", "app.js", "tabs.js", "player.js", "nav.js", "carousel.js", "haunted.js", "romhack.js")
+ASSET_FILES = ("style.css", "titles.js", "search.js", "app.js", "tabs.js", "player.js", "nav.js", "carousel.js", "haunted.js", "romhack.js")
 
 
 def asset(name):
@@ -765,6 +766,20 @@ def asset(name):
     import hashlib
     h = hashlib.sha1(b"".join((SRC / f).read_bytes() for f in ASSET_FILES if (SRC / f).exists())).hexdigest()[:8]
     return f"{BASE}/{name}?v={h}"
+
+
+def search_box(sub):
+    """The search box (Pagefind plus our own title matches, see search.js). `sub` also lists matching sections inside each page."""
+    return (f'<div id="search" data-base="{BASE}" data-titles="{asset("titles.json")}"{" data-sub=1" if sub else ""}></div>\n'
+            f'<script src="{asset("titles.js")}" defer></script><script src="{asset("search.js")}" defer></script>')
+
+
+def titles_json(data):
+    """The episode titles that search.js puts above the other results, in number order."""
+    rows = sorted(data, key=lambda r: ({"episode": 0, "special": 1}.get(r["type"], 2), r["number"] or 0))
+    return json.dumps([{"key": r["key"], "num": r["number"] if r["type"] == "episode" else None, "title": nice_case(r["title"]),
+                        "label": f"{r['number']:03d}" if r["type"] == "episode" and r["number"] is not None else
+                                 f"Bytes {r['number']:03d}" if r["type"] == "bytes" else "Special"} for r in rows], ensure_ascii=False)
 
 
 def bytes_records():
@@ -1253,7 +1268,7 @@ def main():
     if OUT.exists():
         shutil.rmtree(OUT)
     OUT.mkdir()
-    for f in ("style.css", "app.js", "tabs.js", "player.js", "nav.js", "carousel.js", "haunted.js", "romhack.js", "logo.png", "icon.png"):
+    for f in ASSET_FILES + ("logo.png", "icon.png"):
         shutil.copy(SRC / f, OUT / f)
     (OUT / ".nojekyll").write_text("")
 
@@ -1392,7 +1407,7 @@ def main():
 <span id="count"></span></div>
 {filter_panel(data)}
 <div class="grid" id="grid">{''.join(card(r) for r in newest_first)}</div>
-<script src="{asset('app.js')}"></script>"""
+<script src="{asset('titles.js')}"></script><script src="{asset('app.js')}"></script>"""
     write("episodes/index.html", page("Episodes · NEStalgia", body, "/episodes/", current="eps"))
 
     # Home
@@ -1403,8 +1418,7 @@ def main():
 <div class="btns">{buttons}</div></div>
 {up_next_html()}
 <h2>Search the show</h2>
-<div id="search"></div>
-<script>window.addEventListener("DOMContentLoaded",function(){{new PagefindUI({{element:"#search",processTerm:function(t){{t=t.replace(/"/g,"").trim();return t?'"'+t+'"':t;}},showImages:false,showSubResults:false,resetStyles:false}});}});</script>
+{search_box(sub=False)}
 <h2>Latest episodes</h2><div class="grid">{latest}</div>
 <p style="margin-top:20px"><a class="btn" href="{BASE}/episodes/">Browse all episodes</a>
 <a class="btn alt" href="{BASE}/years/">NES games by year</a>
@@ -1412,9 +1426,10 @@ def main():
 {patrons_html()}"""
     write("index.html", page("NEStalgia Podcast: A chronological exploration of every NES game", body, "/", desc="The NEStalgia podcast plays every NES game released in North America in release order, one game per episode, with a verdict and an Essential Games List vote for each.", search=True, current="home", jsonld=[website_jsonld(), series_jsonld()]))
 
+    write("titles.json", titles_json(data))
+
     # Search page
-    body = f"""<h1>Search</h1><p class="lede">Search every episode's description, show notes and transcript.</p><div id="search"></div>
-<script>window.addEventListener("DOMContentLoaded",function(){{new PagefindUI({{element:"#search",processTerm:function(t){{t=t.replace(/"/g,"").trim();return t?'"'+t+'"':t;}},showImages:false,resetStyles:false}});}});</script>"""
+    body = f"""<h1>Search</h1><p class="lede">Search every episode's description, show notes and transcript.</p>{search_box(sub=True)}"""
     write("search/index.html", page("Search · NEStalgia", body, "/search/", search=True, current="search"))
 
     # About
@@ -1429,7 +1444,7 @@ The site updates itself when new episodes come out. Transcript speaker names are
 <a href="https://github.com/Xalechim/NEStalgia/blob/main/data/episodes.csv">CSV</a>.</p>"""
     write("about/index.html", page("About · NEStalgia", body, "/about/", current="about"))
     if GAME_INFO:
-        write("essential/index.html", page("Essential Games List · NEStalgia", site_extras.essential_body(data, GAME_INFO, card, E, BASE, asset("app.js")), "/essential/",
+        write("essential/index.html", page("Essential Games List · NEStalgia", site_extras.essential_body(data, GAME_INFO, card, E, BASE, asset("app.js"), asset("titles.js")), "/essential/",
                                            desc="Every NES game the NEStalgia podcast voted Essential, in the order we covered them.", current="essential"))
         write("stats/index.html", page("The Stats · NEStalgia", site_extras.stats_body(show_stats.compute(GAME_INFO, data), E, BASE), "/stats/",
                                        desc="Which NES publishers, developers and genres score best on NEStalgia, plus streaks, droughts and how the hosts vote.", current="stats"))
