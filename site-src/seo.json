@@ -1178,6 +1178,229 @@
           }
         ]
       }
+    },
+    "/articles/one-vote-club": {
+      "title": "The One-Vote Club: 28 NES Games With a Single Essential Vote · NEStalgia",
+      "description": "28 NES games got exactly one vote for our Essential Games List and stayed off it, from Kung-Fu and Rygar to Zelda II and Power Blade. Who voted for each, and why nobody else did.",
+      "layout": "countdown",
+      "numbered": false,
+      "heading": "The members",
+      "intro_label": "About the club",
+      "summary": "28 games that got exactly one Essential vote and stayed off the list: who stood alone for each one, and why nobody else would.",
+      "ranks": {
+        "1": 10,
+        "2": 50,
+        "3": 86,
+        "4": 98,
+        "5": 108,
+        "6": 125,
+        "7": 154,
+        "8": 155,
+        "9": 162,
+        "10": 173,
+        "11": 187,
+        "12": 198,
+        "13": 200,
+        "14": 201,
+        "15": 211,
+        "16": 253,
+        "17": 270,
+        "18": 277,
+        "19": 279,
+        "20": 307,
+        "21": 332,
+        "22": 364,
+        "23": 374,
+        "24": 382,
+        "25": 411,
+        "26": 425,
+        "27": 428,
+        "28": 451
+      },
+      "screenshots": {
+        "1": [
+          {
+            "file": "kung-fu-nes-screenshot-gameplay.png",
+            "alt": "Kung-Fu: Thomas fights off two enemies at once on the first floor",
+            "px": true
+          }
+        ],
+        "2": [
+          {
+            "file": "rygar-nes-screenshot-gameplay.png",
+            "alt": "Rygar: the hero stands by a tall stone pillar in front of a huge setting sun",
+            "px": true
+          }
+        ],
+        "3": [
+          {
+            "file": "top-gun-nes-screenshot-gameplay.png",
+            "alt": "Top Gun: two enemy jets in the sights above the cockpit radar",
+            "px": true
+          }
+        ],
+        "4": [
+          {
+            "file": "freedom-force-nes-screenshot-gameplay.png",
+            "alt": "Freedom Force: gunmen lean out of the doors of an airliner",
+            "px": true
+          }
+        ],
+        "5": [
+          {
+            "file": "gauntlet-nes-screenshot-gameplay.png",
+            "alt": "Gauntlet: a hero in a gray dungeon with ghosts coming down the hall",
+            "px": true
+          }
+        ],
+        "6": [
+          {
+            "file": "joust-nes-screenshot-gameplay.png",
+            "alt": "Joust: riders on flying birds between floating rock platforms over lava",
+            "px": true
+          }
+        ],
+        "7": [
+          {
+            "file": "zelda-ii-nes-screenshot-gameplay.png",
+            "alt": "Zelda II: Link on the overworld path to a palace surrounded by water",
+            "px": true
+          }
+        ],
+        "8": [
+          {
+            "file": "bomberman-nes-screenshot-gameplay.png",
+            "alt": "Bomberman: a bomb goes off in a green maze of brick walls",
+            "px": true
+          }
+        ],
+        "9": [
+          {
+            "file": "gyruss-nes-screenshot-gameplay.png",
+            "alt": "Gyruss: enemy ships fly in formation during the first stage",
+            "px": true
+          }
+        ],
+        "10": [
+          {
+            "file": "amagon-nes-screenshot-gameplay.png",
+            "alt": "Amagon: the tiny Marine runs through a sunny field of mushrooms",
+            "px": true
+          }
+        ],
+        "11": [
+          {
+            "file": "guerrilla-war-nes-screenshot-gameplay.png",
+            "alt": "Guerrilla War: a lone soldier walks up a jungle path toward two enemies",
+            "px": true
+          }
+        ],
+        "12": [
+          {
+            "file": "cobra-triangle-nes-screenshot-gameplay.png",
+            "alt": "Cobra Triangle: two speedboats circle inside a marked zone near the shore",
+            "px": true
+          }
+        ],
+        "13": [
+          {
+            "file": "strider-nes-screenshot-gameplay.png",
+            "alt": "Strider: Hiryu meets a guard on a steel walkway",
+            "px": true
+          }
+        ],
+        "14": [
+          {
+            "file": "super-dodge-ball-nes-screenshot-gameplay.png",
+            "alt": "Super Dodge Ball: the USA court in front of the New York skyline",
+            "px": true
+          }
+        ],
+        "15": [
+          {
+            "file": "air-fortress-nes-screenshot-gameplay.png",
+            "alt": "Air Fortress: the astronaut rides his ship past blue steel towers",
+            "px": true
+          }
+        ],
+        "17": [
+          {
+            "file": "batman-nes-screenshot-gameplay.png",
+            "alt": "Batman: Batman on a dark Gotham street in front of a broken theater sign",
+            "px": true
+          }
+        ],
+        "18": [
+          {
+            "file": "adventures-of-lolo-2-nes-screenshot-gameplay.png",
+            "alt": "Adventures of Lolo 2: Lolo in a room of heart tiles, trees and rocks",
+            "px": true
+          }
+        ],
+        "19": [
+          {
+            "file": "astyanax-nes-screenshot-gameplay.png",
+            "alt": "Astyanax: the hero fights a skeleton in a green castle hall",
+            "px": true
+          }
+        ],
+        "20": [
+          {
+            "file": "xexyz-nes-screenshot-gameplay.png",
+            "alt": "Xexyz: a side-scrolling stage with stone heads along the grass",
+            "px": true
+          }
+        ],
+        "21": [
+          {
+            "file": "solstice-nes-screenshot-gameplay.png",
+            "alt": "Solstice: a pink isometric room full of spikes and blocks",
+            "px": true
+          }
+        ],
+        "22": [
+          {
+            "file": "little-nemo-nes-screenshot-gameplay.png",
+            "alt": "Little Nemo: Nemo in his pajamas in the Mushroom Forest",
+            "px": true
+          }
+        ],
+        "23": [
+          {
+            "file": "solar-jetman-nes-screenshot-gameplay.png",
+            "alt": "Solar Jetman: the pod flies through a green cave",
+            "px": true
+          }
+        ],
+        "24": [
+          {
+            "file": "gremlins-2-nes-screenshot-gameplay.png",
+            "alt": "Gremlins 2: Gizmo faces a bat and two hopping tomatoes",
+            "px": true
+          }
+        ],
+        "25": [
+          {
+            "file": "ninja-crusaders-nes-screenshot-gameplay.png",
+            "alt": "Ninja Crusaders: a red ninja leaps past a wrecked city block",
+            "px": true
+          }
+        ],
+        "26": [
+          {
+            "file": "kabuki-quantum-fighter-nes-screenshot-gameplay.png",
+            "alt": "Kabuki: Quantum Fighter: the hero walks through a green mechanical stage",
+            "px": true
+          }
+        ],
+        "28": [
+          {
+            "file": "power-blade-nes-screenshot-gameplay.png",
+            "alt": "Power Blade: Nova stands on crates in a factory full of pipes",
+            "px": true
+          }
+        ]
+      }
     }
   },
   "episode_guides": [
@@ -1530,6 +1753,146 @@
       "number": 275,
       "href": "/articles/best-of-1990/#rank-1",
       "label": "Ranked #1 in our Top 10 NES Games of 1990"
+    },
+    {
+      "number": 10,
+      "href": "/articles/one-vote-club/#rank-1",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 50,
+      "href": "/articles/one-vote-club/#rank-2",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 86,
+      "href": "/articles/one-vote-club/#rank-3",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 98,
+      "href": "/articles/one-vote-club/#rank-4",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 108,
+      "href": "/articles/one-vote-club/#rank-5",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 125,
+      "href": "/articles/one-vote-club/#rank-6",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 154,
+      "href": "/articles/one-vote-club/#rank-7",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 155,
+      "href": "/articles/one-vote-club/#rank-8",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 162,
+      "href": "/articles/one-vote-club/#rank-9",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 173,
+      "href": "/articles/one-vote-club/#rank-10",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 187,
+      "href": "/articles/one-vote-club/#rank-11",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 198,
+      "href": "/articles/one-vote-club/#rank-12",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 200,
+      "href": "/articles/one-vote-club/#rank-13",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 201,
+      "href": "/articles/one-vote-club/#rank-14",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 211,
+      "href": "/articles/one-vote-club/#rank-15",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 253,
+      "href": "/articles/one-vote-club/#rank-16",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 270,
+      "href": "/articles/one-vote-club/#rank-17",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 277,
+      "href": "/articles/one-vote-club/#rank-18",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 279,
+      "href": "/articles/one-vote-club/#rank-19",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 307,
+      "href": "/articles/one-vote-club/#rank-20",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 332,
+      "href": "/articles/one-vote-club/#rank-21",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 364,
+      "href": "/articles/one-vote-club/#rank-22",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 374,
+      "href": "/articles/one-vote-club/#rank-23",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 382,
+      "href": "/articles/one-vote-club/#rank-24",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 411,
+      "href": "/articles/one-vote-club/#rank-25",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 425,
+      "href": "/articles/one-vote-club/#rank-26",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 428,
+      "href": "/articles/one-vote-club/#rank-27",
+      "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 451,
+      "href": "/articles/one-vote-club/#rank-28",
+      "label": "In The One-Vote Club: games with a single Essential vote"
     }
   ],
   "redirects": {
