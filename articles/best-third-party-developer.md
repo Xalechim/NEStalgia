@@ -66,7 +66,7 @@ The problem is that we’d only send you back to 8 of the 37, which gives them a
 
 ### The Rankings
 
-Here is every developer outside of Nintendo with at least 8 games, using the same formula. These are the top 10.
+Using the same formula, these are the top 10 developers outside of Nintendo. We only counted the ones with at least 8 games.
 
 <div class="manual">
 <div class="mtab">Top 10 by score</div>
@@ -82,7 +82,7 @@ Here is every developer outside of Nintendo with at least 8 games, using the sam
 <tr><th scope="row">Sunsoft</th><td>9</td><td>1</td><td>1.67</td></tr>
 <tr><th scope="row">HAL Laboratory</th><td>8</td><td>1</td><td>1.63</td></tr>
 <tr><th scope="row">SNK</th><td>10</td><td>1</td><td>1.50</td></tr>
-<tr><th scope="row">Human Entertainment</th><td>11</td><td>0</td><td>1.27</td></tr>
+<tr><th scope="row">Human</th><td>11</td><td>0</td><td>1.27</td></tr>
 <tr><th scope="row">Rare</th><td>37</td><td>1</td><td>1.24</td></tr>
 </tbody>
 </table>
