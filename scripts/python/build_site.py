@@ -899,8 +899,6 @@ def article_jsonld(a, desc, img):
     out = {"@type": "BlogPosting", "headline": a["title"], "datePublished": str(a["date"])[:10], "author": {"@type": "Person", "name": a.get("author") or "Michael Esposito"},
            "publisher": {"@type": "Organization", "name": "NEStalgia", "url": f"{SITE_URL}/", "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/logo.png"}},
            "mainEntityOfPage": f"{SITE_URL}/{a['path'].strip('/')}/", "inLanguage": "en"}
-    if a.get("updated"):
-        out["dateModified"] = str(a["updated"])[:10]
     if desc:
         out["description"] = desc
     if img:
@@ -1150,7 +1148,7 @@ def build_migrated(data, write, card_html):
             inner += '<script src="%s" defer></script>' % asset("%s.js" % theme)
         body = f"""<p class="crumbs"><a href="{BASE}/articles/">← All articles</a></p>
 <article{' class="theme-%s"' % theme if theme else ""} data-pagefind-body><h1 data-pagefind-meta="title">{E(a["title"])}</h1>
-<div class="meta">{fmt_date(a["date"])}{" · updated " + fmt_date(a["updated"]) if a.get("updated") else ""} · {E(a["author"])}</div>{('<div class="tags">'+tags+'</div>') if tags else ""}
+<div class="meta">{fmt_date(a["date"])} · {E(a["author"])}</div>{('<div class="tags">'+tags+'</div>') if tags else ""}
 {hero_html(a, ov, inner)}{inner}</article>{extra}{article_footer(a, ov, data, card_html, articles)}"""
         img = a["image"].replace("{BASE}", "") if a.get("image") else None
         write(a["path"].strip("/") + "/index.html",

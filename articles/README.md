@@ -28,7 +28,7 @@ A paragraph. **Bold**, *italic*, and a [link](https://example.com).
 Another paragraph.
 ```
 
-The block between the two lines of `---` is the article's details. `title`, `slug`, `path` and `date` (year-month-day) are required. `slug` and `path` are the article's address and should not change once the article is live. `tags` and `categories` (separated by commas) are optional. So is `updated` (year-month-day): add it when you rewrite an article that is already live, and the page shows it next to the original date.
+The block between the two lines of `---` is the article's details. `title`, `slug`, `path` and `date` (year-month-day) are required. `slug` and `path` are the article's address and should not change once the article is live. `tags` and `categories` (separated by commas) are optional.
 
 ## Writing
 

@@ -12,7 +12,6 @@ title: A test: with a colon
 slug: a-test
 path: /articles/a-test
 date: 2026-01-02
-updated: 2026-03-04
 author: Someone
 tags: one, two
 ---
@@ -38,7 +37,7 @@ with tempfile.TemporaryDirectory() as td:
     arts = A.load_articles(td)
 assert len(arts) == 1
 a = arts[0]
-assert a["title"] == "A test: with a colon" and a["slug"] == "a-test" and a["date"] == "2026-01-02" and a["updated"] == "2026-03-04"
+assert a["title"] == "A test: with a colon" and a["slug"] == "a-test" and a["date"] == "2026-01-02"
 assert a["tags"] == ["one", "two"] and a["categories"] == []
 b = a["body"]
 assert "<h2>Heading</h2>" in b and "<em>italic</em>" in b and "<strong>bold</strong>" in b

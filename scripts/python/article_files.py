@@ -24,7 +24,7 @@ import markdown
 REPO = Path(__file__).resolve().parents[2]
 ARTICLES_DIR = REPO / "articles"
 
-META_KEYS = ("title", "slug", "path", "date", "updated", "author", "image", "excerpt")
+META_KEYS = ("title", "slug", "path", "date", "author", "image", "excerpt")
 LIST_KEYS = ("tags", "categories")
 RANK = re.compile(r"^:::[ \t]*rank[ \t]+(\d+)[ \t]*\|[ \t]*(.+?)[ \t]*\n(.*?)\n:::[ \t]*$", re.S | re.M)
 
