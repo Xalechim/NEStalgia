@@ -77,6 +77,7 @@ def main():
     git("commit", "-q", "-m", f"{a.message}\n\n{TRAILER}")
     pulled = git("pull", "--rebase", "--autostash", "-q", "origin", "main", check=False)
     if pulled.returncode != 0:
+        git("rebase", "--abort", check=False)  # don't leave the folder stuck halfway through a merge
         print("Couldn't merge with GitHub's latest changes; nothing was uploaded. Details:\n" + pulled.stderr.strip())
         return 1
     pushed = git("push", "-q", "origin", "main", check=False)
