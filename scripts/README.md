@@ -38,6 +38,10 @@ getting KHInsider music and Audition project folders (`python/make_project_folde
 
 - `transcribe.py AUDIO --out transcripts/NNN-name --title "NNN - Name"` writes `NNN-name.md` (paragraphs, each starting with a `[mm:ss]` timestamp)
   and `NNN-name.vtt` (sentence-level subtitles). About 70 seconds for a 25-minute episode.
+  The `--title` also tells Whisper the game's name, which fixes many misheard titles.
+- `recheck.py` (used by `transcribe.py`) looks for stretches of 15 s or more with no words, drops phantom lines next to them ("Thank you."),
+  listens to each one again, and keeps only what was heard clearly. The window lists what it recovered and any stretch of 30 s or more that is
+  still empty (usually a music clip). It adds a few short extra listens per episode.
 - `paragraphs.py` turns sentences into paragraphs: a pause of 1.6 s or more always breaks; text longer than ~760 characters is split at its
   best internal break (longer pause + change of vocabulary = new subject); pieces under ~170 characters are folded into a neighbour.
 - `strip_speakers.py` (double-click `Strip Speakers.command`) converts old speaker-labelled transcripts in bulk: timing from the `.vtt`,
@@ -116,5 +120,8 @@ Speaker labeling was built and then retired (the code is in git history, commits
 ## Whisper findings
 
 - `condition_on_previous_text=True` is required; with it off, about half of the segments come out lowercase with no punctuation.
+- After a music clip Whisper can miss a minute or two of talk and write "Thank you." instead (450 at 25:22, 398 at 19:43). A fresh listen to just
+  that stretch hears it. Text invented over music gives itself away: average log probability around -1.6, or word certainty under 0.6; real
+  talk scored above -0.4 and 0.8 (`recheck.py`).
 - Whisper loops on laughter or outro music ("Ha ha ha." repeated); `transcribe.py` drops runaway repeats.
 - `large-v3` is no better than `large-v3-turbo` here and about 12x slower.

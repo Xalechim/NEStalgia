@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Transcribe a NEStalgia episode.
 
-Pipeline: ffmpeg -> 16 kHz mono wav -> mlx-whisper (Apple Silicon) for text and timestamps -> sentences -> paragraphs at
+Pipeline: ffmpeg -> 16 kHz mono wav -> mlx-whisper (Apple Silicon) for text and timestamps -> a
+second listen to long stretches with no words (see recheck.py) -> sentences -> paragraphs at
 natural thought breaks (see paragraphs.py) -> .md (a timestamp on every paragraph) and .vtt (sentence-level subtitles).
 There are no speaker labels: they were tried and weren't reliable enough to publish.
 
@@ -22,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import paragraphs  # noqa: E402
+import recheck  # noqa: E402
 
 WHISPER_MODEL = "mlx-community/whisper-large-v3-turbo"
 DEFAULT_PROMPT = (
@@ -29,10 +31,53 @@ DEFAULT_PROMPT = (
     "Mike, Sean, Joe, Sam."
 )
 MIN_SENTENCE = 0.8  # seconds; shorter sentences are merged into the next one
+MERGE_GAP = 5.0     # ... unless the next one is this many seconds away
+
+
+def prompt_for(title: str) -> str:
+    """The glossary plus the episode's game, so 'Seicross' isn't heard as 'Sigh Cross'. title: '131 - Seicross'."""
+    game = re.sub(r"^\d+\s*-\s*", "", title).strip()
+    return f"{DEFAULT_PROMPT} This episode is about the NES game {game}." if game else DEFAULT_PROMPT
 
 
 def to_wav(src: str, dst: str) -> None:
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "16000", dst], check=True)
+
+
+def listen(wav: str, prompt: str) -> dict:
+    import mlx_whisper
+
+    return mlx_whisper.transcribe(
+        wav,
+        path_or_hf_repo=WHISPER_MODEL,
+        initial_prompt=prompt,
+        word_timestamps=True,
+        condition_on_previous_text=True,  # keeps punctuation and capitalization consistent
+        verbose=None,
+    )
+
+
+def listen_again(wav: str, prompt: str, segments):
+    """Fill the long holes in the transcript by listening to them again. Never fails the transcript: if this goes wrong, the first
+    pass is kept as it was."""
+    def part(start, end):
+        clip = wav + ".part.wav"
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{end - start:.2f}", "-i", wav, clip], check=True)
+        return clean_segments(listen(clip, prompt)["segments"])
+
+    try:
+        segments, report = recheck.recover(segments, part)
+    except Exception as e:
+        print(f"   couldn't listen again to the quiet stretches ({type(e).__name__}: {e}); kept the first pass")
+        return segments
+    ts = paragraphs.fmt_ts
+    for a, b, n in report["recovered"]:
+        print(f"   recovered {n} missed words at {ts(a)}-{ts(b)}")
+    if report["dropped"]:
+        print(f"   removed {report['dropped']} phantom line(s) like \"Thank you.\"")
+    if report["empty"]:
+        print("   nothing new heard in: " + ", ".join(f"{ts(a)}-{ts(b)}" for a, b in report["empty"]) + "  (usually music; have a listen if you expected talking)")
+    return segments
 
 
 def runaway(text: str) -> bool:
@@ -74,6 +119,9 @@ def sentences(segs, min_dur=MIN_SENTENCE):
     merged, carry = [], []
     for sent in sents:  # merge sentences shorter than min_dur into the next one
         sent = carry + sent
+        if carry and sent[len(carry)]["start"] - carry[-1]["end"] >= MERGE_GAP:  # too far apart to be one subtitle
+            merged.append(carry)
+            sent = sent[len(carry):]
         if sent[-1]["end"] - sent[0]["start"] < min_dur:
             carry = sent
         else:
@@ -88,8 +136,10 @@ def sentences(segs, min_dur=MIN_SENTENCE):
 
 
 def fix_names(text: str) -> str:
-    """Whisper hears the show's name as Nostalgia/Nastalgia."""
-    return re.sub(r"welcome to (?:Nostalgia|Nastalgia|Nestalgia)", "welcome to NEStalgia", text)
+    """Whisper hears the show's name as Nostalgia/Nastalgia, and the site's as NostalgiaCast. 'Nostalgia' by itself is left alone:
+    it is often just the word."""
+    text = re.sub(r"welcome to (?:Nostalgia|Nastalgia|Nestalgia)\b(?!cast)", "welcome to NEStalgia", text)
+    return re.sub(r"\bn[aeo]st[ae]lg(?:ia|y|a|i)cast", "NEStalgiaCast", text, flags=re.I)
 
 
 def main() -> None:
@@ -101,32 +151,24 @@ def main() -> None:
     ap.add_argument("--cache-dir", help="reuse/save the raw Whisper result here")
     a = ap.parse_args()
 
-    prompt = Path(a.prompt_file).read_text().strip() if a.prompt_file else DEFAULT_PROMPT
+    prompt = Path(a.prompt_file).read_text().strip() if a.prompt_file else prompt_for(a.title)
     out = Path(a.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     cache = Path(a.cache_dir) / (out.name + ".whisper.json") if a.cache_dir else None
 
-    if cache and cache.exists():
-        res = json.loads(cache.read_text())
-    else:
-        import mlx_whisper
+    with tempfile.TemporaryDirectory() as td:
+        wav = os.path.join(td, "a.wav")
+        to_wav(a.audio, wav)
+        if cache and cache.exists():
+            res = json.loads(cache.read_text())
+        else:
+            res = listen(wav, prompt)
+            if cache:
+                cache.parent.mkdir(parents=True, exist_ok=True)
+                cache.write_text(json.dumps(res, default=float))
+        segments = listen_again(wav, prompt, clean_segments(res["segments"]))
 
-        with tempfile.TemporaryDirectory() as td:
-            wav = os.path.join(td, "a.wav")
-            to_wav(a.audio, wav)
-            res = mlx_whisper.transcribe(
-                wav,
-                path_or_hf_repo=WHISPER_MODEL,
-                initial_prompt=prompt,
-                word_timestamps=True,
-                condition_on_previous_text=True,  # keeps punctuation and capitalization consistent
-                verbose=None,
-            )
-        if cache:
-            cache.parent.mkdir(parents=True, exist_ok=True)
-            cache.write_text(json.dumps(res, default=float))
-
-    cues = sentences(clean_segments(res["segments"]))
+    cues = sentences(segments)
     for c in cues:
         c["text"] = fix_names(c["text"])
     paras = paragraphs.group(cues)
