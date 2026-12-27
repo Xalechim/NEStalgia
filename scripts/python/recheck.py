@@ -1,0 +1,169 @@
+"""Find talk that Whisper skipped, and listen to those stretches again.
+
+On this show Whisper sometimes goes deaf after a music clip: a minute or two of conversation turns into nothing, or into a stray
+"Thank you." Listening again to just that stretch, starting fresh, usually hears it. So transcribe.py calls recover(), which
+  1. drops the phantom lines (stock phrases sitting next to a long hole),
+  2. listens again to every hole of GAP seconds or more, and
+  3. keeps only what it heard clearly. Over music Whisper invents text, but it is unsure of it, and its own scores show that.
+
+Pure Python: the listening itself is a function passed in, so the tests run without a model.
+"""
+import re
+
+GAP = 15.0        # seconds without a word before a stretch is listened to again
+INTRO = 45.0      # the theme song plays in here on every episode; don't listen to it again
+PAD = 2.0         # extra seconds on each side of a stretch, so its first and last words are not cut off
+REPORT = 30.0     # a hole this long that is still empty afterwards is reported
+NEARBY = 90.0     # seconds on each side of a hole to check for the same words before adding any
+MIN_LOGPROB = -0.8   # clear speech scores about -0.05 to -0.4; text invented over music mostly scores -1.6 or lower
+MIN_WORD_PROB = 0.7  # average certainty per word: clear speech 0.8 and up, invented text mostly under 0.6
+
+PHANTOM = re.compile(r"(thank you( (so|very) much)?|thanks for (listening|watching)|we'll be right back|(we'll |i'll )?see you next time|"
+                     r"to be continued|bye([ -]bye)*|you|the end|(outro |intro )?music)", re.I)
+
+
+def norm(text):
+    return re.sub(r"[^a-z0-9' -]", "", text.lower()).strip()
+
+
+def is_phantom(text):
+    """A stock phrase Whisper makes up over music or silence, or no words at all."""
+    t = norm(text)
+    return not t or bool(PHANTOM.fullmatch(t))
+
+
+def start_of(seg):
+    return seg["words"][0]["start"] if seg.get("words") else seg["start"]
+
+
+def end_of(seg):
+    return seg["words"][-1]["end"] if seg.get("words") else seg["end"]
+
+
+def drop_phantoms(segs):
+    """Remove stock phrases that have a long hole before or after them. The ones that close the episode are left alone: there
+    'Thank you' and 'Bye' are real. Returns (kept segments, how many were dropped)."""
+    out, i = [], 0
+    while i < len(segs):
+        j = i
+        while j < len(segs) and is_phantom(segs[j]["text"]):
+            j += 1
+        if j == i:
+            out.append(segs[i])
+            i += 1
+            continue
+        block = segs[i:j]
+        edges = [end_of(out[-1]) if out else 0.0] + [t for s in block for t in (start_of(s), end_of(s))]
+        if j < len(segs):
+            edges.append(start_of(segs[j]))
+        hole = max(b - a for a, b in zip(edges[::2], edges[1::2])) if j < len(segs) else 0.0
+        if hole < GAP:
+            out += block
+        i = j
+    return out, len(segs) - len(out)
+
+
+def find_gaps(segs):
+    """[(start, end)] of the long stretches without a word, between the first and the last words of the episode."""
+    times = [(w["start"], w["end"]) for s in segs for w in (s.get("words") or [s])]
+    return [(a_end, b_start) for (_, a_end), (b_start, _) in zip(times, times[1:]) if b_start - a_end >= GAP and b_start > INTRO]
+
+
+def is_clear(seg):
+    """Did Whisper hear this well enough to trust it?"""
+    words = seg.get("words") or []
+    if not words or is_phantom(seg["text"]):
+        return False
+    certainty = sum(w.get("probability", 1.0) for w in words) / len(words)
+    return seg.get("avg_logprob", 0.0) >= MIN_LOGPROB and seg.get("compression_ratio", 1.0) <= 2.4 and certainty >= MIN_WORD_PROB
+
+
+def overlap(left, right, most=8):
+    """How many words at the end of `left` are repeated at the start of `right`."""
+    a, b = [norm(w["word"]) for w in left], [norm(w["word"]) for w in right]
+    return next((k for k in range(min(most, len(a), len(b)), 0, -1) if a[-k:] == b[:k]), 0)
+
+
+def words_of(segs):
+    return [w for s in segs for w in (s.get("words") or [])]
+
+
+def spoken(words):
+    return norm(" ".join(w["word"] for w in words).replace("-", " ")).split()
+
+
+def repeats(words, nearby):
+    """Is this already in the transcript close by? Whisper's timing can slip around a music clip, so a hole can sit next to its own text."""
+    a, b = spoken(words), spoken(nearby)
+    if len(a) < 4:  # too short to tell: "Yeah, okay." is said all the time
+        return False
+    runs = {tuple(b[i : i + 4]) for i in range(len(b) - 3)}
+    mine = [tuple(a[i : i + 4]) for i in range(len(a) - 3)]
+    return sum(r in runs for r in mine) / len(mine) >= 0.5
+
+
+def punctuated(found):
+    text = "".join(w["word"] for ws in found for w in ws)
+    n = len(text.split())
+    return n < 20 or len(re.findall(r"[.?!]", text)) * 40 >= n
+
+
+def hear(listen, start, lo, hi, nearby):
+    """The clearly heard words between lo and hi, one list per segment, listening from `start`."""
+    found = []
+    for seg in listen(start, hi + PAD):
+        if not is_clear(seg):
+            continue
+        words = [{**w, "start": w["start"] + start, "end": w["end"] + start} for w in seg["words"]]
+        words = [w for w in words if lo <= (w["start"] + w["end"]) / 2 <= hi]  # the padding is already in the transcript
+        if words:
+            found.append(words)
+    known = [repeats(ws, nearby) for ws in found]
+    # a scrap next to a repeated line belongs to it
+    scrap = [len(ws) < 6 and any(known[max(0, i - 1) : i + 2]) for i, ws in enumerate(found)]
+    return [ws for ws, k, s in zip(found, known, scrap) if not (k or s)]
+
+
+def hear_well(listen, lo, hi, nearby):
+    """hear(), and if the text came out as one long lowercase run (music at the start makes Whisper forget its style), again from where the
+    talking starts. A tidier version is only used if it is as complete."""
+    found = hear(listen, max(0.0, lo - PAD), lo, hi, nearby)
+    if found and not punctuated(found):
+        size, first = sum(map(len, found)), found[0][0]["start"]
+        for lead in (1.0, 3.0):
+            again = hear(listen, max(0.0, first - lead), lo, hi, nearby)
+            if punctuated(again) and sum(map(len, again)) >= 0.9 * size:
+                return again
+    return found
+
+
+def recover(segs, listen):
+    """segs: Whisper segments with word timestamps. listen(start, end) -> the segments heard in that stretch of the audio, with times
+    counted from `start`.
+    Returns (segments, report); report = {'dropped': n, 'recovered': [(start, end, words)], 'empty': [(start, end)]}."""
+    segs, dropped = drop_phantoms(segs)
+    report = {"dropped": dropped, "recovered": [], "empty": []}
+    for lo, hi in find_gaps(segs):
+        before = [s for s in segs if start_of(s) < lo]
+        after = [s for s in segs if start_of(s) >= hi]
+        nearby = [w for w in words_of(segs) if lo - NEARBY <= w["start"] <= hi + NEARBY]
+        found = hear_well(listen, lo, hi, nearby)
+        if found:
+            found[0] = found[0][overlap(words_of(before), found[0]):]
+            tail = overlap(found[-1], words_of(after))
+            found[-1] = found[-1][: len(found[-1]) - tail]
+        new = [{"start": ws[0]["start"], "end": ws[-1]["end"], "text": "".join(w["word"] for w in ws), "words": ws} for ws in found if ws]
+        if new:
+            # a segment can have a hole inside it, so split it there to keep everything in time order
+            split = []
+            for s in segs:
+                a, b = ([w for w in s.get("words") or [] if w["start"] < lo], [w for w in s.get("words") or [] if w["start"] >= hi])
+                if a and b:
+                    split += [{**s, "start": p[0]["start"], "end": p[-1]["end"], "text": "".join(w["word"] for w in p), "words": p} for p in (a, b)]
+                else:
+                    split.append(s)
+            segs = sorted(split + new, key=start_of)
+            report["recovered"].append((new[0]["start"], new[-1]["end"], sum(len(s["words"]) for s in new)))
+        elif hi - lo >= REPORT:
+            report["empty"].append((lo, hi))
+    return segs, report

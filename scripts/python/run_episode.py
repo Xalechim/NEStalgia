@@ -23,6 +23,8 @@ import mixes  # noqa: E402
 REPO = Path(__file__).resolve().parents[2]
 ICLOUD = Path.home() / "Library/Mobile Documents/com~apple~CloudDocs/10_NEStalgia"
 MIXES = ICLOUD / "Mixes"
+# everything a run of this tool can write; nothing else is committed
+PUBLISH_PATHS = ["transcripts", "episodes/README.md", "data/mix-fingerprints", "data/audio-offsets.json", "data/links"]
 
 
 def slug(s: str) -> str:
@@ -137,6 +139,13 @@ def transcribe_one(n: int, dry_run: bool) -> bool:
     return True
 
 
+def publish(label: str) -> bool:
+    """Commit what this tool makes and upload it. publish.py picks up GitHub's own commits first (the site updates itself every few
+    hours), so the upload isn't refused. The episode data is not rebuilt here: GitHub does that."""
+    paths = [p for p in PUBLISH_PATHS if (REPO / p).exists()]
+    return subprocess.run([sys.executable, str(REPO / "scripts/python/publish.py"), f"Add transcripts for {label}", *paths, "--yes"]).returncode == 0
+
+
 def run_batch(raw: str, a) -> int:
     """Transcribe the episodes named in `raw`, then offer to publish them. Returns 0 if all went fine."""
     nums = parse_numbers(raw)
@@ -155,12 +164,9 @@ def run_batch(raw: str, a) -> int:
         return 0 if done or a.dry_run else 1
     if a.yes or input("\nPublish them to GitHub now? (y/n): ").strip().lower().startswith("y"):
         label = f"{done[0]:03d}" if len(done) == 1 else f"{len(done)} episodes ({done[0]:03d} to {done[-1]:03d})"
-        for script in ("build_episode_data.py", "build_index.py"):  # keep the data file and the index current (needs internet)
-            subprocess.run([sys.executable, str(REPO / "scripts" / script)], cwd=REPO)
-        subprocess.run(["git", "-C", str(REPO), "add", "transcripts", "episodes", "data"], check=True)
-        subprocess.run(["git", "-C", str(REPO), "commit", "-m", f"Add transcripts for {label}"], check=True)
-        r = subprocess.run(["git", "-C", str(REPO), "push"])
-        print("Published." if r.returncode == 0 else "The upload failed; the transcripts are saved locally.")
+        if not publish(label):
+            print("The transcripts are saved on this Mac.")
+            return 1
     else:
         print("Okay, not published. They're saved on your Mac.")
     return 0
