@@ -766,7 +766,7 @@ def last_modified():
     return mod
 
 
-ASSET_FILES = ("style.css", "titles.js", "search.js", "app.js", "tabs.js", "player.js", "nav.js", "carousel.js", "haunted.js", "romhack.js")
+ASSET_FILES = ("style.css", "titles.js", "search.js", "app.js", "tabs.js", "player.js", "resume.js", "nav.js", "carousel.js", "haunted.js", "romhack.js")
 
 
 def asset(name):
@@ -1392,7 +1392,7 @@ def main():
 <div class="desc">{desc_html}</div></div></div>
 <div data-pagefind-body>{tabs_html}</div>
 {related_html_for(r)}
-<div class="pn">{pn}</div>{'<script src="' + asset("player.js") + '" defer></script>' if (r["transcript"] or links_html) else ""}"""
+<div class="pn">{pn}</div><script src="{asset('resume.js')}" defer></script>{'<script src="' + asset("player.js") + '" defer></script>' if (r["transcript"] or links_html) else ""}"""
         url = f"/episodes/{r['key']}/"
         desc = intro["text"] if intro else r["description"].split("\n")[0]
         if r["type"] == "episode" and r["number"] is not None:
