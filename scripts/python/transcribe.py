@@ -74,7 +74,7 @@ def listen_again(wav: str, prompt: str, segments):
     for a, b, n in report["recovered"]:
         print(f"   recovered {n} missed words at {ts(a)}-{ts(b)}")
     if report["dropped"]:
-        print(f"   removed {report['dropped']} phantom line(s) like \"Thank you.\"")
+        print(f"   removed {report['dropped']} doubtful line(s) beside the gaps (made up, or replaced by what was heard)")
     if report["empty"]:
         print("   nothing new heard in: " + ", ".join(f"{ts(a)}-{ts(b)}" for a, b in report["empty"]) + "  (usually music; have a listen if you expected talking)")
     return segments

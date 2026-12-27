@@ -77,6 +77,9 @@ def measure_offset(n: int) -> None:
     in the right place. Needs internet and the episode to be in the public feed; if not, it is skipped (run it later)."""
     r = subprocess.run([sys.executable, str(REPO / "scripts/python/audio_offsets.py"), str(n)], capture_output=True, text=True)
     lines = [l for l in (r.stdout or "").splitlines() if l.strip().startswith("episode")]
+    if "Nothing to measure" in (r.stdout or ""):
+        print("   the audio shift was already measured")
+        return
     print("   " + (lines[-1].strip() if lines else "Couldn't measure the audio shift now (offline, or not in the public feed yet)."))
 
 

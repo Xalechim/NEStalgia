@@ -39,7 +39,7 @@ getting KHInsider music and Audition project folders (`python/make_project_folde
 - `transcribe.py AUDIO --out transcripts/NNN-name --title "NNN - Name"` writes `NNN-name.md` (paragraphs, each starting with a `[mm:ss]` timestamp)
   and `NNN-name.vtt` (sentence-level subtitles). About 70 seconds for a 25-minute episode.
   The `--title` also tells Whisper the game's name, which fixes many misheard titles.
-- `recheck.py` (used by `transcribe.py`) looks for stretches of 15 s or more with no words, drops phantom lines next to them ("Thank you."),
+- `recheck.py` (used by `transcribe.py`) looks for stretches of 15 s or more with no words, doubts short lines next to them (Whisper makes some up),
   listens to each one again, and keeps only what was heard clearly. The window lists what it recovered and any stretch of 30 s or more that is
   still empty (usually a music clip). It adds a few short extra listens per episode.
 - `paragraphs.py` turns sentences into paragraphs: a pause of 1.6 s or more always breaks; text longer than ~760 characters is split at its

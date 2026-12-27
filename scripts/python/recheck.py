@@ -2,9 +2,9 @@
 
 On this show Whisper sometimes goes deaf after a music clip: a minute or two of conversation turns into nothing, or into a stray
 "Thank you." Listening again to just that stretch, starting fresh, usually hears it. So transcribe.py calls recover(), which
-  1. drops the phantom lines (stock phrases sitting next to a long hole),
+  1. sets aside the lines next to a long hole that it may have made up,
   2. listens again to every hole of GAP seconds or more, and
-  3. keeps only what it heard clearly. Over music Whisper invents text, but it is unsure of it, and its own scores show that.
+  3. keeps only what it heard clearly, and puts back a set-aside line only if that was clear and nothing replaced it. Over music Whisper invents text, but it is unsure of it, and its own scores show that.
 
 Pure Python: the listening itself is a function passed in, so the tests run without a model.
 """
@@ -18,8 +18,11 @@ NEARBY = 90.0     # seconds on each side of a hole to check for the same words b
 MIN_LOGPROB = -0.8   # clear speech scores about -0.05 to -0.4; text invented over music mostly scores -1.6 or lower
 MIN_WORD_PROB = 0.7  # average certainty per word: clear speech 0.8 and up, invented text mostly under 0.6
 
-PHANTOM = re.compile(r"(thank you( (so|very) much)?|thanks for (listening|watching)|we'll be right back|(we'll |i'll )?see you next time|"
-                     r"to be continued|bye([ -]bye)*|you|the end|(outro |intro )?music)", re.I)
+SHORT = 6            # a first-pass line of this many words or fewer beside a hole is doubted
+REACH = 3            # how many ordinary short lines in a row to doubt on each side of a hole
+
+PHANTOM = re.compile(r"((thank you( (so|very) much)?|thanks for (listening|watching)|we'll be right back|((we'll|i'll) )?see you next time|"
+                     r"to be continued|bye([ -]bye)*|you|the end|(outro |intro )?music)( |$))+", re.I)
 
 
 def norm(text):
@@ -40,27 +43,38 @@ def end_of(seg):
     return seg["words"][-1]["end"] if seg.get("words") else seg["end"]
 
 
-def drop_phantoms(segs):
-    """Remove stock phrases that have a long hole before or after them. The ones that close the episode are left alone: there
-    'Thank you' and 'Bye' are real. Returns (kept segments, how many were dropped)."""
-    out, i = [], 0
-    while i < len(segs):
-        j = i
-        while j < len(segs) and is_phantom(segs[j]["text"]):
-            j += 1
-        if j == i:
-            out.append(segs[i])
-            i += 1
-            continue
-        block = segs[i:j]
-        edges = [end_of(out[-1]) if out else 0.0] + [t for s in block for t in (start_of(s), end_of(s))]
-        if j < len(segs):
-            edges.append(start_of(segs[j]))
-        hole = max(b - a for a, b in zip(edges[::2], edges[1::2])) if j < len(segs) else 0.0
-        if hole < GAP:
-            out += block
-        i = j
-    return out, len(segs) - len(out)
+def is_stretched(seg):
+    """A few words spread over many seconds ("I don't know." lasting 4 seconds): Whisper filling a stretch it did not understand."""
+    n = len(seg["text"].split())
+    return n <= SHORT and end_of(seg) - start_of(seg) >= 2.5 and n / (end_of(seg) - start_of(seg)) < 1.2
+
+
+def doubt(segs):
+    """Set aside the lines beside each long hole that Whisper may have made up. Besides stock phrases it writes ordinary ones there
+    ("I don't know."), so any short line next to a hole is doubted; recover() then listens again and decides. The stock phrases that
+    close the episode are left alone: there 'Thank you' and 'Bye' are real. Returns (kept, doubted)."""
+    last = next((i for i in range(len(segs) - 1, -1, -1) if not is_phantom(segs[i]["text"])), -1)
+    end = last
+    while end + 1 < len(segs) and start_of(segs[end + 1]) - end_of(segs[end]) < GAP:
+        end += 1
+    doubted = set(range(end + 1, len(segs)))  # stock phrases after the closing music are not part of the goodbye
+
+    def step(i, by, plain):
+        """Doubt lines outward from a hole."""
+        while 0 <= i <= last and i not in doubted:
+            s = segs[i]
+            if not (is_phantom(s["text"]) or is_stretched(s)):
+                if len(s["text"].split()) > SHORT or plain >= REACH:
+                    return
+                plain += 1
+            doubted.add(i)
+            i += by
+
+    for i in range(last):
+        if start_of(segs[i + 1]) - end_of(segs[i]) >= GAP and start_of(segs[i + 1]) > INTRO:
+            step(i, -1, 0)
+            step(i + 1, 1, 0)
+    return [s for i, s in enumerate(segs) if i not in doubted], [segs[i] for i in sorted(doubted)]
 
 
 def find_gaps(segs):
@@ -141,8 +155,9 @@ def recover(segs, listen):
     """segs: Whisper segments with word timestamps. listen(start, end) -> the segments heard in that stretch of the audio, with times
     counted from `start`.
     Returns (segments, report); report = {'dropped': n, 'recovered': [(start, end, words)], 'empty': [(start, end)]}."""
-    segs, dropped = drop_phantoms(segs)
-    report = {"dropped": dropped, "recovered": [], "empty": []}
+    segs, doubted = doubt(segs)
+    report = {"dropped": 0, "recovered": [], "empty": []}
+    heard = []  # when each recovered word was said
     for lo, hi in find_gaps(segs):
         before = [s for s in segs if start_of(s) < lo]
         after = [s for s in segs if start_of(s) >= hi]
@@ -163,7 +178,15 @@ def recover(segs, listen):
                 else:
                     split.append(s)
             segs = sorted(split + new, key=start_of)
+            heard += [(w["start"] + w["end"]) / 2 for w in words_of(new)]
             report["recovered"].append((new[0]["start"], new[-1]["end"], sum(len(s["words"]) for s in new)))
         elif hi - lo >= REPORT:
             report["empty"].append((lo, hi))
-    return segs, report
+    # a doubted line stays if it was heard clearly the first time and the second listen put nothing in its place
+    for s in doubted:
+        a, b = start_of(s), end_of(s)
+        if is_clear(s) and not is_stretched(s) and not any(a <= t <= b for t in heard):
+            segs.append(s)
+        else:
+            report["dropped"] += 1
+    return sorted(segs, key=start_of), report
