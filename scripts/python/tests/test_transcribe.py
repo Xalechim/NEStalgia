@@ -23,17 +23,17 @@ def texts(segs):
 
 
 def test_recover():
-    first = [seg(100, "Here is the music."), seg(140, "Thank you."), seg(200, "because it's not worth it."), seg(210, "Thank you."), seg(212, "Bye.")]
+    first = [seg(100, "Here is the music from the first level."), seg(140, "Thank you."), seg(200, "because it's really just not worth it at all."), seg(210, "Thank you."), seg(212, "Bye.")]
     asked = []
 
     def listen(start, end):
         asked.append((start, end))
-        return [seg(0.5, "the music."), seg(20, "You have failed", lp=-1.65, prob=0.1), seg(30, "Thank you."), seg(40, "Cue the theme", prob=0.2),
-                seg(60, "Avoid the power-ups"), seg(99.5, "because it's not")]
+        return [seg(0.5, "first level."), seg(20, "You have failed", lp=-1.65, prob=0.1), seg(30, "Thank you."), seg(40, "Cue the theme", prob=0.2),
+                seg(60, "Avoid the power-ups"), seg(101.8, "because it's really just")]
 
     out, rep = recheck.recover(first, listen)
-    assert texts(out) == ["Here is the music.", "Avoid the power-ups", "because it's not worth it.", "Thank you.", "Bye."], texts(out)
-    assert len(asked) == 1 and abs(asked[0][0] - 99.6) < 0.01
+    assert texts(out) == ["Here is the music from the first level.", "Avoid the power-ups", "because it's really just not worth it at all.", "Thank you.", "Bye."], texts(out)
+    assert len(asked) == 1 and abs(asked[0][0] - 101.2) < 0.01
     assert rep["dropped"] == 1 and rep["recovered"][0][2] == 3 and rep["empty"] == []
     # nothing clear is heard: nothing is added, and the stretch is reported
     out, rep = recheck.recover(first, lambda *a: [seg(20, ". . ."), seg(30, "We'll be right back.")])
@@ -44,14 +44,40 @@ def test_recover():
     assert texts(out) == texts(calm)
 
 
+def test_made_up_lines():
+    """What the Mac wrote for episode 450 at 24:41: made-up lines all through a music clip and the talk after it."""
+    first = [seg(1481, "Just gotta listen to Kiss from a Rose."), seg(1495.8, "I'll see you next time. I'll see you next time.", step=0.27),
+             seg(1507.6, "I'll see you next time.", step=1.1), seg(1525.4, "I don't know.", step=1), seg(1554.9, "I don't know.", step=1.5),
+             seg(1576, "I don't know.", step=0.7), seg(1578.9, "Some give you different shooting modes, right?")]
+    asked = []
+
+    def listen(start, end):
+        asked.append((start, end))
+        return [seg(1550 - start, "There are power-ups in this game too, but I was reading a guide that said avoid them."),
+                seg(1575 - start, "I don't really know what they did aside from")]
+
+    out, _ = recheck.recover(first, listen)
+    assert len(asked) == 1 and texts(out) == [texts(first)[0], *texts(listen(0, 0)), texts(first)[-1]], texts(out)
+    # a short line that was clear is put back when nothing replaces it
+    real = [seg(100, "So that is the whole level there."), seg(103, "No way."), seg(130, "Anyway, let's move on to the music.")]
+    out, _ = recheck.recover(real, lambda *a: [])
+    assert texts(out) == texts(real)
+
+
 def test_repeats_and_punctuation():
-    first = [seg(100, "We send him out on a boat."), seg(160, "Next subject.")]
+    first = [seg(100, "So we send him out on a boat."), seg(160, "Then on to the next subject after that.")]
     out, _ = recheck.recover(first, lambda *a: [seg(20, "send him out on a boat"), seg(24, "Got it.")])
     assert texts(out) == texts(first)  # the timing slipped; it was already there
     ragged, tidy = " ".join(["word"] * 49 + ["end"]), " ".join(["word"] * 24 + ["stop."] + ["word"] * 24 + ["end."])
     for second, want in ((tidy, tidy), ("Too short.", ragged)):
-        out, _ = recheck.recover([seg(100, "Before."), seg(160, "After.")], lambda s, e: [seg(125 - s, ragged if s < 101 else second)])
+        out, _ = recheck.recover([seg(97, "This is what was said before the music."), seg(160, "This is what was said after the music.")], lambda s, e: [seg(125 - s, ragged if s < 101 else second)])
         assert texts(out)[1] == want
+
+
+def test_goodbye():
+    end = [seg(1000, "That is the end of the episode, everybody."), seg(1004, "Thank you."), seg(1005, "Bye."), seg(1040, "Thank you."), seg(1070, "Thank you.")]
+    out, rep = recheck.recover(end, lambda *a: [])
+    assert texts(out) == texts(end)[:3] and rep["dropped"] == 2  # the real goodbye stays, the ones over the closing music go
 
 
 def test_hole_inside_a_segment():
