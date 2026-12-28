@@ -387,7 +387,7 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 379 | Ultimate Basketball | [transcript](../transcripts/379-ultimate-basketball.md) |
 | 380 | Caveman Games | [notes](380-caveman-games.md), [transcript](../transcripts/380-caveman-games.md) |
 | 381 | Days of Thunder | [notes](381-days-of-thunder.md), [transcript](../transcripts/381-days-of-thunder.md) |
-| 382 | Gremlins 2: The New Batch | [notes](382-gremlins-2-the-new-batch.md), [transcript](../transcripts/382-gremlins-2.md) |
+| 382 | Gremlins 2: The New Batch | [notes](382-gremlins-2-the-new-batch.md), [transcript](../transcripts/382-gremlins-2.md), [transcript](../transcripts/382-gremlins-2-the-new-batch.md) |
 | 383 | Loopz | [notes](383-loopz.md), [transcript](../transcripts/383-loopz.md) |
 | 384 | Mendel Palace | [notes](384-mendel-palace.md), [transcript](../transcripts/384-mendel-palace.md) |
 | 385 | A Nightmare on Elm Street | [notes](385-a-nightmare-on-elm-street.md), [transcript](../transcripts/385-a-nightmare-on-elm-street.md) |
@@ -404,7 +404,7 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 396 | Palamedes | [notes](396-palamedes.md), [transcript](../transcripts/396-palamedes.md) |
 | 397 | The Punisher | [notes](397-the-punisher.md), [transcript](../transcripts/397-the-punisher.md) |
 | 398 | Puzznic | [notes](398-puzznic.md), [transcript](../transcripts/398-puzznic.md) |
-| 399 | The Silver Surfer | [notes](399-the-silver-surfer.md), [transcript](../transcripts/399-silver-surfer.md) |
+| 399 | The Silver Surfer | [notes](399-the-silver-surfer.md), [transcript](../transcripts/399-silver-surfer.md), [transcript](../transcripts/399-the-silver-surfer.md) |
 | 400 | Werewolf: The Last Warrior | [notes](400-werewolf-the-last-warrior.md), [transcript](../transcripts/400-werewolf.md) |
 | 401 | WWF Wrestlemania Challenge | [notes](401-wwf-wrestlemania-challenge.md), [transcript](../transcripts/401-wwf-wrestlemania-challenge.md) |
 | 402 | Yo! Noid | [notes](402-yo-noid.md), [transcript](../transcripts/402-yo-noid.md) |
@@ -438,7 +438,7 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 430 | Wayne Gretzky Hockey | [notes](430-wayne-gretzky-hockey.md), [transcript](../transcripts/430-wayne-gretzky.md) |
 | 431 | Zombie Nation | [notes](431-zombie-nation.md), [transcript](../transcripts/431-zombie-nation.md) |
 | 432 | Adventure Island II | [notes](432-adventure-island-ii.md), [transcript](../transcripts/432-adventure-island-2.md) |
-| 433 | Conan: The Mysteries of Time | [notes](433-conan-the-mysteries-of-time.md), [transcript](../transcripts/433-conan.md) |
+| 433 | Conan: The Mysteries of Time | [notes](433-conan-the-mysteries-of-time.md), [transcript](../transcripts/433-conan.md), [transcript](../transcripts/433-conan-the-mysteries-of-time.md) |
 | 434 | Double Dragon III: The Sacred Stones | [notes](434-double-dragon-iii-the-sacred-stones.md), [transcript](../transcripts/434-double-dragon-iii.md) |
 | 435 | Flying Warriors | [notes](435-flying-warriors.md), [transcript](../transcripts/435-flying-warriors.md) |
 | 436 | Galaxy 5000: Racing in the 51st Century | [notes](436-galaxy-5000-racing-in-the-51st-century.md), [transcript](../transcripts/436-galaxy-5000.md) |
@@ -447,7 +447,7 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 439 | The Last Ninja | [notes](439-the-last-ninja.md), [transcript](../transcripts/439-the-last-ninja.md) |
 | 440 | Magician | [outline](440-magician-outline.md), [notes](440-magician.md), [transcript](../transcripts/440-magician.md) |
 | 441 | Metal Storm | [notes](441-metal-storm.md), [transcript](../transcripts/441-metal-storm.md) |
-| 442 | Princess Tomato in the Salad Kingdom | [notes](442-princess-tomato-in-the-salad-kingdom.md), [transcript](../transcripts/442-princess-tomato.md) |
+| 442 | Princess Tomato in the Salad Kingdom | [notes](442-princess-tomato-in-the-salad-kingdom.md), [transcript](../transcripts/442-princess-tomato.md), [transcript](../transcripts/442-princess-tomato-in-the-salad-kingdom.md) |
 | 443 | The Simpsons: Bart vs The Space Mutants | [notes](443-the-simpsons-bart-vs-the-space-mutants.md), [transcript](../transcripts/443-bart-vs-space-mutants.md) |
 | 444 | Ski or Die | [notes](444-ski-or-die.md), [transcript](../transcripts/444-ski-or-die.md) |
 | 445 | Super Cars | [notes](445-super-cars.md), [transcript](../transcripts/445-super-cars.md) |
