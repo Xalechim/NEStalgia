@@ -484,6 +484,7 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 476 | KlashBall *(unreleased)* | [notes](476-klashball.md) |
 | 477 | The Little Mermaid *(unreleased)* | [notes](477-the-little-mermaid.md) |
 | 478 | Where's Waldo? *(unreleased)* | [notes](478-wheres-waldo.md) |
+| 479 | Bill & Ted's Excellent Video Game Adventure *(unreleased)* | [notes](479-bill-and-teds-excellent-video-game-adventure.md) |
 
 ## Specials
 
