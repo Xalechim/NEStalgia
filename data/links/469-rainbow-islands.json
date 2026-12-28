@@ -1,0 +1,307 @@
+{
+  "episode": 469,
+  "title": "469 - Rainbow Islands",
+  "generated": "2026-12-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "88c0e3b0ec66",
+  "items": [
+    {
+      "name": "Rainbow Islands",
+      "kind": "game",
+      "description": "The episode's game: Taito's rainbow-climbing platformer, billed as the story of Bubble Bobble 2.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rainbow_Islands",
+          "label": "Wikipedia: Rainbow Islands",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/rainbow-islands",
+          "label": "Rainbow Islands - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://strategywiki.org/wiki/Rainbow_Islands",
+          "label": "Rainbow Islands - StrategyWiki",
+          "source": "reference"
+        },
+        {
+          "url": "https://giantbomb.com/wiki/Games/Rainbow_Islands",
+          "label": "Rainbow Islands - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Bubble Bobble",
+      "kind": "game",
+      "description": "The earlier arcade and NES game that Rainbow Islands follows.",
+      "timestamp": "00:40",
+      "links": [
+        {
+          "url": "https://www.hardcoregaming101.net/bubble-bobble-console-ports/",
+          "label": "Bubble Bobble console ports - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ],
+      "episode_key": "136-bubble-bobble",
+      "episode_title": "BUBBLE BOBBLE"
+    },
+    {
+      "name": "Taito",
+      "kind": "company",
+      "description": "Publisher of Rainbow Islands and developer of the Bubble Bobble series.",
+      "timestamp": "04:03",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Taito",
+          "label": "Wikipedia: Taito",
+          "source": "wikipedia",
+          "note": "Japanese video game company and arcade operator"
+        }
+      ]
+    },
+    {
+      "name": "Parasol Stars",
+      "kind": "game",
+      "description": "Bubble Bobble spinoff where an umbrella replaces the rainbow.",
+      "timestamp": "31:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Parasol_Stars",
+          "label": "Wikipedia: Parasol Stars",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/parasol-stars/",
+          "label": "Parasol Stars - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow Islands Revolution",
+      "kind": "game",
+      "description": "Nintendo DS remake that uses the stylus to draw rainbows.",
+      "timestamp": "36:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/22523",
+          "label": "Rainbow Islands Revolution - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow Islands Evolution",
+      "kind": "game",
+      "description": "PSP remake of the arcade game.",
+      "timestamp": "38:15",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rainbow_Islands_Evolution",
+          "label": "Wikipedia: Rainbow Islands Evolution",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        },
+        {
+          "url": "https://www.mobygames.com/game/209548/rainbow-islands-evolution/",
+          "label": "Rainbow Islands Evolution - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Rainbow Islands: Towering Adventure",
+      "kind": "game",
+      "description": "Later Wii and Xbox 360 download version.",
+      "timestamp": "38:35",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Rainbow_Islands%3A_Towering_Adventure!",
+          "label": "Wikipedia: Rainbow Islands: Towering Adventure!",
+          "source": "wikipedia",
+          "note": "2009 video game"
+        }
+      ]
+    },
+    {
+      "name": "Puzzle Bobble",
+      "kind": "game",
+      "description": "Bubble Bobble puzzle spinoff, known in North America as Bust-A-Move.",
+      "timestamp": "39:21",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Puzzle_Bobble",
+          "label": "Wikipedia: Puzzle Bobble",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        },
+        {
+          "url": "https://www.giantbomb.com/bust-a-move/3030-14228/releases/",
+          "label": "Bust-A-Move - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Kiki Kai Kai",
+      "kind": "game",
+      "description": "Taito arcade shooter that gets a world in the NES Rainbow Islands.",
+      "timestamp": "34:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kiki_Kaikai",
+          "label": "Wikipedia: Kiki Kaikai",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        },
+        {
+          "url": "https://www.hardcoregaming101.net/kiki-kaikai/",
+          "label": "Kiki Kaikai - Hardcore Gaming 101",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Arkanoid",
+      "kind": "game",
+      "description": "Taito game that the NES Rainbow Islands references.",
+      "timestamp": "34:52",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arkanoid",
+          "label": "Wikipedia: Arkanoid",
+          "source": "wikipedia",
+          "note": "1986 video game"
+        }
+      ],
+      "episode_key": "053-arkanoid",
+      "episode_title": "ARKANOID"
+    },
+    {
+      "name": "Pac-Man",
+      "kind": "game",
+      "description": "Arcade game the hosts compared to Rainbow Islands' repeating loop.",
+      "timestamp": "03:40",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pac-Man",
+          "label": "Wikipedia: Pac-Man",
+          "source": "wikipedia",
+          "note": "1980 video game"
+        }
+      ],
+      "episode_key": "129-pac-man",
+      "episode_title": "PAC-MAN"
+    },
+    {
+      "name": "Ms. Pac-Man",
+      "kind": "game",
+      "description": "Joked about as Pac-Man's girlfriend.",
+      "timestamp": "30:47",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ms._Pac-Man",
+          "label": "Wikipedia: Ms. Pac-Man",
+          "source": "wikipedia",
+          "note": "1982 video game"
+        }
+      ]
+    },
+    {
+      "name": "Sonic the Hedgehog",
+      "kind": "game",
+      "description": "The Chaos Emeralds were compared to the big diamonds.",
+      "timestamp": "17:00",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+          "label": "Wikipedia: Sonic the Hedgehog (1991 video game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ],
+      "episode_key": "s097-sonic-the-hedgehog",
+      "episode_title": "SONIC THE HEDGEHOG"
+    },
+    {
+      "name": "Super Mario Bros. 2",
+      "kind": "game",
+      "description": "Sequel that zagged from the original, while keeping the series name.",
+      "timestamp": "01:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+          "label": "Wikipedia: Super Mario Bros. 2",
+          "source": "wikipedia",
+          "note": "1988 video game"
+        }
+      ],
+      "episode_key": "133-super-mario-bros-2",
+      "episode_title": "SUPER MARIO BROS. 2"
+    },
+    {
+      "name": "Castlevania II: Simon's Quest",
+      "kind": "game",
+      "description": "Sequel that changed direction but kept the title.",
+      "timestamp": "01:39",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Castlevania_II%3A_Simon's_Quest",
+          "label": "Wikipedia: Castlevania II: Simon's Quest",
+          "source": "wikipedia",
+          "note": "1987 video game"
+        }
+      ],
+      "episode_key": "143-castlevania-ii-simons-quest",
+      "episode_title": "CASTLEVANIA II: SIMON'S QUEST"
+    },
+    {
+      "name": "Drawn to Life",
+      "kind": "game",
+      "description": "DS series where you draw things, which the hosts were trying to recall.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Drawn_to_Life",
+          "label": "Wikipedia: Drawn to Life",
+          "source": "wikipedia",
+          "note": "2007 platform video game"
+        }
+      ]
+    },
+    {
+      "name": "SpongeBob SquarePants: Battle for Bikini Bottom",
+      "kind": "game",
+      "description": "Mentioned as one of the few liked SpongeBob games.",
+      "timestamp": "45:13",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SpongeBob_SquarePants%3A_Battle_for_Bikini_Bottom",
+          "label": "Wikipedia: SpongeBob SquarePants: Battle for Bikini Bottom",
+          "source": "wikipedia",
+          "note": "2003 video game"
+        }
+      ]
+    },
+    {
+      "name": "Mandela effect",
+      "kind": "event_or_term",
+      "description": "Sean's false memory of drawing in Scribblenauts.",
+      "timestamp": "41:02",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/False_memory",
+          "label": "Wikipedia: False memory",
+          "source": "wikipedia",
+          "note": "Psychological occurrence"
+        }
+      ]
+    }
+  ]
+}

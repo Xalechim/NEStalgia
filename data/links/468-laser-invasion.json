@@ -1,0 +1,290 @@
+{
+  "episode": 468,
+  "title": "468 - Laser Invasion",
+  "generated": "2026-12-28",
+  "model": null,
+  "method": "claude-code: written from the transcript, links verified by script",
+  "transcript_hash": "cb816089b9b9",
+  "items": [
+    {
+      "name": "Laser Invasion",
+      "kind": "game",
+      "description": "The episode's game: Konami's helicopter, Zapper and maze game, called Gunsight in Japan.",
+      "timestamp": "00:00",
+      "links": [
+        {
+          "url": "https://www.mobygames.com/game/31697/laser-invasion/",
+          "label": "Laser Invasion - MobyGames",
+          "source": "reference"
+        },
+        {
+          "url": "https://tcrf.net/Laser_Invasion",
+          "label": "Laser Invasion - The Cutting Room Floor",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.giantbomb.com/wd/3030-19777",
+          "label": "Laser Invasion - Giant Bomb",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Konami LaserScope",
+      "kind": "hardware",
+      "description": "The voice-activated headset Mike bought; works as a Zapper and plugs into the audio port.",
+      "timestamp": "00:51",
+      "links": [
+        {
+          "url": "https://consolevariations.com/collectibles/konami-nes-laser-scope",
+          "label": "Konami NES Laser Scope - Console Variations",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Konami",
+      "kind": "company",
+      "description": "Developer and publisher of Laser Invasion and the Laser Scope.",
+      "timestamp": "00:51",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Konami",
+          "label": "Wikipedia: Konami",
+          "source": "wikipedia",
+          "note": "Japanese entertainment and video game company"
+        }
+      ]
+    },
+    {
+      "name": "Duck Hunt",
+      "kind": "game",
+      "description": "Zapper game Mike tried with the Laser Scope.",
+      "timestamp": "06:09",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Duck_Hunt",
+          "label": "Wikipedia: Duck Hunt",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "004-duck-hunt",
+      "episode_title": "DUCK HUNT"
+    },
+    {
+      "name": "Wild Gunman",
+      "kind": "game",
+      "description": "Another Zapper game that works with the Laser Scope.",
+      "timestamp": "49:27",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wild_Gunman",
+          "label": "Wikipedia: Wild Gunman",
+          "source": "wikipedia",
+          "note": "1984 video game"
+        }
+      ],
+      "episode_key": "016-wild-gunman",
+      "episode_title": "WILD GUNMAN"
+    },
+    {
+      "name": "Operation Wolf",
+      "kind": "game",
+      "description": "Earlier essential Zapper game compared with Laser Invasion's on-foot shooting stages.",
+      "timestamp": "25:39",
+      "links": [
+        {
+          "url": "https://www.hardcoregaming101.net/operation-wolf/",
+          "label": "Operation Wolf - Hardcore Gaming 101",
+          "source": "reference"
+        },
+        {
+          "url": "https://www.nintendolife.com/games/nes/operation_wolf",
+          "label": "Operation Wolf - Nintendo Life",
+          "source": "other"
+        }
+      ],
+      "episode_key": "182-operation-wolf",
+      "episode_title": "Operation Wolf"
+    },
+    {
+      "name": "Famicom",
+      "kind": "hardware",
+      "description": "Japan's console, whose built-in controllers left no accessory port for the Laser Scope.",
+      "timestamp": "39:16",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+          "label": "Wikipedia: Nintendo Entertainment System",
+          "source": "wikipedia",
+          "note": "Home video game console"
+        }
+      ]
+    },
+    {
+      "name": "Power Glove",
+      "kind": "hardware",
+      "description": "NES accessory Mike compared to the Laser Scope.",
+      "timestamp": "50:06",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Power_Glove",
+          "label": "Wikipedia: Power Glove",
+          "source": "wikipedia",
+          "note": "Controller accessory for the Nintendo Entertainment System"
+        }
+      ]
+    },
+    {
+      "name": "Time Crisis",
+      "kind": "game",
+      "description": "1995 Namco arcade light gun game, mentioned as the next leap after the NES era.",
+      "timestamp": "43:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Time_Crisis_(video_game)",
+          "label": "Wikipedia: Time Crisis (video game)",
+          "source": "wikipedia",
+          "note": "1995 video game"
+        },
+        {
+          "url": "https://mobygames.com/game/3568",
+          "label": "Time Crisis - MobyGames",
+          "source": "reference"
+        }
+      ]
+    },
+    {
+      "name": "Virtua Fighter",
+      "kind": "game",
+      "description": "Early 3D arcade game named alongside Time Crisis.",
+      "timestamp": "43:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Virtua_Fighter",
+          "label": "Wikipedia: Virtua Fighter",
+          "source": "wikipedia",
+          "note": "Video game series"
+        }
+      ]
+    },
+    {
+      "name": "Daytona USA",
+      "kind": "game",
+      "description": "Early 3D arcade racer named alongside Time Crisis.",
+      "timestamp": "43:28",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Daytona_USA",
+          "label": "Wikipedia: Daytona USA",
+          "source": "wikipedia",
+          "note": "1994 video game"
+        }
+      ]
+    },
+    {
+      "name": "Street Fighter II",
+      "kind": "game",
+      "description": "Big 1991 arcade game the hosts listed.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+          "label": "Wikipedia: Street Fighter II",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Teenage Mutant Ninja Turtles: Turtles in Time",
+      "kind": "game",
+      "description": "1991 arcade beat 'em up the hosts listed.",
+      "timestamp": "44:10",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles%3A_Turtles_in_Time",
+          "label": "Wikipedia: Teenage Mutant Ninja Turtles: Turtles in Time",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Terminator 2: Judgment Day",
+      "kind": "game",
+      "description": "1991 arcade game Joe thought was 3D but is 2D.",
+      "timestamp": "44:54",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Terminator_2%3A_Judgment_Day_(arcade_game)",
+          "label": "Wikipedia: Terminator 2: Judgment Day (arcade game)",
+          "source": "wikipedia",
+          "note": "1991 video game"
+        }
+      ]
+    },
+    {
+      "name": "Super Scope",
+      "kind": "hardware",
+      "description": "Nintendo's Super NES light gun, covered in an earlier episode.",
+      "timestamp": "45:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Scope",
+          "label": "Wikipedia: Super Scope",
+          "source": "wikipedia",
+          "note": "SNES light gun peripheral"
+        },
+        {
+          "url": "https://www.nintendolife.com/news/2016/01/hardware_classics_nintendo_super_scope",
+          "label": "Hardware Classics: Super Scope - Nintendo Life",
+          "source": "other"
+        }
+      ]
+    },
+    {
+      "name": "Wii Zapper",
+      "kind": "hardware",
+      "description": "Wii shell for holding the Wii Remote, called the Wii's version of the Zapper.",
+      "timestamp": "45:31",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Wii_Zapper",
+          "label": "Wikipedia: Wii Zapper",
+          "source": "wikipedia",
+          "note": "Video game accessory"
+        }
+      ]
+    },
+    {
+      "name": "Link's Crossbow Training",
+      "kind": "game",
+      "description": "Wii game that came with the Wii Zapper, which the hosts called Lynx Crossbow Training.",
+      "timestamp": "46:11",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Link's_Crossbow_Training",
+          "label": "Wikipedia: Link's Crossbow Training",
+          "source": "wikipedia",
+          "note": "2007 video game"
+        }
+      ]
+    },
+    {
+      "name": "Pilotwings",
+      "kind": "game",
+      "description": "NES flight game from a NEStalgia Bites episode, compared to the landing stage.",
+      "timestamp": "21:17",
+      "links": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Pilotwings_(video_game)",
+          "label": "Wikipedia: Pilotwings (video game)",
+          "source": "wikipedia",
+          "note": "1990 video game"
+        }
+      ]
+    }
+  ]
+}
