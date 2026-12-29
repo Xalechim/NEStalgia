@@ -1,4 +1,4 @@
-# 433 - Conan
+# 433 - Conan: The Mysteries of Time
 
 _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers are not identified._
 
@@ -66,7 +66,9 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [16:37] Yeah. That's the worst part, right? Also, you know, this is not the worst thing about this game, but the HUD is kind of, I mean, it's not hidden. It's literally right there in the corner, but it's almost like it's a debug afterthought. But they're like, oh, how do we keep track of, oh, we'll just like have this zero stylistic choice. No graphical design elements in it. Nothing even to represent what the numbers could mean. Right. No, you have two. They put numbers there. You have two and that's it. You have two and then a bunch of lines. Don't you have other numbers above those lines? Yeah. Who knows what that means? Yeah. I don't know. Are those your points? Yeah. It's probably points. Those must be your points. Yeah. Or your power line.
 
-[17:27] Yeah. But I agree. That is crazy that it is actually like, it's a cutout. Like the game is leaking and now we're just seeing like some numbers through the screen and I feel like Conan and everybody else can see them as well. Like if they just look up, they'd be like, huh. It's like the full moon. Right. Something's going on there. Bye-bye.
+[17:27] Yeah. But I agree. That is crazy that it is actually like, it's a cutout. Like the game is leaking and now we're just seeing like some numbers through the screen and I feel like Conan and everybody else can see them as well. Like if they just look up, they'd be like, huh. It's like the full moon. Right. Something's going on there.
+
+[18:26] uh we'll stick with the the combat system first and then we can get more back to the hidden weapons um whether it's your default weapon or the ones you pick up uh a lot of these weapons have a pretty uh short range and you know we talked about the the slap fighting and everything but just in
 
 [18:49] Is there a projectile weapon in this game where combat suddenly feels not even just good but different or unique? Or is it always just like, I hit you a bunch of times, you hit me a bunch of times, and we walk away from each other, one of us more scathe than the other? I didn't even understand what was happening in combat.
 

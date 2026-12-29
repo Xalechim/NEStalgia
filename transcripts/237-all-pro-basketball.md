@@ -8,7 +8,7 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [00:54] And, you know, and they're just the players of that league and we just don't know them because they're not from our universe. Yes. This is in the Watchmen universe actually.
 
-[01:05] And inside that league, what the hell is going on with those team names? You don't like the New York Slicks? So the New York Slicks, right? Funny wordplay. Right. I like that. Funny wordplay on New York Knicks. Then Chicago Zephyrs. No reference to Bulls at all in that. So not sure what the joke is there. Then the Boston Redcoats.
+[01:06] And inside that league, what the hell is going on with those team names? You don't like the New York Slicks? So the New York Slicks, right? Funny wordplay. Right. I like that. Funny wordplay on New York Knicks. Then Chicago Zephyrs. No reference to Bulls at all in that. So not sure what the joke is there. Then the Boston Redcoats.
 
 [01:31] The Redcoats were the guys who the Boston people were fighting. Yeah, I feel like that would offend many a Bostonite. And is it supposed to sound like the Red Sox? That kind of sounds like it. There's mixing sports now? Yeah, that must have been what it was. I think the Redcoats one is the biggest offender. But even then they get lazy and there's the Seattle Sonics, which they just removed Super from the team name. The Seattle Super Sonics basketball team. They just said, well, if we get rid of Super, right? At that point, just call it, you know, the New York Knacks, right? Knack is back, baby.
 

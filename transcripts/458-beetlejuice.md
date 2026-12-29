@@ -209,5 +209,3 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 [51:11] Uh, it doesn't have the film's theme, as I mentioned with the Danny Elfman thing, but I, I guess I just have more of like a problem with the music that was included than the, uh, it, than the disinclusion of the theme. I guess at the end of the day, it's just mostly a curiosity, not something every NES player's got to play. If you're a Beetlejuice fan, good luck, but I don't think you'd be playing this game for more than 15 minutes. Now Sean, you should have said Beetlejuice, Beetlejuice, Beetlejuice. Beetlejuice, Beetlejuice.
 
 [51:39] Uh, oh, that's your ticker. Four times. Beetlejuice. I don't even know. I think, yeah, I think actually if you say it six, you send him back, right? Beetlejuice, Beetlejuice. Beetlejuice. You have to say it right. Beetlejuice. Yeah, you do have to say it right. Yeah. You try and say it fast. I know better.
-
-[52:03] IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII

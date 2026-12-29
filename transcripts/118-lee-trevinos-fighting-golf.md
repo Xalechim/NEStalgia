@@ -136,7 +136,7 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [32:08] The manual rightly assumes that most kids won't understand all of the rules of golf. And I think the manual does a great job here covering a lot of weird instances that might seem like, oh, that's kind of unfair. But then you read the manual and say, oh, well, they did mention it. So I guess I don't have an excuse. And that's one of those things where it does say that, you know, specifically on the putting green, the ball goes in the direction of the point of the mark. The bigger the mark, the more the ball is affected. And then even goes as far as to say that the influence of grass on the American course is stronger than on the Japanese course.
 
-[32:44] Interesting. Damn right. We have stronger grass over here. American grass. Yeah, I didn't read any of that. So that might also be where my issue comes in. We have stronger grass. We have stronger grass. We have stronger grass. We have stronger grass. We have stronger grass. We have stronger grass.
+[32:44] Interesting. Damn right. We have stronger grass over here. American grass. Yeah, I didn't read any of that. So that might also be where my issue comes in. We have stronger grass.
 
 [33:17] We have stronger grass.!
 

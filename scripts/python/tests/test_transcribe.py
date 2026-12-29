@@ -104,6 +104,19 @@ def test_names_and_prompt():
     assert T.fix_names("pure nostalgia for me") == "pure nostalgia for me"
 
 
+def test_redo_keeps_file_name():
+    with tempfile.TemporaryDirectory() as td:
+        run_episode.REPO = Path(td)
+        (Path(td) / "episodes").mkdir()
+        (Path(td) / "transcripts").mkdir()
+        audio = Path("NES 433 - Conan.mp3")
+        assert run_episode.episode_name(433, audio)[1] == "433-conan"
+        (Path(td) / "episodes/433-conan-the-mysteries-of-time.md").write_text("x")
+        assert run_episode.episode_name(433, audio)[1] == "433-conan-the-mysteries-of-time"
+        (Path(td) / "transcripts/433-old-name.md").write_text("x")
+        assert run_episode.episode_name(433, audio)[1] == "433-old-name"
+
+
 def test_publish():
     """An upload still works when GitHub has moved on, and only the tool's own files go up."""
     with tempfile.TemporaryDirectory() as td:
