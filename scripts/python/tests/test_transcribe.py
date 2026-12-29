@@ -7,6 +7,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import drift
 import publish
 import recheck
 import run_episode
@@ -72,6 +73,30 @@ def test_repeats_and_punctuation():
     for second, want in ((tidy, tidy), ("Too short.", ragged)):
         out, _ = recheck.recover([seg(97, "This is what was said before the music."), seg(160, "This is what was said after the music.")], lambda s, e: [seg(125 - s, ragged if s < 101 else second)])
         assert texts(out)[1] == want
+
+
+def test_drift():
+    def talk(start, n, tidy, step=0.4):
+        """n different words from `start`; a full stop every 10 words if tidy."""
+        return [seg(start + i * step, " ".join(f"w{int(start)}x{k}" + ("." if tidy and k % 10 == 9 else "") for k in range(i, min(i + 10, n))), step) for i in range(0, n, 10)]
+
+    good, bad = talk(0, 100, True), talk(40, 1500, False)  # tidy for 40 s, then ten minutes without a full stop
+    fresh = lambda lo, hi: [{**s, "start": s["start"] - lo, "end": s["end"] - lo, "words": [{**w, "start": w["start"] - lo, "end": w["end"] - lo} for w in s["words"]]}
+                            for s in talk(40, 1500, True) if lo <= s["start"] + 2 <= hi]
+    asked = []
+    out, rep = drift.redo(good + bad, lambda lo, hi: asked.append((lo, hi)) or fresh(lo, hi))
+    ws = drift.words_of(out)
+    assert not rep["left"] and drift.badness(ws) == 0 and len(ws) >= 1560 and out[:10] == good
+    assert all(hi - lo <= drift.PIECE * 1.25 for lo, hi in asked) and asked[0][0] >= 39
+    # a new listen that is no better, or that lost talk, is not used
+    assert texts(drift.redo(good + bad, lambda lo, hi: [])[0]) == texts(good + bad)
+    # a stuck loop: replaced if the new listen is good, otherwise written once
+    stuck = [seg(0, "It looks like"), seg(2, " ".join(["a platformer or"] * 20)), seg(40, "a puzzle game.")]
+    out, _ = drift.redo(stuck, lambda lo, hi: [seg(0.1, "a platformer or a puzzle or a maze.")])
+    assert "a maze." in " ".join(texts(out)) and " ".join(texts(out)).count("platformer") == 1, texts(out)
+    out, _ = drift.redo(stuck, lambda lo, hi: [])
+    assert " ".join(texts(out)).count("platformer") <= 2, texts(out)
+    assert texts(drift.redo([seg(0, "No, no, no, no. Fine.")], lambda *a: 1 / 0)[0]) == ["No, no, no, no. Fine."]
 
 
 def test_goodbye():

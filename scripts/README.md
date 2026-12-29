@@ -39,6 +39,9 @@ getting KHInsider music and Audition project folders (`python/make_project_folde
 - `transcribe.py AUDIO --out transcripts/NNN-name --title "NNN - Name"` writes `NNN-name.md` (paragraphs, each starting with a `[mm:ss]` timestamp)
   and `NNN-name.vtt` (sentence-level subtitles). About 70 seconds for a 25-minute episode.
   The `--title` also tells Whisper the game's name, which fixes many misheard titles.
+- `drift.py` (used by `transcribe.py`) looks for stretches where Whisper lost its punctuation (120 words without a full stop) or got stuck repeating a
+  phrase, and listens to them again in pieces of about 4 minutes. A new piece is used only if it is tidier and about as complete. A badly
+  affected episode takes up to twice as long. Runs before `recheck.py`.
 - `recheck.py` (used by `transcribe.py`) looks for stretches of 15 s or more with no words, doubts short lines next to them (Whisper makes some up),
   listens to each one again, and keeps only what was heard clearly. The window lists what it recovered and any stretch of 30 s or more that is
   still empty (usually a music clip). It adds a few short extra listens per episode.
@@ -123,5 +126,7 @@ Speaker labeling was built and then retired (the code is in git history, commits
 - After a music clip Whisper can miss a minute or two of talk and write "Thank you." instead (450 at 25:22, 398 at 19:43). A fresh listen to just
   that stretch hears it. Text invented over music gives itself away: average log probability around -1.6, or word certainty under 0.6; real
   talk scored above -0.4 and 0.8 (`recheck.py`).
+- Because of `condition_on_previous_text`, one stumble can turn the rest of an episode into a lowercase run without punctuation (103 from 21:39,
+  433 from 18:26) or a repeated phrase (442 at 25:09). A fresh listen from that point comes out clean (`drift.py`).
 - Whisper loops on laughter or outro music ("Ha ha ha." repeated); `transcribe.py` drops runaway repeats.
 - `large-v3` is no better than `large-v3-turbo` here and about 12x slower.

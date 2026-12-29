@@ -2,7 +2,7 @@
 """Transcribe a NEStalgia episode.
 
 Pipeline: ffmpeg -> 16 kHz mono wav -> mlx-whisper (Apple Silicon) for text and timestamps -> a
-second listen to long stretches with no words (see recheck.py) -> sentences -> paragraphs at
+second listen to stretches that went wrong (see drift.py) and to long ones with no words (recheck.py) -> sentences -> paragraphs at
 natural thought breaks (see paragraphs.py) -> .md (a timestamp on every paragraph) and .vtt (sentence-level subtitles).
 There are no speaker labels: they were tried and weren't reliable enough to publish.
 
@@ -22,6 +22,7 @@ import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import drift  # noqa: E402
 import paragraphs  # noqa: E402
 import recheck  # noqa: E402
 
@@ -58,19 +59,27 @@ def listen(wav: str, prompt: str) -> dict:
 
 
 def listen_again(wav: str, prompt: str, segments):
-    """Fill the long holes in the transcript by listening to them again. Never fails the transcript: if this goes wrong, the first
-    pass is kept as it was."""
+    """Listen again to stretches that lost their punctuation or got stuck on a phrase (drift.py), then to the long holes (recheck.py).
+    Never fails the transcript: if a step goes wrong, what there was before it is kept."""
     def part(start, end):
         clip = wav + ".part.wav"
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{end - start:.2f}", "-i", wav, clip], check=True)
         return clean_segments(listen(clip, prompt)["segments"])
 
+    ts = paragraphs.fmt_ts
+    try:
+        segments, report = drift.redo(segments, part)
+        for a, b in report["fixed"]:
+            print(f"   cleaned up {ts(a)}-{ts(b)} (it had lost its punctuation or was repeating itself)")
+        for a, b in report["left"]:
+            print(f"   still untidy: {ts(a)}-{ts(b)}  (little punctuation; worth a look)")
+    except Exception as e:
+        print(f"   couldn't clean up the untidy stretches ({type(e).__name__}: {e}); left them as they were")
     try:
         segments, report = recheck.recover(segments, part)
     except Exception as e:
         print(f"   couldn't listen again to the quiet stretches ({type(e).__name__}: {e}); kept the first pass")
         return segments
-    ts = paragraphs.fmt_ts
     for a, b, n in report["recovered"]:
         print(f"   recovered {n} missed words at {ts(a)}-{ts(b)}")
     if report["dropped"]:
