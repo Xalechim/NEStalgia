@@ -54,10 +54,8 @@ Things to know:
    - or a mix: `401-403 408`
    They run one after another, and it asks about publishing **once** at the end, for all of them.
 5. It tells you which episode it found. Then it works for a minute or two (about 1.5 minutes for a 30-minute episode, per episode). Leave the window open.
-   - It listens again to any long stretch where it heard no words, and tells you what it recovered. If it lists a stretch with
-     **nothing new heard**, that is usually music. If you remember talking there, play that part and add the words by hand.
-   - It also listens again where the text lost its punctuation or got stuck repeating itself. **Cleaned up** means it's fixed;
-     **still untidy** means that part is worth a look.
+   - Music clips are skipped. If you remember talking over one, play that part and add the words by hand.
+   - If it says the **speech finder isn't installed yet**, open Terminal, paste the line it shows, press Enter, and start again.
 6. When everything is done, it asks: **Publish them to GitHub now? (y/n)**
    - Type `y` and press Enter to put it on the website.
    - Type `n` if you want to read it first. It's saved on your Mac either way.

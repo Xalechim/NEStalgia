@@ -4,7 +4,7 @@ Local, free transcripts (paragraphs with timestamps, no speaker labels). Nothing
 
 ## Setup (already done on Mike's Mac)
 
-- Python venv at `~/.venvs/nestalgia` with `mlx-whisper`, `imageio-ffmpeg`, `markdown`, `pillow`, `beautifulsoup4`, `anthropic`.
+- Python venv at `~/.venvs/nestalgia` with `mlx-whisper`, `faster-whisper` (for its speech finder), `imageio-ffmpeg`, `markdown`, `pillow`, `beautifulsoup4`, `anthropic`.
 - `ffmpeg` symlinked into the venv's `bin/` (from `imageio-ffmpeg`), so run with `export PATH=$HOME/.venvs/nestalgia/bin:$PATH`.
 - Whisper `mlx-community/whisper-large-v3-turbo` downloads itself into the Hugging Face cache.
   (`~/.nestalgia-models/` held the speaker-recognition models and voice profiles from the retired speaker experiment; it can be deleted.)
@@ -39,12 +39,8 @@ getting KHInsider music and Audition project folders (`python/make_project_folde
 - `transcribe.py AUDIO --out transcripts/NNN-name --title "NNN - Name"` writes `NNN-name.md` (paragraphs, each starting with a `[mm:ss]` timestamp)
   and `NNN-name.vtt` (sentence-level subtitles). About 70 seconds for a 25-minute episode.
   The `--title` also tells Whisper the game's name, which fixes many misheard titles.
-- `drift.py` (used by `transcribe.py`) looks for stretches where Whisper lost its punctuation (120 words without a full stop) or got stuck repeating a
-  phrase, and listens to them again in pieces of about 4 minutes. A new piece is used only if it is tidier and about as complete. A badly
-  affected episode takes up to twice as long. Runs before `recheck.py`.
-- `recheck.py` (used by `transcribe.py`) looks for stretches of 15 s or more with no words, doubts short lines next to them (Whisper makes some up),
-  listens to each one again, and keeps only what was heard clearly. The window lists what it recovered and any stretch of 30 s or more that is
-  still empty (usually a music clip). It adds a few short extra listens per episode.
+  It first finds the talking (Silero, a ready-made speech finder), then gives Whisper one stretch of it at a time, at most 28 seconds. Whisper
+  given a whole episode at once can lose its punctuation, repeat a phrase or skip minutes of talk, and then keep doing it.
 - `paragraphs.py` turns sentences into paragraphs: a pause of 1.6 s or more always breaks; text longer than ~760 characters is split at its
   best internal break (longer pause + change of vocabulary = new subject); pieces under ~170 characters are folded into a neighbour.
 - `strip_speakers.py` (double-click `Strip Speakers.command`) converts old speaker-labelled transcripts in bulk: timing from the `.vtt`,
