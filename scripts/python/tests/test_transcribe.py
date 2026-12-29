@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
-"""Offline tests for transcribe.py, recheck.py and the publish step of run_episode.py (no model, no audio, no network).
+"""Offline tests for transcribe.py and the publish step of run_episode.py (no model, no audio, no network).
 Run:  python3 scripts/python/tests/test_transcribe.py"""
 import subprocess
 import sys
 import tempfile
+import wave
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import drift
 import publish
-import recheck
 import run_episode
 import transcribe as T
 
@@ -23,111 +22,31 @@ def texts(segs):
     return [s["text"].strip() for s in segs]
 
 
-def test_recover():
-    first = [seg(100, "Here is the music from the first level."), seg(140, "Thank you."), seg(200, "because it's really just not worth it at all."), seg(210, "Thank you."), seg(212, "Bye.")]
+def test_listen():
+    """Each stretch of talking is heard by itself, from a fresh start, and its times land on the episode's clock."""
+    import types
+    r = T.RATE
+    found = [{"start": 0, "end": 10 * r}, {"start": 11 * r, "end": 20 * r}, {"start": 21 * r, "end": 40 * r}, {"start": 90 * r, "end": 95 * r}]
+    assert T.group_speech(found) == [(0, 20 * r), (21 * r, 40 * r), (90 * r, 95 * r)]
     asked = []
 
-    def listen(start, end):
-        asked.append((start, end))
-        return [seg(0.5, "first level."), seg(20, "You have failed", lp=-1.65, prob=0.1), seg(30, "Thank you."), seg(40, "Cue the theme", prob=0.2),
-                seg(60, "Avoid the power-ups"), seg(101.8, "because it's really just")]
+    def transcribe(audio, **kw):
+        asked.append((len(audio) // r, kw["condition_on_previous_text"], kw["initial_prompt"]))
+        return {"segments": [seg(1, "Nice game.")]}
 
-    out, rep = recheck.recover(first, listen)
-    assert texts(out) == ["Here is the music from the first level.", "Avoid the power-ups", "because it's really just not worth it at all.", "Thank you.", "Bye."], texts(out)
-    assert len(asked) == 1 and abs(asked[0][0] - 101.2) < 0.01
-    assert rep["dropped"] == 1 and rep["recovered"][0][2] == 3 and rep["empty"] == []
-    # nothing clear is heard: nothing is added, and the stretch is reported
-    out, rep = recheck.recover(first, lambda *a: [seg(20, ". . ."), seg(30, "We'll be right back.")])
-    assert len(out) == 4 and len(rep["empty"]) == 1
-    # the theme song and ordinary pauses are not listened to again, and a real 'Thank you.' in conversation stays
-    calm = [seg(1, "Tagline here."), seg(22, "And welcome to NEStalgia."), seg(60 - 36, "Thank you."), seg(30, "So, the game.")]
-    out, rep = recheck.recover(calm, lambda *a: 1 / 0)
-    assert texts(out) == texts(calm)
-
-
-def test_made_up_lines():
-    """What the Mac wrote for episode 450 at 24:41: made-up lines all through a music clip and the talk after it."""
-    first = [seg(1481, "Just gotta listen to Kiss from a Rose."), seg(1495.8, "I'll see you next time. I'll see you next time.", step=0.27),
-             seg(1507.6, "I'll see you next time.", step=1.1), seg(1525.4, "I don't know.", step=1), seg(1554.9, "I don't know.", step=1.5),
-             seg(1576, "I don't know.", step=0.7), seg(1578.9, "Some give you different shooting modes, right?")]
-    asked = []
-
-    def listen(start, end):
-        asked.append((start, end))
-        return [seg(1550 - start, "There are power-ups in this game too, but I was reading a guide that said avoid them."),
-                seg(1575 - start, "I don't really know what they did aside from")]
-
-    out, _ = recheck.recover(first, listen)
-    assert len(asked) == 1 and texts(out) == [texts(first)[0], *texts(listen(0, 0)), texts(first)[-1]], texts(out)
-    # a short line that was clear is put back when nothing replaces it
-    real = [seg(100, "So that is the whole level there."), seg(103, "No way."), seg(130, "Anyway, let's move on to the music.")]
-    out, _ = recheck.recover(real, lambda *a: [])
-    assert texts(out) == texts(real)
-
-
-def test_repeats_and_punctuation():
-    first = [seg(100, "So we send him out on a boat."), seg(160, "Then on to the next subject after that.")]
-    out, _ = recheck.recover(first, lambda *a: [seg(20, "send him out on a boat"), seg(24, "Got it.")])
-    assert texts(out) == texts(first)  # the timing slipped; it was already there
-    ragged, tidy = " ".join(["word"] * 49 + ["end"]), " ".join(["word"] * 24 + ["stop."] + ["word"] * 24 + ["end."])
-    for second, want in ((tidy, tidy), ("Too short.", ragged)):
-        out, _ = recheck.recover([seg(97, "This is what was said before the music."), seg(160, "This is what was said after the music.")], lambda s, e: [seg(125 - s, ragged if s < 101 else second)])
-        assert texts(out)[1] == want
-
-
-def test_drift():
-    def talk(start, n, tidy, step=0.4):
-        """n different words from `start`; a full stop every 10 words if tidy."""
-        return [seg(start + i * step, " ".join(f"w{int(start)}x{k}" + ("." if tidy and k % 10 == 9 else "") for k in range(i, min(i + 10, n))), step) for i in range(0, n, 10)]
-
-    good, bad = talk(0, 100, True), talk(40, 1500, False)  # tidy for 40 s, then ten minutes without a full stop
-    fresh = lambda lo, hi: [{**s, "start": s["start"] - lo, "end": s["end"] - lo, "words": [{**w, "start": w["start"] - lo, "end": w["end"] - lo} for w in s["words"]]}
-                            for s in talk(40, 1500, True) if lo <= s["start"] + 2 <= hi]
-    asked = []
-    out, rep = drift.redo(good + bad, lambda lo, hi: asked.append((lo, hi)) or fresh(lo, hi))
-    ws = drift.words_of(out)
-    assert not rep["left"] and drift.badness(ws) == 0 and len(ws) >= 1560 and out[:10] == good
-    assert all(hi - lo <= drift.PIECE * 1.25 for lo, hi in asked) and asked[0][0] >= 39
-    # a new listen that is no better, or that lost talk, is not used
-    assert texts(drift.redo(good + bad, lambda lo, hi: [])[0]) == texts(good + bad)
-    # a stuck loop: replaced if the new listen is good, otherwise written once
-    stuck = [seg(0, "It looks like"), seg(2, " ".join(["a platformer or"] * 20)), seg(40, "a puzzle game.")]
-    out, _ = drift.redo(stuck, lambda lo, hi: [seg(0.1, "a platformer or a puzzle or a maze.")])
-    assert "a maze." in " ".join(texts(out)) and " ".join(texts(out)).count("platformer") == 1, texts(out)
-    out, _ = drift.redo(stuck, lambda lo, hi: [])
-    assert " ".join(texts(out)).count("platformer") <= 2, texts(out)
-    assert texts(drift.redo([seg(0, "No, no, no, no. Fine.")], lambda *a: 1 / 0)[0]) == ["No, no, no, no. Fine."]
-
-
-def test_drift_keeps_talk():
-    # a new piece is tidy and nearly as long, but skipped 16 seconds of talk: not used as it is
-    old = [seg(i * 4, " ".join(f"o{i}x{k}" for k in range(10))) for i in range(60)]
-    tidy = lambda lo, hi: [seg(i * 4 - lo, " ".join(f"o{i}x{k}" for k in range(9)) + " end.") for i in range(60) if lo <= i * 4 + 2 <= hi and not 30 <= i < 35]
-    ws = drift.words_of(drift.redo(old, tidy)[0])
-    assert all(any(w["word"].strip() == f"o{i}x0" for w in ws) for i in range(60))
-
-
-def test_missing_welcome():
-    """Episode 468: the theme's "Nostalgia!" was written over the welcome."""
-    first = [seg(1, "Air superiority won't mean squat if you can't hack it.")] + [seg(s, "Nostaligia", step=2) for s in (6, 12, 15, 22, 27)] + \
-            [seg(36, "Yeah, you know I'm the last one to ever miss an episode.")]
-    out, _ = recheck.recover(first, lambda lo, hi: [seg(22 - lo, "And welcome to Nostalgia, I'm Mike and I'm Joe.")])
-    assert texts(out) == [texts(first)[0], "And welcome to Nostalgia, I'm Mike and I'm Joe.", texts(first)[-1]], texts(out)
-
-
-def test_goodbye():
-    end = [seg(1000, "That is the end of the episode, everybody."), seg(1004, "Thank you."), seg(1005, "Bye."), seg(1040, "Thank you."), seg(1070, "Thank you.")]
-    out, rep = recheck.recover(end, lambda *a: [])
-    assert texts(out) == texts(end)[:3] and rep["dropped"] == 2  # the real goodbye stays, the ones over the closing music go
-
-
-def test_hole_inside_a_segment():
-    s = seg(100, "one two three four")
-    for w in s["words"][2:]:
-        w["start"] += 50
-        w["end"] += 50
-    out, _ = recheck.recover([s], lambda *a: [seg(20, "in between")])
-    assert texts(out) == ["one two", "in between", "three four"]
+    real, T.find_speech = T.find_speech, lambda audio: T.group_speech(found)
+    sys.modules["mlx_whisper"] = types.SimpleNamespace(transcribe=transcribe)
+    try:
+        with tempfile.TemporaryDirectory() as td:
+            with wave.open(td + "/a.wav", "wb") as f:
+                f.setparams((1, 2, r, 0, "NONE", ""))
+                f.writeframes(bytes(2 * 100 * r))
+            out = T.listen(td + "/a.wav", "Glossary.")["segments"]
+    finally:
+        T.find_speech = real
+        del sys.modules["mlx_whisper"]
+    assert asked == [(20, False, "Glossary."), (19, False, "Glossary."), (5, False, "Glossary.")], asked
+    assert [s["start"] for s in out] == [1, 22, 91] and out[2]["words"][0]["start"] == 91
 
 
 def test_sentences():
@@ -138,8 +57,8 @@ def test_sentences():
 
 
 def test_names_and_prompt():
-    assert T.prompt_for("131 - Seicross").endswith("the NES game Seicross.") and T.prompt_for("") == T.DEFAULT_PROMPT
-    assert "game 1943." in T.prompt_for("122 - 1943")
+    assert T.prompt_for("131 - Seicross").startswith("Glossary: NEStalgia, Seicross, Famicom") and "{" not in T.prompt_for("")
+    assert " 1943, " in T.prompt_for("122 - 1943")
     assert T.fix_names("And welcome to Nostalgia, at nostalgiacast.com") == "And welcome to NEStalgia, at NEStalgiaCast.com"
     assert T.fix_names("welcome to NostalgiaCast") == "welcome to NEStalgiaCast"
     assert T.fix_names("pure nostalgia for me") == "pure nostalgia for me"

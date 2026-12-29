@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Transcribe a NEStalgia episode.
 
-Pipeline: ffmpeg -> 16 kHz mono wav -> mlx-whisper (Apple Silicon) for text and timestamps -> a
-second listen to stretches that went wrong (see drift.py) and to long ones with no words (recheck.py) -> sentences -> paragraphs at
-natural thought breaks (see paragraphs.py) -> .md (a timestamp on every paragraph) and .vtt (sentence-level subtitles).
+Pipeline: ffmpeg -> 16 kHz mono wav -> find the talking (Silero, which comes with faster-whisper) -> mlx-whisper (Apple Silicon) on each
+stretch of talking by itself, for text and timestamps -> sentences -> paragraphs at natural thought breaks (see paragraphs.py)
+-> .md (a timestamp on every paragraph) and .vtt (sentence-level subtitles).
 There are no speaker labels: they were tried and weren't reliable enough to publish.
 
 Usage:
@@ -19,18 +19,20 @@ import re
 import subprocess
 import sys
 import tempfile
+import wave
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-import drift  # noqa: E402
 import paragraphs  # noqa: E402
-import recheck  # noqa: E402
 
 WHISPER_MODEL = "mlx-community/whisper-large-v3-turbo"
 DEFAULT_PROMPT = (
-    "Glossary: NEStalgia, Famicom, Konami, Capcom, Hudson Soft, Tecmo, Zapper, Power Pad, "
+    "Glossary: NEStalgia, {game}Famicom, Konami, Capcom, Hudson Soft, Tecmo, Zapper, Power Pad, "
     "Mike, Sean, Joe, Sam."
 )
+RATE = 16000        # samples per second Whisper works with
+LONGEST = 28        # seconds of talking to give Whisper at once; it hears 30 at a time
+PAUSE = 3           # a silence of this many seconds always starts a new stretch
 MIN_SENTENCE = 0.8  # seconds; shorter sentences are merged into the next one
 MERGE_GAP = 5.0     # ... unless the next one is this many seconds away
 
@@ -38,55 +40,54 @@ MERGE_GAP = 5.0     # ... unless the next one is this many seconds away
 def prompt_for(title: str) -> str:
     """The glossary plus the episode's game, so 'Seicross' isn't heard as 'Sigh Cross'. title: '131 - Seicross'."""
     game = re.sub(r"^\d+\s*-\s*", "", title).strip()
-    return f"{DEFAULT_PROMPT} This episode is about the NES game {game}." if game else DEFAULT_PROMPT
+    return DEFAULT_PROMPT.replace("{game}", f"{game}, " if game else "")
 
 
 def to_wav(src: str, dst: str) -> None:
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "16000", dst], check=True)
 
 
+def group_speech(found, rate=RATE):
+    """[{'start', 'end'}] in samples -> [(start, end)]: neighbours joined into stretches Whisper can hear in one go."""
+    out = []
+    for s in found:
+        if out and s["end"] - out[-1][0] <= LONGEST * rate and s["start"] - out[-1][1] < PAUSE * rate:
+            out[-1] = (out[-1][0], s["end"])
+        else:
+            out.append((s["start"], s["end"]))
+    return out
+
+
+def find_speech(audio):
+    """Where the talking is. Music and silence are left out, because over those Whisper skips talk or makes up lines."""
+    try:
+        from faster_whisper.vad import VadOptions, get_speech_timestamps
+    except ImportError:
+        sys.exit("The speech finder isn't installed yet. Run this once in Terminal, then try again:\n"
+                 "  ~/.venvs/nestalgia/bin/python -m pip install faster-whisper")
+    return group_speech(get_speech_timestamps(audio, VadOptions(max_speech_duration_s=LONGEST, min_silence_duration_ms=160, speech_pad_ms=200)))
+
+
 def listen(wav: str, prompt: str) -> dict:
+    """Whisper on one stretch of talking at a time. Every stretch starts fresh with the prompt, so a slip can't carry on into the rest of
+    the episode, which is what happened when Whisper was given the whole episode at once."""
     import mlx_whisper
+    import numpy as np
 
-    return mlx_whisper.transcribe(
-        wav,
-        path_or_hf_repo=WHISPER_MODEL,
-        initial_prompt=prompt,
-        word_timestamps=True,
-        condition_on_previous_text=True,  # keeps punctuation and capitalization consistent
-        verbose=None,
-    )
+    with wave.open(wav) as f:
+        audio = np.frombuffer(f.readframes(f.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    segments = []
+    for a, b in find_speech(audio):
+        heard = mlx_whisper.transcribe(audio[a:b], path_or_hf_repo=WHISPER_MODEL, language="en", initial_prompt=prompt, word_timestamps=True,
+                                       condition_on_previous_text=False, verbose=None)["segments"]
+        segments += [shifted(s, a / RATE) for s in heard]
+    return {"segments": segments}
 
 
-def listen_again(wav: str, prompt: str, segments):
-    """Listen again to stretches that lost their punctuation or got stuck on a phrase (drift.py), then to the long holes (recheck.py).
-    Never fails the transcript: if a step goes wrong, what there was before it is kept."""
-    def part(start, end):
-        clip = wav + ".part.wav"
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-t", f"{end - start:.2f}", "-i", wav, clip], check=True)
-        return clean_segments(listen(clip, prompt)["segments"])
-
-    ts = paragraphs.fmt_ts
-    try:
-        segments, report = drift.redo(segments, part)
-        for a, b in report["fixed"]:
-            print(f"   cleaned up {ts(a)}-{ts(b)} (it had lost its punctuation or was repeating itself)")
-        for a, b in report["left"]:
-            print(f"   still untidy: {ts(a)}-{ts(b)}  (little punctuation; worth a look)")
-    except Exception as e:
-        print(f"   couldn't clean up the untidy stretches ({type(e).__name__}: {e}); left them as they were")
-    try:
-        segments, report = recheck.recover(segments, part)
-    except Exception as e:
-        print(f"   couldn't listen again to the quiet stretches ({type(e).__name__}: {e}); kept the first pass")
-        return segments
-    for a, b, n in report["recovered"]:
-        print(f"   recovered {n} missed words at {ts(a)}-{ts(b)}")
-    if report["dropped"]:
-        print(f"   removed {report['dropped']} doubtful line(s) beside the gaps (made up, or replaced by what was heard)")
-    if report["empty"]:
-        print("   nothing new heard in: " + ", ".join(f"{ts(a)}-{ts(b)}" for a, b in report["empty"]) + "  (usually music; have a listen if you expected talking)")
-    return segments
+def shifted(seg, by):
+    """A segment with its times moved from the stretch's clock to the episode's."""
+    words = [{**w, "start": w["start"] + by, "end": w["end"] + by} for w in seg.get("words") or []]
+    return {**seg, "start": seg["start"] + by, "end": seg["end"] + by, "words": words}
 
 
 def runaway(text: str) -> bool:
@@ -175,7 +176,7 @@ def main() -> None:
             if cache:
                 cache.parent.mkdir(parents=True, exist_ok=True)
                 cache.write_text(json.dumps(res, default=float))
-        segments = listen_again(wav, prompt, clean_segments(res["segments"]))
+        segments = clean_segments(res["segments"])
 
     cues = sentences(segments)
     for c in cues:
