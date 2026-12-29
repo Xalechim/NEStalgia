@@ -485,6 +485,8 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 477 | The Little Mermaid *(unreleased)* | [notes](477-the-little-mermaid.md) |
 | 478 | Where's Waldo? *(unreleased)* | [notes](478-wheres-waldo.md) |
 | 479 | Bill & Ted's Excellent Video Game Adventure *(unreleased)* | [notes](479-bill-and-teds-excellent-video-game-adventure.md) |
+| 480 | The Lone Ranger *(unreleased)* | [notes](480-the-lone-ranger.md) |
+| 481 | Ninja Gaiden III: The Ancient Ship of Doom *(unreleased)* | [notes](481-ninja-gaiden-iii-the-ancient-ship-of-doom.md) |
 
 ## Specials
 
