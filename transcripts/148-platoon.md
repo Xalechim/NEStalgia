@@ -124,9 +124,9 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [31:24] But I realized that there was a flare on the other side of the map, so I went and got the flare. While I was going there, I ran out of ammo, picked up the flare. On my way back, I ran into an enemy. There's nothing you can do about that anymore, so you just let them hit you. Like, okay, I've got one hit. Then it immediately spawned him in front of me again. Two hits. And then immediately spawned him in front of me again. Three hits. And it's... Like, that's where, like, this balance comes in that I'm talking about. Because, like, it doesn't matter how many hits you have if it's just going to keep piling up like that once you run out of ammo. It was very frustrating.
 
-[32:10] Doesn't matter性性性性性性性
+[32:10] Doesn't matter
 
-[32:39] !性性性性!! And then night has fallen and you're in a dugout. Be prepared. The enemy suspect your position and will attack. Press fire to continue. I like that there's like a little message, a little more detailed of a message of what's context is happening after you climb up a ladder. Because it's like you went up the ladder and now you're like in the trenches stuck overnight and you're about to be bombarded by enemy attack. So it's nice that they explain that rather than just like I came up the ladder and oh shit, everybody's here and I have to fight for my life.
+[32:39] And then night has fallen and you're in a dugout. Be prepared. The enemy suspect your position and will attack. Press fire to continue. I like that there's like a little message, a little more detailed of a message of what's context is happening after you climb up a ladder. Because it's like you went up the ladder and now you're like in the trenches stuck overnight and you're about to be bombarded by enemy attack. So it's nice that they explain that rather than just like I came up the ladder and oh shit, everybody's here and I have to fight for my life.
 
 [33:13] Yeah. And it's also it's necessary because this this segment is completely different than the others. Like you're no longer trying to navigate anything. This is more like a just like a light gun shooter now, but without the light gun.
 

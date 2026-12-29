@@ -182,8 +182,6 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [44:00] Oh, okay. Then I don't know what we're talking about. Very good. I'm Michael Esposito. This has been Nostalgia. We talk about anything we want here. Never tell content creators to stay in their lane because they can do whatever they want and they're regular human beings who have opinions as well. So with that in mind, next week we're going to have a lot of opinions about a certain game called Donkey Kong Classics,
 
-[44:24] a game that I'm not quite sure what it could be about, but I'm excited for a new Donkey Kong entry. I can't wait to hear what you guys all think about that. I'll see you then. I'm Michael Esposito. You can find me on Twitter on at Esposito Film. You can find Nostalgia on Twitter at at NostalgiaCast posting lots of cool stuff. Talk to you later. Bye. Love is a всё. Love is a всё.
-
-[45:00] Love is a всё.
+[44:24] a game that I'm not quite sure what it could be about, but I'm excited for a new Donkey Kong entry. I can't wait to hear what you guys all think about that. I'll see you then. I'm Michael Esposito. You can find me on Twitter on at Esposito Film. You can find Nostalgia on Twitter at at NostalgiaCast posting lots of cool stuff. Talk to you later. Bye.
 
 [45:07] Thank you.

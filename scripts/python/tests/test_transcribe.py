@@ -76,7 +76,7 @@ def test_stumble():
     assert T.stumbled([seg(0, "and had like a " + "up and " * 28 + "when you're near a chest, right?")], 14)
     assert T.stumbled([seg(0, "I don't know if you're a ninja, but you're not feeling like a ninja.", step=1.6)], 24)
     assert T.stumbled([], 20) and not T.stumbled([seg(0, "Yeah.")], 3)
-    assert T.clean_segments([seg(0, ".")]) == []
+    assert T.clean_segments([seg(0, "."), seg(9, "\u0432\u0441\u0442\u0440\u0435\u0447 \u0432\u0441\u0442\u0440\u0435\u0447")]) == []
 
 
 def test_sentences():
