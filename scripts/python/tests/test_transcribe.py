@@ -32,9 +32,12 @@ def test_listen():
 
     def transcribe(audio, **kw):
         asked.append((len(audio) // r, kw["condition_on_previous_text"], kw["initial_prompt"]))
-        return {"segments": [seg(1, "Nice game.")]}
+        n = len(audio) // r
+        if n == 19:  # the whole stretch gets stuck; in pieces it doesn't
+            return {"segments": [seg(1, "up and " * 30)]}
+        return {"segments": [seg(1, " ".join(f"word{i}" for i in range(2 * n)))]}
 
-    real, T.find_speech = T.find_speech, lambda audio: T.group_speech(found)
+    real, T.find_speech = T.find_speech, lambda audio, longest=0: [(0, 9 * r), (9 * r, 19 * r)] if longest == T.SHORTER else T.group_speech(found)
     sys.modules["mlx_whisper"] = types.SimpleNamespace(transcribe=transcribe)
     try:
         with tempfile.TemporaryDirectory() as td:
@@ -45,8 +48,18 @@ def test_listen():
     finally:
         T.find_speech = real
         del sys.modules["mlx_whisper"]
-    assert asked == [(20, False, "Glossary."), (19, False, "Glossary."), (5, False, "Glossary.")], asked
-    assert [s["start"] for s in out] == [1, 22, 91] and out[2]["words"][0]["start"] == 91
+    assert asked == [(20, False, "Glossary."), (19, False, "Glossary."), (9, False, "Glossary."), (10, False, "Glossary."), (5, False, "Glossary.")], asked
+    assert [s["start"] for s in out] == [1, 22, 31, 91] and out[3]["words"][0]["start"] == 91
+
+
+def test_stumble():
+    """Two stretches of 439 on the Mac: one stuck on "up and", one of 60 words written as 18."""
+    good = [seg(0, "So I guess in a way the game is forcing you to be a little stealthy but it should have went more in on that " * 3)]
+    assert not T.stumbled(good, 28) and not T.looping([seg(0, "No, no, no, no. It just goes up and up and up.")])
+    assert T.stumbled([seg(0, "and had like a " + "up and " * 28 + "when you're near a chest, right?")], 14)
+    assert T.stumbled([seg(0, "I don't know if you're a ninja, but you're not feeling like a ninja.", step=1.6)], 24)
+    assert T.stumbled([], 20) and not T.stumbled([seg(0, "Yeah.")], 3)
+    assert T.clean_segments([seg(0, ".")]) == []
 
 
 def test_sentences():

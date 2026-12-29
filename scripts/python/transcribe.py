@@ -32,6 +32,8 @@ DEFAULT_PROMPT = (
 )
 RATE = 16000        # samples per second Whisper works with
 LONGEST = 28        # seconds of talking to give Whisper at once; it hears 30 at a time
+SHORTER = 12        # ... and when that went wrong, in pieces of this size
+SPARSE = 1.2        # fewer words a second than this means Whisper skipped some
 PAUSE = 3           # a silence of this many seconds always starts a new stretch
 MIN_SENTENCE = 0.8  # seconds; shorter sentences are merged into the next one
 MERGE_GAP = 5.0     # ... unless the next one is this many seconds away
@@ -47,25 +49,25 @@ def to_wav(src: str, dst: str) -> None:
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "16000", dst], check=True)
 
 
-def group_speech(found, rate=RATE):
+def group_speech(found, rate=RATE, longest=LONGEST):
     """[{'start', 'end'}] in samples -> [(start, end)]: neighbours joined into stretches Whisper can hear in one go."""
     out = []
     for s in found:
-        if out and s["end"] - out[-1][0] <= LONGEST * rate and s["start"] - out[-1][1] < PAUSE * rate:
+        if out and s["end"] - out[-1][0] <= longest * rate and s["start"] - out[-1][1] < PAUSE * rate:
             out[-1] = (out[-1][0], s["end"])
         else:
             out.append((s["start"], s["end"]))
     return out
 
 
-def find_speech(audio):
+def find_speech(audio, longest=LONGEST):
     """Where the talking is. Music and silence are left out, because over those Whisper skips talk or makes up lines."""
     try:
         from faster_whisper.vad import VadOptions, get_speech_timestamps
     except ImportError:
         sys.exit("The speech finder isn't installed yet. Run this once in Terminal, then try again:\n"
                  "  ~/.venvs/nestalgia/bin/python -m pip install faster-whisper")
-    return group_speech(get_speech_timestamps(audio, VadOptions(max_speech_duration_s=LONGEST, min_silence_duration_ms=160, speech_pad_ms=200)))
+    return group_speech(get_speech_timestamps(audio, VadOptions(max_speech_duration_s=longest, min_silence_duration_ms=160, speech_pad_ms=200)), longest=longest)
 
 
 def listen(wav: str, prompt: str) -> dict:
@@ -76,12 +78,35 @@ def listen(wav: str, prompt: str) -> dict:
 
     with wave.open(wav) as f:
         audio = np.frombuffer(f.readframes(f.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    def hear(a, b):
+        found = mlx_whisper.transcribe(audio[a:b], path_or_hf_repo=WHISPER_MODEL, language="en", initial_prompt=prompt, word_timestamps=True,
+                                       condition_on_previous_text=False, verbose=None)["segments"]
+        return [shifted(s, a / RATE) for s in found]
+
     segments = []
     for a, b in find_speech(audio):
-        heard = mlx_whisper.transcribe(audio[a:b], path_or_hf_repo=WHISPER_MODEL, language="en", initial_prompt=prompt, word_timestamps=True,
-                                       condition_on_previous_text=False, verbose=None)["segments"]
-        segments += [shifted(s, a / RATE) for s in heard]
+        heard = hear(a, b)
+        if stumbled(heard, (b - a) / RATE):
+            again = [s for x, y in find_speech(audio[a:b], SHORTER) for s in hear(a + x, a + y)]
+            if not looping(again) and (looping(heard) or count_words(again) > count_words(heard)):
+                heard = again
+        segments += heard
     return {"segments": segments}
+
+
+def count_words(segs):
+    return sum(len(s["text"].split()) for s in segs)
+
+
+def looping(segs):
+    """The same few words six times in a row or more ("up and up and up and ...")."""
+    return bool(re.search(r"\b(\w[^.?!]{0,30}?)(?:\W+\1\b){5,}", " ".join(s["text"] for s in segs), re.I))
+
+
+def stumbled(segs, seconds):
+    """Did Whisper get stuck, or write far fewer words than people say in that time (about 3 a second)?"""
+    spans = [(count_words(segs), seconds)] + [(count_words([s]), s["end"] - s["start"]) for s in segs]
+    return looping(segs) or any(length >= 8 and n < SPARSE * length for n, length in spans)
 
 
 def shifted(seg, by):
@@ -106,7 +131,7 @@ def clean_segments(segments):
     out, prev = [], None
     for s in segments:
         txt = s["text"].strip()
-        if not txt or runaway(txt) or (txt == prev and s["end"] - s["start"] < 2.0):
+        if not re.search(r"\w", txt) or runaway(txt) or (txt == prev and s["end"] - s["start"] < 2.0):
             continue
         out.append(s)
         prev = txt
