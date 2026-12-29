@@ -22,7 +22,7 @@ SHORT = 6            # a first-pass line of this many words or fewer beside a ho
 REACH = 3            # how many ordinary short lines in a row to doubt on each side of a hole
 
 PHANTOM = re.compile(r"((thank you( (so|very) much)?|thanks for (listening|watching)|we'll be right back|((we'll|i'll) )?see you next time|"
-                     r"to be continued|bye([ -]bye)*|you|the end|(outro |intro )?music)( |$))+", re.I)
+                     r"to be continued|bye([ -]bye)*|you|the end|(outro |intro )?music|n[aeo]st[ae]li?gia)( |$))+", re.I)
 
 
 def norm(text):
@@ -70,8 +70,10 @@ def doubt(segs):
             doubted.add(i)
             i += by
 
+    # the theme's "Nostalgia!" written over and over, in place of the welcome
+    chant = next((i for i in range(1, last) if start_of(segs[i]) < INTRO and all(re.fullmatch(r"n[aeo]st[ae]li?gia", norm(s["text"])) for s in segs[i : i + 3])), None)
     for i in range(last):
-        if start_of(segs[i + 1]) - end_of(segs[i]) >= GAP and start_of(segs[i + 1]) > INTRO:
+        if start_of(segs[i + 1]) - end_of(segs[i]) >= GAP and start_of(segs[i + 1]) > INTRO or i == chant:
             step(i, -1, 0)
             step(i + 1, 1, 0)
     return [s for i, s in enumerate(segs) if i not in doubted], [segs[i] for i in sorted(doubted)]
@@ -79,8 +81,11 @@ def doubt(segs):
 
 def find_gaps(segs):
     """[(start, end)] of the long stretches without a word, between the first and the last words of the episode."""
+    # normally only the theme song plays in the first seconds; if the welcome is missing, listen there too
+    opening = " ".join(s["text"] for s in segs if start_of(s) < 2 * INTRO).lower()
+    intro = INTRO if "welcome to" in opening else 0.0
     times = [(w["start"], w["end"]) for s in segs for w in (s.get("words") or [s])]
-    return [(a_end, b_start) for (_, a_end), (b_start, _) in zip(times, times[1:]) if b_start - a_end >= GAP and b_start > INTRO]
+    return [(a_end, b_start) for (_, a_end), (b_start, _) in zip(times, times[1:]) if b_start - a_end >= GAP and b_start > intro]
 
 
 def is_clear(seg):

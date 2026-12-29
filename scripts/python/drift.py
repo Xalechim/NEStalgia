@@ -18,7 +18,7 @@ PHRASE = 10        # longest phrase, in words, to look for loops of
 JOIN = 60.0        # bad stretches this many seconds apart are redone as one
 PIECE = 240.0      # seconds to listen to in one go
 SMALLEST = 45.0    # don't split a piece that is still bad below this
-COMPLETE = 0.85    # a new piece needs at least this share of the old one's words (loops counted once)
+COMPLETE = 0.9     # a new piece needs at least this share of the old one's words (loops counted once)
 
 
 def loops(words):
@@ -61,6 +61,18 @@ def badness(words):
 def size(words):
     """How many words, with a stuck loop counted once."""
     return len(words) - sum(b - a - n for a, b, n in loops(words))
+
+
+def drops(old, new, lo, hi):
+    """Is there a spot where the old words had talk (15 words in 15 seconds) and the new ones have next to nothing?"""
+    stuck = {i for a, b, n in loops(old) for i in range(a + n, b)}
+    t_old, t_new = [middle(w) for i, w in enumerate(old) if i not in stuck], [middle(w) for w in new]
+    t = lo
+    while t < hi:
+        if sum(t <= x < t + 15 for x in t_old) >= 15 and sum(t <= x < t + 15 for x in t_new) <= 3:
+            return True
+        t += 5
+    return False
 
 
 def stretches(words):
@@ -126,7 +138,7 @@ def better(segs, listen, lo, hi):
     new = listen_to(listen, lo, hi)
     ws = words_of(new)
     bad = badness(ws)
-    good = bad < badness(old) and size(ws) >= COMPLETE * size(old)
+    good = bad < badness(old) and size(ws) >= COMPLETE * size(old) and not drops(old, ws, lo, hi)
     if good and not bad:
         return new
     if hi - lo >= 2 * SMALLEST:
@@ -136,7 +148,7 @@ def better(segs, listen, lo, hi):
             half = better(segs, listen, x, y)
             halves += half if half is not None else inside(segs, x, y)
         ws = words_of(halves)
-        if ws and size(ws) >= COMPLETE * size(old) and badness(ws) < (bad if good else badness(old)):
+        if ws and size(ws) >= COMPLETE * size(old) and not drops(old, ws, lo, hi) and badness(ws) < (bad if good else badness(old)):
             return halves
     return new if good else None
 
