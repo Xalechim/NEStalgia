@@ -4,7 +4,7 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [00:00] TMNT II, The Arcade Game. You may have Shredder double teamed, but he still has you outnumbered.
 
-[00:21] TMNT II, The Arcade Game. And welcome to NEStalgia, a chronological exploration of every NES game released in North America. I'm Mike. I'm Sean. And I'm Joe. Is it possible to be outnumbered while you're being double teamed? Yeah, I mean, that was a little bit of a weird, because being double teamed implies that there's two to one against you. Right, but I guess he has the whole entire Foot Clan. Right. What are we talking about?
+[00:24] And welcome to NEStalgia, a chronological exploration of every NES game released in North America. I'm Mike. I'm Sean. And I'm Joe. Is it possible to be outnumbered while you're being double teamed? Yeah, I mean, that was a little bit of a weird, because being double teamed implies that there's two to one against you. Right, but I guess he has the whole entire Foot Clan. Right. What are we talking about?
 
 [00:54] The back of the box? Double teamed? The turtle? Oh yeah, the feet. Oh. So here's what they call, they're called the Foot Clan because they have more toes than the Ninja Turtles. So they're bragging. They're like, look at us. We have real feet. We have true feet. We have feet. Yeah. I like that. Turtles have three fingers and three toes.
 
@@ -132,7 +132,7 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [32:21] Yeah. Especially with the little dinosaur thingies, I would just be standing next to the guy and just, and even, like, sort of micro-adjusting. I'm like, oh, I must not be on the same, like, axis as him. So I'm, like, trying to get closer and closer. And it just, until, maybe it was, like, they needed to be in midair when you hit him. Maybe that was it. But there were just moments where I just felt, like, I don't think my hits are registering. and that was kind of annoying.
 
-[33:19] So, like, I'll see you next time.
+[33:20] So, like, I'll see you next time.
 
 [34:01] TMNT famously started out as a lot grittier and, you know, as a comic, black and white, a little more intense than what this cartoon ultimately wound up becoming that appealed to a very young demographic, which wound up making the show maybe funnier, like, more of a comedy, more of a parody of itself. But is the game funny? Like, does the game lead into the comedy tropes and all? Like, or is it strictly just, like, an action game? Well, I remember in... Go ahead. Well, I remember in the arcade game that when you picked up the pizza, which was also a very detailed sprite, you would get the cowabunga.
 

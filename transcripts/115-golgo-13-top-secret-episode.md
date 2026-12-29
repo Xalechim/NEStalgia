@@ -2,7 +2,7 @@
 
 _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers are not identified._
 
-[00:00] Golgo 13, Top Secret Episode. Only you can help him save the world. Golgo 13, Top Secret Episode.
+[00:00] Golgo 13, Top Secret Episode. Only you can help him save the world.
 
 [00:21] And welcome to NEStalgia, a chronological exploration of every NES game released in North America. I'm Mike. I'm Sean. And I'm Joe. And you see, Sean, that's exactly what I was talking about last week with the back of the box is that they usually sound so much more dire, okay? Only you can help him save the world is a lot better than it's only a video game. It's true. It's true. And also, the title Golgo 13 is how most people know this game, but it does have the subtitle Top Secret Episode. And for some reason to me, that just screams like DLC.
 
@@ -48,7 +48,7 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [11:34] Six raunchy pixels.
 
-[11:41] Six raunchy pixels. Six raunchy pixels. Six raunchy pixels pixels.
+[11:47] Six raunchy pixels pixels.
 
 [12:00] All right, so moving away from the style, though, for a minute, I have to talk about my own experience of being so jazzed about this game from the start, and then immediately upon starting gameplay, this is a very jank game, and I was not impressed at all from the moment I started playing. I don't know if you guys felt the same. No, I agree. The horizontal action part of the game, which is basically just a basic side-scrolling shooter slash beat-em-up,
 

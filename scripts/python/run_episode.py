@@ -49,13 +49,14 @@ def find_audio(n: int):
 
 
 def episode_name(n: int, audio: Path):
-    """(game name, file name without extension) for this episode's transcript, matching its show notes if they exist."""
+    """(game name, file name without extension) for this episode's transcript: the one it already has, else matching its show notes."""
     name = feed_title(n)
     if not name:
         name = re.sub(r"(?i)^(NES\s*0*%d|0*%d)\s*-?\s*" % (n, n), "", audio.stem)
         name = re.sub(r"(?i)[_ ]?mixdown.*$", "", name).strip(" _-") or audio.stem
     notes = sorted((REPO / "episodes").glob(f"{n:03d}-*.md"))
-    return name, (notes[0].stem if notes else f"{n:03d}-{slug(name)}")
+    made = sorted((REPO / "transcripts").glob(f"{n:03d}-*.md"))  # a redo replaces the old file; two for one episode would clash on the site
+    return name, (made or notes)[0].stem if made or notes else f"{n:03d}-{slug(name)}"
 
 
 def parse_numbers(raw: str):

@@ -1,4 +1,4 @@
-# 382 - Gremlins 2
+# 382 - Gremlins 2: The New Batch
 
 _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers are not identified._
 
@@ -68,11 +68,7 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [16:07] Well, you know, they're also like the humans are experimenting on the gremlins in this, uh, in this movie now and kind of create a lot of the, uh, the new gremlins that we didn't know existed in the, in the gremlins universe. Uh, like the big brain gremlin, uh, who gets so smart that, uh, he can speak English. Um, all the, all that to say like, yeah, maybe it could have been, uh, you know, you play as the, um, the Christopher Lee character and you're doing like a Pokemon style, catching gremlins, battling other gremlins, making your way to the gremlin world championships.
 
-[16:41] Of course not. The only other, the only other way that this game would work. Now, I don't even just mean like a Pokemon. I mean, just like playing as a human being. The only other thing that would make a game called gremlins to work would be as if you played as gremlins and were terrorizing humans. That would be fun. I just wanted to mention that Christopher Lee was in the movie. That's true. Uh, Count Dooku is in the movie.
-
-[17:07] Saruman. Anthem the Wise. By the gutיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיהיה
-
-[17:43] Thank you. Thank you.
+[16:41] Of course not. The only other, the only other way that this game would work. Now, I don't even just mean like a Pokemon. I mean, just like playing as a human being. The only other thing that would make a game called gremlins to work would be as if you played as gremlins and were terrorizing humans. That would be fun. I just wanted to mention that Christopher Lee was in the movie. That's true. Uh, Count Dooku is in the movie. Saruman. Anthem the Wise.
 
 [18:41] Yes, I agree. Fine. Gizmo will concede. He's the right choice for a Gremlins 2 video game where it's a top-down action platformer and you have to fight other Gremlins. Sure. You're in the lobby, then you're in the labs, eventually making your way to the TV studio. The weird thing is that obviously being in a laboratory doesn't really open itself to any exciting gameplay for Gizmo. So the environmental hazards and obstacles that they kind of like put in your way don't really like they don't really work with the environment.
 
