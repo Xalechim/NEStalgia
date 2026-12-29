@@ -90,8 +90,29 @@ def listen(wav: str, prompt: str) -> dict:
             again = [s for x, y in find_speech(audio[a:b], SHORTER) for s in hear(a + x, a + y)]
             if not looping(again) and (looping(heard) or count_words(again) > count_words(heard)):
                 heard = again
-        segments += heard
+        for x, y in skipped(heard, a / RATE, b / RATE):
+            heard = split(heard, x) + [s for s in hear(int(x * RATE), int(y * RATE)) if len(s["text"].split()) >= 4]  # shorter ones are often made up
+        segments += sorted(heard, key=lambda s: s["start"])
     return {"segments": segments}
+
+
+def skipped(segs, start, end):
+    """[(from, to)] of the parts of a stretch that have no words. It has no silence that long, so there Whisper skipped some talk."""
+    words = sorted((w for s in segs for w in s.get("words") or []), key=lambda w: w["start"])
+    ends = [start] + [min(w["end"], w["start"] + 1) for w in words]  # Whisper can draw a word out over what it skipped
+    return [(x, y) for x, y in zip(ends, [w["start"] for w in words] + [end]) if y - x >= PAUSE] if words else []
+
+
+def split(segs, at):
+    """Cut the segment that runs across this moment in two, so what is found there goes in between."""
+    out = []
+    for s in segs:
+        words = s.get("words") or []
+        for part in ([w for w in words if w["start"] < at], [w for w in words if w["start"] >= at]) if words else ():
+            if part:
+                part[-1] = {**part[-1], "end": min(part[-1]["end"], at)} if part[-1]["start"] < at else part[-1]
+                out.append({**s, "start": part[0]["start"], "end": part[-1]["end"], "text": "".join(w["word"] for w in part), "words": part})
+    return out
 
 
 def count_words(segs):
@@ -116,12 +137,12 @@ def shifted(seg, by):
 
 
 def runaway(text: str) -> bool:
-    """Whisper sometimes loops on music/laughter ("Ha! Ha! Ha! ...")."""
+    """Whisper sometimes loops on music/laughter ("Ha! Ha! Ha! ..."). Talk with a short run in it ("or 2, 2, 2, 2, 2") is not that."""
     toks = [t.strip(".,!?").lower() for t in text.split()]
     run = 1
     for x, y in zip(toks, toks[1:]):
         run = run + 1 if x == y else 1
-        if run >= 5:
+        if run >= 5 and run >= len(toks) / 2:
             return True
     return False
 
