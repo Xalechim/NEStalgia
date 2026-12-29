@@ -142,7 +142,7 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [33:14] Yeah, I feel like we've said everything we need to. I think the fact that I have more to talk about the history of Athena after this game than we wanted to talk about the actual game itself means that it's not worth playing. Please do not seek this one out. In any regard. Yeah, I just... It's not worth collecting. I'm not sure what it could offer you. Unless you're, like, unless you're an Athena Asamiya super fan and you're, like, it's not enough that she's now becoming a YouTube virtual vlogger. Like, I need her also... I need to see her grandma, too, so... Is that actually a thing? That's a thing. I had to slip that in as well.
 
-[33:51] Athena Asamiya, Athena's descendant. I love how many times I will bring that up. She is now going to be a YouTube virtual vlogger. Like, this hasn't happened yet? It's about... It was announced, like, earlier this month. This month being September 2018, guys. So, bear with us. Sorry, we're a bit behind. Yeah. But I'm sure lots of cool stuff are happening in 2026.
+[33:52] Athena Asamiya, Athena's descendant. I love how many times I will bring that up. She is now going to be a YouTube virtual vlogger. Like, this hasn't happened yet? It's about... It was announced, like, earlier this month. This month being September 2018, guys. So, bear with us. Sorry, we're a bit behind. Yeah. But I'm sure lots of cool stuff are happening in 2026.
 
 [34:18] All right. I feel like that's all the time we have for this episode of Nostalgia. What do you guys think? I think I can agree with... I can get on board with that. Want to get some pizza? Joe, real fast, though, before we eat pizza. If you were going to, like, seek out more Nostalgia information, is there a way you could do that? I've heard there's a good website that you can check out. You're absolutely right, Joe.
 
@@ -152,6 +152,4 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [35:20] That's like a really cool feature that's just going to continue to build where we're just going to kind of dish out how the NES, like what's the story of the NES by month, month by month, breaking down like what has happened, how we've seen all these different game companies, what they've offered, and how that's kind of influenced their stories, but also the story of the NES. What are like the big takeaways from each month?
 
-[35:40] So I think you're going to really appreciate that. If you haven't been to the website yet, I'm checking that out. And that'll update monthly too as we finish the months of the game. So not like real-time months, video game months. I'm Michael Esposito. You can find me on at Esposito Film on Twitter.
-
-[35:56] Peace.志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志志
+[35:40] So I think you're going to really appreciate that. If you haven't been to the website yet, I'm checking that out. And that'll update monthly too as we finish the months of the game. So not like real-time months, video game months. I'm Michael Esposito. You can find me on at Esposito Film on Twitter. Peace.

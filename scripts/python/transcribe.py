@@ -91,7 +91,7 @@ def listen(wav: str, prompt: str) -> dict:
             if not looping(again) and (looping(heard) or count_words(again) > count_words(heard)):
                 heard = again
         for x, y in skipped(heard, a / RATE, b / RATE):
-            heard = split(heard, x) + [s for s in hear(int(x * RATE), int(y * RATE)) if len(s["text"].split()) >= 4]  # shorter ones are often made up
+            heard = split(heard, x) + [s for s in hear(int(x * RATE), int(y * RATE)) if len(s["text"].split()) >= 4 and not looping([s])]  # short or stuck ones are made up
         segments += sorted(heard, key=lambda s: s["start"])
     return {"segments": segments}
 
@@ -152,7 +152,7 @@ def clean_segments(segments):
     out, prev = [], None
     for s in segments:
         txt = s["text"].strip()
-        if not re.search(r"\w", txt) or runaway(txt) or (txt == prev and s["end"] - s["start"] < 2.0):
+        if not re.search(r"[A-Za-z0-9]", txt) or runaway(txt) or (txt == prev and s["end"] - s["start"] < 2.0):
             continue
         out.append(s)
         prev = txt

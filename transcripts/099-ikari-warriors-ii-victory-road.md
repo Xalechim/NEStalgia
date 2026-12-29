@@ -170,7 +170,7 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [38:31] That's, you know, like, these things bother me about how frustratingly, like, boring all of this space in the future is, you know? Yeah. And visually, I mean, even if they were very creative character designs, like, visually the game is so unclear. I really can't tell where one thing ends and the other begins. If there are, like, two enemies next to each other. Yeah, they're just splotches of color.
 
-[39:08] And then, of course, itんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんな
+[39:08] And then, of course, it...
 
 [39:38] Now, to be fair, in Ikari Warriors 1, I don't think you ever got the chance to wield a sword. True. Right, and now in Ikari Warriors 2, you finally get that opportunity to take a sword. That was my biggest complaint. Right. Yeah, I don't understand it, but basically you have the choice of the sword, the machine gun, the bazooka. Those are like your main shooting weapons, and they try to list like disadvantages for each of them in the manual.
 
@@ -220,9 +220,7 @@ _Auto-generated transcript. Each paragraph starts with its timestamp. Speakers a
 
 [50:50] And SNK, who's the publisher and the developer of the arcade version of the game, really letting the ball drop here on, like, continuing to trust Micronics. This is a problem that developers even today still commit the sin of, like, trusting their ports to subpar companies. But to do it over and over, like this company, is insane. Unless I'm mistaken, the next time we see SNK will be for Iron Tank, the Invasion of Normandy. Wow. And that's episode 109. I almost said issue. That's episode 109. And apparently in that one, they're going to right that wrong and develop the game themselves.
 
-[51:35] So, we'll have to take a look at that and see if they learned anything from... Or if it's just a better game. Because that would say a lot, too. Because they are making the actual arcade versions of these games that are getting a lot of love. Yeah. Right? Like, no one actually hates the original Ikari Warriors, the arcade version, as far as I understand. It was actually, like, a pretty big hit.
-
-[51:55] But obviously, the NES version must have sold well, too, if they were like, yep. Release the second one. And it's actuallyんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんなんな
+[51:35] So, we'll have to take a look at that and see if they learned anything from... Or if it's just a better game. Because that would say a lot, too. Because they are making the actual arcade versions of these games that are getting a lot of love. Yeah. Right? Like, no one actually hates the original Ikari Warriors, the arcade version, as far as I understand. It was actually, like, a pretty big hit. But obviously, the NES version must have sold well, too, if they were like, yep. Release the second one. And it's actually...
 
 [52:47] I need to tell you about the ending to the arcade version. After you defeat that giant monster at the end, that's totally awesome and way better than this, like, Sandshrew you're describing.
 
