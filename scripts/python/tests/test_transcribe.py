@@ -35,7 +35,7 @@ def test_listen():
         n = len(audio) // r
         if n == 19:  # the whole stretch gets stuck; in pieces it doesn't
             return {"segments": [seg(1, "up and " * 30)]}
-        return {"segments": [seg(1, " ".join(f"word{i}" for i in range(2 * n)))]}
+        return {"segments": [seg(1, " ".join(f"word{i}" for i in range(int((n - 1) / 0.4))))]}
 
     real, T.find_speech = T.find_speech, lambda audio, longest=0: [(0, 9 * r), (9 * r, 19 * r)] if longest == T.SHORTER else T.group_speech(found)
     sys.modules["mlx_whisper"] = types.SimpleNamespace(transcribe=transcribe)
@@ -50,6 +50,23 @@ def test_listen():
         del sys.modules["mlx_whisper"]
     assert asked == [(20, False, "Glossary."), (19, False, "Glossary."), (9, False, "Glossary."), (10, False, "Glossary."), (5, False, "Glossary.")], asked
     assert [s["start"] for s in out] == [1, 22, 31, 91] and out[3]["words"][0]["start"] == 91
+
+
+def test_runaway():
+    assert T.runaway("Ha! Ha! Ha! Ha! Ha! Ha!") and T.runaway("Oh ha ha ha ha ha ha")
+    assert not T.runaway("The swings happen quicker. You're just doing 1, 2, 3, 4, or 2, 2, 2, 2, 2.")  # 396 lost two sentences to this
+
+
+def test_skipped():
+    """246 on the Mac: a sentence breaks off, and the rest of the stretch is missing."""
+    s = [seg(100, "You might not make that connection right away because there's really no..."), seg(112, "I don't know.")]
+    s[0]["words"][-1]["end"] = 111  # drawn out over the hole
+    holes = T.skipped(s, 100, 120)
+    assert [(round(a), round(b)) for a, b in holes] == [(105, 112), (113, 120)], holes
+    both = [seg(100, "One two three four.")]
+    both[0]["words"][2:] = seg(110, "three four.")["words"]
+    assert texts(T.split(both, 101)) == ["One two", "three four."] and T.split(both, 101)[0]["end"] <= 101
+    assert T.skipped(s[:1], 100, 106) == [] and T.skipped([], 0, 9) == []
 
 
 def test_stumble():

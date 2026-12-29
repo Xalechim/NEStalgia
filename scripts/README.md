@@ -42,6 +42,7 @@ getting KHInsider music and Audition project folders (`python/make_project_folde
   It first finds the talking (Silero, a ready-made speech finder), then gives Whisper one stretch of it at a time, at most 28 seconds. Whisper
   given a whole episode at once can lose its punctuation, repeat a phrase or skip minutes of talk, and then keep doing it.
   If a stretch still comes out stuck on a phrase, or with far too few words for its length, it is heard again in pieces of up to 12 seconds.
+  Where a stretch has 3 seconds or more without a word, Whisper skipped some talk (a real silence starts a new stretch), so that part is heard again.
 - `paragraphs.py` turns sentences into paragraphs: a pause of 1.6 s or more always breaks; text longer than ~760 characters is split at its
   best internal break (longer pause + change of vocabulary = new subject); pieces under ~170 characters are folded into a neighbour.
 - `strip_speakers.py` (double-click `Strip Speakers.command`) converts old speaker-labelled transcripts in bulk: timing from the `.vtt`,
