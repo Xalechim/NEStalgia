@@ -40,7 +40,7 @@ def test_recover():
     out, rep = recheck.recover(first, lambda *a: [seg(20, ". . ."), seg(30, "We'll be right back.")])
     assert len(out) == 4 and len(rep["empty"]) == 1
     # the theme song and ordinary pauses are not listened to again, and a real 'Thank you.' in conversation stays
-    calm = [seg(1, "Tagline here."), seg(22, "And welcome."), seg(60 - 36, "Thank you."), seg(30, "So, the game.")]
+    calm = [seg(1, "Tagline here."), seg(22, "And welcome to NEStalgia."), seg(60 - 36, "Thank you."), seg(30, "So, the game.")]
     out, rep = recheck.recover(calm, lambda *a: 1 / 0)
     assert texts(out) == texts(calm)
 
@@ -97,6 +97,22 @@ def test_drift():
     out, _ = drift.redo(stuck, lambda lo, hi: [])
     assert " ".join(texts(out)).count("platformer") <= 2, texts(out)
     assert texts(drift.redo([seg(0, "No, no, no, no. Fine.")], lambda *a: 1 / 0)[0]) == ["No, no, no, no. Fine."]
+
+
+def test_drift_keeps_talk():
+    # a new piece is tidy and nearly as long, but skipped 16 seconds of talk: not used as it is
+    old = [seg(i * 4, " ".join(f"o{i}x{k}" for k in range(10))) for i in range(60)]
+    tidy = lambda lo, hi: [seg(i * 4 - lo, " ".join(f"o{i}x{k}" for k in range(9)) + " end.") for i in range(60) if lo <= i * 4 + 2 <= hi and not 30 <= i < 35]
+    ws = drift.words_of(drift.redo(old, tidy)[0])
+    assert all(any(w["word"].strip() == f"o{i}x0" for w in ws) for i in range(60))
+
+
+def test_missing_welcome():
+    """Episode 468: the theme's "Nostalgia!" was written over the welcome."""
+    first = [seg(1, "Air superiority won't mean squat if you can't hack it.")] + [seg(s, "Nostaligia", step=2) for s in (6, 12, 15, 22, 27)] + \
+            [seg(36, "Yeah, you know I'm the last one to ever miss an episode.")]
+    out, _ = recheck.recover(first, lambda lo, hi: [seg(22 - lo, "And welcome to Nostalgia, I'm Mike and I'm Joe.")])
+    assert texts(out) == [texts(first)[0], "And welcome to Nostalgia, I'm Mike and I'm Joe.", texts(first)[-1]], texts(out)
 
 
 def test_goodbye():
