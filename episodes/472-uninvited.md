@@ -27,7 +27,7 @@
   - HG101 calls Uninvited one of adventure gaming's earliest horror games, next to Infocom's The Lurking Horror, paving the way for Alone in the Dark and Silent Hill.
   - The text-based nature works for it: it sends unnerving images down your spine without showing any of it. You do see a close-up of whatever is killing you.
 - The lady on the cover
-  - The most infamous ghoul, featured on the NES cover, is a woman dressed like Scarlett O'Hara. She seems harmless from behind, then turns around with a face totally devoid of flesh and begins ripping you apart. (HG101)
+  - The most infamous ghoul is the woman on the NES cover. She seems harmless from behind, then turns around and begins ripping you apart. (HG101)
 - A point-and-click interface on a console
   - The NES version uses the same interface as Shadowgate and Déjà Vu. The text is spelled out by a crawling spider. (HG101)
 - The only MacVenture with a maze
@@ -77,11 +77,11 @@
   - ICOM released it for the Macintosh in June 1986. Color versions followed on the Amiga in 1987 and the Atari ST in 1988, and later versions came out for MS-DOS, the Apple IIGS, the Commodore 64 and Windows. (Wikipedia)
   - The computer versions use sound effects here and there, including a voice sample that says "I've Got You!!" when you are killed. (HG101)
 - The NES port
-  - Music was added, and some of the narration and storyline were changed. The NES version is the only version with a full soundtrack. HG101 says it is pretty good, but not as catchy as Shadowgate's or Déjà Vu's. (Wikipedia, HG101)
+  - Music was added, and some of the narration and storyline were changed. The NES version is the only version with a full soundtrack. (Wikipedia)
   - Texts were heavily simplified, sometimes with added hints. (Wikipedia)
 - Nintendo's censorship
   - A cross became a goblet. (HG101)
-  - The letter in the mailbox was addressed to "Master Crowley, 666 Blackwell Road, Loch Ness, Scotland." The NES version removed the address but kept Master Crowley, an allusion to the occultist Aleister Crowley, and to Ozzy Osbourne's song about him. (HG101, Wikipedia)
+  - The letter in the mailbox was addressed to "Master Crowley, 666 Blackwell Road, Loch Ness, Scotland." The NES version removed the address but kept Master Crowley. (HG101, Wikipedia)
   - A pentagram on the living room floor was recolored to look like a standard five-pointed star. (HG101)
   - A ghost in the tower who holds his decapitated head in his arms got the head put back on. (HG101)
   - Some death texts were edited because of graphic descriptions. (Wikipedia)
@@ -91,10 +91,10 @@
 ## VI. Music and Presentation
 
 - Music
-  - Flying Omelette says it is similar to Shadowgate's and rated lower, though the outdoor theme is praised. Alex Bevi calls it a decent soundtrack, and picks out the track "Daylight."
+  - HG101 says it is pretty good, but not as catchy as Shadowgate's or Déjà Vu's. Flying Omelette says it is similar to Shadowgate's and rated lower, though the outdoor theme is praised. Alex Bevi calls it a decent soundtrack, and picks out the track "Daylight."
   - Sound effects are exactly the same as Shadowgate's. (Flying Omelette)
 - Graphics
-  - Flying Omelette calls the art pretty decent, but says it looks rushed and is less detailed than Shadowgate's. The death scenes, with a close-up of the monster, are the highlight.
+  - Flying Omelette calls the art pretty decent, but says it looks rushed and is less detailed than Shadowgate's. The death scenes are the highlight.
   - The hand cursor is slower than in Shadowgate, and the inventory pages turn more slowly. (Flying Omelette)
 
 ## VII. Pop Culture
@@ -104,20 +104,20 @@
 - Maniac Mansion
   - Lucasfilm's Maniac Mansion, another adventure set in a creepy mansion, came out in 1987, and its NES version was also censored. HG101 lists it among its related articles, and Wikipedia cites an article on its expurgation.
 - Aleister Crowley and heavy metal
-  - Ozzy Osbourne's song "Mr. Crowley" came out in 1980, and HG101 notes the NES version of the letter still carries the Crowley reference.
+  - Master Crowley on the letter points to the occultist Aleister Crowley, and to Ozzy Osbourne's song "Mr. Crowley," from 1980. (HG101, Wikipedia)
 - Scarlett O'Hara
-  - The ghost on the cover is dressed like Scarlett O'Hara from Gone with the Wind, which dates from 1939.
+  - Gone with the Wind, where the cover ghost's dress comes from, dates from 1939.
 - Nintendo's rules in 1991
-  - Nintendo of America had a policy of removing offensive material from its games, which is why the crosses, pentagrams and decapitated head were changed. (Wikipedia)
+  - Nintendo of America had a policy of removing offensive material from its games. (Wikipedia)
 
 ## VIII. Sequels, Spinoffs and Comparison Games
 
 - Sequels and related games
-  - There is no direct NES sequel. The MacVenture series has Déjà Vu, Shadowgate, Déjà Vu II and Beyond Shadowgate. (HG101, Wikipedia)
+  - There is no direct NES sequel. The MacVenture series later added Beyond Shadowgate. (HG101, Wikipedia)
   - On September 25, 2025, Zojoi announced The Uninvited 2: Let Nothing You Dismay on Steam, for Windows, Mac, Switch, PlayStation and Xbox. (Wikipedia)
 - Comparison games
   - Shadowgate (ICOM Simulations, 1987, Macintosh; NES port 1989)
-    - The sister MacVenture and the one Uninvited is most compared to. Alex Bevi calls Uninvited pretty derivative of Shadowgate, and says it does not add much except the keys.
+    - The sister MacVenture and the one Uninvited is most compared to.
     - What they share: the interface, the death-by-wrong-move design and the same developer.
     - How they differ: Shadowgate is a fantasy castle, and Uninvited is a modern haunted house with horror in mind.
     - A moment to point at: the first death scene, and then Shadowgate's.
@@ -140,10 +140,8 @@
 ## IX. Essential Games List
 
 - Case for Essential
-  - It is one of the earliest horror adventure games, and HG101 puts it next to The Lurking Horror. The death scenes work because the game does not show the gore.
+  - Of the three MacVentures on the NES, it is the only one built around horror.
   - Flying Omelette gives it 7 out of 10, with 8.5 for story and atmosphere, and calls it a very unsung and underappreciated classic.
-  - The NES version has the only full soundtrack, a spell page and the Victrola Easter egg.
 - Case against Essential
   - Alex Bevi calls it pretty derivative of Shadowgate, with a weak story, and scores it 44 percent. Flying Omelette says it is not quite as good as Shadowgate and has almost no replay value.
-  - The cursed ruby can kill you with no explanation, and the interface is slow.
   - Time Extension's users give it 6.8, and if you only play one MacVenture on the NES, Shadowgate is the better choice.

@@ -12,8 +12,7 @@
 - Who made it
   - Falcom developed the original. Compile developed the Famicom version, and Tokyo Shoseki published it in Japan on August 3, 1988. (Wikipedia, HG101)
   - Tokyo Shoseki later became Tonkin House, which did other Falcom ports, including Romancia on the Famicom and Ys III and IV on the Super Famicom. (HG101)
-  - Infocom published it in North America in June 1991. It is the only game Infocom published on a console. (Wikipedia, Home of the Underdogs)
-  - HG101 says the original was developed by Tomoyoshi Miyazaki and Masaya Hashimoto, some of the original staff of the first Ys games.
+  - Infocom published it in North America in June 1991, nearly three years after Japan. (Wikipedia)
 - The story
   - You name the hero, a young brown-haired man, and the girl, who has green hair and is the daughter of Professor Imes. If you do not enter names, the game picks from a list. (Wikipedia)
   - Professor Imes is a renowned archaeologist looking for the Sun Key, which is said to unlock the secrets of the lost Mayan civilization and is rumored to be somewhere in Chichen Itza. (Wikipedia)
@@ -21,7 +20,7 @@
   - The three of you travel to Mexico after speaking with the professor's secretary, Anne. (Wikipedia)
   - Each ruin is said to hold a demon under the control of a creature called Tentacula. (Wikipedia)
 - The pitch
-  - A first-person adventure game in the style of Shadowgate, set in the Mayan ruins of Chichen Itza, with a turn-based fight thrown in.
+  - A first-person adventure game set in the Mayan ruins of Chichen Itza, with a turn-based fight thrown in.
 
 ## II. What Makes It Stand Out
 
@@ -78,16 +77,9 @@
 ## V. History and Development
 
 - From Ys to Asteka II
-  - HG101 says the original Asteka II was developed by Tomoyoshi Miyazaki and Masaya Hashimoto, some of the original Ys staff. That is why some items, such as the Golden Pedestal, are shared with the Ys series, and why the title theme, "Temple de Sol," shows up in certain versions of Ys II.
-- The Famicom version
-  - Compile designed it, and Tokyo Shoseki published it in Japan on August 3, 1988. (Wikipedia, HG101)
-  - Wikipedia says the original was changed for the NES to be more story-based, with new music and role-playing elements.
+  - HG101 says the original Asteka II was developed by Tomoyoshi Miyazaki and Masaya Hashimoto, some of the original Ys staff. That is why some items, such as the Golden Pedestal, are shared with the Ys series.
 - The American release
-  - Infocom published it in North America in June 1991, nearly three years after Japan. (Wikipedia)
   - The screenshot credits on the American release read Falcom, Infocom and Tokyo Shoseki. (HonestGamers)
-- Later remakes
-  - Asteka II was remade for the Sega Saturn, in Falcom Classics II alongside Ys II, and for Windows 98. Both are based on the original computer versions. The Windows version was designed by Unbalance, who also remade Romancia. (HG101)
-  - HG101 says the Saturn version has ugly 3D rendering, and the hero in the Windows version looks like an Indiana Jones ripoff. The Windows version shows a "DEAD LOCK" message when you reach an unwinnable state.
 
 ## VI. Music and Presentation
 
@@ -96,26 +88,25 @@
   - The title screen theme, called "Temple de Sol," appears in some versions of Ys II. (HG101)
   - Wikipedia credits Takahito Abe with the music.
 - Graphics
-  - The overworld has small anime-style characters, and the temples are first-person views. Home of the Underdogs calls the graphics decent. (Home of the Underdogs, HonestGamers)
+  - The overworld has small anime-style characters. Home of the Underdogs calls the graphics decent. (Home of the Underdogs, HonestGamers)
 
 ## VII. Pop Culture
 
 - The Indiana Jones effect
-  - Raiders of the Lost Ark came out in 1981, Temple of Doom in 1984 and The Last Crusade in 1989. Archaeologist adventures were a big part of the period, and HG101 jokes that the Windows remake's hero looks like an Indiana Jones ripoff.
+  - Raiders of the Lost Ark came out in 1981, Temple of Doom in 1984 and The Last Crusade in 1989. Archaeologist adventures were a big part of the period.
 - Chichen Itza
   - It is a real Mayan city on the Yucatan Peninsula. Its main pyramid is called El Castillo, and Chichen Itza was named one of the New Seven Wonders of the World in 2007.
 - Infocom
-  - Infocom made Zork and other text adventures, and Activision bought the company in 1986. This game, published in 1991, was its only console release. (Home of the Underdogs)
-- Adventure games on the NES
-  - Shadowgate, from ICOM Simulations, came to the NES in 1989, and it is the game this one is most compared to. HonestGamers calls Tombs & Treasure a dumbed-down Shadowgate with faux-RPG elements.
+  - Activision bought Infocom in 1986, five years before this game came out. (Home of the Underdogs)
 - June 1991
   - The Super NES was due in North America in August 1991, so Tombs & Treasure arrived in the last stretch of the NES.
 
 ## VIII. Sequels, Spinoffs and Comparison Games
 
-- It has no sequel of its own in English. The Japanese title is the second game in the Asteka series, and the first game, Asteka, was a text-input computer game. (HG101)
+- It has no sequel of its own in English. The first game in the series, Asteka, was a text-input computer game. (HG101)
 - The remakes
-  - The Saturn version, in Falcom Classics II, and the Windows 98 version are listed as remakes. (HG101, Wikipedia)
+  - Asteka II was remade for the Sega Saturn, in Falcom Classics II alongside Ys II, and for Windows 98. Both are based on the original computer versions. The Windows version was designed by Unbalance, who also remade Romancia. (HG101)
+  - HG101 says the Saturn version has ugly 3D rendering, and the hero in the Windows version looks like an Indiana Jones ripoff. The Windows version shows a "DEAD LOCK" message when you reach an unwinnable state.
 - Comparison games
   - Shadowgate (2014 remake, Zojoi, Windows and consoles; the original is from ICOM Simulations, NES 1989)
     - A first-person adventure game with a point-and-click interface.
@@ -141,10 +132,8 @@
 ## IX. Essential Games List
 
 - Case for Essential
-  - It is one of very few adventure games on the NES, and the setting is one of the best on the system. HG101 says the setting is interesting, and the NES music is the best of any version.
-  - The NES version adds a story, characters and a party of three, all added specifically for the port.
-  - Home of the Underdogs' community rates it 7.17 out of 10, and says its easy level and decent graphics might appeal to young children.
+  - The setting is one of the best on the system.
+  - Home of the Underdogs' community rates it 7.17 out of 10, and the site says its easy level might appeal to young children.
 - Case against Essential
-  - HG101 says the interface is cluttered, the puzzles are boring and the exits are a matter of trial and error. HonestGamers gave it 2.5 out of 5 and Home of the Underdogs calls it a lackluster adventure and RPG.
-  - The password is very long, there are only about ten enemies, and the plot is practically nonexistent.
+  - HonestGamers gave it 2.5 out of 5 and calls it a dumbed-down Shadowgate with faux-RPG elements. Home of the Underdogs calls it a lackluster adventure and RPG.
   - MobyGames shows a critic average of 59 percent. If you want a Shadowgate-style game on the NES, the original is the one to play.

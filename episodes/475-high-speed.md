@@ -8,10 +8,10 @@
 
 - What it is based on: High Speed, a pinball machine designed by Steve Ritchie and released by Williams in January 1986
   - Rare adapted the machine for the NES. It follows the original's ruleset, with added elements, and uses the engine Rare built earlier for Pin-Bot (1990). (Wikipedia)
-  - The theme comes from Ritchie's own life. In 1979 he was pulled over on I-5 near Lodi, California, driving a Porsche 928 and accused of doing 146 mph. The backglass shows police chasing a red Lamborghini Countach with a blonde passenger and the license plate KINGPIN, which was Ritchie's nickname. The speed, 146mph, is in the art. (Wikipedia, pinball article)
+  - The theme comes from Ritchie's own life. In 1979 he was pulled over on I-5 near Lodi, California, driving a Porsche 928 and accused of doing 146 mph. The backglass shows police chasing a red Lamborghini Countach with a blonde passenger. The speed, 146mph, is in the art. (Wikipedia, pinball article)
 - Who made it
   - Rare developed the NES version, and Tradewest published it in North America in July 1991. (Wikipedia)
-  - Chris and Tim Stamper are credited as designers. Chris and Joe Stamper programmed it, Tim Stamper did the art, and David Wise wrote the music. (Wikipedia)
+  - Chris and Tim Stamper are credited as designers. Chris and Joe Stamper programmed it, and Tim Stamper did the art. (Wikipedia)
   - The original machine was designed by Steve Ritchie, with programming by Larry DeMar, art by Mark Sprenger and Python Anghelo, and music by Bill Parod and Steve Ritchie. Ritchie and DeMar did the voices. (Wikipedia)
 - The pitch
   - Play the police chase pinball table at home, with a screen that scrolls up and down to follow the ball and a few video game hazards thrown in.
@@ -51,12 +51,10 @@
 
 - Video game enemies on a pinball table
   - Heli-bombs, acid patches, a "manic mechanic," barriers and a magnetic helicopter all show up. The enemies stay away during multiball. (Take On the NES Library)
-- Rust balls and bombs
-  - They destroy your flippers, which a real pinball machine would never do. (Wikipedia)
 - No way to turn the obstacles off
   - VideoGames & Computer Entertainment liked the smooth, responsive ball physics and disliked the obstacles, especially that you cannot turn them off. (Wikipedia)
 - The voices interrupt play
-  - They freeze the board while they play. The reviewer's complaints were the frequent voice interruptions, the enemies, and slow ball speed when two balls are at the flippers. (Take On the NES Library)
+  - The reviewer's complaints were the frequent voice interruptions, the enemies, and slow ball speed when two balls are at the flippers. (Take On the NES Library)
 - Hard
   - One reviewer needed about 50 attempts to beat the game, and finished with 62,356,760 points. He rates the difficulty 10 out of 10. (Take On the NES Library)
 
@@ -67,14 +65,8 @@
   - The factory production run was 17,080 machines. It was called "High Cost" inside Williams because of its production cost. (Wikipedia pinball article)
   - It is one of the games, along with Pin-Bot and Space Shuttle, credited with reviving pinball after the 1983 video game crash. Roger Sharpe gave it 4 plus out of 4 in Play Meter, and it convinced the arcade at Disneyland to add pinball. (Wikipedia pinball article)
   - The numbers on the police cars on the playfield, A8, W11 and S81, are the initials and birthdate of artist Mark Sprenger's son. (Wikipedia pinball article)
-- Rare's engine
-  - Rare built an engine for Pin-Bot in 1990, then used it again for High Speed. The split-screen scrolling is covered by a patent. (Wikipedia)
-  - Rare was run by the Stamper brothers, and David Wise composed the music. (Wikipedia)
 - The NES release
-  - July 1991 in North America. One reviewer calls it the last NES pinball game by date, and says there are six NES pinball games in all. (Wikipedia, Take On the NES Library)
-- Sequels and later versions
-  - The Getaway: High Speed II was a 1992 pinball machine, and Williams Entertainment released a Game Boy game based on it in 1995. (Wikipedia)
-  - The Pinball Arcade licensed the real High Speed table in 2014. Both it and The Getaway were delisted on June 30, 2018, after the Williams license was lost. (Wikipedia pinball article)
+  - One reviewer calls it the last NES pinball game by date, and says there are six NES pinball games in all. (Wikipedia, Take On the NES Library)
 
 ## VI. Music and Presentation
 
@@ -82,16 +74,13 @@
   - David Wise wrote it. Take On the NES Library calls the music pretty good, but says it repeats a couple of tunes.
 - Graphics
   - The reviewer calls the graphics nicely drawn. The art is a playfield that scrolls, with cars, helicopters and safes. (Take On the NES Library)
-- Voices
-  - The samples are muffled, and they stop the action while they play.
 
 ## VII. Pop Culture
 
 - Car chases
   - Smokey and the Bandit came out in 1977, and Ritchie's chase happened in 1979. The Cannonball Run was a 1981 film, and Miami Vice, with its Ferrari, ran on TV from 1984. In arcades, Sega's Out Run came out in 1986, the same year as High Speed.
-- Pinball in the 80s
-  - After the 1983 video game crash, pinball was seen as a dying business. High Speed, Pin-Bot and Space Shuttle are credited with reviving it. (Wikipedia pinball article)
-  - Pinball also had a movie moment: The Who's "Pinball Wizard" and the 1975 film Tommy.
+- Pinball on screen
+  - Pinball had a movie moment: The Who's "Pinball Wizard" and the 1975 film Tommy.
 - Rare in 1991
   - Rare put out Battletoads on the NES in June 1991, the month before High Speed, and we covered it in episode 464. Rare's other NES games included Pin-Bot, Wizards & Warriors and Snake Rattle 'n' Roll. David Wise would go on to compose Donkey Kong Country in 1994.
 - July 1991
@@ -100,12 +89,12 @@
 ## VIII. Sequels, Spinoffs and Comparison Games
 
 - Sequels and related games
-  - Pin-Bot (Rare, 1990, NES): the earlier Rare pinball game and the source of the engine. (Wikipedia)
+  - Pin-Bot (Rare, 1990, NES): the earlier Rare pinball game. (Wikipedia)
   - The Getaway: High Speed II (Williams, 1992 pinball machine; Williams Entertainment, 1995, Game Boy). (Wikipedia)
   - Pinball (Nintendo, 1984): the Nintendo pinball game that VideoGames & Computer Entertainment compared it to, and found it better. (Wikipedia)
 - Modern comparison games
   - The Pinball Arcade (FarSight Studios, 2012, Windows and consoles)
-    - A collection of real tables. It licensed High Speed in 2014, until the Williams license ran out in 2018.
+    - A collection of real tables. It licensed High Speed in 2014, and both High Speed and The Getaway were delisted on June 30, 2018, after the Williams license was lost. (Wikipedia pinball article)
     - What they share: the real High Speed table.
     - How they differ: The Pinball Arcade tries to copy the machine exactly, and Rare's version added hazards and mini-games.
     - A moment to point at: the police chase, played on a perfect copy and on the NES.
@@ -129,10 +118,8 @@
 ## IX. Essential Games List
 
 - Case for Essential
-  - It is one of the best pinball games on the NES. One critic said none came as close to greatness as Rare's adaptations of Pin-Bot and High Speed. GamePro gave it 4 out of 5 and VideoGames & Computer Entertainment 8 out of 10, praising the smooth ball physics.
-  - The police chase, the multiball jackpot and the mini-games make a lot of the real machine, and a reviewer called it a really good NES pinball game.
-  - The real table is a classic that helped bring pinball back.
+  - It is one of the best pinball games on the NES. One critic said none came as close to greatness as Rare's adaptations of Pin-Bot and High Speed. GamePro gave it 4 out of 5 and VideoGames & Computer Entertainment 8 out of 10.
+  - A reviewer called it a really good NES pinball game.
 - Case against Essential
-  - The enemies and obstacles cannot be turned off, the voices freeze the action, and the ball is slow when two are at the flippers.
-  - It is very hard: one reviewer needed about 50 tries to beat it. MobyGames averages 65 percent from critics.
+  - MobyGames averages 65 percent from critics.
   - Rare did a version of this idea first with Pin-Bot, and a modern pinball collection plays the real table better.

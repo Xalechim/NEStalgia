@@ -8,17 +8,13 @@
 
 - What it is based on: Universal's Frankenstein movies, not Mary Shelley's 1818 novel
   - Wikipedia says the game is influenced mainly by the iconography of Universal's Frankenstein films, and is not a direct adaptation of the book. Scholar Tanya Krzywinska is cited for the point. (Wikipedia)
-  - The Universal films are the ones with the flat-topped Monster and the lightning. The 1818 novel has neither the bolts nor the villagers with torches.
-  - Wikipedia names similar games from the 1980s and 90s, Bride of Frankenstein (1987) and Dr. Franken (1992).
 - Who made it
   - Tose developed it, and Bandai America published it in July 1991 for the NES. (Wikipedia)
-  - Tose is described as a "ghost developer," a company rarely credited on the games it made, according to a 2017 Game Developer article by Chris Kerr. (Wikipedia)
-  - No individual credits are listed for the game. Bandai America showed it at the Summer 1990 Consumer Electronics Show in Chicago, alongside Dick Tracy and The Adventures of Gilligan's Island. (Wikipedia)
+  - No individual credits are listed for the game. (Wikipedia)
 - The story
   - The Monster has been lying in his grave in the cemetery for years, and the villagers have been at peace. Lightning strikes his tombstone, he returns from the dead and attacks the nearby village. (Wikipedia)
   - He kidnaps Emily, the daughter of the village elder, and uses magic to gather a group of monsters to protect him. Your job is to rescue her. (Wikipedia)
   - The hero is unnamed, and you name him yourself. (The Game Hoard)
-  - Reviews describe an army that includes Medusa, gargoyles, a water dragon and creatures from an "Evil Dimension." (The Game Hoard)
 - The pitch
   - A side-scrolling brawler where you punch and kick through four stages of classic monsters to reach Frankenstein himself.
 
@@ -65,23 +61,23 @@
   - The game does not even have the courtesy of restoring your health between levels. (Classic-Games.net)
 - Swamp with strange platforms
   - Stage two is a swamp with oddly placed platforms and an aquatic boss, and the reviewer calls the rope swinging bad. (Classic-Games.net)
-- The hero names himself
-  - You name the hero, and the game calls the monster "Frankenstein," though Victor Frankenstein is the scientist in the book. Classic-Games.net points it out.
+- Which one is Frankenstein
+  - The game calls the monster "Frankenstein," though Victor Frankenstein is the scientist in the book. Classic-Games.net points it out.
 - Difficulty
   - The Game Hoard calls it "very difficult and not exactly fair until you've done the necessary learning," and Classic-Games.net calls it one of the tougher NES games, with scarce items and cheap hits.
 
 ## V. History and Development
 
 - A ghost developer
-  - Tose has made many games for other companies and is rarely credited. The 2017 Game Developer article is the source for the "ghost developer" label. (Wikipedia)
+  - Tose has made many games for other companies and is rarely credited. A 2017 Game Developer article by Chris Kerr calls it a "ghost developer." (Wikipedia)
 - A cheap license
   - HonestGamers' reviewer speculates Bandai used the public-domain character as a cheap license.
 - The show at CES
-  - Bandai America presented it at the Summer 1990 Consumer Electronics Show in Chicago, next to Dick Tracy and Gilligan's Island, a year before its release. (Wikipedia)
+  - Bandai America presented it at the Summer 1990 Consumer Electronics Show in Chicago, next to Dick Tracy and The Adventures of Gilligan's Island, a year before its release. (Wikipedia)
 - The release
-  - The game came out in July 1991. Some sites list 1990 or 1991, but Wikipedia gives July 1991. It was a North America only release. (Wikipedia)
+  - Some sites list 1990, but Wikipedia gives July 1991. It was a North America only release. (Wikipedia)
 - Other Bandai America games
-  - Dr. Jekyll and Mr. Hyde, which we covered in episode 174, is also a Bandai game, and Classic-Games.net calls it worse than this one.
+  - Classic-Games.net calls Bandai's Dr. Jekyll and Mr. Hyde worse than this one.
 
 ## VI. Music and Presentation
 
@@ -94,13 +90,9 @@
 ## VII. Pop Culture
 
 - Universal's monsters
-  - Universal's Frankenstein came out in 1931, directed by James Whale with Boris Karloff as the Monster, and Bride of Frankenstein followed in 1935. That is the look the game uses. Dracula and the Wolf Man are the other Universal monsters, and Classic-Games.net names a werewolf and a vampire among the bosses.
+  - Universal's Frankenstein came out in 1931, directed by James Whale with Boris Karloff as the Monster, and Bride of Frankenstein followed in 1935. That is the look the game uses. Dracula and the Wolf Man are the other Universal monsters.
 - Mary Shelley
-  - Shelley published the novel in 1818, and the game is not an adaptation of it. Kenneth Branagh's film, Mary Shelley's Frankenstein, came out in 1994, three years after the game.
-- Castlevania
-  - Konami's Castlevania, from 1986, is the NES game everyone compares this to, with its own cast of Universal-style monsters. Most reviews bring it up, and Gaming Insurrection calls Frankenstein second place among Universal monster games.
-- Other Frankenstein games
-  - Bride of Frankenstein (1987) and Dr. Franken (1992) are named by Wikipedia as similar games. (Wikipedia)
+  - Shelley published the novel in 1818. Kenneth Branagh's film, Mary Shelley's Frankenstein, came out in 1994, three years after the game.
 - Summer 1991
   - Terminator 2 came out in July 1991, the same month as the game.
 
@@ -111,9 +103,9 @@
   - Bride of Frankenstein (1987) and Dr. Franken (1992). (Wikipedia)
 - Comparison games
   - Castlevania (Konami, 1986, NES)
-    - The game that every reviewer compares it to.
+    - The game that every reviewer compares it to, with its own cast of Universal-style monsters. Gaming Insurrection calls Frankenstein second place among Universal monster games.
     - What they share: gothic monsters, bosses and a heroes-with-whips-or-fists structure.
-    - How they differ: Castlevania has tight controls and a fair difficulty, while Frankenstein's hit detection is a mess.
+    - How they differ: Castlevania has tight controls and a fair difficulty, and Frankenstein has neither.
     - A moment to point at: Medusa, who appears in both games.
   - Cuphead (Studio MDHR, September 2017, Windows and Xbox One)
     - A game built almost entirely out of boss fights.
@@ -134,10 +126,10 @@
 ## IX. Essential Games List
 
 - Case for Essential
-  - It is a short, spooky action game with a boss list straight out of the Universal monster rack, and a giant naked Frankenstein at the end. The Game Hoard rates it "OKAY" and calls it tough yet surmountable.
+  - It is a short, spooky action game, and The Game Hoard rates it "OKAY" and calls it tough yet surmountable.
   - Bloody Disgusting said in 2025 that the small number of levels is offset by challenge, and that it is not bad. Gaming Insurrection says it is still able to scare up a good time.
   - Classic-Games.net gave it about a 6 out of 10 and says it is almost solid.
 - Case against Essential
   - Electronic Gaming Monthly's reviewers gave it 6, 6, 5 and 6 out of 10 and called the controls imprecise. HonestGamers' reader review gave it 2 out of 5 and says to play Castlevania instead.
-  - Most reviews complain about hit detection, and VGMania scored the sound a 4 out of 10.
+  - VGMania scored the sound a 4 out of 10.
   - Bloody Disgusting says it is not in the same league as Castlevania, and cites cheap enemies.

@@ -11,9 +11,8 @@
   - It came out on the Famicom in June 1991 and on the NES in August 1991. It never came out on the NES in Europe. (Wikipedia, HG101)
 - Who made it
   - Tecmo developed and published it. (Wikipedia)
-  - Masato Kato directed it. He drew the art and cinema scenes for the first game and wrote the second game's scenario, and here he took over the lead role from series creator Hideo Yoshizawa, who stayed on as executive producer. (HG101, Masato Kato interview on HG101)
+  - Masato Kato directed it. He drew the art and cinema scenes for the first game and wrote the second game's scenario. (HG101, Masato Kato interview on HG101)
   - M. Akama wrote the story, with Kato setting its direction. (Masato Kato interview on HG101)
-  - The music is by Hiroshi Miyazaki, Kaori Nakabai and Rika Shigeno. (Wikipedia)
 - The story
   - The game opens with CIA agent Irene Lew being chased down and apparently killed by a man who looks exactly like Ryu. Now Ryu is the suspect. (Wikipedia, HG101)
   - The trail leads to Foster, Ryu's CIA contact from the first game, and a scientist named Clancy. They are using a rift between dimensions to grow superhuman "bio-noids" out of life energy. (Wikipedia)
@@ -22,7 +21,7 @@
   - The team set it between the first two games, because they found it too hard to continue the story after Ninja Gaiden II. (Wikipedia, Masato Kato interview on HG101)
   - The Famicom version says so at the very end, with a "To be continued: Ninja Ryūkenden II" message that appears after about 18 minutes on the final screen. The NES version drops that message and plays down the timeline in the manual. (TCRF)
 - The pitch
-  - Ryu is back with new moves, a sci-fi enemy army in place of demons, and a conspiracy story told in cinema scenes between acts. In North America it is also the hardest Ninja Gaiden on the system.
+  - Ryu is back with new moves, a sci-fi enemy army in place of demons, and a conspiracy story told in cinema scenes between acts.
 
 ## II. What Makes It Stand Out
 
@@ -36,10 +35,6 @@
   - The Windmill Throwing Star, Fire Dragon Balls, Fire Wheel Art and Invincible Fire Wheel all return. (Wikipedia)
 - You can see what you are about to grab
   - Item orbs are see-through for the first time, so you know whether a pickup is worth the risk, or whether it would swap out a weapon you want to keep. (HG101, Nintendo Life)
-- Enemies stay dead
-  - Beaten enemies no longer pop right back when you step back a few feet, which fixes one of the most hated parts of the first two games. (HG101, Nintendo Life)
-- What got cut
-  - The shadow clones from Ninja Gaiden II are gone, and so is the plain throwing star. (HG101)
 - A sci-fi army
   - The demons and animals of the first two games are replaced by machines, mutants and lab-grown bio-noids. (HG101, Wikipedia)
 - High Score Board
@@ -58,7 +53,7 @@
 - Health and lives
   - Your life meter drains as you take hits, and recovery medicine fills it back up. You lose a life when the meter runs out, when you fall into a pit, or when the timer hits zero. (Wikipedia)
 - Continues, North American style
-  - You get five continues for the whole game, and a continue sends you back to the start of the act, not the area where you died. There are no passwords. (Wikipedia, TCRF)
+  - You get five continues for the whole game, and a continue sends you back to the start of the act, not the area where you died. There are no passwords, though the Famicom version had them. (Wikipedia, TCRF)
 
 ## IV. Unique Gameplay Elements
 
@@ -97,7 +92,7 @@
   - Hits that cost one point in Japan cost two, and hits that cost two cost three. (TCRF)
   - Enemies were moved around in every stage, generally to make them harder to avoid. (TCRF)
   - Weapon pickups were rearranged, with far fewer of them. The Invincible Fire Wheel turns up rarely, and the sword power-up shows up later in most stages. (HG101)
-  - The checkpoints inside each act were taken out, the Famicom passwords were removed, and continues were capped at five. (TCRF)
+  - The checkpoints inside each act were taken out. (TCRF)
   - The NES version also fixed a typo in the staff roll, where the Famicom credits spell "DIRECTER." (TCRF)
 - The press saw it early
   - EGM saw it at a Tokyo trade show on March 24 and 25, 1991, and called it the best Famicom game there. (Wikipedia)
@@ -131,15 +126,13 @@
   - Teenage Mutant Ninja Turtles II: The Secret of the Ooze opened on March 22, 1991, at number one with over $20 million, and gave the world Vanilla Ice performing the "Ninja Rap." (Wikipedia)
 - Ryu gets his own anime
   - The Ninja Ryūkenden anime came out in Japan on November 22, 1991, as a single 50-minute video, animated by Studio Junio. It never came out in the US. (Anime News Network, Wikipedia)
-- Ninjas everywhere on Nintendo hardware
-  - Tecmo also released Ninja Gaiden Shadow on the Game Boy in 1991, and Sega put out its own Ninja Gaiden on the Game Gear the same year. (Wikipedia)
 - A new console was coming
-  - The Super NES launched in North America around the same time as this game, at $199, with Super Mario World in the box. Ryu's only Super NES appearance would be Ninja Gaiden Trilogy, a 1995 collection of the three NES games. (Wikipedia)
+  - The Super NES launched in North America around the same time as this game, at $199, with Super Mario World in the box. (Wikipedia)
 
 ## VIII. Sequels, Spinoffs and Comparison Games
 
 - Where it sits
-  - Third on the NES, but second in story order, between Ninja Gaiden and Ninja Gaiden II. It closes out the Foster storyline. (Wikipedia, Masato Kato interview on HG101)
+  - In story order, it closes out the Foster storyline. (Wikipedia, Masato Kato interview on HG101)
 - Ports and re-releases of this game
   - Atari Lynx (Atari, 1993)
     - The most faithful handheld port, but the graphics shrink so much that enemies and power-ups are hard to make out, and the jump and attack buttons are swapped. It keeps the tough North American difficulty. (HG101, Wikipedia)
@@ -166,8 +159,6 @@
     - A collection of the 3D games for Switch, PlayStation 4, Xbox One and PC. (Wikipedia)
   - Ninja Gaiden II Black (Team Ninja, 2025)
     - A new version of Ninja Gaiden II for PlayStation 5, Xbox Series X/S and PC. (Wikipedia)
-  - Ninja Gaiden: Ragebound (The Game Kitchen, published by Dotemu, July 31, 2025)
-    - A 2D side-scroller set while Ryu is away in America with the Dragon Sword, starring Ryu's student Kenji Mozu, who fuses souls with Kumori of the Black Spider Clan. (Wikipedia)
   - Ninja Gaiden 4 (Team Ninja and PlatinumGames, published by Xbox Game Studios, October 21, 2025)
     - A new lead, Yakumo of the Raven Clan, in a near-future, rain-cursed Tokyo, with Ryu playable throughout the story. (Wikipedia)
 - Modern comparison games
@@ -177,7 +168,7 @@
     - How they differ: Cyber Shadow adds backtracking and winding paths through each level, where Ninja Gaiden III is a straight run to the boss. (Wikipedia)
     - A moment to point at: Shadow finding his captured clanmates and ending their lives so their spirits can go free. (Wikipedia)
   - Ninja Gaiden: Ragebound (The Game Kitchen, Dotemu, July 31, 2025, PC and consoles)
-    - A new 2D side-scrolling Ninja Gaiden, made under license from Koei Tecmo with Team Ninja consulting. (Wikipedia)
+    - A new 2D side-scrolling Ninja Gaiden, made under license from Koei Tecmo with Team Ninja consulting. It is set while Ryu is away in America with the Dragon Sword, and stars his student Kenji Mozu, who fuses souls with Kumori of the Black Spider Clan. (Wikipedia)
     - What they share: wall climbing, ceiling climbing and a sword-first side-scrolling hero, plus a story with the CIA involved. (Wikipedia, PC Gamer)
     - How they differ: Ragebound stars Kenji, not Ryu, adds a second character, Kumori, who throws kunai and handles timed trips into a demon dimension, and grades you at the end of each level. (Wikipedia)
     - A moment to point at: hitting a glowing enemy with the right attack to power up, then cutting down anything in one hit. (Wikipedia, PC Gamer)
@@ -212,23 +203,20 @@
   - None of us reached the end. One of us used a Game Genie to see Ashtar, who is only the act 5 boss, and Jaquio, who comes back for act 6. (Episode 308)
   - It missed the Essential Games List. Mike scored it an 8 next to the first game's 9 and voted no, Joe voted yes, and Sean cast the deciding no. (Episode 308)
 - What Ninja Gaiden III does about those complaints
-  - Enemies stay dead now, which fixes the respawning we complained about in episode 170. (HG101, Nintendo Life)
+  - Beaten enemies no longer pop right back when you step back a few feet, which fixes the respawning we complained about in episode 170. (HG101, Nintendo Life)
   - Ryu can climb up onto a platform without wall jumping, the fix for the ledges that frustrated us in episode 308. (HG101)
-  - The clones we argued about in episode 308 are gone, replaced by the longer sword and the Vacuum Wave Art. (HG101, Wikipedia)
-  - The North American version still sends you back to the start of the act when you continue, the same rule we disliked in the first game's boss rush, and now there are only five continues. (TCRF)
-  - And the episode 170 prediction came true: Ninja Gaiden 4 came out on PlayStation 5, Xbox Series X/S and PC on October 21, 2025. (Wikipedia)
+  - The shadow clones we argued about in episode 308 are gone, replaced by the longer sword and the Vacuum Wave Art. The plain throwing star is gone too. (HG101, Wikipedia)
+  - The send-you-back-to-the-start rule we disliked in the first game's boss rush is now how every continue works. (TCRF)
+  - And the episode 170 prediction came true: Ninja Gaiden 4 came out on PlayStation 5, along with Xbox Series X/S and PC. (Wikipedia)
 
 ## IX. Essential Games List
 
 - Case for Essential
   - The critics of 1991 loved it. EGM's four reviewers each gave it an 8, GamePro gave it 24 out of 25, and Nintendo Power placed it third for Best Overall in its 1991 awards. (Wikipedia)
-  - It plays like the most polished of the three: hits only land when they actually connect, beaten enemies stay down, and you can see what an orb holds before you break it. Nintendo Life gave the 3DS release an 8 out of 10 and called it absolutely worth playing. (Nintendo Life)
-  - It adds real moves instead of a gimmick. Ceiling hanging, the longer sword and the up-and-down Vacuum Wave change how you approach a room. (Wikipedia, HG101)
-  - It is the best-looking NES Ninja Gaiden, with parallax backgrounds, lighting effects and larger enemies, and its cinema scenes are among the best on the system. (HG101, Nintendo Life)
-  - It is cheap and easy to play today, from Virtual Console to the $7.99 Console Archives release. (Wikipedia, Gematsu)
+  - It plays like the most polished of the three, with hits that only land when they actually connect. Nintendo Life gave the 3DS release an 8 out of 10 and called it absolutely worth playing. (Nintendo Life)
 - Case against Essential
   - The North American version is the hardest Ninja Gaiden on the NES, and HG101 strongly advises playing the Japanese version or Ninja Gaiden Trilogy instead. (HG101)
-  - Much of that difficulty was bolted on for America. IGN's Lucas Thomas liked the climbing and hanging but called the difficulty the cheap, annoying kind. (Wikipedia)
-  - Five continues for the whole game, and every continue throws you back to the start of the act. Nintendo Life's Damien McFerran also faulted the plot and the uneven level design in his Virtual Console review. (Wikipedia)
+  - IGN's Lucas Thomas liked the climbing and hanging but called the difficulty the cheap, annoying kind. (Wikipedia)
+  - Nintendo Life's Damien McFerran faulted the plot and the uneven level design in his Virtual Console review. (Wikipedia)
   - Ryu feels floatier. HG101 thinks the longer jumps slow the pace in a way that does not quite work. (HG101)
   - For players who know the first two games, it can feel like more of the same. Two of Famitsu's four reviewers said so, and Nintendo Life calls the changes refinements rather than a step forward. (Wikipedia, Nintendo Life)

@@ -9,17 +9,16 @@
 - What it is based on: The Lone Ranger, the masked former Texas Ranger who started on radio
   - George W. Trendle and writer Fran Striker created him at WXYZ in Detroit, and the show debuted there on January 31, 1933. (Wikipedia)
   - The ABC TV series ran from 1949 to 1957, 221 episodes, with Clayton Moore as the Ranger and Jay Silverheels as Tonto. It was still in syndicated reruns when this game came out. (Wikipedia)
-  - The theme music is the finale of Rossini's William Tell Overture. (Wikipedia)
   - The game's story follows the 1981 movie The Legend of the Lone Ranger more than the TV show. (Wikipedia, Take on the NES Library)
 - Who made it
   - Konami developed and published it, and it came out in August 1991, in North America only. (Wikipedia)
-  - The credits list four programmers, including Satoshi Kishiwada and Takashi Kondo, three artists, including Yoshiharu Kambe and Yasuji Terada, and six composers. (Wikipedia)
+  - The credits list four programmers, including Satoshi Kishiwada and Takashi Kondo, and three artists, including Yoshiharu Kambe and Yasuji Terada. (Wikipedia)
 - The story
   - Butch Cavendish and his gang murdered the Ranger's fellow Texas Rangers. Now Cavendish has kidnapped the President of the United States, and the Lone Ranger sets out to rescue him and settle the score. (Wikipedia, MobyGames)
   - MobyGames puts the story in the early 1880s.
   - The manual and the game disagree with each other on the family tree. The manual says Dan Reid, one of the murdered rangers, was the Lone Ranger's father, while the game itself calls the murdered ranger his brother. (Wikipedia)
 - The pitch
-  - An action adventure that switches between an overhead map, side-scrolling stages and first-person gunfights, with towns to shop in, outlaws to hunt and optional Zapper support.
+  - A Konami action adventure that keeps changing how it plays as you hunt Cavendish's gang across eight chapters of the Old West.
 
 ## II. What Makes It Stand Out
 
@@ -106,7 +105,7 @@
 
 - Music
   - The Lone Ranger theme, Rossini's William Tell Overture finale, shows up all through the game. (Wikipedia)
-  - The Ranger shouts "Hi Yo Silver" in a digitized voice clip stored as DPCM audio. (Wikipedia)
+  - The Ranger's digitized voice clip is stored as DPCM audio. (Wikipedia)
   - Six composers are credited: Yoshinori Sasaki, Kenichi Matsubara, Kozo Nakamura, Tomoya Tomita, Kenichiro Fukui and Satoko Miyawaki. (Wikipedia)
   - HG101 calls the soundtrack excellent and points out how many tracks there are. Take on the NES Library thinks the music is well made but generic, and isn't sure the William Tell Overture fits the game.
 - Graphics
@@ -117,7 +116,7 @@
 
 - The movie the game borrows from
   - The Legend of the Lone Ranger opened on May 22, 1981, directed by William A. Fraker. Klinton Spilsbury played the Ranger with his lines dubbed by James Keach, Michael Horse played Tonto, Christopher Lloyd played Butch Cavendish, and Jason Robards played President Ulysses S. Grant. (Wikipedia)
-  - In the film, Cavendish kidnaps President Grant as part of a plan to take over Texas. That kidnapping is the backbone of the NES plot. (Wikipedia)
+  - In the film, Cavendish kidnaps President Grant as part of a plan to take over Texas. (Wikipedia)
   - It made about $12.6 million on a budget reported at $13 to $18 million. Spilsbury won Razzies for Worst Actor and Worst New Star, and John Barry's score won Worst Musical Score. (Wikipedia)
 - The fight over the mask
   - In 1979, rights holder Jack Wrather got a restraining order that barred Clayton Moore from appearing in public in the mask, so Moore switched to big sunglasses. Wrather got another injunction in 1981 to keep him from playing the character while the new movie was out. Moore later won a countersuit that let him wear the costume again. (Wikipedia)
@@ -165,10 +164,7 @@
 - Case for Essential
   - It is one of Konami's most ambitious NES games, and it holds up better than most licensed games based on old TV shows. Den of Geek puts it on its list of the 15 best NES games based on movies and TV, and calls it a fascinating experiment. (Den of Geek)
   - HG101 calls it an underappreciated almost-classic, and Take on the NES Library calls it a very good game that most people have never heard of. MobyGames' critic average is 72 percent.
-  - The last three chapters show what the whole game could have been, with traps, maze layouts and tight Castlevania-style platforming. (Indie Gamer Chick)
-  - It is one of the rare licensed NES games with Zapper support, and the light gun makes the shootouts quicker and more fun. (TV Tropes, Indie Gamer Chick)
 - Case against Essential
-  - The difficulty is punishing. With no extra lives, a death late in a long chapter sends you all the way back to its start, and HG101 says the difficulty nearly ruins the game.
+  - HG101 says the difficulty nearly ruins the game.
   - Indie Gamer Chick's verdict is a flat no. The review found the first five chapters slow and the first-person shootouts repetitive, with only an indoor version and a horseback version.
   - Questicle gives it a B-minus and argues it would have been better as a simpler, faster Western action game with one or two styles of play instead of four or five.
-  - Pacing problems keep getting in the way: townspeople who don't help, decoy buildings with nothing inside, and errands like the chapter 6 town visits that stall the action.

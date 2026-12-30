@@ -8,7 +8,6 @@
 
 - What it is based on: Bill & Ted's Excellent Adventure, the 1989 Orion comedy
   - Stephen Herek directed, Chris Matheson and Ed Solomon wrote it, and Keanu Reeves and Alex Winter play Ted and Bill, two San Dimas slackers about to fail history. George Carlin plays Rufus, who hands them a phone booth time machine. (Wikipedia)
-  - In the film they collect Napoleon, Billy the Kid, Socrates, Freud, Beethoven, Joan of Arc, Genghis Khan and Abraham Lincoln for their history report. (Wikipedia)
   - The game tells its own story set after the film rather than retelling it. (Wikipedia, StrategyWiki)
 - Who made it
   - Rocket Science Productions developed it, and LJN published it in North America in August 1991. (Wikipedia)
@@ -47,9 +46,8 @@
   - The view is isometric. The locals walk fixed paths, and when you are off those paths you cannot walk at all, only jump. (Flying Omelette)
 - Jail
   - Touch a jailer and you get locked up. A skeleton key gets you out, keys are limited in each level, and with no key the game is over. (Flying Omelette, Freakin Awesome Network)
-  - Pick the wrong answer when you talk to a local and you also go to jail. (Flying Omelette)
 - Coins
-  - Coins pay for the time circuit, and bumping into a local who is standing still also costs you one. (Freakin Awesome Network)
+  - Bumping into a local who is standing still costs you a coin. (Freakin Awesome Network)
 - Extra supplies
   - More items turn up under rocks and fences, and in short horse and canoe interludes. (Freakin Awesome Network)
 - Saving
@@ -75,16 +73,9 @@
 ## V. History and Development
 
 - A 1989 movie game in a 1991 world
-  - The film came out in February 1989. The game arrived in August 1991, a month after Bill & Ted's Bogus Journey opened in theaters on July 19, 1991, and it is built on the first film, not the new one. (Wikipedia)
-- LJN's summer of Bill & Ted
-  - LJN also put out Bill & Ted's Excellent Game Boy Adventure: A Bogus Journey! on July 31, 1991, a single-screen platformer from Beam Software. The two LJN games have nothing in common beyond the license. (Nintendo Life)
-- Everyone had a Bill & Ted game in 1991
-  - Atari released its own Bill & Ted's Excellent Adventure on the Lynx in 1991, developed by Al Baker & Associates, with two-player co-op over a link cable. (Wikipedia)
-  - Capstone published a graphic adventure based on the first film for DOS, Commodore 64 and Amiga. (Wikipedia)
-- Rocket Science Productions
-  - The credited team is five people: two designers, two programmers and one artist. (Wikipedia)
+  - The film came out in February 1989. The game arrived in August 1991, a month after Bill & Ted's Bogus Journey opened in theaters on July 19, 1991. (Wikipedia)
 - Single player only
-  - Bill and Ted are a duo, but the game never puts them on screen together and has no two-player mode. (Wikipedia, Flying Omelette)
+  - Bill and Ted are a duo, but there is no two-player mode. (Wikipedia, Flying Omelette)
 
 ## VI. Music and Presentation
 
@@ -93,13 +84,13 @@
   - Each track runs about 30 seconds before the game goes silent. (Freakin Awesome Network)
   - For a game about a rock band, there is almost no rock. Flying Omelette compares the music to a small circus band.
 - Graphics
-  - The isometric view looks good on the first screen, with plenty of fences, trees and rocks to search. Over five eras the sameness wears it down. (Flying Omelette)
+  - The isometric view looks good on the first screen, with plenty of fences, trees and rocks to search. (Flying Omelette)
   - Bill, Ted and Rufus appear as caricatures in the scenes between levels. (Freakin Awesome Network)
 
 ## VII. Pop Culture
 
 - The franchise in 1991
-  - Bill & Ted's Bogus Journey opened on July 19, 1991, with the Grim Reaper, evil robot doubles and a trip to the afterlife. The NES game came out a month later and ignores all of it. (Wikipedia)
+  - Bogus Journey had the Grim Reaper, evil robot doubles and a trip to the afterlife, and the NES game ignores all of it. (Wikipedia)
   - Keanu Reeves also had Point Break in theaters that same July.
 - Bill & Ted on TV
   - An animated Bill & Ted's Excellent Adventures ran on CBS in 1990, made by Hanna-Barbera, with Reeves, Winter and Carlin voicing their film roles. A second season moved to Fox Kids under DIC without the original cast. (Wikipedia)
@@ -107,7 +98,7 @@
 - Comics and cereal
   - Marvel adapted Bogus Journey, which led to Evan Dorkin's 12-issue Bill & Ted's Excellent Comic Book. Ralston Purina made a short-lived Bill & Ted cereal tied to the cartoon. (Wikipedia)
 - A whole new history class
-  - The film's lineup was Napoleon, Billy the Kid, Socrates, Freud, Beethoven, Joan of Arc, Genghis Khan and Lincoln. The game swaps in a different set, including Washington, Jesse James, Confucius, Cleopatra, Sitting Bull, King Arthur and Caesar. (Wikipedia, Flying Omelette)
+  - The film's lineup was Napoleon, Billy the Kid, Socrates, Freud, Beethoven, Joan of Arc, Genghis Khan and Abraham Lincoln. The game swaps in a different set. (Wikipedia, Flying Omelette)
 - The comeback
   - Bill & Ted Face the Music reunited Reeves, Winter and the original writers on August 28, 2020. (Wikipedia)
 
@@ -116,7 +107,7 @@
 - Other Bill & Ted games
   - Bill & Ted's Excellent Adventure (Capstone, 1990, DOS, Commodore 64 and Amiga): a graphic adventure that follows the first film. (Wikipedia)
   - Bill & Ted's Excellent Adventure (Al Baker & Associates for Atari, 1991, Lynx): an overhead game where you collect musical notes across eras. It adds two-player co-op over a link cable and instruments you swap to change the music. (Wikipedia)
-  - Bill & Ted's Excellent Game Boy Adventure: A Bogus Journey! (Beam Software for LJN, 1991, Game Boy): single-screen platforming where you collect pieces to make the phone booth appear. Nintendo Life gave it 7 out of 10, well above the NES game's reviews. (Nintendo Life)
+  - Bill & Ted's Excellent Game Boy Adventure: A Bogus Journey! (Beam Software for LJN, July 31, 1991, Game Boy): single-screen platforming where you collect pieces to make the phone booth appear. The two LJN games have nothing in common beyond the license. Nintendo Life gave it 7 out of 10, well above the NES game's reviews. (Nintendo Life)
   - Wyld Stallyns (Built Games, 2018, iOS and Android): an action RPG that brought the license back to games. (Wikipedia)
 - Modern comparison games
   - Day of the Tentacle Remastered (Double Fine, March 2016, PC and PlayStation; the original is LucasArts, 1993)
@@ -148,5 +139,3 @@
   - Critics who disliked it still tended to like the premise and the look of the first few screens. (Wikipedia)
 - Case against Essential
   - The reviews are brutal. 1UP gave it an F, Just Games Retro 22 out of 100, HonestGamers' staff review 2 out of 5 and Flying Omelette 1 out of 5. (Wikipedia, HonestGamers)
-  - Finding bait comes down to slamming every object on the screen, with clues that mislead and conversations that send you to jail for a near-identical wrong answer.
-  - A rock band game with 30 seconds of borrowed songs and then silence, five eras that look alike, and an ending that literally says Game Over.

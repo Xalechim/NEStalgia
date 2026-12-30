@@ -7,6 +7,7 @@ Show notes (`episodes/NNN-game-name.md`) are what the host reads from while reco
 - Write each line so the host can say it as written. No "we found", "worth checking", "unverified", "sources disagree" or notes to the host about what to confirm. If a fact is not solid, leave it out and raise it with whoever asked for the notes.
 - Concrete facts, dates, names and numbers. Short source tags in parentheses are fine, used sparingly.
 - No em dashes. Be honest about a game's weak points.
+- Say each fact once, in the section where it fits best. If two sections would say the same thing, keep it in the better one and cut it from the other. Repeats make the show harder to record. The High Score Board answer is the one place a fact can come back.
 
 ## Structure
 

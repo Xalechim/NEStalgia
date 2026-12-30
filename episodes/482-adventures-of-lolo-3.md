@@ -32,7 +32,7 @@
 - Twice the puzzles
   - 100 puzzle rooms, double the 50 in each of the first two games, plus ten training rooms and nine boss rooms. (Wikipedia, MobyGames)
 - Boss fights
-  - Lolo 1 ended with a King Egger who never fights back. Lolo 3 gives nine areas a boss: a giant version of a regular monster that takes many shots before it turns into an egg. (HG101, Wikipedia)
+  - Lolo 3 gives nine areas a boss: a giant version of a regular monster that takes many shots before it turns into an egg. (HG101, Wikipedia)
   - You start every boss fight with unlimited magic shots. (HG101)
 - Bridges that break
   - New to the series: crumbling bridges you can only cross twice before they fall apart. No other Eggerland game has them. (Wikipedia, Eggerland article on Wikipedia)
@@ -72,14 +72,11 @@
   - Phrases like "LOLO LOOK PLEASE" and "LALA LOOK PLEASE" make characters walk across the password screen, and there are separate ones for each monster, like Snakey, Medusa and Gol. (TCRF)
   - Other passwords open a sound test for the music and sound effects. (TCRF)
   - The American version swaps the vowels on the password screen for little symbols, so typing these in takes some decoding. The game itself never uses vowels in a password. (TCRF)
-- Grandpa's tough love
-  - Grandpa treats the two heroes very differently in the training rooms. Lala gets advice, Lolo gets a lecture. (TV Tropes)
 
 ## V. History and Development
 
 - Made for America
   - Lolo 2 and Lolo 3 were built for North America and Europe. They reuse graphics, music and story scenes from HAL's Japanese Lolo games, but the puzzles are new and easier. (TV Tropes, Wikipedia)
-  - Lolo 3 borrows the cutscenes, graphics and new gameplay pieces from the Japanese Famicom Adventures of Lolo 2. Its 100 required rooms are a different set from that game's. (Wikipedia, TCRF)
   - Ten rooms, including most of level 14 and four rooms of level 17, are reworked versions of puzzles from an earlier Japan-only Lolo game. (TCRF)
 - Easier bosses for the West
   - Every boss takes half the hits it takes in Japan. Giant Medusa drops from 60 shots to 30, and Giant Snakey from 50 to 25. (TCRF, StrategyWiki)
@@ -95,9 +92,9 @@
 ## VI. Music and Presentation
 
 - Graphics
-  - The look carries over from the first two games, with the same round blue hero and his pink partner. Questicle sums up playing as Lala as "essentially playing a pink Lolo." (Questicle)
-  - The map gives each area its own setting, from a tree to a tower to a mountain, and the late levels take the heroes under the sea. (Questicle, TV Tropes)
-  - The cutscenes are lifted from the Japanese game, including the opening with the kingdom turned to stone and the ending where Lolo and Lala watch the sun set. (Wikipedia, TCRF)
+  - The look carries over from the first two games, with the same round blue hero and his pink partner. (Questicle)
+  - The map gives each area its own setting, from a tree to a tower to a mountain. (Questicle)
+  - The cutscenes include the opening with the kingdom turned to stone and the ending where Lolo and Lala watch the sun set. (Wikipedia, TCRF)
 - Music
   - The composer is not credited. (MobyGames)
   - Lolo 1's soundtrack was basically one song. Lolo 3's hidden sound test lists 24 music entries and 49 sound effects. (TCRF)
@@ -111,7 +108,7 @@
   - Nintendo's Dr. Mario came out on the NES and Game Boy in October 1990 and sold 2.5 million cartridges in North America in its first six weeks. (Wikipedia)
   - By the time Lolo 3 shipped, a puzzle game could be a hit on Nintendo hardware, and HAL had been making them since Eggerland Mystery on the MSX in 1985. (Wikipedia, Eggerland article on Wikipedia)
 - Entertainment Weekly was grading games
-  - EW gave Lolo 3 an A and later put it at number 10 on its list of the greatest games available in 1991. (Wikipedia)
+  - EW gave Lolo 3 an A. (Wikipedia)
 - New mascots everywhere
   - Sonic the Hedgehog hit the Genesis in June 1991, and the Super NES reached North America that same summer. Lolo 3 was a cute blue hero on the old 8-bit console, arriving just as the 16-bit era started. (Wikipedia)
 - Lolo and Lala's other careers
@@ -120,7 +117,7 @@
 ## VIII. Sequels, Spinoffs and Comparison Games
 
 - Where it sits
-  - The end of the NES trilogy. Japan's matching Famicom game, Adventures of Lolo 2, uses the same engine and story with mostly different puzzles, and it is noticeably harder. (HG101, StrategyWiki)
+  - The end of the NES trilogy. Japan's matching Famicom Adventures of Lolo 2 is noticeably harder. (HG101, StrategyWiki)
 - What came after
   - Adventures of Lolo (Game Boy, 1994; Lolo no Daibouken in Japan)
     - Introduces Lolo and Lala's son, Prince Lulu, who visits an amusement park King Egger has shut down. The European version has 144 puzzles and Super Game Boy support. HG101 calls it the worst game in the series and maybe the best puzzle game on Game Boy, both at once. (HG101, Eggerland article on Wikipedia)
@@ -174,26 +171,23 @@
   - We wondered whether Lolo fits a handheld better, for 15-minute bursts on a commute. (ep. 277)
   - The vote went two to one against. Joe voted yes because in his memory the levels were better than Lolo 1's. Mike and Sean voted no: the first game is the better package, and the town might not be big enough for both. Sean promised to play both again in 2026, and said Joe could hold him to it. (ep. 277)
 - Our wish list, and what Lolo 3 did with it
-  - Mike asked whether Lolo 3 would just add more puzzles or actually change the features. It does both: 100 more rooms, plus a map, boss fights and a playable Lala. (ep. 277)
-  - We wanted a real fight with King Egger. Lolo 3 gives us two, and the first one you have to lose. (ep. 172)
-  - Joe wanted new enemies with new behaviors more than new mechanics. Lolo 3 adds Moby, the whale that sucks you across the room. (ep. 277)
-  - We talked about a new verb that changes the playing field, like turning water into ice. Lolo 3 changes the field with bridges that crumble after two crossings, but Lolo himself still can't do anything new. (ep. 277)
+  - Mike asked whether Lolo 3 would just add more puzzles or actually change the features. It does both. (ep. 277)
+  - We wanted a real fight with King Egger. Lolo 3 gives us two. (ep. 172)
+  - Joe wanted new enemies with new behaviors more than new mechanics. Lolo 3 adds Moby. (ep. 277)
+  - We talked about a new verb that changes the playing field, like turning water into ice. Lolo 3 changes the field with crumbling bridges, but Lolo himself still can't do anything new. (ep. 277)
   - Mike pitched letting Lolo jump, an hourglass item that freezes every enemy, and more twitch-reflex rooms. None of those made it in. (ep. 277)
   - Lives, the thing we argued about in both episodes, are gone. (ep. 172, ep. 277)
   - We wanted more story. Lolo 3 lets you play as Lala, so this time nobody forgets her name. (ep. 277)
-  - We wanted Lolo on a handheld. That happened in 1994 on the Game Boy, in Japan and Europe. (ep. 277)
+  - We wanted Lolo on a handheld. That happened in 1994. (ep. 277)
 
 ## X. Essential Games List
 
 - Case for Essential
-  - It is the most complete version of a series we already put on the list: double the rooms, a map, boss fights and a second hero. EGM's reviewers gave it 8, 8, 7 and 7. (Wikipedia)
-  - With unlimited lives and a give-up button, a wrong push costs you a restart and nothing more.
-  - The world map means you are never stuck on one room. Walk away, try another area, and come back later.
+  - It is the most complete version of a series we already put on the list. EGM's reviewers gave it 8, 8, 7 and 7. (Wikipedia)
   - The best puzzles still land. HG101 says they eventually "start frying your brain," and Questicle calls the game "worth every penny." (HG101, Questicle)
-  - It caps the trilogy with real story moments for once, from a fight you are meant to lose to Lala saving Lolo.
 - Case against Essential
   - Lolo 3 is 100 more rooms on the same rules. Retro Games Review says the stages "feel more like DLC." (Retro Games Review)
   - Lala is a new color, not a new character. Retro Games Review calls the two heroes no different at all. (Retro Games Review)
-  - The boss fights are mostly shooting a big monster until it eggs, which is the least puzzle-like part of a puzzle game. (HG101)
+  - The boss fights are the least puzzle-like part of a puzzle game. (HG101)
   - The list already has Lolo 1 and Kickle Cubicle from this family. A third block-pusher has to clear a high bar.
   - It is not a gentle starting point. Retro Games Review says its difficulty curve is tougher than the first two games and that newcomers should start elsewhere. (Retro Games Review)

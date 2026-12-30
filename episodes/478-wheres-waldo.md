@@ -15,9 +15,9 @@
   - Yes, that Bethesda: the studio of Elder Scrolls and Fallout fame. HG101 says this is perhaps a greater shame than Atlus having developed the NES Friday the 13th game. (HG101)
 - The story
   - Waldo wants to go to the Moon for some undisclosed reason, and somehow your finding him in various places helps him get there. (HG101)
-  - It takes eight levels. In Wikipedia's wording, you help Waldo get to the Moon by finding him in each. (Wikipedia)
+  - It takes eight levels. (Wikipedia)
 - The pitch
-  - Find Waldo in a train station, a forest, a fairground, a city and a castle, then survive a cave, a subway and a slot machine.
+  - Find Waldo in five crowded scenes, then survive three mini-games to send him to the Moon.
 
 ## II. What Makes It Stand Out
 
@@ -26,7 +26,7 @@
 - Four difficulty settings
   - The easiest, "practice," keeps you from playing past the third level. You are given a set amount of time to complete the game, which decreases on higher levels. Tougher difficulties make the cursor smaller and require you to scroll off the screen to reveal more of the enlarged playfield. (HG101)
 - Three mini-game levels
-  - The Cave, the Subway and the Rocket. The Cave is dark, and you have to catch Waldo with the cursor, which then puts you in control of him as you guide him to the exit. The Subway has you navigate a hub of tunnels to find Waldo and his glasses before reaching the exit. The Rocket is a slot machine where you line up three Waldo pictures. (HG101, Wikipedia)
+  - The Cave, the Subway and the Rocket, and all three are mandatory. (HG101, Wikipedia)
 - A wizard who steals your time
   - In the Subway, an old man, which HG101 thinks might be the good Wizard Whitebeard, rapidly takes away your time if you land on him, and he keeps shifting around the board. On Normal and Hard he can teleport directly on top of you. (HG101, Indie Gamer Chick)
 - Randomized graphics
@@ -41,11 +41,11 @@
 - The eight levels
   - Five search levels: a train station, a forest, a fairground, a city and a castle. Then the Cave, the Subway and the Moon Match-Up slot machine. (Wikipedia, Indie Gamer Chick)
 - The cave
-  - Keep a flashlight lit while guiding Waldo to the exit. Indie Gamer Chick says you have to move around at random until you see Waldo moving, then click him. (Wikipedia, Indie Gamer Chick)
+  - The cave is dark. You catch Waldo with the cursor, which puts you in control of him, and then you guide him to the exit while keeping a flashlight lit. (HG101, Wikipedia)
 - The subway
-  - Change the direction of octagonal pathways to find Waldo and his glasses, while the wizard tries to reduce the remaining time. (Wikipedia, Indie Gamer Chick)
+  - Change the direction of octagonal pathways in a hub of tunnels to find Waldo and his glasses before reaching the exit. (Wikipedia, Indie Gamer Chick)
 - The slot machine
-  - The finale. The three reels must each come up Waldo, using the remaining time. HG101 says that whether you win or lose the entire game comes down to a slot machine. (HG101, Indie Gamer Chick)
+  - The finale, called the Rocket or Moon Match-Up. The three reels must each come up Waldo, using the remaining time. (HG101, Indie Gamer Chick)
 - Controls
   - You move the cursor with the D-pad and press A. The cursor has only one speed, and one reader calls the controls a bit sluggish. (Indie Gamer Chick, HonestGamers)
 - Length
@@ -60,22 +60,20 @@
 - The cave is a crapshoot
   - HG101 says there is no good way to catch Waldo except to hope that he walks into your cursor.
 - The slot machine decides the game
-  - There is no reason a game about finding Waldo should come down to a slot machine, according to HG101. The three mini-games are mandatory.
+  - HG101 says whether you win or lose the entire game comes down to a slot machine, and there is no reason a game about finding Waldo should.
 - A Waldo who looks like Waldo
   - The cave and the map screen use an enlarged sprite that actually resembles him. (HG101)
-- Practice mode
-  - It stops you from playing past level three. (HG101)
 - Characters from the books
   - Indie Gamer Chick says the Wizard, Odlaw, Woof and Wanda exist in the books, but not in this game, other than the wizard in the subway.
 
 ## V. History and Development
 
 - Bethesda in 1991
-  - Bethesda Softworks was the developer, years before the Elder Scrolls. Wikipedia cites a 1997 Bethesda history page for the credit. (Wikipedia)
+  - Wikipedia cites a 1997 Bethesda history page for the developer credit. (Wikipedia)
 - Randy Linden
-  - Linden programmed and designed it with Paul Coletta. The 2017 interview that Wikipedia cites is titled for him as the developer of Dragon's Lair, Doom and Bleem. (Wikipedia)
+  - The 2017 interview that Wikipedia cites is titled for him as the developer of Dragon's Lair, Doom and Bleem. (Wikipedia)
 - The release
-  - July 1991 in North America. Some listings say July or September 1991, and it has never been re-released. (Wikipedia, Indie Gamer Chick)
+  - Some listings say July or September 1991, and it has never been re-released. (Wikipedia, Indie Gamer Chick)
   - It came out in the same year as the Super NES in North America, which HG101 says makes the graphics seem even more pathetic.
 - THQ
   - A 1992 Los Angeles Times article called it one of several hit games THQ had published. That is the only positive mention in Wikipedia. (Wikipedia)
@@ -94,21 +92,14 @@
 ## VII. Pop Culture
 
 - The Waldo craze
-  - Martin Handford's Where's Wally? came out in 1987 in the UK and Where's Waldo? in the US. The books were a staple of childhood, and a Where's Wally? TV series aired in 1991. A Where's Waldo? series ran from 2019 to 2021. (HG101, Wikipedia)
-- Waldo in stripes
-  - The red-and-white striped shirt and hat make Waldo one of the most recognizable characters in picture books.
+  - The books were a staple of childhood, and a Where's Wally? TV series aired in 1991. A Where's Waldo? series ran from 2019 to 2021. (HG101, Wikipedia)
 - Licensed games in 1991
-  - THQ, Bandai and Capcom put out licensed games across the system. The Los Angeles Times wrote about THQ's games in 1992. (Wikipedia)
-- The Super NES year
-  - 1991 was the year the Super NES launched in North America, in August.
-- Bad NES games lists
-  - Cracked listed it among bad NES games, and Game Informer's 2006 retro review gave it a 1 out of 10 and called it a game for those too lazy to turn a page. (Wikipedia)
+  - THQ, Bandai and Capcom put out licensed games across the system.
 
 ## VIII. Sequels, Spinoffs and Comparison Games
 
 - Sequels and related games
   - The Great Waldo Search (THQ, 1992), a sequel a year later on the NES, Super NES and Genesis, based on the third book, The Fantastic Journey. (Wikipedia)
-  - A 2009 remake of The Great Waldo Search, developed by Ludia and published by Ubisoft for iOS, Windows, Wii and Nintendo DS, with pointer controls and versus multiplayer. (Wikipedia)
   - Where's Waldo at the Circus (1995) and Where's Waldo?: Exploring Geography (1996). (Wikipedia)
 - Modern comparison games
   - Hidden Folks (Adriaan de Jongh and Sylvain Tegroeg, February 2017, Windows, mobile and Switch)
@@ -135,10 +126,8 @@
 ## IX. Essential Games List
 
 - Case for Essential
-  - It is a Waldo game on the NES, from the studio that later made The Elder Scrolls. A reader at HonestGamers praised the colors and says Waldo's glasses make him easier to spot.
-  - VideoGame, a Brazilian magazine, gave it 6.5 out of 10, with 8 for music.
-  - The Los Angeles Times called it one of several hit games from THQ.
+  - It is the first Waldo video game, and a rare hidden object game on the NES.
+  - VideoGame, a Brazilian magazine, gave it 6.5 out of 10.
 - Case against Essential
-  - Game Informer gave it 1 out of 10, Nintendo World Report 1.5 out of 10, Nintendo Power 2.43 out of 5, and MobyGames' critic average is 16 percent. Indie Gamer Chick calls it a legit contender for the worst video game ever made.
-  - HG101 calls it so reprehensible that it is hard to see how it got the Seal of Quality, and says the mandatory mini-games turn a bad adaptation into an absolute mess.
-  - It takes about five minutes to beat, and it has never been re-released.
+  - Game Informer's 2006 retro review gave it 1 out of 10 and called it a game for those too lazy to turn a page. Nintendo World Report 1.5 out of 10, Nintendo Power 2.43 out of 5, and MobyGames' critic average is 16 percent. Indie Gamer Chick calls it a legit contender for the worst video game ever made.
+  - HG101 says the mandatory mini-games turn a bad adaptation into an absolute mess.
