@@ -487,6 +487,7 @@ Show notes and outlines written for the podcast. Episode numbers come from the p
 | 479 | Bill & Ted's Excellent Video Game Adventure *(unreleased)* | [notes](479-bill-and-teds-excellent-video-game-adventure.md) |
 | 480 | The Lone Ranger *(unreleased)* | [notes](480-the-lone-ranger.md) |
 | 481 | Ninja Gaiden III: The Ancient Ship of Doom *(unreleased)* | [notes](481-ninja-gaiden-iii-the-ancient-ship-of-doom.md) |
+| 482 | Adventures of Lolo 3 *(unreleased)* | [notes](482-adventures-of-lolo-3.md) |
 
 ## Specials
 
