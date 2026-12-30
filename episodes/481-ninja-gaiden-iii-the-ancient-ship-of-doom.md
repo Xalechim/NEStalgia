@@ -192,6 +192,32 @@
     - How they differ: in Katana Zero, Zero and most enemies die in one hit, so each room is a short puzzle. Ninja Gaiden III gives you a life meter and long acts. (Wikipedia)
     - A moment to point at: the dialogue between levels, where you can cut people off mid-sentence and change how much of the story you hear. (Wikipedia)
 
+## Callbacks: What We Said About Ninja Gaiden and Ninja Gaiden II
+
+- Episode 170: Ninja Gaiden
+  - Mike and Sean recorded it, and neither of us had played the series before. We came in expecting it to be brutal, partly because of the Xbox games' reputation. (Episode 170)
+  - We were surprised how much it borrows from Castlevania, right down to a status bar that looks almost the same. (Episode 170)
+  - We loved the Tecmo Theater cinema scenes. Over 20 minutes of story, each act played like an anime episode, and you could skip any scene with Start. (Episode 170)
+  - Our biggest complaints: enemies that respawn the moment you scroll back, knockback that throws you into pits, turning around in mid-air, and the birds. We decided the birds were the hardest enemies in the game. (Episode 170)
+  - We called out act 5-2 for a jump onto a ledge under a low wall, with a bird waiting to knock you off. (Episode 170)
+  - The boss rush at the end of act 6 sends you back to the start of the act if you die on any of the three bosses. We wanted some mercy there. (Episode 170)
+  - Mike named it his new favorite NES game, ahead of Castlevania, and it went on the Essential Games List with every vote: Mike, Sean, and the phoned-in votes from Sam and Joe. (Episode 170)
+  - At the end we asked where Ninja Gaiden 4 was and guessed a new one would show up on PlayStation 5. (Episode 170)
+- Episode 308: Ninja Gaiden II: The Dark Sword of Chaos
+  - Mike, Sean and Joe all agreed it keeps the first game's controls. The new move was climbing up and down walls instead of only hanging in place. (Episode 308)
+  - The shadow clones were the big new feature. We liked parking a clone in the air to hit a flying boss, but you lose them when you die, and the late bosses seemed built around having them. (Episode 308)
+  - We split on the stage gimmicks: the train, the shifting wind, the lightning that keeps the screen dark, and the ice. Joe liked them, and Mike and Sean found most of them got in the way. (Episode 308)
+  - Ledges that look climbable but that Ryu cannot pull himself onto drove Sean and Joe crazy. (Episode 308)
+  - We thought the cinema scenes were even better than the first game's, with thin widescreen framing. The manual spends six pages recapping the first game's story. (Episode 308)
+  - None of us reached the end. One of us used a Game Genie to see Ashtar, who is only the act 5 boss, and Jaquio, who comes back for act 6. (Episode 308)
+  - It missed the Essential Games List. Mike scored it an 8 next to the first game's 9 and voted no, Joe voted yes, and Sean cast the deciding no. (Episode 308)
+- What Ninja Gaiden III does about those complaints
+  - Enemies stay dead now, which fixes the respawning we complained about in episode 170. (HG101, Nintendo Life)
+  - Ryu can climb up onto a platform without wall jumping, the fix for the ledges that frustrated us in episode 308. (HG101)
+  - The clones we argued about in episode 308 are gone, replaced by the longer sword and the Vacuum Wave Art. (HG101, Wikipedia)
+  - The North American version still sends you back to the start of the act when you continue, the same rule we disliked in the first game's boss rush, and now there are only five continues. (TCRF)
+  - And the episode 170 prediction came true: Ninja Gaiden 4 came out on PlayStation 5, Xbox Series X/S and PC on October 21, 2025. (Wikipedia)
+
 ## IX. Essential Games List
 
 - Case for Essential
