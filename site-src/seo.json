@@ -1401,6 +1401,99 @@
           }
         ]
       }
+    },
+    "/articles/10-nes-games-voted-off-essential-list": {
+      "title": "10 NES Games We Voted Off the Essential List · NEStalgia",
+      "description": "Ten NES games made our Essential Games List and then lost their spot, from Excitebike and Slalom to Kid Icarus and Bionic Commando. How each one got in, and how it came off.",
+      "layout": "countdown",
+      "numbered": false,
+      "heading": "The removed",
+      "intro_label": "How games come off the list",
+      "summary": "Ten games that made our Essential Games List and then lost their spot. The games didn't get worse. We got pickier.",
+      "ranks": {
+        "1": 5,
+        "2": 26,
+        "3": 39,
+        "4": 71,
+        "5": 48,
+        "6": 141,
+        "7": 182,
+        "8": 197,
+        "9": 291,
+        "10": 318
+      },
+      "screenshots": {
+        "1": [
+          {
+            "file": "excitebike-nes-screenshot-gameplay.png",
+            "alt": "Excitebike: the rider lands between two ramps",
+            "px": true
+          }
+        ],
+        "2": [
+          {
+            "file": "mach-rider-nes-screenshot-gameplay.png",
+            "alt": "Mach Rider: riding down a desert road, with barrels ahead",
+            "px": true
+          }
+        ],
+        "3": [
+          {
+            "file": "slalom-nes-screenshot-gameplay.png",
+            "alt": "Slalom: the skier heads for the flags on the qualifying run",
+            "px": true
+          }
+        ],
+        "4": [
+          {
+            "file": "stinger-nes-screenshot-gameplay.png",
+            "alt": "Stinger: a line of flying strawberries comes in over a town",
+            "px": true
+          }
+        ],
+        "5": [
+          {
+            "file": "kid-icarus-nes-screenshot-gameplay.png",
+            "alt": "Kid Icarus: Pit climbs through a fortress of columns and brick ledges",
+            "px": true
+          }
+        ],
+        "6": [
+          {
+            "file": "bionic-commando-nes-screenshot-gameplay.png",
+            "alt": "Bionic Commando: a soldier waits on a rooftop above a river",
+            "px": true
+          }
+        ],
+        "7": [
+          {
+            "file": "operation-wolf-nes-screenshot-gameplay.png",
+            "alt": "Operation Wolf: three soldiers run across a yard in front of a wire fence",
+            "px": true
+          }
+        ],
+        "8": [
+          {
+            "file": "baseball-stars-nes-screenshot-gameplay.png",
+            "alt": "Baseball Stars: Babe at the plate against Sasuke",
+            "px": true
+          }
+        ],
+        "9": [
+          {
+            "file": "terra-cresta-nes-screenshot-gameplay.png",
+            "alt": "Terra Cresta: the ship crosses from the sea to a red shoreline",
+            "px": true
+          }
+        ],
+        "10": [
+          {
+            "file": "dragon-spirit-nes-screenshot-gameplay.png",
+            "alt": "Dragon Spirit: the gold dragon flies up a snowy coast",
+            "px": true
+          }
+        ]
+      }
     }
   },
   "episode_guides": [
@@ -1893,6 +1986,56 @@
       "number": 451,
       "href": "/articles/one-vote-club/#rank-28",
       "label": "In The One-Vote Club: games with a single Essential vote"
+    },
+    {
+      "number": 5,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-1",
+      "label": "One of the 10 NES games we voted off the Essential list"
+    },
+    {
+      "number": 26,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-2",
+      "label": "One of the 10 NES games we voted off the Essential list"
+    },
+    {
+      "number": 39,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-3",
+      "label": "One of the 10 NES games we voted off the Essential list"
+    },
+    {
+      "number": 71,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-4",
+      "label": "One of the 10 NES games we voted off the Essential list"
+    },
+    {
+      "number": 48,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-5",
+      "label": "One of the 10 NES games we voted off the Essential list"
+    },
+    {
+      "number": 141,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-6",
+      "label": "One of the 10 NES games we voted off the Essential list"
+    },
+    {
+      "number": 182,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-7",
+      "label": "One of the 10 NES games we voted off the Essential list"
+    },
+    {
+      "number": 197,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-8",
+      "label": "One of the 10 NES games we voted off the Essential list"
+    },
+    {
+      "number": 291,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-9",
+      "label": "One of the 10 NES games we voted off the Essential list"
+    },
+    {
+      "number": 318,
+      "href": "/articles/10-nes-games-voted-off-essential-list/#rank-10",
+      "label": "One of the 10 NES games we voted off the Essential list"
     }
   ],
   "redirects": {
