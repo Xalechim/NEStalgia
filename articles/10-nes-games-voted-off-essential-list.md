@@ -4,8 +4,8 @@ slug: 10-nes-games-voted-off-essential-list
 path: /articles/10-nes-games-voted-off-essential-list
 date: 2026-12-30
 author: Michael Esposito
-image: {BASE}/media/slalom-nes-screenshot-gameplay.png
-excerpt: Ten NES games made our Essential Games List and then lost their spot, from Excitebike and Slalom to Kid Icarus and Bionic Commando. The games didn't get worse. We got pickier.
+image: {BASE}/media/voted-off-essential-list-cover.jpg
+excerpt: Ten NES games made our Essential Games List and then lost their spot, from Excitebike to Bionic Commando. The games didn't get worse. We got pickier.
 ---
 
 ## PRELUDE
