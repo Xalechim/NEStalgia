@@ -104,7 +104,7 @@ Honestly, that's a pretty good description of the difference between an Essentia
 ::: rank 5 | Kid Icarus
 **Voted in:** 2 to 1, with Joe and Mike voting yes. **Voted out:** Best of 1989. **Time on the list:** almost four years.
 
-Kid Icarus had the longest run of any game on this page. When we played it in 1987, we were pretty blown away by how much it had going on. There were shops, upgrades, passwords that saved your progress, and a fortress that could be surprisingly easy to get lost in.
+Kid Icarus had the longest run of any game on this page. When we played it in 2018, we were pretty blown away by how much it had going on. There were shops, upgrades, passwords that saved your progress, and a fortress that could be surprisingly easy to get lost in.
 
 We also played it before we'd gotten to Metroid or The Legend of Zelda, so we didn't have much to compare it against. Mike kept finding things to like, and Joe thought he actually preferred it to Castlevania. Sean was impressed with what the game was trying to do, but wasn't having a particularly good time. His verdict: "So it's a no for me, dawg."
 
@@ -114,7 +114,7 @@ Then he played it again for the Best of 1989.
 
 This time, the long climbs, repetitive sections and frustrating platforming were a lot harder to overlook. Falling one step too far could send you all the way down, even if you knew exactly where the platform was supposed to be. After playing so many other NES games, the whole experience had started to wear thin.
 
-By 1989, we knew what the NES was capable of, and Kid Icarus wasn't quite measuring up anymore.
+By 2022, we knew what the NES was capable of, and Kid Icarus wasn't quite measuring up anymore.
 
 Mike was the last person who could have saved it. He admitted that the game starts strong, loses its way, and eventually turns into a shmup. He voted to remove it.
 
@@ -190,7 +190,7 @@ Mike thought Terra Cresta handled power-ups better than Gradius. Sean wasn't qui
 
 He voted yes anyway.
 
-It probably helped that 1990 was a pretty rough year for NES games. We played 170 games that year, and after spending so much time with some real stinkers, Terra Cresta was a welcome change. It worked. The ship was fun to build up, the gameplay was solid, and there wasn't much to complain about.
+It probably helped that 1990 was a pretty rough year for NES games. We played 170 games from that year, and after spending so much time with some real stinkers, Terra Cresta was a welcome change. It worked. The ship was fun to build up, the gameplay was solid, and there wasn't much to complain about.
 
 The problem was remembering why we liked it so much once the episode was over.
 
@@ -223,7 +223,7 @@ We still stand by the idea that turning into a dragon is always going to be cool
 
 Removing a game takes everybody agreeing, so there are a few that have survived despite some pretty determined efforts to get rid of them.
 
-Sam and Sean both went after Spy vs. Spy during the Best of 1988, but Joe wouldn't budge. Joe tried to get Gradius removed during the Best of 1989 and couldn't convince anybody else. Metroid has been challenged twice. Mike also wanted Snake Rattle 'n' Roll and Kickle Cubicle gone during his shmup cleanup in 1990. He's still waiting.
+Sam and Sean both went after Spy vs. Spy during the Best of 1988, but Joe wouldn't budge. Joe tried to get Gradius removed during the Best of 1989 and couldn't convince anybody else. Metroid has been challenged twice. Mike also wanted Snake Rattle 'n' Roll and Kickle Cubicle gone during his shmup cleanup in 2026. He's still waiting.
 
 The year-end specials aren't just about removing games, either. We've also used them to add games that missed the cut during their original episodes. Gun.Smoke, DuckTales, Ninja Gaiden II and Maniac Mansion all got added this way. Each received just one vote during its original episode, but got another shot at the end of the year.
 
